@@ -1,0 +1,20 @@
+{
+	"readme": [
+		"NOTE: This feature is designed for use in user-hosted copies of the site, and not for integrating \"official\" 5etools content.",
+		"The \"production\" version of the site (i.e., not the development ZIP) has this feature disabled. You can re-enable it by replacing `IS_DEPLOYED = \"X.Y.Z\";` in the file `js/utils.js`, with `IS_DEPLOYED = undefined;`",
+		"This file contains as an index for other homebrew files, which should be placed in the same directory.",
+		"For example, add \"My Homebrew.json\" to the \"toImport\" array below, and have a valid JSON homebrew file in this (\"homebrew/\") directory."
+	],
+	"toImport": [
+		"Modified Content.json",
+		"The Compendium of Forgotten Secrets - Awakening.json",
+		"Blazing Dawn Player Companion.json",
+		"Dark Arts Player Companion.json",
+		"Kibbles Assorted Options.json",
+		"Sprouting Chaos Player Companion.json",
+		"Psion.json",
+		"Occultist.json",
+		"Warlord.json",
+		"content-blocklist.json"
+	]
+}
