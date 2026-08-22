@@ -1,0 +1,16 @@
+{
+	"PHB": {
+		"Acid Splash": {
+			"class": [
+				{
+					"name": "Sorcerer",
+					"source": "PHB"
+				},
+				{
+					"name": "Wizard",
+					"source": "PHB"
+				}
+			]
+		}
+	}
+}

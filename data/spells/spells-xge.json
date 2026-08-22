@@ -1,4 +1,5 @@
 {
+	"$schema": "file:///D:/TTRPGs/DnD/star.tools/lostcarcosa.github.io.update_test/schema-brew/homebrew.json",
 	"spell": [
 		{
 			"name": "Absorb Elements",
@@ -72,7 +73,7 @@
 			"time": [
 				{
 					"number": 1,
-					"unit": "action"
+					"unit": "bonus"
 				}
 			],
 			"range": {
@@ -92,8 +93,7 @@
 					"duration": {
 						"type": "minute",
 						"amount": 10
-					},
-					"concentration": true
+					}
 				}
 			],
 			"entries": [
@@ -1002,9 +1002,12 @@
 				}
 			],
 			"entries": [
-				"Choose an unoccupied 5-foot cube of air that you can see within range. An elemental force that resembles a dust devil appears in the cube and lasts for the spell's duration.",
-				"Any creature that ends its turn within 5 feet of the dust devil must make a Strength saving throw. On a failed save, the creature takes {@damage 1d8} bludgeoning damage and is pushed 10 feet away from the dust devil. On a successful save, the creature takes half as much damage and isn't pushed.",
-				"As a bonus action, you can move the dust devil up to 30 feet in any direction. If the dust devil moves over sand, dust, loose dirt, or light gravel, it sucks up the material and forms a 10-foot-radius cloud of debris around itself that lasts until the start of your next turn. The cloud heavily obscures its area."
+				"{@b Target:} Range 12 Nexus",
+				"{@b Nexus:} Dust Devil (Size 1, Aura 1). As a bonus action, you can move the Dust Devil up to 6 space sin any direction. Any creature ending its turn in the Aura must make a Save (below).",
+				"{@b Save:} Strength",
+				"{@b Fail:} {@damage 1d8} bludgeoning and get pushed 10 feet away from the Dust Devil.",
+				"{@b Pass:} Half damage, no push.",
+				"{@b Special:} If the Dust Devil passes over an area of loose earth, its Aura radius increases to 2, and it also heavily obscures everything in the Aura. This lasts until the start of your next turn."
 			],
 			"entriesHigherLevel": [
 				{
@@ -1111,7 +1114,7 @@
 				"type": "point",
 				"distance": {
 					"type": "feet",
-					"amount": 120
+					"amount": 60
 				}
 			},
 			"components": {
@@ -1129,8 +1132,12 @@
 				}
 			],
 			"entries": [
-				"You reach into the mind of one creature you can see and force it to make an Intelligence saving throw. A creature automatically succeeds if it is immune to being {@condition frightened}. On a failed save, the target loses the ability to distinguish friend from foe, regarding all creatures it can see as enemies until the spell ends. Each time the target takes damage, it can repeat the saving throw, ending the effect on itself on a success.",
-				"Whenever the affected creature chooses another creature as a target, it must choose the target at random from among the creatures it can see within range of the attack, spell, or other ability it's using. If an enemy provokes an opportunity attack from the affected creature, the creature must make that attack if it is able to."
+				"You reach into the mind of a creature and fill it with corrupting paranoia.",
+				"{@b Target:} Range 12, Sight",
+				"{@b Restrictions:} {@condition Frightened}-immune targets are unaffected.",
+				"{@b Save:} Intelligence",
+				"{@b Fail:} The target loses the ability to distinguish friend from foe. All other creatures are considered mechanically hostile. Whenever the affected creature chooses another creature as a target, it must choose the target at random from among all valid targets it can see within range of the effect. Whenever a creature would provoke an opportunity attack from the affected creature, it must make the attack, if able.",
+				"{@b End:} The target repeats the save at the end of its turns."
 			],
 			"savingThrow": [
 				"intelligence"
@@ -1596,10 +1603,12 @@
 				}
 			],
 			"entries": [
-				"By gathering threads of shadow material from the Shadowfell, you create a Huge shadowy dragon in an unoccupied space that you can see within range. The illusion lasts for the spell's duration and occupies its space, as if it were a creature.",
-				"When the illusion appears, any of your enemies that can see it must succeed on a Wisdom saving throw or become {@condition frightened} of it for 1 minute. If a {@condition frightened} creature ends its turn in a location where it doesn't have line of sight to the illusion, it can repeat the saving throw, ending the effect on itself on a success.",
-				"As a bonus action on your turn, you can move the illusion up to 60 feet. At any point during its movement, you can cause it to exhale a blast of energy in a 60-foot cone originating from its space. When you create the dragon, choose a damage type: acid, cold, fire, lightning, necrotic, or poison. Each creature in the cone must make an Intelligence saving throw, taking {@damage 7d6} damage of the chosen damage type on a failed save, or half as much damage on a successful one.",
-				"The illusion is tangible because of the shadow stuff used to create it, but attacks miss it automatically, it succeeds on all saving throws, and it is immune to all damage and conditions. A creature that uses an action to examine the dragon can determine that it is an illusion by succeeding on an Intelligence ({@skill Investigation}) check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through it and has advantage on saving throws against its breath."
+				"By gathering threads of ethereal essence from the Dreamgrove, you create a Huge shadowy dragon in an unoccupied space that you can see within range.",
+				"{@b Target:} Range 20, Sight",
+				"{@b Nexus:} Shadow Dragon (Size 3). Choose a damage type upon creation: acid, cold, fire, lightning, necrotic, poison. The Dragon appears to be a creature, and is semi-tangible, but it is immune to all damage and conditions, automatically passes all saves, and all attacks against it automatically miss.",
+				"{@b Effect:} When the Dragon appears, all hostile creatures who can see it must pass a Wisdom save or be {@condition frightened}.",
+				"{@b Bonus:} You may move the dragon up to 30 feet and exhale a blast of energy (Cone 12); all creatures in the Cone must make an Intelligence save, taking {@damage 7d6} damage on fail or half on success. The damage type is the type chosen when conjuring the Dragon.",
+				"{@b Special:} 1/turn when a creature interacts with the Dragon (such as attempting to attack it), they may make a Intelligence ({@skill Investigation}) check against your spell save DC. On a success, they determine that the Dragon is an illusion, are no longer {@condition frightened} of it, and take half damage from its breath weapon. If a creature has been informed the Dragon is an illusion, they make the Investigation check with advantage."
 			],
 			"damageInflict": [
 				"acid",
@@ -2936,73 +2945,6 @@
 			"areaTags": [
 				"S"
 			]
-		},
-		{
-			"name": "Whirlwind",
-			"source": "XGE",
-			"page": 171,
-			"otherSources": [
-				{
-					"source": "EEPC",
-					"page": 24
-				}
-			],
-			"level": 7,
-			"school": "V",
-			"time": [
-				{
-					"number": 1,
-					"unit": "action"
-				}
-			],
-			"range": {
-				"type": "point",
-				"distance": {
-					"type": "feet",
-					"amount": 300
-				}
-			},
-			"components": {
-				"v": true,
-				"m": "a piece of straw"
-			},
-			"duration": [
-				{
-					"type": "timed",
-					"duration": {
-						"type": "minute",
-						"amount": 1
-					},
-					"concentration": true
-				}
-			],
-			"entries": [
-				"A whirlwind howls down to a point that you can see on the ground within range. The whirlwind is a 10-foot-radius, 30-foot-high cylinder centered on that point. Until the spell ends, you can use your action to move the whirlwind up to 30 feet in any direction along the ground. The whirlwind sucks up any Medium or smaller objects that aren't secured to anything and that aren't worn or carried by anyone.",
-				"A creature must make a Dexterity saving throw the first time on a turn that it enters the whirlwind or that the whirlwind enters its space, including when the whirlwind first appears. A creature takes {@damage 10d6} bludgeoning damage on a failed save, or half as much damage on a successful one. In addition, a Large or smaller creature that fails the save must succeed on a Strength saving throw or become {@condition restrained} in the whirlwind until the spell ends. When a creature starts its turn {@condition restrained} by the whirlwind, the creature is pulled 5 feet higher inside it, unless the creature is at the top. A {@condition restrained} creature moves with the whirlwind and falls when the spell ends, unless the creature has some means to stay aloft.",
-				"A {@condition restrained} creature can use an action to make a Strength or Dexterity check against your spell save DC. If successful, the creature is no longer {@condition restrained} by the whirlwind and is hurled {@dice 3d6 × 10} feet away from it in a random direction."
-			],
-			"damageInflict": [
-				"bludgeoning"
-			],
-			"conditionInflict": [
-				"restrained"
-			],
-			"savingThrow": [
-				"dexterity",
-				"strength"
-			],
-			"abilityCheck": [
-				"strength",
-				"dexterity"
-			],
-			"miscTags": [
-				"FMV",
-				"SGT"
-			],
-			"areaTags": [
-				"Y"
-			],
-			"hasFluffImages": true
 		},
 		{
 			"name": "Wrath of Nature",

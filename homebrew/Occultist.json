@@ -22,7 +22,8 @@
 			"OCC:M": "Oracle Mystery"
 		},
 		"dateAdded": 1603793256,
-		"dateLastModified": 1623519395
+		"dateLastModified": 1623519395,
+		"edition": "classic"
 	},
 	"class": [
 		{
@@ -61,7 +62,7 @@
 								"sleight of hand",
 								"stealth",
 								"survival",
-								"occult"
+								"occult|MOD"
 							],
 							"count": 2
 						}
@@ -546,7 +547,6 @@
 				"Alter Self",
 				"alacrity|OCC",
 				"Animal Messenger",
-				"animate object|OCC",
 				"Augury",
 				"Barkskin",
 				"Blindness/Deafness",
@@ -2727,78 +2727,6 @@
 			]
 		},
 		{
-			"name": "Animate Object",
-			"level": 2,
-			"school": "T",
-			"time": [
-				{
-					"number": 1,
-					"unit": "bonus action"
-				}
-			],
-			"range": {
-				"type": "point",
-				"distance": {
-					"amount": 60,
-					"type": "feet"
-				}
-			},
-			"components": {
-				"v": true,
-				"s": true
-			},
-			"duration": [
-				{
-					"type": "timed",
-					"concentration": true,
-					"duration": {
-						"amount": 1,
-						"type": "minute",
-						"upTo": true
-					}
-				}
-			],
-			"classes": {
-				"fromClassList": [
-					{
-						"name": "Bard",
-						"source": "PHB"
-					},
-					{
-						"name": "Occultist",
-						"source": "OCC"
-					},
-					{
-						"name": "Sorcerer",
-						"source": "PHB"
-					},
-					{
-						"name": "Wizard",
-						"source": "PHB"
-					}
-				]
-			},
-			"source": "OCC",
-			"entries": [
-				"You bring a small or smaller object to life. Its Constitution is 10 and its Intelligence and Wisdom are 3, and its Charisma is 1. Its speed is 30 feet; if the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. The object has the following stats: HP: 20, AC: 18, Str: 4, Dex: 18. The object has an attack modifier equal to your spell attack modifier. If the object is a weapon, it deals damage equal to the weapon's damage dice + your Wisdom modifier on hit dealing that weapons damage type, otherwise it deals 1d4 + your Wisdom modifier bludgeoning damage on hit.",
-				"As a bonus action, you can mentally command the animated object as long as it is within 60 feet of you. You decide what action the creature will take and where it will move during its next turn, or you can issue a general command, such as to guard a particular chamber or corridor. If you issue no commands, the creature only defends itself against hostile creatures. Once given an order, the creature continues to follow it until its task is complete.",
-				"If the object is securely attached to a surface or a larger object, such as a chain bolted to a wall, its speed is 0. It has blindsight with a radius of 30 feet and is {@condition blinded|PHB|blind} beyond that distance. When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form."
-			],
-			"page": 15,
-			"damageInflict": [
-				"bludgeoning"
-			],
-			"spellAttack": [
-				"M"
-			],
-			"miscTags": [
-				"SMN"
-			],
-			"areaTags": [
-				"ST"
-			]
-		},
-		{
 			"name": "Animate Shadow",
 			"level": 3,
 			"school": "I",
@@ -2811,7 +2739,7 @@
 			"range": {
 				"type": "point",
 				"distance": {
-					"amount": 60,
+					"amount": 30,
 					"type": "feet"
 				}
 			},
@@ -2843,16 +2771,29 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"Targeting a creature you can see within range, you bring it's shadow to life under your control. If the creature has a CR of more than 3 or the creature has no shadow (either from the nature of the creature or from the lack of a light source to cast one) the spell fails.",
-				"Otherwise a copy of the creature is created using its game statistics is created adjacent to the creature (on the side away from the brightest light near it). The shadow has no legendary actions, legendary resistance, and cannot cast spells. The shadow creature has hit points equal to half the target's hit points, and looks like mirrored version of the creature it was summoned from formed from inky black smoke. The creature is resistant to bludgeoning, piercing, and slashing damage from non-magical sources while in darkness. The creature is vulnerable to all damage while in bright light, and always vulnerable to fire, lightning, and radiant damage. If the shadow is killed, the target creature it was summoned from casts no shadows for the next 8 hours.",
-				"The shadow acts immediately after the creature's turn, and without further direction it attempts to follow and takes the attack action against it was summoned from. As a reaction to the shadow starting it's turn, the caster can exert control over it and cause it to move and take its action as the caster directs."
+				"{@b Target:} Range 6, Sight",
+				"{@b Restrictions:} Target must cast a shadow (and therefore must be in either dim or bright light); target must be Gargantuan or smaller, and target's CR must be at most 9.",
+				"{@b Effect:} Create a Summon (Shadow). The Shadow is a shadowy, ephemeral copy of the target creature with the following modifications:",
+				{
+					"type": "list",
+					"items": [
+						"HP equal to half of the target's current HP",
+						"No legendary or mythic traits",
+						"Cannot access any ability with limited uses or recharge",
+						"Cannot gain hit points or temporary hit points",
+						"Has none of the target's resistances or immunities, and cannot gain any.",
+						"Vulnerable to radiant, fire, and lightning damage. Vulnerable to all damage while in bright light."
+					]
+				},
+				"The Shadow acts immediately after the target's turn, and attempts to follow and take the Attack action against the target. As a reaction to the shadow starting its turn, the caster can exert control over it, directing its movement and actions.",
+				"The Shadow disappears if its origin is killed. If the Shadow is killed, its origin doesn't cast a shadow for the next 8 hours."
 			],
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
 					"name": "At Higher Levels",
 					"entries": [
-						"When you cast this spell using a 5th- or 6th-level spell slot, the maximum CR of the target increases to CR 4. When you cast it using a 7th- or 8th-level spell slot, the maximum CR of the target increases to CR 5. When you cast it using a spell slot of 9th level or higher, the maximum CR of the target increases to CR 6."
+						"When you cast this spell using a higher level spell slot, the maximum CR you can effect is equal to 3 times the spell's level."
 					]
 				}
 			],
@@ -2997,8 +2938,7 @@
 			"range": {
 				"type": "point",
 				"distance": {
-					"amount": 60,
-					"type": "feet"
+					"type": "touch"
 				}
 			},
 			"components": {
@@ -3030,12 +2970,20 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"You bind a creature to a point within 5 feet of it, causing a glowing chains of light to connect it to that point. For the duration of the spell, if the creature attempts to move away from that point, the must make a Wisdom saving throw, or be unable to move more than 5 feet away from from that point until the start of their next turn.",
-				"If a creature starts its turn more than 10 feet from the binding point, they must make a Strength saving throw are dragged 5 feet toward the binding point."
+				"You bind a creature to a point within 5 feet of it, causing a glowing chains of light to connect it to that point. ",
+				"{@b Target:} Touch",
+				"{@b Effect:} On cast, create a Nexus on the creature's current position. Whenever the creature attempts to move away from the Nexus, they must make a Strength save; on a failure, they cannot move more than 1 space away from the Nexus this turn.",
+				"Whenever the target starts its turn more than 2 spaces away from the Nexus, they must succeed a Strength save or be pulled 2 spaces toward the Nexus.",
+				{
+					"type": "inset",
+					"name": "Wording Clarification",
+					"entries": [
+						"\"Cannot move more than 1 space away from the Nexus\" means they cannot {@i increase} their distance from the Nexus by more than 1; it does not mean they are bound to only move next to the Nexus."
+					]
+				}
 			],
 			"page": 16,
 			"savingThrow": [
-				"wisdom",
 				"strength"
 			],
 			"areaTags": [
@@ -3180,7 +3128,7 @@
 			"range": {
 				"type": "point",
 				"distance": {
-					"amount": 60,
+					"amount": 30,
 					"type": "feet"
 				}
 			},
@@ -3213,7 +3161,11 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"You curse a target creature, causing an overwhelming sense of powerlessness to wash over it. Any time the target creature attempts to attack, cast a spell that deals damage, or use an action that deals damage, it must make a Wisdom saving throw. On failure, they complete their action, but their action does no damage to any target."
+				"You curse a target creature, causing an overwhelming sense of powerlessness to wash over it.",
+				"{@b Target:} Range 6, Sight",
+				"{@b Restrictions:} The material component of this spell cannot be substituted by a focus or pouch.",
+				"{@b Effect:} You place a curse on the target. While cursed, any time the target creature attempts an action that deals damage, it must make a Wisdom saving throw. On failure, they complete their action, but their action does no damage to any target.",
+				"{@b Concentration:} Whenever you take damage while maintaining concentration on this spell, you must make a Concentration save."
 			],
 			"page": 16,
 			"savingThrow": [
@@ -3266,8 +3218,21 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"You can inflict crippling agony on a foe. Choose one creature that you can see within range to make a Constitution saving throw. If the target fails, it becomes crippled with horrific pain. Whenever the creation moves more than half of it's movement speed or takes an action, the crippling pain causes it to take {@damage 1d6} necrotic damage.",
-				"It can repeat the saving throw at the end of each of its turns, the target can make a Constitution saving throw. On a success, the spell ends."
+				"You inflict crippling agony on a foe, causing it to take damage whenever it exerts itself.",
+				"{@b Target:} Range 12, Sight",
+				"{@b Save:} Constitution",
+				"{@b Fail:} Until the spell ends, whenever the target uses more than half of its standard movement or takes any action, it takes 1d6 necrotic damage.",
+				"{@b Pass:} Target suffers the above effects until the end of their next turn.",
+				"{@b End:} Target repeats the save at end of its turns, ending the spell on a success."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When upcast, increase the cold damage by {@scaledamage 1d6|3,5,7,9|1d6} for every two levels above 1st."
+					]
+				}
 			],
 			"page": 17,
 			"damageInflict": [
@@ -4003,7 +3968,9 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"Targeting a creature with 6 or more intelligence, you inflict an instantaneous headache on it. The target takes 1 psychic damage at the start of its turn, and has disadvantage on Constitution saving throws to maintain Concentration or Intelligence ability checks."
+				"{@b Target:} Range 12",
+				"{@b Restrictions:} Must have at least 6 Intelligence",
+				"{@b Effect:} The target takes {@damage 1} psychic damage at the start of its turns; this damage provokes concentration saves. Additionally, the target has disadvantage on all Intelligence checks and saves."
 			],
 			"page": 19,
 			"damageInflict": [
@@ -4026,7 +3993,7 @@
 			"range": {
 				"type": "point",
 				"distance": {
-					"amount": 60,
+					"amount": 30,
 					"type": "feet"
 				}
 			},
@@ -4075,9 +4042,12 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"You curse a target to die. The targets current and maximum hit points is reduced by {@damage 3d10 + 10}. If this causes a creatures to have zero hit points, the creature dies.",
-				"For the duration of the spell, the target cannot regain hit points unless from a magical effect cast by a spell slot of higher level than this spell slot this curse was cast with, and any death saving throw they roll is automatically considered a 1.",
-				"At the start of a creatures turn while they are under the effect of this spell, they make a Charsima saving throw. On failure, their current and maximum hit points is reduced by {@damage 1d10 + 10}. On a successful save, the spell ends. A creature's maximum hit points are restored when it takes a long rest."
+				"You curse a target to die.",
+				"{@b Target:} Range 6, Sight",
+				"{@b Restrictions:} The material component of this spell cannot be substituted by a focus or pouch.",
+				"{@b Effect:} You curse your target for the duration of this spell. The targets current and maximum hit points is reduced by {@damage 3d10 + 10}. If this causes a creatures to have zero or negative hit points, the creature dies.",
+				"While cursed, the target cannot regain hit points unless from a magical effect cast by a spell slot of higher level than this spell slot this curse was cast with, and any death save they roll is automatically considered a 1.",
+				"At the start of a creatures turn while cursed, they make a Charsima saving throw. On failure, their current and maximum hit points is reduced by {@damage 1d10 + 10}. On a successful save, the spell ends. A creature's maximum hit points are restored when it takes a long rest."
 			],
 			"page": 19,
 			"areaTags": [
@@ -4377,16 +4347,20 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"You cast a curse targeting two individuals. Both targets must make a Charisma saving throw (which they can choose to fail). If both targets fail their saving throws, for the duration of the spell their souls are swapped. A soul controls the body it inhabits. It gains any ability score or action the body had (besides legendary actions or legendary resistance), but retains it's own spell casting (if it has the spellcasting, innate or otherwise), and has disadvantage on all attack rolls and strength, dexterity, and constitution saving throws for 1d4 turns after swapping bodies.",
-				"At the end of a swapped creatures turn, it can choose to repeat the saving throw, ending the effect on a successful save. It its CR (or character level if it has no CR) is higher than the body of the creature it is, it has advantage on the save.",
-				"If a creature dies while while it's soul is swapped, the souls return to their original bodies. If a soul was in a dying creature that returns to a living body, that creature takes {@damage 5d10} necrotic damage."
+				"{@b Target:} Range 12, two creatures",
+				"{@b Restrictions:} The material component of this spell cannot be substituted by a focus or pouch.",
+				"{@b Save:} Intelligence; targets may choose to fail",
+				"{@b Effect:} You curse both targets, swapping their minds. If both targets fail their saving throws, while cursed their souls are swapped. A soul controls the body it inhabits. It gains any ability score or action the body had (except for legendary/mythic traits) and has disadvantage on all attack rolls and Strength, Dexterity, and Constitution saving throws for 1d4 turns after swapping bodies. While swapped in this manner, a creature cannot take actions that are directly harmful to itself (stabbing itself, etc).",
+				"If a creature dies (or makes a Mortality Roll) while while it's soul is swapped, the souls return to their original bodies. If a soul was in a dying creature that returns to a living body, that creature takes {@damage 5d10} necrotic damage.",
+				"{@b End:} At the end of a swapped creatures turn, it can choose to repeat the saving throw, ending the curse on a successful save. If its CR (or character level if it has no CR) is higher than the body of the creature it is, it has advantage on the save. Legendary and Mythic creatures automatically pass end-of-turn saves.",
+				"{@b Special:} You may instead cast this spell as a 1-hour ritual, with a range of 10 feet. Both targets must remain within the range for the entire ritual. If a target is incapacitated or at 0 hit points for the entire casting time, they automatically fail the initial save. When ritual cast in this manner, this spell's duration increases to 8 hours (concentration), and the targets no longer repeat the saving throw at the end of their turns. The curse ends if the targets are more than 1 mile apart. Legendary and Mythic creatures cannot be targeted in this manner."
 			],
 			"page": 20,
 			"damageInflict": [
 				"necrotic"
 			],
 			"savingThrow": [
-				"charisma"
+				"intelligence"
 			],
 			"areaTags": [
 				"MT"
@@ -4435,10 +4409,12 @@
 			},
 			"source": "OCC",
 			"entries": [
-				"You target a point and call forth tendrils, twisted vines, and gnarled roots of dark energy that erupt from the ground in a 60 foot radius. All creatures of your choice must make a Dexterity saving throw or be {@condition restrained} as the shadowy plant tendrils grasp and drain the life from it.",
-				"At start of a creature's turn, if it is restrained by the spell, it takes {@damage 2d10} bludgeoning damage, and {@damage 2d10} necrotic damage. Each time a creature takes necrotic damage from this spell, the caster regains 1d4 hit points.",
-				"A creature restrained by the tendrils can use its action to make a Strength or Dexterity check (its choice) against your spell save DC. On a success, it frees itself. A tendril can be destroyed, freeing a creature from its grasp. They have an AC of 10, 20 hit point, and are immune to all damage besides radiant and fire. Spells that deal radiant or fire damage to creatures in an area of effect also affect tendrils in that area.",
-				"Creatures that end their turn within the radius while not restrained must make a Dexterity saving throw or become restrained by the tendrils."
+				"You conjure a massive region of tendrils, twisted vines, and gnarled roots of dark energy, which restrain and drain the life from all those within.",
+				"{@b Target:} Range 24 Circle 12 (Affects ground only)",
+				"{@b Save:} Strength; Creatures make this save on cast and whenever they end their turn in the area.",
+				"{@b Fail:} Create a Totem (Tendril) which {@condition restrained||restrains} the target. The Totem has AC 10, HP 20, immunity to all damage except radiant/fire. A creature can only be {@condition restrained} by one Tendril at a time.",
+				"{@b Effect:} Whenever a creature starts their turn {@condition restrained} by a Tendril, they take {@damage 2d10} bludgeoning damage, and {@damage 2d10} necrotic damage, and the caster regains 1d4 hit points.",
+				"{@b End:} A creature can escape a Tendril by making a Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) check against your spell save DC, or by killing the Tendril. If a creature escapes its Tendril, the Tendril is reabsorbed into the mass of vines and is removed."
 			],
 			"page": 20,
 			"conditionInflict": [
@@ -4449,7 +4425,7 @@
 				"necrotic"
 			],
 			"savingThrow": [
-				"dexterity"
+				"strength"
 			],
 			"miscTags": [
 				"HL"

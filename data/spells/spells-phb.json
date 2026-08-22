@@ -856,8 +856,7 @@
 			"range": {
 				"type": "point",
 				"distance": {
-					"type": "feet",
-					"amount": 60
+					"type": "touch"
 				}
 			},
 			"components": {
@@ -876,9 +875,13 @@
 				}
 			],
 			"entries": [
-				"You attempt to send one creature that you can see within range to another plane of existence. The target must succeed on a Charisma saving throw or be banished.",
-				"If the target is native to the plane of existence you're on, you banish the target to a harmless demiplane. While there, the target is {@condition incapacitated}. The target remains there until the spell ends, at which point the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.",
-				"If the target is native to a different plane of existence than the one you're on, the target is banished with a faint popping noise, returning to its home plane. If the spell ends before 1 minute has passed, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. Otherwise, the target doesn't return."
+				"You attempt to send one creature that you can see within range to another plane of existence.",
+				"{@b Target:} Touch, 1 creature",
+				"{@b Save:} Charisma",
+				"{@b Fail:} Target is transferred to their home plane, or to a harmless demiplane if the current plane is their home plane. The target reappears in the space it left (or the nearest unoccupied space) when the spell ends.",
+				"{@b Special:} If you banish a creature to their home plane and maintain the spell for its full duration, the creature remains there and does not return.",
+				"{@b Special:} If used on a creature summoned by a spell of equivalent level or lower (such as {@spell summon aberration|TCE}), the summoning spell immediately ends.",
+				"{@b Concentration:} Whenever you take damage while maintaining concentration on this spell, you must make a Concentration save."
 			],
 			"entriesHigherLevel": [
 				{
@@ -1029,7 +1032,8 @@
 						"While the target is cursed, your attacks and spells deal an extra {@damage 1d8} necrotic damage to the target."
 					]
 				},
-				"A {@spell remove curse} spell ends this effect. At the DM's option, you may choose an alternative curse effect, but it should be no more powerful than those described above. The DM has final say on such a curse's effect."
+				"A {@spell remove curse} spell ends this effect. At the DM's option, you may choose an alternative curse effect, but it should be no more powerful than those described above. The DM has final say on such a curse's effect.",
+				"Whenever you take damage while maintaining concentration on this spell, you must make a Concentration save."
 			],
 			"entriesHigherLevel": [
 				{
@@ -1561,7 +1565,7 @@
 		},
 		{
 			"name": "Calm Emotions",
-			"source": "PHB",
+			"source": "MOD",
 			"page": 221,
 			"srd": true,
 			"level": 2,
@@ -1594,9 +1598,17 @@
 				}
 			],
 			"entries": [
-				"You attempt to suppress strong emotions in a group of people. Each humanoid in a 20-foot-radius sphere centered on a point you choose within range must make a Charisma saving throw; a creature can choose to fail this saving throw if it wishes. If a creature fails its saving throw, choose one of the following two effects.",
-				"You can suppress any effect causing a target to be {@condition charmed} or {@condition frightened}. When this spell ends, any suppressed effect resumes, provided that its duration has not expired in the meantime.",
-				"Alternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the DM rules otherwise."
+				"You attempt to suppress strong emotions in a group of people.",
+				"{@b Target:} Range 12 Sphere 4, all creatures",
+				"{@b Save:}Charisma saving throw; a creature can choose to fail this saving throw if it wishes.",
+				"{@b Fail:} Apply one of the following effects to the target:",
+				{
+					"type": "list",
+					"items": [
+						"You can suppress any effect causing a target to be {@condition charmed} or {@condition frightened}. When this spell ends, any suppressed effect resumes, provided that its duration has not expired in the meantime.",
+						"Alternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the DM rules otherwise."
+					]
+				}
 			],
 			"savingThrow": [
 				"charisma"
@@ -1699,7 +1711,9 @@
 				}
 			],
 			"entries": [
-				"Divine energy radiates from you, distorting and diffusing magical energy within 30 feet of you. Until the spell ends, the sphere moves with you, centered on you. For the duration, each friendly creature in the area (including you) has advantage on saving throws against spells and other magical effects. Additionally, when an affected creature succeeds on a saving throw made against a spell or magical effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw."
+				"{@b Target:} Aura 6",
+				"{@b Effect:} You and all allied creatures have advantage on saves against magical effects; additionally, when a creature succeeds on a saving throw against a spell that allows it to take half damage on a successful save, it instead takes no damage.",
+				"{@b End:} As a reaction when one or more affected creatures fails a saving throw against a magical effect, you can cause them to succeed instead. This spell then ends."
 			],
 			"areaTags": [
 				"S"
@@ -3029,8 +3043,7 @@
 					"duration": {
 						"type": "minute",
 						"amount": 1
-					},
-					"concentration": true
+					}
 				}
 			],
 			"entries": [
@@ -4095,8 +4108,11 @@
 				}
 			],
 			"entries": [
-				"You cause a creature or an object you can see within range to grow larger or smaller for the duration. Choose either a creature or an object that is neither worn nor carried. If the target is unwilling, it can make a Constitution saving throw. On a success, the spell has no effect.",
-				"If the target is a creature, everything it is wearing and carrying changes size with it. Any item dropped by an affected creature returns to normal size at once.",
+				"You cause a creature or an object you can see within range to grow larger or smaller for the duration.",
+				"{@b Target:} Range 6, Sight, creature or free object",
+				"{@b Restrictions:} Target must be Huge or smaller",
+				"{@b Save:} Constitution; can be willingly failed.",
+				"{@b Fail:} Choose either Enlarge or Reduce. If the target is a creature, everything it is wearing and carrying changes size with it. Any item dropped by an affected creature returns to normal size at once.",
 				{
 					"name": "Enlarge",
 					"type": "entries",
@@ -5148,7 +5164,7 @@
 				}
 			],
 			"entries": [
-				"You touch a willing creature. The target gains a flying speed of 60 feet for the duration. When the spell ends, the target falls if it is still aloft, unless it can stop the fall."
+				"You touch a willing creature. The target gains a flying speed of 40 feet for the duration."
 			],
 			"entriesHigherLevel": [
 				{
@@ -5557,7 +5573,8 @@
 				}
 			],
 			"entries": [
-				"You or a creature you touch becomes {@condition invisible} until the spell ends. Anything the target is wearing or carrying is {@condition invisible} as long as it is on the target's person."
+				"You or a creature you touch becomes {@condition invisible} until the spell ends. Anything the target is wearing or carrying is {@condition invisible} as long as it is on the target's person.",
+				"{@b Concentration:} Whenever you take damage while maintaining concentration on this spell, you must make a Concentration save."
 			],
 			"conditionInflict": [
 				"invisible"
@@ -5842,8 +5859,8 @@
 				{
 					"type": "timed",
 					"duration": {
-						"type": "minute",
-						"amount": 1
+						"type": "round",
+						"amount": 3
 					},
 					"concentration": true
 				}
@@ -6246,11 +6263,7 @@
 				}
 			],
 			"range": {
-				"type": "point",
-				"distance": {
-					"type": "feet",
-					"amount": 60
-				}
+				"type": "touch"
 			},
 			"components": {
 				"v": true,
@@ -6261,21 +6274,27 @@
 				{
 					"type": "timed",
 					"duration": {
-						"type": "minute",
-						"amount": 1
+						"type": "round",
+						"amount": 3
 					},
 					"concentration": true
 				}
 			],
 			"entries": [
-				"Choose a humanoid that you can see within range. The target must succeed on a Wisdom saving throw or be {@condition paralyzed} for the duration. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target."
+				"You attempt to paralyze one nearby target.",
+				"{b @Target:} Touch, Sight",
+				"{b @Restrictions:} Humanoid",
+				"{b @Save:} Wisdom",
+				"{b @Fail:} The target is {@condition paralyzed} for the duration, repeating save at end of turns.",
+				"{@Success:} The target is {@condition slowed} until the end of their next turn.",
+				"{@Immunity:} After this spell ends on a target, they become immune to further uses of Hold Person for 1 minute."
 			],
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
 					"name": "At Higher Levels",
 					"entries": [
-						"When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd. The humanoids must be within 30 feet of each other when you target them."
+						"When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd."
 					]
 				}
 			],
@@ -6431,15 +6450,20 @@
 				{
 					"type": "timed",
 					"duration": {
-						"type": "minute",
-						"amount": 1
+						"type": "round",
+						"amount": 3
 					},
 					"concentration": true
 				}
 			],
 			"entries": [
-				"You create a twisting pattern of colors that weaves through the air inside a 30-foot cube within range. The pattern appears for a moment and vanishes. Each creature in the area who sees the pattern must make a Wisdom saving throw. On a failed save, the creature becomes {@condition charmed} for the duration. While {@condition charmed} by this spell, the creature is {@condition incapacitated} and has a speed of 0.",
-				"The spell ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor."
+				"You create a twisting pattern of colors that weaves through the air. The pattern appears for a moment and vanishes.",
+				"{@b Target:} Range 12, Cube 4",
+				"{@b Restrictions:} Targets must be able to see.",
+				"{@b Save:} Wisdom",
+				"{@b Fail:} Target becomes {@condition charmed}; while charmed, they are also {@condition incapacitated} and has a speed of 0.",
+				"{@b End:} The spell ends on a creature if they take any damage or someone else uses an action to shake them out of their stupor.",
+				"{@b Immunity:} After this spell ends on a target, they become immune to further uses of hypnotic pattern for the following minute."
 			],
 			"conditionInflict": [
 				"charmed",
@@ -6962,15 +6986,16 @@
 				{
 					"type": "timed",
 					"duration": {
-						"type": "minute",
-						"amount": 10
+						"type": "hour",
+						"amount": 8
 					},
 					"concentration": true
 				}
 			],
 			"entries": [
-				"Describe or name an object that is familiar to you. You sense the direction to the object's location, as long as that object is within 1,000 feet of you. If the object is in motion, you know the direction of its movement.",
-				"The spell can locate a specific object known to you, as long as you have seen it up close\u2014within 30 feet\u2014at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon.",
+				"Describe or name an object that is familiar to you. You sense the direction to the object's location, as long as that object is within 10 miles of you. If the object is in motion, you know the direction of its movement.",
+				"If you are within 100 feet of the object, you learn specifically where it is.",
+				"The spell can locate a specific object known to you, as long as you have seen it up close (within 30 feet) at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon.",
 				"This spell can't locate an object if any thickness of lead, even a thin sheet, blocks a direct path between you and the object."
 			]
 		},
@@ -7338,65 +7363,6 @@
 			],
 			"miscTags": [
 				"HL",
-				"SGT"
-			],
-			"areaTags": [
-				"MT"
-			]
-		},
-		{
-			"name": "Mass Suggestion",
-			"source": "PHB",
-			"page": 258,
-			"srd": true,
-			"basicRules": true,
-			"level": 6,
-			"school": "E",
-			"time": [
-				{
-					"number": 1,
-					"unit": "action"
-				}
-			],
-			"range": {
-				"type": "point",
-				"distance": {
-					"type": "feet",
-					"amount": 60
-				}
-			},
-			"components": {
-				"v": true,
-				"m": "a snake's tongue and either a bit of honeycomb or a drop of sweet oil"
-			},
-			"duration": [
-				{
-					"type": "timed",
-					"duration": {
-						"type": "hour",
-						"amount": 24
-					}
-				}
-			],
-			"entries": [
-				"You suggest a course of activity (limited to a sentence or two) and magically influence up to twelve creatures of your choice that you can see within range and that can hear and understand you. Creatures that can't be {@condition charmed} are immune to this effect. The suggestion must be worded in such a manner as to make the course of action sound reasonable. Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act automatically negates the effect of the spell.",
-				"Each target must make a Wisdom saving throw. On a failed save, it pursues the course of action you described to the best of its ability. The suggested course of action can continue for the entire duration. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.",
-				"You can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a group of soldiers give all their money to the first beggar they meet. If the condition isn't met before the spell ends, the activity isn't performed.",
-				"If you or any of your companions damage a creature affected by this spell, the spell ends for that creature."
-			],
-			"entriesHigherLevel": [
-				{
-					"type": "entries",
-					"name": "At Higher Levels",
-					"entries": [
-						"When you cast this spell using a 7th-level spell slot, the duration is 10 days. When you use an 8th-level spell slot, the duration is 30 days. When you use a 9th-level spell slot, the duration is a year and a day."
-					]
-				}
-			],
-			"savingThrow": [
-				"wisdom"
-			],
-			"miscTags": [
 				"SGT"
 			],
 			"areaTags": [
@@ -7945,69 +7911,6 @@
 			],
 			"areaTags": [
 				"ST"
-			]
-		},
-		{
-			"name": "Moonbeam",
-			"source": "PHB",
-			"page": 261,
-			"srd": true,
-			"level": 2,
-			"school": "V",
-			"time": [
-				{
-					"number": 1,
-					"unit": "action"
-				}
-			],
-			"range": {
-				"type": "point",
-				"distance": {
-					"type": "feet",
-					"amount": 120
-				}
-			},
-			"components": {
-				"v": true,
-				"s": true,
-				"m": "several seeds of any moonseed plant and a piece of opalescent feldspar"
-			},
-			"duration": [
-				{
-					"type": "timed",
-					"duration": {
-						"type": "minute",
-						"amount": 1
-					},
-					"concentration": true
-				}
-			],
-			"entries": [
-				"A silvery beam of pale light shines down in a 5-foot-radius, 40-foot-high cylinder centered on a point within range. Until the spell ends, dim light fills the cylinder.",
-				"When a creature enters the spell's area for the first time on a turn or starts its turn there, it is engulfed in ghostly flames that cause searing pain, and it must make a Constitution saving throw. It takes {@damage 2d10} radiant damage on a failed save, or half as much damage on a successful one.",
-				"A shapechanger makes its saving throw with disadvantage. If it fails, it also instantly reverts to its original form and can't assume a different form until it leaves the spell's light.",
-				"On each of your turns after you cast this spell, you can use an action to move the beam up to 60 feet in any direction."
-			],
-			"entriesHigherLevel": [
-				{
-					"type": "entries",
-					"name": "At Higher Levels",
-					"entries": [
-						"When you cast this spell using a spell slot of 3rd level or higher, the damage increases by {@scaledamage 2d10|2-9|1d10} for each slot level above 2nd."
-					]
-				}
-			],
-			"damageInflict": [
-				"radiant"
-			],
-			"savingThrow": [
-				"constitution"
-			],
-			"miscTags": [
-				"LGT"
-			],
-			"areaTags": [
-				"Y"
 			]
 		},
 		{
@@ -9261,12 +9164,13 @@
 				}
 			],
 			"entries": [
-				"This spell reverses gravity in a 50-foot-radius, 100-foot-high cylinder centered on a point within range. All creatures and objects that aren't somehow anchored to the ground in the area fall upward and reach the top of the area when you cast this spell. A creature can make a Dexterity saving throw to grab onto a fixed object it can reach, thus avoiding the fall.",
+				"{@b Target:} Range 20, Cylinder (10R 20H)",
+				"{@b Effect:} Gravity is reversed in the area. A creature can make a Strength saving throw to grab onto a fixed object it can reach, thus avoiding the fall.",
 				"If some solid object (such as a ceiling) is encountered in this fall, falling objects and creatures strike it just as they would during a normal downward fall. If an object or creature reaches the top of the area without striking anything, it remains there, oscillating slightly, for the duration.",
 				"At the end of the duration, affected objects and creatures fall back down."
 			],
 			"savingThrow": [
-				"dexterity"
+				"Strength"
 			],
 			"areaTags": [
 				"Y"
@@ -9782,7 +9686,8 @@
 				"ritual": true
 			},
 			"entries": [
-				"For the duration, no sound can be created within or pass through a 20-foot-radius sphere centered on a point you choose within range. Any creature or object entirely inside the sphere is immune to thunder damage, and creatures are {@condition deafened} while entirely inside it. Casting a spell that includes a verbal component is impossible there."
+				"{@b Target:} Range 24 Sphere 4",
+				"{@b Effect:} No sound can be created within or pass through the area; all creatures/objects within are {@condition silenced}, {@condition deafened}, and immune to thunder damage."
 			],
 			"conditionInflict": [
 				"deafened"
@@ -10133,7 +10038,10 @@
 			],
 			"entries": [
 				"You call forth spirits to protect you. They flit around you to a distance of 15 feet for the duration. If you are good or neutral, their spectral form appears angelic or fey (your choice). If you are evil, they appear fiendish.",
-				"When you cast this spell, you can designate any number of creatures you can see to be unaffected by it. An affected creature's speed is halved in the area, and when the creature enters the area for the first time on a turn or starts its turn there, it must make a Wisdom saving throw. On a failed save, the creature takes {@damage 3d8} radiant damage (if you are good or neutral) or {@damage 3d8} necrotic damage (if you are evil). On a successful save, the creature takes half as much damage."
+				"{@b Target:} Aura 15",
+				"{@b Effect:} Aura becomes difficult terrain. When a creature enters or starts their turn in the Aura, they must make a {@b Wisdom} save or take {@damage 3d8} damage, half on success. The damage is radiant if you are good, or necrotic if you are evil.",
+				"{@b Immunity:} When you cast this spell, you can designate any number of creatures you can see to be immune to this spell.",
+				"{@b Concentration:} Whenever you take damage while maintaining concentration on this spell, you must make a Concentration save."
 			],
 			"entriesHigherLevel": [
 				{
@@ -11412,9 +11320,11 @@
 				}
 			],
 			"entries": [
-				"You create a wall of tough, pliable, tangled brush bristling with needle-sharp thorns. The wall appears within range on a solid surface and lasts for the duration. You choose to make the wall up to 60 feet long, 10 feet high, and 5 feet thick or a circle that has a 20-foot diameter and is up to 20 feet high and 5 feet thick. The wall blocks line of sight.",
-				"When the wall appears, each creature within its area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 7d8} piercing damage, or half as much damage on a successful save.",
-				"A creature can move through the wall, albeit slowly and painfully. For every 1 foot a creature moves through the wall, it must spend 4 feet of movement. Furthermore, the first time a creature enters the wall on a turn or ends its turn there, the creature must make a Dexterity saving throw. It takes {@damage 7d8} slashing damage on a failed save, or half as much damage on a successful one."
+				"{@b Target:} Range 20 Wall 12 Height 20",
+				"{@b Effect:} When the Wall appears, and 1/round when a creature moves into or ends their turn in the Wall, provoke a Constitution save (see below). Additionally, the wall is greater difficult terrain.",
+				"{@b Save:} Constitution",
+				"{@b Fail:} {@damage 7d8} piercing damage",
+				"{@b Pass:} Half damage."
 			],
 			"entriesHigherLevel": [
 				{
@@ -11426,11 +11336,10 @@
 				}
 			],
 			"damageInflict": [
-				"piercing",
-				"slashing"
+				"piercing"
 			],
 			"savingThrow": [
-				"dexterity"
+				"Constitution"
 			],
 			"areaTags": [
 				"W"
