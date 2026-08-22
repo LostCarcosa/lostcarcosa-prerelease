@@ -1,5 +1,5 @@
 {
-	"$schema": "file:///D:/TTRPGs/DnD/star.tools/lostcarcosa.github.io.update_test/schema-brew/homebrew.json",
+	"$schema": "file:///D:/TTRPGs/DnD/star.tools/lostcarcosa-beta.github.io/schema-brew/homebrew.json",
 	"_meta": {
 		"sources": [
 			{
@@ -5561,6 +5561,107 @@
 							"type": "entries",
 							"entries": [
 								"Variant rules are rules that are not always in play during my games, but I may sometimes choose to use when the situation calls for it. This is primarily for systems like the rules on Madness that don't tend to come up often, but which I prefer to keep around for reference. Feel free to filter these out."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Area Templates",
+			"source": "MOD",
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"Many spells have been reformatted to (hopefully) make them more readable/parseable in-session, which has involved some reformatting of the templates. Many spells now list their areas in the format Range X Area Y, where X, Y are measured in grid spaces rather than feet.",
+						"This section serves to formally define the keywords used. Realistically, the precise definitions of the area templates are of minimal importance (since we just use the area measurements on Foundry), but the later keywords may be relevant.",
+						{
+							"name": "Range X (Target Y)",
+							"type": "entries",
+							"entries": [
+								"Target up to Y targets who are within Range X of you. If Y is not listed, then it defaults to 1 target."
+							]
+						},
+						{
+							"name": "Sight",
+							"type": "entries",
+							"entries": [
+								"Targeting requires Sight. Generally this is appended to other range designations, such as 'Range X, Sight'. When appended to an area template, you only need to be able to see the origin point of the area, not the entire region."
+							]
+						},
+						{
+							"name": "(Range Y) Sphere X",
+							"type": "entries",
+							"entries": [
+								"A (Range Y) Sphere X template is centered on a single tile within Range Y, and includes all tiles within distance X of that origin tile.",
+								"Line of Effect and Cover are traced from the origin.",
+								"If Range Y is not included, then it defaults to Range 0 (originating in the caster's own space)."
+							]
+						},
+						{
+							"name": "(Range Y) Circle X",
+							"type": "entries",
+							"entries": [
+								"A (Range Y) Sphere X template is centered on a single tile within Range Y, and includes all tiles on the same vertical level and within distance X of that origin tile.",
+								"By default, Circles have no height and must be placed on a valid surface.",
+								"Line of Effect and Cover are traced from the origin.",
+								"If Range Y is not included, then it defaults to Range 0 (originating in the caster's own space)."
+							]
+						},
+						{
+							"name": "(Range Y) Cube X",
+							"type": "entries",
+							"entries": [
+								"The origin point of a (Range Y) Cube X is a single tile within Range Y; that tile serves as one corner of an X by X by X cube."
+							]
+						},
+						{
+							"name": "(Range Y) Square X",
+							"type": "entries",
+							"entries": [
+								"The origin point of a (Range Y) Cube X is a single tile within Range Y; that tile serves as one corner of an X by X square.",
+								"By default, Squares have no height and must be placed on a valid surface."
+							]
+						},
+						{
+							"name": "Line X (Width Y)",
+							"type": "entries",
+							"entries": [
+								"A Line X template is a straight line of length X pointing directly away from its origin. When originating from a character, it originates from the center of the character.", 
+								"By default, a line is Width 1, and should hit at most 1 tile at a given distance. (For example, it should hit exactly 1 tile that is 1 away from the origin, 1 tile that is 2 away, etc). If a line has (Width Y), then it is Y tiles wide, hitting at most Y tiles at a given distance.",
+								"A Line does not include its originating character."
+							]
+						},
+						{
+							"name": "Cone X",
+							"type": "entries",
+							"entries": [
+								"A Cone X is a triangle with base of length X and height of length X. When originating from a character, it originates from any of their spaces."
+							]
+						},
+						{
+							"name": "Nexus",
+							"type": "entries",
+							"entries": [
+								"A Nexus is essentially an effect placed on the map. Nexuses have no special mechancis by default; they are neither creatures nor objects, and cannot be attacked or affected by saves unless their originating effect assigns them an AC or Saving Throw Bonus, respectively.",
+								"Nexuses are used when a spell or ability creates an effect that moves around or otherwise needs to have its location actively tracked."
+							]
+						},
+						{
+							"name": "Totem",
+							"type": "entries",
+							"entries": [
+								"A Totem is an object placed on the map by a spell or effect. Totems serve as specific reference points for its originating effect. By default, a Totem must be created in a free and valid space, and if no range is specified are placed adjacent to their creator.",
+								"By default, a Totem occupies and obstructs its space, and have AC 15, HP 20, +0 to saves, immunity to psychic/poison damage. Totems take damage as if they were creatures, but are generally immune to other conditions/effects."
+							]
+						},
+						{
+							"name": "Summon",
+							"type": "entries",
+							"entries": [
+								"A Summon is a creature summoned as part of a spell/effect. By default, a Summon appears in an adjacent space, and acts directly after their Summoner.",
+								"Summons do not count as scoring characters for combat objectives."
 							]
 						}
 					]
@@ -19439,7 +19540,10 @@
 				}
 			],
 			"range": {
-				"type": "self"
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
 			},
 			"components": {
 				"v": true,
