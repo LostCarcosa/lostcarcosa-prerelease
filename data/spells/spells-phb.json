@@ -6282,12 +6282,12 @@
 			],
 			"entries": [
 				"You attempt to paralyze one nearby target.",
-				"{b @Target:} Touch, Sight",
-				"{b @Restrictions:} Humanoid",
-				"{b @Save:} Wisdom",
-				"{b @Fail:} The target is {@condition paralyzed} for the duration, repeating save at end of turns.",
-				"{@Success:} The target is {@condition slowed} until the end of their next turn.",
-				"{@Immunity:} After this spell ends on a target, they become immune to further uses of Hold Person for 1 minute."
+				"{@b Target:} Touch, Sight",
+				"{@b Restrictions:} Humanoid",
+				"{@b Save:} Wisdom",
+				"{@b Fail:} The target is {@condition paralyzed} for the duration, repeating save at end of turns.",
+				"{@b Success:} The target is {@condition slowed} until the end of their next turn.",
+				"{@b Immunity:} After this spell ends on a target, they become immune to further uses of Hold Person for 1 minute."
 			],
 			"entriesHigherLevel": [
 				{

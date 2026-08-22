@@ -5357,7 +5357,7 @@
 				"{@b Restrictions:} Target must be Huge or smaller.",
 				"{@b Effect:} Create a Cord of light. When you cast this spell, or on subsequent turns as an action, you may throw the Cord at a target within Range 12, Sight. The Cord also shines bright light in a 2-space radius.",
 				"{@b Save:} Strength",
-				"{@b Fail:} Target is {@condition restrained} by the cord and takes {@damage 2d6} radiant damage. If you are within Range 12 of a target {@condition restrained} by the cord, you can use your {@b action} to pull them 30 feet in any valid horizontal direction. If this would cause the target to collide with an obstruction, they stop moving and take {@damage 2d6} bludgeoning and {@1d6} radiant damage. If the target collides with a creature, that creature must make a Dexterity save or take the same amount of damage.",
+				"{@b Fail:} Target is {@condition restrained} by the cord and takes {@damage 2d6} radiant damage. If you are within Range 12 of a target {@condition restrained} by the cord, you can use your {@b action} to pull them 30 feet in any valid horizontal direction. If this would cause the target to collide with an obstruction, they stop moving and take {@damage 2d6} bludgeoning and {@damage 1d6} radiant damage. If the target collides with a creature, that creature must make a Dexterity save or take the same amount of damage.",
 				"{@b Pass:} The cord falls to the ground in the target's space. The cord can be picked up as a free action while adjacent to its space; while carrying the cord, you may use an action to throw the cord again.",
 				"{@b End:} The target may make a Strength ({@skill Athletics}) check to escape the Cord; on a success, the Cord falls to the ground in their space."
 			],
@@ -6790,7 +6790,7 @@
 				"{@b Effect:} A light rain of holy water falls in the area. The area is dim light, and exposed flames are doused.",
 				"When an undead or fiend starts their turn in the rain, or enters it for the first time in a round, they must make a Constitution save, taking {@damage 3d6} radiant damage on fail (half on success).",
 				"Any nonhostile living creature within the area that starts its turn on {@condition death's door|MOD} heals by {@dice 1d8} hit points, to a maximum of 1. Corpses in the area cannot become undead.",
-				"Outside of combat, creatures gain {@1d4} hit points for every 10 minutes they spend within the rain."
+				"Outside of combat, creatures gain {@dice 1d4} hit points for every 10 minutes they spend within the rain."
 			],
 			"damageInflict": [
 				"radiant"
