@@ -5770,6 +5770,26 @@
 			]
 		},
 		{
+			"name": "Concentration",
+			"source": "MOD",
+			"entries": [
+				"Concentration has been overhauled. Standard damage no longer provokes Concentration saves for most spells. The most common means of losing concentration will now be any incapacitation effect, as well as {@condition death's door|MOD}. (Of course, many concentration spells can also be ended by the target(s) succeeding on relevant saves.)",
+				"As part of this change, many concentration spells have been modified; in particular, many incapacitation spells have their durations capped, several spells are given alternate end conditions, and a small number are still hooked into the old system.",
+				"Some number of abilities/spells, primarily those that originally imposed disadvantage on concentration saves, now provoke them instead.",
+				{
+					"type": "inset",
+					"name": "Design Notes",
+					"page": 0,
+					"entries": [
+						"The default concentration system in 5e had several undesirable points. The mathematics of the concentration save are highly skewed; notably, a character with a +9 to Constitution saves will never fail a default concentration save, but a character with a more natural +3 will be failing them about a third of the time. This makes investment into Constitution basically mandatory for anyone who wants to use concentration spells. This phenomenon is especially pronounced for NPC spellcasters; since players are generally very capable of concentrating a large amount of attacks on a single target, NPC spellcasters (especially when placed as the focal point of an encounter) either have too low of a Constitution save to meaningfully maintain concentration, or have such a high bonus that the party cannot practically break their concentration.",
+						"Behaviorally, the best way to avoid losing concentration is to avoid taking damage; however, avoiding damage in 5e is generally only really achievable by engaging in 'unfun' modes of play, such as remaining at extreme ranges or locking oneself behind a forcefield or hiding forever (essentially, becoming uninteractable).",
+						"Finally, on a gamefeel level, it feels very bad to 'waste' a spell slot (as well as the action needed to cast it). This is especially problematic with concentration spells that have delayed effects (such as those that only start working on the NPC's next turn) or are already gated behind a save, since it's possible to cast a spell only to have it knocked out before it does anything. This generally pushes players toward taking 'safer' spells, and renders a large swathe of concentration spells to be very niche picks.",
+						"The hope under these changes is that we might see a broader slate of concentration spells in play and reduce instances of these spells dropping prematurely. Probably this will require multiple rounds of spell review."
+					]
+				}
+			]
+		},
+		{
 			"name": "Crafting Magic Items",
 			"source": "MOD",
 			"entries": [
