@@ -5628,7 +5628,7 @@
 							"name": "Line X (Width Y)",
 							"type": "entries",
 							"entries": [
-								"A Line X template is a straight line of length X pointing directly away from its origin. When originating from a character, it originates from the center of the character.", 
+								"A Line X template is a straight line of length X pointing directly away from its origin. When originating from a character, it originates from the center of the character.",
 								"By default, a line is Width 1, and should hit at most 1 tile at a given distance. (For example, it should hit exactly 1 tile that is 1 away from the origin, 1 tile that is 2 away, etc). If a line has (Width Y), then it is Y tiles wide, hitting at most Y tiles at a given distance.",
 								"A Line does not include its originating character."
 							]
