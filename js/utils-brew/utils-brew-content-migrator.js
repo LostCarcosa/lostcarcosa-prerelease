@@ -1,6 +1,13 @@
 export class BrewDocContentMigrator {
 	static _IS_INIT = false;
 
+	/**
+	 * Lost Carcosa: this site only uses 2014 classes. When `false`, homebrew is NOT auto-adapted for the 2024
+	 *   (XPHB/EFA) classes, i.e. no XPHB/EFA copies of spell class lists, `classSpells`/`subclassSpells` entries,
+	 *   or subclasses are generated. Set to `true` to restore upstream behaviour.
+	 */
+	static _IS_2024_COMPAT = false;
+
 	static async pInit () {
 		if (this._IS_INIT) return;
 		await Renderer.redirect.pInit();
@@ -17,6 +24,9 @@ export class BrewDocContentMigrator {
 		this._mutMakeCompatible_monster(json);
 		this._mutMakeCompatible_trap(json);
 		this._mutMakeCompatible_object(json);
+
+		if (!this._IS_2024_COMPAT) return;
+
 		this._mutMakeCompatible_subclass(json);
 		this._mutMakeCompatible_class_classSpells(json);
 		this._mutMakeCompatible_subclass_subclassSpells(json);
