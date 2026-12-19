@@ -1896,8 +1896,8 @@
 							"spike growth"
 						],
 						"5": [
-							"sleet storm",
-							"slow"
+							"sleet storm|mod",
+							"slow|mod"
 						],
 						"7": [
 							"freedom of movement",
@@ -1935,7 +1935,7 @@
 						],
 						"9": [
 							"conjure elemental",
-							"scrying"
+							"scrying|mod"
 						]
 					}
 				},
@@ -1982,15 +1982,15 @@
 					},
 					"prepared": {
 						"3": [
-							"barkskin",
-							"spider climb"
+							"barkskin|mod",
+							"spider climb|mod"
 						],
 						"5": [
 							"call lightning",
 							"plant growth"
 						],
 						"7": [
-							"divination",
+							"divination|mod",
 							"freedom of movement"
 						],
 						"9": [
@@ -2013,14 +2013,14 @@
 					"prepared": {
 						"3": [
 							"invisibility",
-							"pass without trace"
+							"pass without trace|mod"
 						],
 						"5": [
 							"daylight",
 							"haste"
 						],
 						"7": [
-							"divination",
+							"divination|mod",
 							"freedom of movement"
 						],
 						"9": [
@@ -2042,7 +2042,7 @@
 					},
 					"prepared": {
 						"3": [
-							"spider climb",
+							"spider climb|mod",
 							"spike growth"
 						],
 						"5": [
@@ -2051,7 +2051,7 @@
 						],
 						"7": [
 							"stone shape",
-							"stoneskin"
+							"stoneskin|mod"
 						],
 						"9": [
 							"passwall",
@@ -2081,11 +2081,11 @@
 						],
 						"7": [
 							"freedom of movement",
-							"locate creature"
+							"locate creature|mod"
 						],
 						"9": [
 							"insect plague",
-							"scrying"
+							"scrying|mod"
 						]
 					}
 				},
@@ -2102,8 +2102,8 @@
 					},
 					"prepared": {
 						"3": [
-							"spider climb",
-							"web"
+							"spider climb|mod",
+							"web|mod"
 						],
 						"5": [
 							"gaseous form",
@@ -2201,7 +2201,7 @@
 					"prepared": {
 						"3": [
 							"blindness/deafness",
-							"gentle repose"
+							"gentle repose|mod"
 						],
 						"5": [
 							"animate dead",
@@ -2237,7 +2237,7 @@
 				{
 					"known": {
 						"2": [
-							"guidance#c"
+							"guidance|mod#c"
 						]
 					},
 					"prepared": {
@@ -2274,10 +2274,10 @@
 						],
 						"5": [
 							"plant growth",
-							"revivify"
+							"revivify|mod"
 						],
 						"7": [
-							"aura of life",
+							"aura of life|mod",
 							"fire shield"
 						],
 						"9": [

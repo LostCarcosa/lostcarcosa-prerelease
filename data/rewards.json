@@ -49,7 +49,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"identify|xphb"
+									"identify|mod"
 								]
 							}
 						}
@@ -71,7 +71,7 @@
 						"_": {
 							"daily": {
 								"wis": [
-									"gentle repose"
+									"gentle repose|mod"
 								]
 							}
 						}
@@ -145,7 +145,7 @@
 								"1": [
 									"hold person#3",
 									"command",
-									"counterspell"
+									"counterspell|mod"
 								]
 							}
 						}
@@ -717,7 +717,7 @@
 				{
 					"innate": {
 						"_": [
-							"thunderwave"
+							"thunderwave|mod"
 						]
 					}
 				}
@@ -1061,7 +1061,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"dragon's breath|xphb#4"
+									"dragon's breath|xge#4"
 								]
 							}
 						}
@@ -1083,7 +1083,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"ray of sickness|xphb#4"
+									"ray of sickness#4"
 								]
 							}
 						}
@@ -1144,7 +1144,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"wall of fire|xphb#7"
+									"wall of fire#7"
 								]
 							}
 						}
@@ -1214,7 +1214,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"darkvision"
+									"darkvision|mod"
 								]
 							}
 						}
@@ -1236,7 +1236,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"darkvision|xphb"
+									"darkvision|mod"
 								]
 							}
 						}
@@ -1258,7 +1258,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"staggering smite|xphb"
+									"staggering smite"
 								]
 							}
 						}
@@ -1524,7 +1524,7 @@
 						"_": {
 							"limited": {
 								"1e": [
-									"greater restoration"
+									"greater restoration|mod"
 								],
 								"3e": [
 									"lesser restoration"
@@ -1549,10 +1549,10 @@
 						"_": {
 							"limited": {
 								"1e": [
-									"greater restoration|xphb"
+									"greater restoration|mod"
 								],
 								"3e": [
-									"lesser restoration|xphb"
+									"lesser restoration"
 								]
 							}
 						}
@@ -1584,7 +1584,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"sending"
+									"sending|mod"
 								]
 							}
 						}
@@ -1651,7 +1651,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"otiluke's resilient sphere"
+									"resilient sphere|mod"
 								]
 							}
 						}
@@ -1672,7 +1672,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"clairvoyance"
+									"clairvoyance|mod"
 								]
 							}
 						}
@@ -1752,7 +1752,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"heroes' feast"
+									"heroes' feast|mod"
 								]
 							}
 						}
@@ -1909,7 +1909,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"divination"
+									"divination|mod"
 								]
 							}
 						}
@@ -2068,7 +2068,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"dispel magic"
+									"dispel magic|mod"
 								]
 							}
 						}
@@ -2176,7 +2176,7 @@
 						"_": {
 							"limited": {
 								"3": [
-									"vicious mockery"
+									"vicious mockery|mod"
 								]
 							}
 						}
@@ -2478,7 +2478,7 @@
 					"innate": {
 						"_": {
 							"ritual": [
-								"find familiar"
+								"find familiar|mod"
 							]
 						}
 					}
@@ -2566,7 +2566,7 @@
 						"_": {
 							"daily": {
 								"int": [
-									"comprehend languages"
+									"comprehend languages|mod"
 								]
 							}
 						}
@@ -2948,7 +2948,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"dispel magic",
+									"dispel magic|mod",
 									"false life#3",
 									"stinking cloud"
 								]
@@ -2973,7 +2973,7 @@
 							"limited": {
 								"1": [
 									"heroism",
-									"thunderwave#3"
+									"thunderwave|mod#3"
 								]
 							}
 						}
@@ -3132,7 +3132,7 @@
 						"_": {
 							"daily": {
 								"cha": [
-									"compelled duel"
+									"compelled duel|mod"
 								]
 							}
 						}
@@ -3191,7 +3191,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"dispel magic",
+									"dispel magic|mod",
 									"lightning bolt"
 								]
 							}
@@ -3358,7 +3358,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"clairvoyance"
+									"clairvoyance|mod"
 								]
 							}
 						}
@@ -3388,7 +3388,7 @@
 						"_": {
 							"daily": {
 								"int": [
-									"detect magic"
+									"detect magic|mod"
 								]
 							}
 						}
@@ -3835,7 +3835,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"contact other plane|xphb"
+									"contact other plane"
 								]
 							}
 						}
@@ -4106,7 +4106,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"greater restoration|xphb"
+									"greater restoration|mod"
 								]
 							}
 						}
@@ -4128,7 +4128,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"healing word|xphb"
+									"healing word"
 								]
 							}
 						}
@@ -4150,7 +4150,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"heal|xphb"
+									"heal"
 								]
 							}
 						}
@@ -4182,7 +4182,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"aura of vitality",
+									"aura of vitality|mod",
 									"conjure animals"
 								]
 							}
@@ -4527,7 +4527,7 @@
 							"daily": {
 								"1e": [
 									"animal friendship",
-									"suggestion"
+									"suggestion|mod"
 								]
 							}
 						}

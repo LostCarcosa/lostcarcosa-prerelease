@@ -2764,6 +2764,19 @@
 						"name": "Occultist",
 						"source": "OCC"
 					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Shadow Magic",
+							"shortName": "Shadow",
+							"source": "XGE"
+						}
+					}
 				]
 			},
 			"source": "OCC",

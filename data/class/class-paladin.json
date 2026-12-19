@@ -764,16 +764,16 @@
 				{
 					"prepared": {
 						"3": [
-							"protection from evil and good",
+							"protection from extraplanar beings|mod",
 							"sanctuary"
 						],
 						"5": [
 							"lesser restoration",
-							"zone of truth"
+							"zone of truth|mod"
 						],
 						"9": [
 							"beacon of hope",
-							"dispel magic"
+							"dispel magic|mod"
 						],
 						"13": [
 							"freedom of movement",
@@ -808,7 +808,7 @@
 							"speak with animals"
 						],
 						"5": [
-							"moonbeam",
+							"moonbeam|mod",
 							"misty step"
 						],
 						"9": [
@@ -817,7 +817,7 @@
 						],
 						"13": [
 							"ice storm",
-							"stoneskin"
+							"stoneskin|mod"
 						],
 						"17": [
 							"commune with nature",
@@ -861,7 +861,7 @@
 						],
 						"17": [
 							"hold monster",
-							"scrying"
+							"scrying|mod"
 						]
 					}
 				}
@@ -885,14 +885,14 @@
 					"prepared": {
 						"3": [
 							"command",
-							"compelled duel"
+							"compelled duel|mod"
 						],
 						"5": [
-							"warding bond",
-							"zone of truth"
+							"warding bond|mod",
+							"zone of truth|mod"
 						],
 						"9": [
-							"aura of vitality",
+							"aura of vitality|mod",
 							"spirit guardians"
 						],
 						"13": [
@@ -901,7 +901,7 @@
 						],
 						"17": [
 							"circle of power",
-							"geas"
+							"geas|mod"
 						]
 					}
 				}
@@ -937,11 +937,11 @@
 						],
 						"13": [
 							"dominate beast",
-							"stoneskin"
+							"stoneskin|mod"
 						],
 						"17": [
 							"cloudkill",
-							"dominate person"
+							"dominate person|mod"
 						]
 					}
 				}
@@ -972,12 +972,12 @@
 							"hold person"
 						],
 						"9": [
-							"counterspell",
+							"counterspell|mod",
 							"hypnotic pattern"
 						],
 						"13": [
-							"Otiluke's resilient sphere",
-							"stoneskin"
+							"resilient sphere|mod",
+							"stoneskin|mod"
 						],
 						"17": [
 							"hold monster",
@@ -1022,7 +1022,7 @@
 							"protection from energy"
 						],
 						"13": [
-							"compulsion",
+							"compulsion|mod",
 							"freedom of movement"
 						],
 						"17": [
@@ -1051,23 +1051,23 @@
 					"prepared": {
 						"3": [
 							"alarm",
-							"detect magic"
+							"detect magic|mod"
 						],
 						"5": [
-							"moonbeam",
+							"moonbeam|mod",
 							"see invisibility"
 						],
 						"9": [
-							"counterspell",
-							"nondetection"
+							"counterspell|mod",
+							"nondetection|mod"
 						],
 						"13": [
-							"aura of purity",
+							"aura of purity|mod",
 							"banishment"
 						],
 						"17": [
 							"hold monster",
-							"scrying"
+							"scrying|mod"
 						]
 					}
 				}

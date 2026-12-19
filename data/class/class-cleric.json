@@ -772,7 +772,7 @@
 				{
 					"prepared": {
 						"1": [
-							"tasha's hideous laughter|MOD",
+							"tasha's hideous laughter",
 							"identify|MOD"
 						],
 						"3": [
@@ -788,8 +788,8 @@
 							"confusion"
 						],
 						"9": [
-							"legend lore",
-							"scrying"
+							"legend lore|mod",
+							"scrying|mod"
 						]
 					}
 				}
@@ -820,11 +820,11 @@
 						],
 						"3": [
 							"lesser restoration",
-							"warding bond"
+							"warding bond|mod"
 						],
 						"5": [
-							"life transference|MOD",
-							"revivify"
+							"life transference|xge",
+							"revivify|mod"
 						],
 						"7": [
 							"insect plague",
@@ -872,8 +872,8 @@
 							"confusion"
 						],
 						"9": [
-							"angelic rebuke|BDPC",
-							"dawn|XGE"
+							"angelic rebuke|cofsa",
+							"dawn|mod"
 						]
 					},
 					"known": {
@@ -1082,20 +1082,20 @@
 							"false life"
 						],
 						"3": [
-							"gentle repose",
+							"gentle repose|mod",
 							"ray of enfeeblement"
 						],
 						"5": [
-							"revivify",
+							"revivify|mod",
 							"vampiric touch"
 						],
 						"7": [
 							"blight",
-							"death ward"
+							"death ward|mod"
 						],
 						"9": [
 							"antilife shell",
-							"raise dead"
+							"raise dead|mod"
 						]
 					},
 					"known": {
@@ -1176,19 +1176,19 @@
 						],
 						"3": [
 							"aid",
-							"warding bond"
+							"warding bond|mod"
 						],
 						"5": [
 							"beacon of hope",
-							"sending"
+							"sending|mod"
 						],
 						"7": [
 							"aura of purity|MOD",
-							"Otiluke's resilient sphere|MOD"
+							"resilient sphere|mod"
 						],
 						"9": [
-							"greater restoration",
-							"Rary's telepathic bond|MOD"
+							"greater restoration|mod",
+							"telepathic bond|mod"
 						]
 					}
 				}

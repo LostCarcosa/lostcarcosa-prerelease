@@ -4063,7 +4063,7 @@
 				{
 					"innate": {
 						"1": [
-							"beast bond|MOD"
+							"beast bond|xge"
 						],
 						"3": [
 							"beast sense"
@@ -8072,10 +8072,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -8479,6 +8475,17 @@
 							"name": "Land",
 							"source": "PHB"
 						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Weeping Sun",
+							"shortName": "Weeping Sun",
+							"source": "PHB"
+						}
 					}
 				]
 			},
@@ -8540,10 +8547,6 @@
 					{
 						"name": "Cleric",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -8627,23 +8630,6 @@
 				"ST"
 			],
 			"classes": {
-				"fromClassListVariant": [
-					{
-						"name": "Sorcerer",
-						"source": "PHB",
-						"definedInSource": "TCE"
-					},
-					{
-						"name": "Warlock",
-						"source": "PHB",
-						"definedInSource": "TCE"
-					},
-					{
-						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
-					}
-				],
 				"fromSubclass": [
 					{
 						"class": {
@@ -8655,12 +8641,26 @@
 							"source": "TCE"
 						}
 					}
+				],
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
 				]
 			},
 			"hasFluffImages": true
 		},
 		{
-			"name": "Otherwordly Guise",
+			"name": "Otherworldly Guise",
 			"source": "MOD",
 			"level": 6,
 			"school": "T",
@@ -8905,6 +8905,19 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Draconic Bloodline",
+							"shortName": "Draconic",
+							"source": "PHB"
+						}
 					}
 				]
 			},
@@ -9766,10 +9779,6 @@
 					{
 						"name": "Druid",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -9844,10 +9853,6 @@
 					{
 						"name": "Druid",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -9911,6 +9916,28 @@
 						"subclass": {
 							"name": "Crown",
 							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of Vengeance",
+							"shortName": "Vengeance",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of the Crown",
+							"shortName": "Crown",
+							"source": "SCAG"
 						}
 					}
 				]
@@ -10110,10 +10137,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -10135,6 +10158,17 @@
 						"subclass": {
 							"name": "Forge",
 							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Unblinking Eye",
+							"shortName": "Unblinking Eye",
+							"source": "PHB"
 						}
 					}
 				]
@@ -10203,10 +10237,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -10534,6 +10564,17 @@
 							"name": "Land",
 							"source": "PHB"
 						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Hunger of the Earth",
+							"shortName": "Hunger of the Earth",
+							"source": "PHB"
+						}
 					}
 				]
 			},
@@ -10582,10 +10623,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -10831,6 +10868,17 @@
 							"name": "Shadow",
 							"source": "PHB"
 						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Divine Thief",
+							"shortName": "Divine Thief",
+							"source": "PHB"
+						}
 					}
 				]
 			}
@@ -10892,10 +10940,6 @@
 					{
 						"name": "Warlock",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -11106,16 +11150,6 @@
 					},
 					{
 						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Battle Smith",
-							"source": "TCE"
-						}
-					},
-					{
-						"class": {
 							"name": "Cleric",
 							"source": "PHB"
 						},
@@ -11169,18 +11203,6 @@
 					{
 						"name": "Ranger",
 						"source": "PHB"
-					}
-				],
-				"fromSubclass": [
-					{
-						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Battle Smith",
-							"source": "TCE"
-						}
 					}
 				]
 			}
@@ -11243,10 +11265,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -11298,6 +11316,17 @@
 						"subclass": {
 							"name": "Clockwork Soul",
 							"source": "TCE"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Divine Thief",
+							"shortName": "Divine Thief",
+							"source": "PHB"
 						}
 					}
 				]
@@ -11358,10 +11387,6 @@
 					{
 						"name": "Paladin",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -11480,16 +11505,6 @@
 						"subclass": {
 							"name": "Fiend",
 							"source": "PHB"
-						}
-					},
-					{
-						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Artillerist",
-							"source": "TCE"
 						}
 					},
 					{
@@ -11767,16 +11782,6 @@
 				"fromSubclass": [
 					{
 						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Battle Smith",
-							"source": "TCE"
-						}
-					},
-					{
-						"class": {
 							"name": "Cleric",
 							"source": "PHB"
 						},
@@ -11883,16 +11888,6 @@
 						"subclass": {
 							"name": "Grave",
 							"source": "XGE"
-						}
-					},
-					{
-						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Alchemist",
-							"source": "TCE"
 						}
 					},
 					{
@@ -12009,10 +12004,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -12120,6 +12111,17 @@
 							"name": "Land",
 							"source": "PHB"
 						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of Vengeance",
+							"shortName": "Vengeance",
+							"source": "PHB"
+						}
 					}
 				]
 			}
@@ -12189,10 +12191,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -12301,6 +12299,17 @@
 						},
 						"subclass": {
 							"name": "Trickery",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Divine Thief",
+							"shortName": "Divine Thief",
 							"source": "PHB"
 						}
 					}
@@ -12573,10 +12582,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -12773,6 +12778,17 @@
 						"subclass": {
 							"name": "Spores",
 							"source": "TCE"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Mendicant-Sage",
+							"shortName": "Mendicant-Sage",
+							"source": "PHB"
 						}
 					}
 				]
@@ -13544,6 +13560,17 @@
 							"name": "Nature",
 							"source": "PHB"
 						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Hunger of the Earth",
+							"shortName": "Hunger of the Earth",
+							"source": "PHB"
+						}
 					}
 				]
 			}
@@ -13664,7 +13691,19 @@
 			"miscTags": [
 				"HL",
 				"SGT"
-			]
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			}
 		},
 		{
 			"name": "Time Stop",
@@ -14102,6 +14141,17 @@
 							"name": "Fey Wanderer",
 							"source": "TCE"
 						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Divine Thief",
+							"shortName": "Divine Thief",
+							"source": "PHB"
+						}
 					}
 				]
 			}
@@ -14410,6 +14460,28 @@
 						},
 						"subclass": {
 							"name": "Order",
+							"source": "TCE"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Divine Thief",
+							"shortName": "Divine Thief",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Aberrant Mind",
+							"shortName": "Aberrant Mind",
 							"source": "TCE"
 						}
 					}
@@ -14924,10 +14996,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -15137,10 +15205,6 @@
 					{
 						"name": "Ranger",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -15288,10 +15352,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -15596,10 +15656,6 @@
 					{
 						"name": "Sorcerer",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -15652,10 +15708,6 @@
 					{
 						"name": "Sorcerer",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -15789,6 +15841,19 @@
 					{
 						"name": "Warlock",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Maiden of Battle",
+							"shortName": "Maiden of Battle",
+							"source": "PHB"
+						}
 					}
 				]
 			}
@@ -16357,10 +16422,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -16563,10 +16624,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -16706,16 +16763,6 @@
 						"subclass": {
 							"name": "Arcana",
 							"source": "SCAG"
-						}
-					},
-					{
-						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Armorer",
-							"source": "TCE"
 						}
 					}
 				]
@@ -16881,10 +16928,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -17120,26 +17163,6 @@
 					},
 					{
 						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Artillerist",
-							"source": "TCE"
-						}
-					},
-					{
-						"class": {
-							"name": "Artificer",
-							"source": "TCE"
-						},
-						"subclass": {
-							"name": "Armorer",
-							"source": "TCE"
-						}
-					},
-					{
-						"class": {
 							"name": "Warlock",
 							"source": "PHB"
 						},
@@ -17167,6 +17190,17 @@
 						"subclass": {
 							"name": "Four Elements",
 							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Storm Sorcery",
+							"shortName": "Storm",
+							"source": "XGE"
 						}
 					}
 				]
@@ -17375,10 +17409,6 @@
 					{
 						"name": "Druid",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -17651,10 +17681,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			},
@@ -17823,10 +17849,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				],
 				"fromSubclass": [
@@ -17950,10 +17972,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
-					{
 						"name": "Ranger",
 						"source": "PHB"
 					},
@@ -18046,6 +18064,19 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Draconic Bloodline",
+							"shortName": "Draconic",
+							"source": "PHB"
+						}
 					}
 				]
 			}
@@ -18710,6 +18741,19 @@
 						"name": "Wizard",
 						"source": "PHB"
 					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Barbarian",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Path of the Ancestral Guardian",
+							"shortName": "Ancestral Guardian",
+							"source": "XGE"
+						}
+					}
 				]
 			}
 		},
@@ -18857,10 +18901,6 @@
 					{
 						"name": "Cleric",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "PHB"
 					}
 				]
 			}
@@ -18981,6 +19021,32 @@
 					{
 						"name": "Cleric",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of the Land",
+							"shortName": "Land",
+							"source": "PHB",
+							"subSubclass": "Forest"
+						}
+					},
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of the Land",
+							"shortName": "Land",
+							"source": "PHB",
+							"subSubclass": "Grassland"
+						}
 					}
 				]
 			}
@@ -19260,10 +19326,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "PHB"
-					},
-					{
 						"name": "Bard",
 						"source": "PHB"
 					},
@@ -19324,10 +19386,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "PHB"
-					},
-					{
 						"name": "Bard",
 						"source": "PHB"
 					},
@@ -19338,6 +19396,19 @@
 					{
 						"name": "Druid",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Peace Domain",
+							"shortName": "Peace",
+							"source": "TCE"
+						}
 					}
 				]
 			}
@@ -19835,6 +19906,19 @@
 						"name": "Wizard",
 						"source": "PHB"
 					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Unblinking Eye",
+							"shortName": "Unblinking Eye",
+							"source": "PHB"
+						}
+					}
 				]
 			}
 		},
@@ -19984,10 +20068,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "PHB"
-					},
-					{
 						"name": "Bard",
 						"source": "PHB"
 					},
@@ -20053,6 +20133,19 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of the Watchers",
+							"shortName": "Watchers",
+							"source": "TCE"
+						}
 					}
 				]
 			}
@@ -20325,6 +20418,19 @@
 						"name": "Paladin",
 						"source": "PHB"
 					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Grave Domain",
+							"shortName": "Grave",
+							"source": "XGE"
+						}
+					}
 				]
 			}
 		},
@@ -20430,16 +20536,47 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "PHB"
-					},
-					{
 						"name": "Cleric",
 						"source": "PHB"
 					},
 					{
 						"name": "Paladin",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Mendicant-Sage",
+							"shortName": "Mendicant-Sage",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Grave Domain",
+							"shortName": "Grave",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of Wildfire",
+							"shortName": "Wildfire",
+							"source": "TCE"
+						}
 					}
 				]
 			}
@@ -20562,6 +20699,65 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Unblinking Eye",
+							"shortName": "Unblinking Eye",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of the Land",
+							"shortName": "Land",
+							"source": "PHB",
+							"subSubclass": "Coast"
+						}
+					},
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of the Land",
+							"shortName": "Land",
+							"source": "PHB",
+							"subSubclass": "Swamp"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of Vengeance",
+							"shortName": "Vengeance",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of the Watchers",
+							"shortName": "Watchers",
+							"source": "TCE"
+						}
 					}
 				]
 			}
@@ -20894,6 +21090,19 @@
 						"name": "Wizard",
 						"source": "PHB"
 					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Ranger",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Horizon Walker",
+							"shortName": "Horizon Walker",
+							"source": "XGE"
+						}
+					}
 				]
 			}
 		},
@@ -21068,6 +21277,41 @@
 					{
 						"name": "Paladin",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Mendicant-Sage",
+							"shortName": "Mendicant-Sage",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Peace Domain",
+							"shortName": "Peace",
+							"source": "TCE"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of the Crown",
+							"shortName": "Crown",
+							"source": "SCAG"
+						}
 					}
 				]
 			}
@@ -21260,7 +21504,11 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
 						"source": "PHB"
 					}
 				]
@@ -21507,6 +21755,19 @@
 						"name": "Wizard",
 						"source": "PHB"
 					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Weeping Sun",
+							"shortName": "Weeping Sun",
+							"source": "PHB"
+						}
+					}
 				]
 			}
 		},
@@ -21626,16 +21887,14 @@
 						}
 					}
 				],
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Warlock",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			}
@@ -21695,16 +21954,14 @@
 				"SMN"
 			],
 			"classes": {
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Druid",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Ranger",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			}
@@ -21764,16 +22021,14 @@
 				"SMN"
 			],
 			"classes": {
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Cleric",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Paladin",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			},
@@ -21836,8 +22091,8 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "TCE"
+						"name": "Wizard",
+						"source": "PHB"
 					}
 				],
 				"fromSubclass": [
@@ -21850,13 +22105,6 @@
 							"name": "Clockwork Soul",
 							"source": "TCE"
 						}
-					}
-				],
-				"fromClassListVariant": [
-					{
-						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
 					}
 				]
 			}
@@ -21928,21 +22176,18 @@
 						}
 					}
 				],
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Druid",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Ranger",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			}
@@ -22002,26 +22247,22 @@
 				"SMN"
 			],
 			"classes": {
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Druid",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Ranger",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Warlock",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			}
@@ -22081,16 +22322,14 @@
 				"SMN"
 			],
 			"classes": {
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Warlock",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			}
@@ -22150,16 +22389,14 @@
 				"SMN"
 			],
 			"classes": {
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Warlock",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			},
@@ -22220,16 +22457,14 @@
 				"SMN"
 			],
 			"classes": {
-				"fromClassListVariant": [
+				"fromClassList": [
 					{
 						"name": "Warlock",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					},
 					{
 						"name": "Wizard",
-						"source": "PHB",
-						"definedInSource": "TCE"
+						"source": "PHB"
 					}
 				]
 			}
@@ -22269,7 +22504,36 @@
 			"entries": [
 				"You send a short message of twenty-five words or less to a creature with which you are familiar. The creature hears the message in its mind, recognizes you as the sender if it knows you, and can answer in a like manner immediately. The spell enables creatures with Intelligence scores of at least 1 to understand the meaning of your message.",
 				"You can send the message across any distance and even to other planes of existence, but if the target is on a different plane than you, there is a {@chance 5|||Message lost!|Message arrives} chance that the message doesn't arrive."
-			]
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Peace Domain",
+							"shortName": "Peace",
+							"source": "TCE"
+						}
+					}
+				]
+			}
 		},
 		{
 			"name": "Message",
@@ -22310,7 +22574,23 @@
 			],
 			"areaTags": [
 				"ST"
-			]
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			}
 		},
 		{
 			"name": "Gentle Repose",
@@ -22351,7 +22631,43 @@
 				"You touch a corpse or other remains. For the duration, the target is protected from decay and can't become undead.",
 				"The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don't count against the time limit of spells such as {@spell raise dead}.",
 				"Alternatively, you may touch a single {@variantrule lingering injury} and delay its progression. If the injury has a limited window in which it can be effectively treated, this extends that window by the duration of this spell. An injury cannot be affected by this spell more than once."
-			]
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Grave Domain",
+							"shortName": "Grave",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of Spores",
+							"shortName": "Spores",
+							"source": "TCE"
+						}
+					}
+				]
+			}
 		}
 	],
 	"itemProperty": [

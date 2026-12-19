@@ -342,7 +342,7 @@
 			"subclassSpells": [
 				"Color Spray",
 				"Silent Image",
-				"Magic Mouth",
+				"Magic Mouth|MOD",
 				"Enthrall|MOD",
 				"Major Image",
 				"Hypnotic Pattern",
@@ -383,7 +383,7 @@
 			"shortName": "Flametouched",
 			"subclassSpells": [
 				"hellish rebuke",
-				"fire bomb|BDPC",
+				"Fire Bombs|BDPC",
 				"flaming serpent|BDPC",
 				"mindfire|BDPC",
 				"magma burst|BDPC",
@@ -433,11 +433,11 @@
 			"page": 25,
 			"shortName": "Divine Hand",
 			"subclassSpells": [
-				"guidance",
+				"Guidance|MOD",
 				"thaumaturgy",
-				"detect magic",
+				"Detect Magic|MOD",
 				"detect poison and disease",
-				"augury"
+				"Augury|MOD"
 			],
 			"subclassFeatures": [
 				"Divine Hand|Rogue||Divine Hand|BDPC|3|BDPC",
@@ -455,13 +455,13 @@
 			"subclassSpells": [
 				"color spray",
 				"faerie fire",
-				"moonbeam",
+				"Moonbeam|MOD",
 				"see invisibility",
 				"illuminate|MOD",
 				"spirit guardians",
 				"arcane eye",
 				"guardian of faith",
-				"dawn|xge",
+				"Dawn|MOD",
 				"holy weapon|xge"
 			],
 			"additionalSpells": [
@@ -472,7 +472,7 @@
 							"faerie fire"
 						],
 						"5": [
-							"moonbeam",
+							"moonbeam|mod",
 							"see invisibility"
 						],
 						"9": [
@@ -484,7 +484,7 @@
 							"guardian of faith"
 						],
 						"17": [
-							"dawn|XGE",
+							"dawn|mod",
 							"holy weapon|XGE"
 						]
 					}
@@ -507,8 +507,8 @@
 				"burning hands",
 				"searing smite",
 				"flaming sphere",
-				"pyrotechnics|xge",
-				"fireball",
+				"Pyrotechnics|MOD",
+				"Fireball|MOD",
 				"melf's minute meteors|xge",
 				"fire shield",
 				"wall of fire",
@@ -524,10 +524,10 @@
 						],
 						"5": [
 							"flaming sphere",
-							"pyrotechnics|XGE"
+							"pyrotechnics|mod"
 						],
 						"9": [
-							"fireball",
+							"fireball|mod",
 							"melf's minute meteors|XGE"
 						],
 						"13": [
@@ -574,11 +574,11 @@
 				"detect extraplanar beings|MOD",
 				"detect poison and disease",
 				"branding smite",
-				"zone of truth",
-				"clairvoyance",
+				"Zone of Truth|MOD",
+				"Clairvoyance|MOD",
 				"speak with dead",
 				"arcane eye",
-				"locate creature",
+				"Locate Creature|MOD",
 				"commune",
 				"dispel evil and good"
 			],
@@ -594,7 +594,7 @@
 							"zone of truth|MOD"
 						],
 						"5": [
-							"clairvoyance",
+							"clairvoyance|mod",
 							"speak with dead"
 						],
 						"7": [
@@ -630,7 +630,7 @@
 				"spiritual weapon",
 				"beacon of hope",
 				"crusader's mantle",
-				"aura of purity",
+				"Aura of Purity|MOD",
 				"staggering smite",
 				"circle of power",
 				"holy weapon|xge"
@@ -697,15 +697,14 @@
 				"destructive wave",
 				"divine favor",
 				"flame strike",
-				"forbiddance",
+				"Forbiddance|MOD",
 				"guardian of faith",
-				"holy weapon",
+				"Holy Weapon|XGE",
 				"guiding bolt",
-				"holy weapon",
-				"moonbeam",
-				"sacred flame",
+				"Moonbeam|MOD",
+				"Sacred Flame|MOD",
 				"spirit guardians",
-				"word of radiance|xge"
+				"Word of Radiance|MOD"
 			],
 			"subclassFeatures": [
 				"School of Heliomancy|Wizard||Heliomancy|BDPC|2|BDPC",
@@ -4607,7 +4606,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"warding bond"
+									"warding bond|mod"
 								]
 							}
 						}
@@ -4699,7 +4698,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"dominate person"
+									"dominate person|mod"
 								]
 							}
 						}
@@ -4939,10 +4938,6 @@
 			],
 			"classes": {
 				"fromClassList": [
-					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
 					{
 						"name": "Cleric",
 						"source": "PHB"
@@ -5383,10 +5378,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
-					{
 						"name": "Sorcerer",
 						"source": "PHB"
 					},
@@ -5522,10 +5513,6 @@
 			],
 			"classes": {
 				"fromClassList": [
-					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
 					{
 						"name": "Cleric",
 						"source": "PHB"
@@ -6324,10 +6311,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
-					{
 						"name": "Bard",
 						"source": "PHB"
 					},
@@ -6403,10 +6386,6 @@
 			],
 			"classes": {
 				"fromClassList": [
-					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
 					{
 						"name": "Sorcerer",
 						"source": "PHB"
@@ -6740,6 +6719,19 @@
 					{
 						"name": "Sorcerer",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Weeping Sun",
+							"shortName": "Weeping Sun",
+							"source": "PHB"
+						}
 					}
 				]
 			},
@@ -7769,10 +7761,6 @@
 			"classes": {
 				"fromClassList": [
 					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
-					{
 						"name": "Cleric",
 						"source": "PHB"
 					},
@@ -8397,10 +8385,6 @@
 						"source": "PHB"
 					},
 					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
-					{
 						"name": "Bard",
 						"source": "PHB"
 					},
@@ -8456,10 +8440,6 @@
 			],
 			"classes": {
 				"fromClassList": [
-					{
-						"name": "Artificer",
-						"source": "TCE"
-					},
 					{
 						"name": "Druid",
 						"source": "PHB"
@@ -8542,6 +8522,19 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Weeping Sun",
+							"shortName": "Weeping Sun",
+							"source": "PHB"
+						}
 					}
 				]
 			},
@@ -8825,10 +8818,6 @@
 					{
 						"name": "Sorcerer",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					},
 					{
 						"name": "Cleric",
@@ -9379,10 +9368,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}
@@ -9514,10 +9499,6 @@
 					{
 						"name": "Wizard",
 						"source": "PHB"
-					},
-					{
-						"name": "Artificer",
-						"source": "TCE"
 					}
 				]
 			}

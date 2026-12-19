@@ -152,7 +152,7 @@
 				{
 					"innate": {
 						"_": [
-							"levitate"
+							"levitate|mod"
 						]
 					}
 				}
@@ -283,7 +283,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"compulsion"
+									"compulsion|mod"
 								]
 							}
 						}
@@ -807,7 +807,7 @@
 				{
 					"innate": {
 						"_": [
-							"detect magic"
+							"detect magic|mod"
 						]
 					}
 				}
@@ -1009,7 +1009,7 @@
 						"_": {
 							"resource": {
 								"5": [
-									"stoneskin"
+									"stoneskin|mod"
 								]
 							}
 						}
@@ -1093,7 +1093,7 @@
 				{
 					"innate": {
 						"_": [
-							"sending"
+							"sending|mod"
 						]
 					}
 				}
@@ -1162,7 +1162,7 @@
 						"_": {
 							"resource": {
 								"2": [
-									"thunderwave"
+									"thunderwave|mod"
 								]
 							}
 						}
@@ -1200,7 +1200,7 @@
 						"_": {
 							"resource": {
 								"4": [
-									"fireball"
+									"fireball|mod"
 								]
 							}
 						}
@@ -1825,7 +1825,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"slow"
+									"slow|mod"
 								]
 							}
 						}
@@ -1976,7 +1976,7 @@
 					"innate": {
 						"_": {
 							"ritual": [
-								"find familiar"
+								"find familiar|mod"
 							]
 						}
 					}
@@ -2771,7 +2771,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"polymorph"
+									"polymorph|mod"
 								]
 							}
 						}

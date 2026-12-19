@@ -663,10 +663,10 @@
 				{
 					"known": {
 						"1": [
-							"absorb elements"
+							"absorb elements|xge"
 						],
 						"3": [
-							"rime's binding ice|FTD"
+							"binding ice|mod"
 						],
 						"5": [
 							"fear"
@@ -675,10 +675,10 @@
 							"ice storm"
 						],
 						"9": [
-							"immolation"
+							"immolation|xge"
 						],
 						"11": [
-							"fizban's platinum shield|ftd"
+							"platinum shield|mod"
 						]
 					}
 				}
@@ -701,13 +701,13 @@
 				{
 					"known": {
 						"1": [
-							"chaos bolt"
+							"chaos bolt|xge"
 						],
 						"3": [
-							"spell flux|COFS:A"
+							"spell flux|cofsa"
 						],
 						"5": [
-							"fox's fangs:COFS:A"
+							"fox's fangs|cofsa"
 						],
 						"7": [
 							"confusion"
@@ -772,7 +772,7 @@
 					"name": "Neutrality",
 					"known": {
 						"1": [
-							"protection from evil and good"
+							"protection from extraplanar beings|mod"
 						]
 					}
 				}
@@ -795,22 +795,22 @@
 				{
 					"known": {
 						"1": [
-							"blackflame|COFS:A"
+							"blackflame|dapc"
 						],
 						"3": [
 							"darkness"
 						],
 						"5": [
-							"animate shadow|COFS:A"
+							"animate shadow|occ"
 						],
 						"7": [
-							"shadow refuge|COFS:A"
+							"shadow refuge|cofsa"
 						],
 						"9": [
 							"shadow world|COFS:A"
 						],
 						"11": [
-							"banshee's wail|COFS:A"
+							"banshee's wail|dapc"
 						]
 					}
 				}
@@ -839,19 +839,19 @@
 				{
 					"known": {
 						"1": [
-							"thunderwave"
+							"thunderwave|mod"
 						],
 						"3": [
-							"dark lightning|COFS:A"
+							"dark lightning|cofsa"
 						],
 						"5": [
 							"call lightning"
 						],
 						"7": [
-							"storm sphere"
+							"storm sphere|xge"
 						],
 						"9": [
-							"storm's eye|COFS:A"
+							"storm's eye|cofsa"
 						],
 						"11": [
 							"chain lightning"
@@ -893,7 +893,7 @@
 							"dominate person|MOD"
 						],
 						"11": [
-							"mental prison"
+							"mental prison|xge"
 						]
 					}
 				}

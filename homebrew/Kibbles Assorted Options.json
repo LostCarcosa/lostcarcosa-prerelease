@@ -169,7 +169,7 @@
 					"known": {
 						"2": [
 							"light#c",
-							"word of radiance|XGE#c"
+							"word of radiance|mod#c"
 						]
 					},
 					"prepared": {
@@ -186,7 +186,7 @@
 							"sunwhip|BDPC"
 						],
 						"9": [
-							"halo"
+							"halo|bdpc"
 						]
 					}
 				}

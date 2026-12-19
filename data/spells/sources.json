@@ -1,55 +1,44 @@
 {
 	"FTD": {
 		"Dreamlike Mischief": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "FTD"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "FTD"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "FTD"
-				},
-				{
-					"name": "Bard",
-					"source": "XPHB",
-					"definedInSource": "FTD"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "FTD"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "FTD"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Draconic Spirit": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "FTD"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "FTD"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "FTD"
+					"source": "PHB"
+				}
+			]
+		}
+	},
+	"IDRotF": {
+		"Create Magen": {
+			"class": [
+				{
+					"name": "Wizard",
+					"source": "PHB"
 				}
 			]
 		}
@@ -64,10 +53,6 @@
 				{
 					"name": "Paladin",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			],
 			"classVariant": [
@@ -92,10 +77,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -108,10 +89,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -211,10 +188,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -411,10 +384,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -427,10 +396,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -458,6 +423,18 @@
 			"class": [
 				{
 					"name": "Druid",
+					"source": "PHB"
+				}
+			]
+		},
+		"Calm Emotions": {
+			"class": [
+				{
+					"name": "Bard",
+					"source": "PHB"
+				},
+				{
+					"name": "Cleric",
 					"source": "PHB"
 				}
 			]
@@ -684,10 +661,6 @@
 				{
 					"name": "Paladin",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -712,10 +685,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -768,10 +737,6 @@
 				{
 					"name": "Ranger",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -788,10 +753,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -943,10 +904,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1074,10 +1031,6 @@
 				{
 					"name": "Sorcerer",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			],
 			"classVariant": [
@@ -1102,10 +1055,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			],
 			"classVariant": [
@@ -1181,10 +1130,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1213,10 +1158,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1229,10 +1170,6 @@
 				{
 					"name": "Druid",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1245,10 +1182,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1285,10 +1218,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1455,10 +1384,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1519,10 +1444,6 @@
 				{
 					"name": "Ranger",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1591,10 +1512,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			],
 			"classVariant": [
@@ -1697,10 +1614,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1920,10 +1833,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1944,10 +1853,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1972,10 +1877,6 @@
 				{
 					"name": "Ranger",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -1996,10 +1897,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2088,10 +1985,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2104,10 +1997,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			],
 			"classVariant": [
@@ -2238,10 +2127,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2471,10 +2356,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2550,10 +2431,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2620,10 +2497,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2644,10 +2517,6 @@
 				{
 					"name": "Ranger",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2664,10 +2533,6 @@
 				{
 					"name": "Paladin",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2692,10 +2557,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2768,10 +2629,6 @@
 				{
 					"name": "Cleric",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2815,10 +2672,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -2899,10 +2752,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -3070,10 +2919,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -3184,10 +3029,6 @@
 				{
 					"name": "Druid",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -3331,10 +3172,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -3363,10 +3200,6 @@
 				{
 					"name": "Wizard",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -3387,10 +3220,6 @@
 				{
 					"name": "Sorcerer",
 					"source": "PHB"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE"
 				}
 			]
 		},
@@ -3433,46 +3262,24 @@
 	},
 	"TCE": {
 		"Blade of Disaster": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Booming Blade": {
 			"class": [
 				{
-					"name": "Artificer",
-					"source": "TCE"
-				},
-				{
 					"name": "Sorcerer",
 					"source": "PHB",
 					"definedInSource": "SCAG"
@@ -3489,64 +3296,21 @@
 				},
 				{
 					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA"
-				}
-			],
-			"classVariant": [
-				{
-					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Green-Flame Blade": {
 			"class": [
 				{
-					"name": "Artificer",
-					"source": "TCE"
-				},
-				{
 					"name": "Sorcerer",
 					"source": "PHB",
 					"definedInSource": "SCAG"
@@ -3563,118 +3327,41 @@
 				},
 				{
 					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA"
-				}
-			],
-			"classVariant": [
-				{
-					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Intellect Fortress": {
 			"class": [
 				{
-					"name": "Artificer",
-					"source": "TCE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA"
-				}
-			],
-			"classVariant": [
-				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Bard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Lightning Lure": {
 			"class": [
 				{
-					"name": "Artificer",
-					"source": "TCE"
-				},
-				{
 					"name": "Sorcerer",
 					"source": "PHB",
 					"definedInSource": "SCAG"
@@ -3691,264 +3378,157 @@
 				},
 				{
 					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA"
-				}
-			],
-			"classVariant": [
-				{
-					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Spirit Shroud": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Cleric",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Paladin",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Cleric",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Paladin",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Aberration": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Beast": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Celestial": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Cleric",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Paladin",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Construct": {
 			"class": [
 				{
-					"name": "Artificer",
-					"source": "TCE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA"
-				}
-			],
-			"classVariant": [
-				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Elemental": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Fey": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Fiend": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Shadowspawn": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Summon Undead": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Sword Burst": {
 			"class": [
 				{
-					"name": "Artificer",
-					"source": "TCE"
-				},
-				{
 					"name": "Sorcerer",
 					"source": "PHB",
 					"definedInSource": "SCAG"
@@ -3965,1511 +3545,721 @@
 				},
 				{
 					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "SCAG"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA"
-				}
-			],
-			"classVariant": [
-				{
-					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "TCE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "TCE"
+					"source": "PHB"
 				}
 			]
 		}
 	},
 	"XGE": {
 		"Absorb Elements": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Ranger",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Beast Bond": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Ranger",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Bones of the Earth": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Catapult": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Catnap": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Bard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Chaos Bolt": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Charm Monster": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Control Flames": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Control Winds": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Create Bonfire": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Crown of Stars": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Danse Macabre": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Dragon's Breath": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Druid Grove": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Dust Devil": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Elemental Bane": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Enemies Abound": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Bard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Enervation": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Far Step": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Find Greater Steed": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Paladin",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Paladin",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Guardian of Nature": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Ranger",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Gust": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Healing Spirit": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Ranger",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Holy Weapon": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Cleric",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Paladin",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Cleric",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Paladin",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Illusory Dragon": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Immolation": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Life Transference": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Cleric",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Cleric",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Maddening Darkness": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Maelstrom": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Magic Stone": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Mass Polymorph": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Bard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Mental Prison": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Mold Earth": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Negative Energy Flood": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Power Word Pain": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Primordial Ward": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Scatter": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Shadow Blade": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Shape Water": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Sickening Radiance": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Skywrite": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Bard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Storm Sphere": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
+				}
+			]
+		},
+		"Synaptic Static": {
+			"class": [
+				{
+					"name": "Bard",
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
+				},
+				{
+					"name": "Warlock",
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Thunder Step": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Tiny Servant": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Transmute Rock": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "TCE",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Artificer",
-					"source": "EFA",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Vitriolic Sphere": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Wall of Light": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Warlock",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Warlock",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Watery Sphere": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Sorcerer",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Wizard",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Wrath of Nature": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Druid",
-					"source": "PHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				},
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Druid",
-					"source": "XPHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Ranger",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		},
 		"Zephyr Strike": {
-			"classVariant": [
+			"class": [
 				{
 					"name": "Ranger",
-					"source": "PHB",
-					"definedInSource": "XGE"
-				},
-				{
-					"name": "Ranger",
-					"source": "XPHB",
-					"definedInSource": "XGE"
+					"source": "PHB"
 				}
 			]
 		}

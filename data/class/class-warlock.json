@@ -643,7 +643,7 @@
 					"expanded": {
 						"s1": [
 							"create or destroy water",
-							"thunderwave"
+							"thunderwave|mod"
 						],
 						"s2": [
 							"gust of wind",
@@ -651,14 +651,14 @@
 						],
 						"s3": [
 							"lightning bolt",
-							"sleet storm"
+							"sleet storm|mod"
 						],
 						"s4": [
 							"control water",
 							"summon elemental|tce"
 						],
 						"s5": [
-							"Bigby's hand",
+							"arcane hand|mod",
 							"cone of cold"
 						]
 					}
@@ -691,11 +691,11 @@
 							"phantasmal force"
 						],
 						"s3": [
-							"phantom steed",
+							"phantom steed|mod",
 							"speak with dead"
 						],
 						"s4": [
-							"death ward",
+							"death ward|mod",
 							"greater invisibility"
 						],
 						"s5": [

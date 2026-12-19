@@ -265,25 +265,25 @@
 				"Blade Barrier|phb",
 				"Chain Lightning|phb",
 				"Disintegrate|phb",
-				"Find the Path|phb",
+				"Find the Path|MOD",
 				"Eyebite|phb",
 				"Harm|phb",
-				"Mass Suggestion|phb",
+				"Mass Suggestion|MOD",
 				"Mental Prison|xge",
 				"Mind Blast|PSN",
 				"Scatter|xge",
 				"Crown of Stars|xge",
 				"Etherealness|phb",
-				"Geas|phb",
-				"Plane Shift|phb",
+				"Geas|MOD",
+				"Plane Shift|MOD",
 				"Power Word Pain|xge",
 				"Regenerate|phb",
 				"Reverse Gravity|phb",
 				"Teleport|phb",
-				"Whirlwind|xge",
+				"Whirlwind|MOD",
 				"Antimagic Field|phb",
 				"Demiplane|phb",
-				"Dominate Monster|phb",
+				"Dominate Monster|MOD",
 				"Earthquake|phb",
 				"Feeblemind|phb",
 				"Inner World|PSN",
@@ -292,10 +292,10 @@
 				"Power Word Stun|phb",
 				"Astral Projection|phb",
 				"Foresight|phb",
-				"Gate|phb",
+				"Gate|MOD",
 				"Power Word Kill|phb",
-				"psychic scream|xge",
-				"Time Stop|phb"
+				"Psychic Scream|MOD",
+				"Time Stop|MOD"
 			],
 			"page": 1
 		}
@@ -2549,12 +2549,12 @@
 							"resource": {
 								"1": [
 									"heroism|phb",
-									"longstrider|phb",
+									"longstrider|mod",
 									"unlocked potential|PSN"
 								],
 								"2": [
 									"alter self|phb",
-									"darkvision|phb",
+									"darkvision|mod",
 									"enlarge/reduce|phb",
 									"lesser restoration|phb"
 								],
@@ -2566,10 +2566,10 @@
 								],
 								"4": [
 									"freedom of movement|phb",
-									"stoneskin|phb"
+									"stoneskin|mod"
 								],
 								"5": [
-									"greater restoration|phb",
+									"greater restoration|mod",
 									"invested competency|PSN"
 								]
 							}
@@ -3147,14 +3147,14 @@
 						"_": {
 							"resource": {
 								"1": [
-									"protection from evil and good|phb"
+									"protection from extraplanar beings|mod"
 								],
 								"2": [
 									"nullify effect|PSN"
 								],
 								"3": [
-									"counterspell|phb",
-									"dispel magic|phb",
+									"counterspell|mod",
+									"dispel magic|mod",
 									"remove curse|phb"
 								],
 								"4": [
@@ -3573,22 +3573,22 @@
 						"_": {
 							"resource": {
 								"1": [
-									"detect evil and good|phb",
+									"detect extraplanar beings|mod",
 									"future insight|PSN"
 								],
 								"2": [
-									"augury|phb",
+									"augury|mod",
 									"glimpse the future|PSN"
 								],
 								"3": [
-									"clairvoyance|phb"
+									"clairvoyance|mod"
 								],
 								"4": [
-									"death ward|phb",
-									"divination|phb"
+									"death ward|mod",
+									"divination|mod"
 								],
 								"5": [
-									"scrying|phb"
+									"scrying|mod"
 								]
 							}
 						}
@@ -3817,20 +3817,20 @@
 						"_": {
 							"resource": {
 								"1": [
-									"floating disk|phb",
+									"floating disk|mod",
 									"unseen servant|phb"
 								],
 								"2": [
 									"mirror image|phb"
 								],
 								"3": [
-									"phantom steed|phb"
+									"phantom steed|mod"
 								],
 								"4": [
 									"arcane eye|phb"
 								],
 								"5": [
-									"creation|xge"
+									"creation"
 								]
 							}
 						}
@@ -4145,7 +4145,7 @@
 								],
 								"3": [
 									"aether lance|KibblesTasty:CC",
-									"fireball|phb"
+									"fireball|mod"
 								],
 								"4": [
 									"jumping jolt|KibblesTasty:CC",
@@ -4455,11 +4455,11 @@
 								"1": [
 									"jump|phb",
 									"launch object|PSN",
-									"thunderwave|phb"
+									"thunderwave|mod"
 								],
 								"2": [
 									"fling|KibblesTasty:CC",
-									"levitate|phb",
+									"levitate|mod",
 									"shatter|phb"
 								],
 								"3": [
@@ -4468,7 +4468,7 @@
 								],
 								"4": [
 									"orbital stones|KibblesTasty:CC",
-									"otiluke's resilient sphere|phb|resilient sphere"
+									"resilient sphere|mod|resilient sphere"
 								],
 								"5": [
 									"telekinesis|phb",
@@ -4797,7 +4797,7 @@
 								],
 								"2": [
 									"detect thoughts|phb",
-									"suggestion|phb"
+									"suggestion|mod"
 								],
 								"3": [
 									"delve mind|PSN",
@@ -4805,13 +4805,13 @@
 								],
 								"4": [
 									"dominate beast|phb",
-									"compulsion|phb",
+									"compulsion|mod",
 									"confusion|phb"
 								],
 								"5": [
-									"dominate person|phb",
+									"dominate person|mod",
 									"modify memory",
-									"rary's telepathic bond|phb|telepathic bond"
+									"telepathic bond|mod|telepathic bond"
 								]
 							}
 						}
@@ -4982,11 +4982,11 @@
 								"2": [
 									"misty step|phb",
 									"blur|phb",
-									"pass without trace|phb"
+									"pass without trace|mod"
 								],
 								"3": [
 									"blink|phb",
-									"nondetection|phb",
+									"nondetection|mod",
 									"turbulent warp|PSN"
 								],
 								"4": [

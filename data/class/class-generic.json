@@ -11,7 +11,7 @@
 				{
 					"known": {
 						"3": [
-							"knock",
+							"knock|mod",
 							"locate object"
 						],
 						"5": [
@@ -24,7 +24,7 @@
 						],
 						"9": [
 							"destructive wave",
-							"legend lore"
+							"legend lore|mod"
 						]
 					}
 				}
@@ -61,7 +61,7 @@
 				{
 					"known": {
 						"3": [
-							"knock",
+							"knock|mod",
 							"locate object"
 						],
 						"5": [
@@ -74,7 +74,7 @@
 						],
 						"9": [
 							"destructive wave",
-							"legend lore"
+							"legend lore|mod"
 						]
 					}
 				}
@@ -115,12 +115,12 @@
 							"ray of enfeeblement"
 						],
 						"5": [
-							"revivify",
+							"revivify|mod",
 							"vampiric touch"
 						],
 						"7": [
 							"blight",
-							"greater restoration"
+							"greater restoration|mod"
 						],
 						"9": [
 							"antilife shell",

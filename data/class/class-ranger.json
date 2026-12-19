@@ -639,7 +639,7 @@
 				{
 					"known": {
 						"3": [
-							"protection from evil and good"
+							"protection from extraplanar beings|mod"
 						],
 						"5": [
 							"misty step"
@@ -651,7 +651,7 @@
 							"banishment"
 						],
 						"17": [
-							"teleportation circle"
+							"teleportation circle|mod"
 						]
 					}
 				}
@@ -728,7 +728,7 @@
 							"faerie fire"
 						],
 						"5": [
-							"web"
+							"web|mod"
 						],
 						"9": [
 							"gaseous form"
