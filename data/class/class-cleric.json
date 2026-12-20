@@ -864,7 +864,7 @@
 							"silence"
 						],
 						"5": [
-							"illuminate",
+							"illuminate|mod",
 							"slow|MOD"
 						],
 						"7": [
@@ -1221,7 +1221,7 @@
 						],
 						"5": [
 							"aura of vitality|MOD",
-							"Leomund's tiny hut"
+							"catnap|xge"
 						],
 						"7": [
 							"aura of life|MOD",

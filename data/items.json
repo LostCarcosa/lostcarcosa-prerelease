@@ -7532,10 +7532,10 @@
 			"charges": 10,
 			"weapon": true,
 			"entries": [
-				"This spear is enchanted with 10 charges of a {@spell daylight} spell for use in twilight or dark forest underbrush. The command phrase is \"Tiamat's eyes shine,\" written in Draconic runes on the spear's crossguard."
+				"This spear is enchanted with 10 charges of a {@spell illuminate|MOD} spell for use in twilight or dark forest underbrush. The command phrase is \"Tiamat's eyes shine,\" written in Draconic runes on the spear's crossguard."
 			],
 			"attachedSpells": [
-				"daylight"
+				"illuminate|mod"
 			]
 		},
 		{
@@ -7631,12 +7631,12 @@
 			"wondrous": true,
 			"weight": 1,
 			"entries": [
-				"This small sphere of thick glass weighs 1 pound. If you are within 60 feet of it, you can speak its command word and cause it to emanate the {@spell light} or {@spell daylight} spell. Once used, the {@spell daylight} effect can't be used again until the next dawn.",
+				"This small sphere of thick glass weighs 1 pound. If you are within 60 feet of it, you can speak its command word and cause it to emanate the {@spell light} or {@spell illuminate|MOD} spell. Once used, the {@spell illuminate|MOD} effect can't be used again until the next dawn.",
 				"You can speak another command word as an action to make the illuminated globe rise into the air and float no more than 5 feet off the ground. The globe hovers in this way until you or another creature grasps it. If you move more than 60 feet from the hovering globe, it follows you until it is within 60 feet of you. It takes the shortest route to do so. If prevented from moving, the globe sinks gently to the ground and becomes inactive, and its light winks out."
 			],
 			"attachedSpells": [
 				"light",
-				"daylight"
+				"illuminate|mod"
 			],
 			"lootTables": [
 				"Magic Item Table A",
@@ -10221,7 +10221,7 @@
 				{
 					"type": "list",
 					"items": [
-						"You can use an action to cast one of the following spells (save DC 18), using one of the helm's gems of the specified type as a component: {@spell daylight} (opal), {@spell fireball} (fire opal), {@spell prismatic spray} (diamond), or {@spell wall of fire} (ruby). The gem is destroyed when the spell is cast and disappears from the helm.",
+						"You can use an action to cast one of the following spells (save DC 18), using one of the helm's gems of the specified type as a component: {@spell illuminate|MOD} (opal), {@spell fireball} (fire opal), {@spell prismatic spray} (diamond), or {@spell wall of fire} (ruby). The gem is destroyed when the spell is cast and disappears from the helm.",
 						"As long as it has at least one diamond, the helm emits dim light in a 30-foot radius when at least one undead is within that area. Any undead that starts its turn in that area takes {@damage 1d6} radiant damage.",
 						"As long as the helm has at least one ruby, you have resistance to fire damage.",
 						"As long as the helm has at least one fire opal, you can use an action and speak a command word to cause one weapon you are holding to burst into flames. The flames emit bright light in a 10-foot radius and dim light for an additional 10 feet. The flames are harmless to you and the weapon. When you hit with an attack using the blazing weapon, the target takes an extra {@damage 1d6} fire damage. The flames last until you use a bonus action to speak the command word again or until you drop or stow the weapon."
@@ -10230,7 +10230,7 @@
 				"Roll a {@dice d20} if you are wearing the helm and take fire damage as a result of failing a saving throw against a spell. On a roll of 1, the helm emits beams of light from its remaining gems. Each creature within 60 feet of the helm other than you must succeed on a DC 17 Dexterity saving throw or be struck by a beam, taking radiant damage equal to the number of gems in the helm. The helm and its gems are then destroyed."
 			],
 			"attachedSpells": [
-				"daylight",
+				"illuminate|mod",
 				"fireball",
 				"prismatic spray",
 				"wall of fire"
@@ -12552,7 +12552,7 @@
 					"type": "entries",
 					"name": "Spells",
 					"entries": [
-						"The spear has 10 charges. While holding it, you can use an action to expend 1 or more of its charges to cast one of the following spells (save DC 18) from it: {@spell guiding bolt} (1 charge), {@spell daylight} (3 charges, targeting the tip of the spear only), {@spell sunbeam} (6 charges). The spear regains {@dice 1d6 + 4} expended charges daily at dawn."
+						"The spear has 10 charges. While holding it, you can use an action to expend 1 or more of its charges to cast one of the following spells (save DC 18) from it: {@spell guiding bolt} (1 charge), {@spell illuminate|MOD} (3 charges, targeting the tip of the spear only), {@spell sunbeam} (6 charges). The spear regains {@dice 1d6 + 4} expended charges daily at dawn."
 					]
 				},
 				{
@@ -12566,7 +12566,7 @@
 			"attachedSpells": [
 				"guiding bolt",
 				"sunbeam",
-				"daylight"
+				"illuminate|mod"
 			],
 			"hasFluffImages": true
 		},
@@ -15191,7 +15191,7 @@
 					"type": "entries",
 					"name": "Spells",
 					"entries": [
-						"The orb has 7 charges and regains {@dice 1d4 + 3} expended charges daily at dawn. If you control the orb, you can use an action and expend 1 or more charges to cast one of the following spells (save DC 18) from it: {@spell cure wounds} (5th-level version, 3 charges), {@spell daylight} (1 charge), {@spell death ward} (2 charges), or {@spell scrying} (3 charges). You can also use an action to cast the {@spell detect magic} spell from the orb without using any charges."
+						"The orb has 7 charges and regains {@dice 1d4 + 3} expended charges daily at dawn. If you control the orb, you can use an action and expend 1 or more charges to cast one of the following spells (save DC 18) from it: {@spell cure wounds} (5th-level version, 3 charges), {@spell illuminate|MOD} (1 charge), {@spell death ward} (2 charges), or {@spell scrying} (3 charges). You can also use an action to cast the {@spell detect magic} spell from the orb without using any charges."
 					]
 				},
 				{
@@ -15212,7 +15212,7 @@
 			"attachedSpells": [
 				"detect magic",
 				"cure wounds",
-				"daylight",
+				"illuminate|mod",
 				"death ward",
 				"scrying"
 			],
@@ -18987,7 +18987,7 @@
 					]
 				},
 				"The eyes on the robe can't be closed or averted. Although you can close or avert your own eyes, you are never considered to be doing so while wearing this robe.",
-				"A {@spell light} spell cast on the robe or a {@spell daylight} spell cast within 5 feet of the robe causes you to be {@condition blinded} for 1 minute. At the end of each of your turns, you can make a Constitution saving throw (DC 11 for {@spell light} or DC 15 for {@spell daylight}), ending the blindness on a success."
+				"A {@spell light} spell cast on the robe or a {@spell illuminate|MOD} spell cast within 5 feet of the robe causes you to be {@condition blinded} for 1 minute. At the end of each of your turns, you can make a Constitution saving throw (DC 11 for {@spell light} or DC 15 for {@spell illuminate|MOD}), ending the blindness on a success."
 			],
 			"lootTables": [
 				"Magic Item Table G"
@@ -24375,7 +24375,7 @@
 						],
 						[
 							"49",
-							"You can cast the {@spell daylight} spell three times.",
+							"You can cast the {@spell illuminate|MOD} spell three times.",
 							"An evil undead creature that comes within 30 feet of you for the first time is {@condition charmed} by you until the end of your next turn."
 						],
 						[
@@ -24657,7 +24657,7 @@
 				"prestidigitation",
 				"detect thoughts",
 				"misty step",
-				"daylight",
+				"illuminate|mod",
 				"light",
 				"divination",
 				"remove curse",

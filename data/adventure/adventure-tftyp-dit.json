@@ -15585,7 +15585,7 @@
 											"name": "Red Wizards",
 											"page": 115,
 											"entries": [
-												"Each Red Wizard encountered in the adventure carries {@dice 4d10} gp. A Red Wizard also carries {@dice 1d4}\u20132 (minimum 0) {@item Spell Scroll||spell scrolls}, each containing a random arcane spell of 1st or 2nd level, most often {@spell darkvision}, {@spell daylight}, {@spell detect magic}, {@spell identify}, {@spell invisibility}, or {@spell thunderwave}. Twenty-five percent of Red Wizards (determine randomly using a {@dice d4}) instead have one 3rd-level {@item spell scroll}, either of {@spell dispel magic} or {@spell remove curse}."
+												"Each Red Wizard encountered in the adventure carries {@dice 4d10} gp. A Red Wizard also carries {@dice 1d4}\u20132 (minimum 0) {@item Spell Scroll||spell scrolls}, each containing a random arcane spell of 1st or 2nd level, most often {@spell darkvision}, {@spell illuminate|MOD}, {@spell detect magic}, {@spell identify}, {@spell invisibility}, or {@spell thunderwave}. Twenty-five percent of Red Wizards (determine randomly using a {@dice d4}) instead have one 3rd-level {@item spell scroll}, either of {@spell dispel magic} or {@spell remove curse}."
 											],
 											"id": "08c"
 										},

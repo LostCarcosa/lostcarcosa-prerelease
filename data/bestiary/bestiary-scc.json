@@ -4239,7 +4239,7 @@
 					"daily": {
 						"1e": [
 							"{@spell darkness}",
-							"{@spell daylight}",
+							"{@spell illuminate|MOD}",
 							"{@spell hypnotic pattern}",
 							"{@spell sending}",
 							"{@spell suggestion}"
@@ -4644,7 +4644,7 @@
 							"{@spell bless}",
 							"{@spell command}",
 							"{@spell cure wounds}",
-							"{@spell daylight}",
+							"{@spell illuminate|MOD}",
 							"{@spell mage armor}"
 						],
 						"1e": [

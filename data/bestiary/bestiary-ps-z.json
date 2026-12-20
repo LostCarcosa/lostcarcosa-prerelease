@@ -377,7 +377,7 @@
 					"daily": {
 						"1e": [
 							"{@spell calm emotions}",
-							"{@spell daylight}",
+							"{@spell illuminate|MOD}",
 							"{@spell dispel evil and good}"
 						]
 					},

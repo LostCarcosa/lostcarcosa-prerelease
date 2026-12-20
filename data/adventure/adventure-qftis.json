@@ -21528,7 +21528,7 @@
 									"page": 115,
 									"id": "34d",
 									"entries": [
-										"Magical darkness fills this room. A {@spell Dispel Magic} spell cast on the darkness dispels it, as does the {@spell Daylight} spell.",
+										"Magical darkness fills this room. A {@spell Dispel Magic} spell cast on the darkness dispels it, as does the {@spell Illuminate|MOD} spell.",
 										"A locked chest rests against the west wall. Two {@creature Black Pudding||black puddings} cling to the ceiling above it. The oozes drop from the ceiling to ambush any creature that approach the chest.",
 										{
 											"type": "entries",

@@ -65,7 +65,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell daylight}",
+							"{@spell illuminate|MOD}",
 							"{@spell lesser restoration}"
 						]
 					},

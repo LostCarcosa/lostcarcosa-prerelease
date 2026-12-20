@@ -772,30 +772,6 @@
 				}
 			]
 		},
-		"Daylight": {
-			"class": [
-				{
-					"name": "Cleric",
-					"source": "PHB"
-				},
-				{
-					"name": "Druid",
-					"source": "PHB"
-				},
-				{
-					"name": "Paladin",
-					"source": "PHB"
-				},
-				{
-					"name": "Ranger",
-					"source": "PHB"
-				},
-				{
-					"name": "Sorcerer",
-					"source": "PHB"
-				}
-			]
-		},
 		"Delayed Blast Fireball": {
 			"class": [
 				{
@@ -1637,6 +1613,18 @@
 				},
 				{
 					"name": "Cleric",
+					"source": "PHB"
+				},
+				{
+					"name": "Druid",
+					"source": "PHB"
+				}
+			]
+		},
+		"Heat Metal": {
+			"class": [
+				{
+					"name": "Bard",
 					"source": "PHB"
 				},
 				{
@@ -3847,6 +3835,26 @@
 			"class": [
 				{
 					"name": "Paladin",
+					"source": "PHB"
+				}
+			]
+		},
+		"Frostbite": {
+			"class": [
+				{
+					"name": "Druid",
+					"source": "PHB"
+				},
+				{
+					"name": "Sorcerer",
+					"source": "PHB"
+				},
+				{
+					"name": "Warlock",
+					"source": "PHB"
+				},
+				{
+					"name": "Wizard",
 					"source": "PHB"
 				}
 			]

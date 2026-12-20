@@ -1433,7 +1433,7 @@
 					"daily": {
 						"2e": [
 							"{@spell cordon of arrows}",
-							"{@spell daylight}",
+							"{@spell illuminate|MOD}",
 							"{@spell lesser restoration}",
 							"{@spell nondetection}"
 						]
@@ -4862,7 +4862,7 @@
 						"1e": [
 							"{@spell bane}",
 							"{@spell charm person}",
-							"{@spell daylight}",
+							"{@spell illuminate|MOD}",
 							"{@spell faerie fire}",
 							"{@spell fear}",
 							"{@spell misty step}",

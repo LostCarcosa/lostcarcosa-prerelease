@@ -509,7 +509,7 @@
 				"flaming sphere",
 				"Pyrotechnics|MOD",
 				"Fireball|MOD",
-				"melf's minute meteors|xge",
+				"Minute Meteors|MOD",
 				"fire shield",
 				"wall of fire",
 				"flame strike",
@@ -528,7 +528,7 @@
 						],
 						"9": [
 							"fireball|mod",
-							"melf's minute meteors|XGE"
+							"minute meteors|mod"
 						],
 						"13": [
 							"fire shield",
@@ -1495,7 +1495,7 @@
 						],
 						[
 							"5th",
-							"{@spell Melf's minute meteors|xge}, {@spell protection from energy}"
+							"{@spell minute meteors|MOD}, {@spell protection from energy}"
 						],
 						[
 							"7th",
@@ -2179,7 +2179,7 @@
 						],
 						[
 							"9th",
-							"{@spell fireball}, {@spell melf's minute meteors|XGE}"
+							"{@spell fireball}, {@spell minute meteors|MOD}"
 						],
 						[
 							"13th",

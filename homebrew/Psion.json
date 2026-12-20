@@ -262,7 +262,6 @@
 			],
 			"subclassTitle": "Psionic Archetype",
 			"classSpells": [
-				"Blade Barrier|phb",
 				"Chain Lightning|phb",
 				"Disintegrate|phb",
 				"Find the Path|MOD",
@@ -290,7 +289,6 @@
 				"Maddening Darkness|xge",
 				"Mind Blank|phb",
 				"Power Word Stun|phb",
-				"Astral Projection|phb",
 				"Foresight|phb",
 				"Gate|MOD",
 				"Power Word Kill|phb",
@@ -4420,7 +4418,7 @@
 												],
 												[
 													"5",
-													"{@spell telekinesis}, {@spell wall of force}, {@spell shockwave|PSN}"
+													"{@spell telekinesis}, {@spell arcane hand|MOD}, {@spell shockwave|PSN}"
 												]
 											]
 										},
@@ -4472,7 +4470,7 @@
 								],
 								"5": [
 									"telekinesis|phb",
-									"wall of force|phb",
+									"arcane hand|mod",
 									"shockwave|PSN"
 								]
 							}
@@ -4944,7 +4942,7 @@
 												],
 												[
 													"5",
-													"{@spell flickering strikes|KibblesTasty:CC}, {@spell spatial manipulation|PSN}"
+													"{@spell flickering strikes|KibblesTasty:CC}, {@spell far step|XGE}"
 												]
 											]
 										},
@@ -4996,7 +4994,7 @@
 								],
 								"5": [
 									"flickering strikes|KibblesTasty:CC",
-									"spatial manipulation|PSN"
+									"far step|xge"
 								]
 							}
 						}

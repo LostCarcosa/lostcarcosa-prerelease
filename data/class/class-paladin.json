@@ -852,7 +852,7 @@
 							"detect thoughts"
 						],
 						"9": [
-							"ashardalon's stride|ftd",
+							"blazing stride|mod",
 							"protection from energy"
 						],
 						"13": [
@@ -981,7 +981,7 @@
 						],
 						"17": [
 							"hold monster",
-							"wall of force"
+							"antilife shell"
 						]
 					}
 				}
@@ -2195,7 +2195,7 @@
 						],
 						[
 							"9th",
-							"{@spell ashardalon's stride|ftd}, {@spell protection from energy}"
+							"{@spell blazing stride|MOD}, {@spell protection from energy}"
 						],
 						[
 							"13th",
@@ -3338,7 +3338,7 @@
 						],
 						[
 							"17th",
-							"{@spell hold monster}, {@spell wall of force}"
+							"{@spell hold monster}, {@spell antilife shell}"
 						]
 					]
 				}

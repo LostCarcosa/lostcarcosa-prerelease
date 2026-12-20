@@ -4868,7 +4868,7 @@
 				{
 					"name": "Cloak of Shadows",
 					"entries": [
-						"The shadow bends darkness around itself, and now has the {@condition invisible} condition for 1 minute. The invisibility ends if the shadow is subjected to a {@spell Daylight} spell or similar."
+						"The shadow bends darkness around itself, and now has the {@condition invisible} condition for 1 minute. The invisibility ends if the shadow is subjected to a {@spell Illuminate|MOD} spell or similar."
 					]
 				},
 				{
@@ -5671,7 +5671,7 @@
 				{
 					"name": "Cloak of Shadows",
 					"entries": [
-						"The shadow bends darkness around itself, and now has the {@condition invisible} condition for 1 minute. The invisibility ends if the shadow is subjected to a {@spell Daylight} spell or similar."
+						"The shadow bends darkness around itself, and now has the {@condition invisible} condition for 1 minute. The invisibility ends if the shadow is subjected to a {@spell Illuminate|MOD} spell or similar."
 					]
 				},
 				{
@@ -8342,7 +8342,7 @@
 				{
 					"name": "Cloak of Shadows",
 					"entries": [
-						"The shadow bends darkness around itself, and now has the {@condition invisible} condition for 1 minute. The invisibility ends if the shadow is subjected to a {@spell Daylight} spell or similar."
+						"The shadow bends darkness around itself, and now has the {@condition invisible} condition for 1 minute. The invisibility ends if the shadow is subjected to a {@spell Illuminate|MOD} spell or similar."
 					]
 				},
 				{

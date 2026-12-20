@@ -99,8 +99,8 @@
 			}
 		},
 		{
-			"name": "Daylight",
-			"source": "PHB",
+			"name": "Illuminate",
+			"source": "MOD",
 			"system": {
 				"target.value": 120,
 				"target.units": "ft",

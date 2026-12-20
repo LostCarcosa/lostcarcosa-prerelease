@@ -713,10 +713,10 @@
 							"confusion"
 						],
 						"9": [
-							"temporal shunt|mod"
+							"synaptic static|xge"
 						],
 						"11": [
-							"divide self|COFS:A"
+							"scatter|xge"
 						]
 					}
 				}
@@ -807,7 +807,7 @@
 							"shadow refuge|cofsa"
 						],
 						"9": [
-							"shadow world|COFS:A"
+							"dream world|cofsa"
 						],
 						"11": [
 							"banshee's wail|dapc"
@@ -1588,11 +1588,11 @@
 						],
 						[
 							"9th",
-							"{@spell temporal shunt}"
+							"{@spell synaptic static|XGE}"
 						],
 						[
 							"11th",
-							"{@spell divide self|COFS:A}"
+							"{@spell scatter|XGE}"
 						]
 					]
 				}
@@ -2507,7 +2507,7 @@
 						],
 						[
 							"9th",
-							"{@spell shadow world|COFS:A}"
+							"{@spell dream world|COFSA}"
 						],
 						[
 							"11th",

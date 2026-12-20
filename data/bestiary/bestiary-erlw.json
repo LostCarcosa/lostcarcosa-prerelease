@@ -4749,7 +4749,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell daylight}",
+								"{@spell illuminate|MOD}",
 								"{@spell dispel magic}",
 								"{@spell spirit guardians}"
 							]

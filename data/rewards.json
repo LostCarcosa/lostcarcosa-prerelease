@@ -985,19 +985,6 @@
 			"source": "BAM",
 			"page": 17,
 			"type": "Charm",
-			"additionalSpells": [
-				{
-					"innate": {
-						"_": {
-							"limited": {
-								"3": [
-									"air bubble|aag"
-								]
-							}
-						}
-					}
-				}
-			],
 			"entries": [
 				"{@note This charm can be bestowed by a {@creature chwinga astronaut|BAM} using their Magical Gift action.}",
 				"This charm allows you to cast the {@spell Air Bubble|AAG} spell (see the Astral Adventurer's Guide) as an action. Once used three times, this charm goes away."
@@ -1011,19 +998,6 @@
 				"Charm of Animal Conjuring|XDMG"
 			],
 			"type": "Charm",
-			"additionalSpells": [
-				{
-					"innate": {
-						"_": {
-							"limited": {
-								"3": [
-									"conjure animals#3"
-								]
-							}
-						}
-					}
-				}
-			],
 			"entries": [
 				"This charm allows you to cast the {@spell conjure animals} spell (3rd-level version) as an action. Once used three times, the charm vanishes from you."
 			]
@@ -1033,19 +1007,6 @@
 			"source": "XDMG",
 			"page": 99,
 			"type": "Charm",
-			"additionalSpells": [
-				{
-					"innate": {
-						"_": {
-							"limited": {
-								"3": [
-									"conjure animals|xphb"
-								]
-							}
-						}
-					}
-				}
-			],
 			"entries": [
 				"This Charm allows you to cast {@spell Conjure Animals|XPHB}. Once used three times, the Charm vanishes from you."
 			]
@@ -2084,19 +2045,6 @@
 			"source": "BMT",
 			"page": 62,
 			"type": "Charm",
-			"additionalSpells": [
-				{
-					"innate": {
-						"_": {
-							"limited": {
-								"3": [
-									"mordenkainen's magnificent mansion"
-								]
-							}
-						}
-					}
-				}
-			],
 			"entries": [
 				"You can cast {@spell Mordenkainen's Magnificent Mansion}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). Once used three times, the charm vanishes from you."
 			]
@@ -2106,19 +2054,6 @@
 			"source": "IDRotF",
 			"page": 283,
 			"type": "Charm",
-			"additionalSpells": [
-				{
-					"innate": {
-						"_": {
-							"limited": {
-								"3e": [
-									"leomund's tiny hut"
-								]
-							}
-						}
-					}
-				}
-			],
 			"entries": [
 				"{@note This charm can be bestowed by a {@creature chwinga|ToA} living in Icewind Dale or other cold regions by using their Magical Gift action.}",
 				"This charm has 3 charges. As an action, you can expend 1 of the charm's charges to cast the {@spell Leomund's tiny hut} spell, no components required. Once all its charges have been expended, this charm vanishes from you."
@@ -2584,20 +2519,6 @@
 			"source": "MOT",
 			"page": 40,
 			"type": "Piety Trait",
-			"additionalSpells": [
-				{
-					"innate": {
-						"_": {
-							"daily": {
-								"1e": [
-									"mordenkainen's private sanctum"
-								]
-							}
-						}
-					},
-					"ability": "int"
-				}
-			],
 			"entries": [
 				"{@i Piety 25+ Ephara trait}",
 				"You can cast {@spell Mordenkainen's private sanctum} with this trait, requiring no material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Intelligence is your spellcasting ability for this spell."
@@ -3026,7 +2947,7 @@
 						"_": {
 							"daily": {
 								"1e": [
-									"daylight"
+									"illuminate|mod"
 								]
 							}
 						}
@@ -3036,7 +2957,7 @@
 			],
 			"entries": [
 				"{@i Piety 10+ Heliod trait}",
-				"You can cast {@spell daylight} with this trait. Once you cast the spell in this way, you can't do so again until you finish a long rest. Wisdom is your spellcasting ability for this spell."
+				"You can cast {@spell illuminate|MOD} with this trait. Once you cast the spell in this way, you can't do so again until you finish a long rest. Wisdom is your spellcasting ability for this spell."
 			]
 		},
 		{
@@ -4182,8 +4103,7 @@
 						"_": {
 							"limited": {
 								"1": [
-									"aura of vitality|mod",
-									"conjure animals"
+									"aura of vitality|mod"
 								]
 							}
 						}
