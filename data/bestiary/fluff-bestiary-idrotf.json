@@ -222,7 +222,7 @@
 									"type": "entries",
 									"name": "Companions",
 									"entries": [
-										"Avarice has a pair of loyal {@creature Gargoyle||gargoyles} named Gargle and Gurgle who serve her as bodyguards and scouts. Avarice uses her {@spell Rary's telepathic bond} spell to stay in telepathic contact with her gargoyles before sending them off on any mission. Avarice also has the support of the Knights of the Black Sword, if she needs to call on their talents."
+										"Avarice has a pair of loyal {@creature Gargoyle||gargoyles} named Gargle and Gurgle who serve her as bodyguards and scouts. Avarice uses her {@spell Telepathic Bond|MOD} spell to stay in telepathic contact with her gargoyles before sending them off on any mission. Avarice also has the support of the Knights of the Black Sword, if she needs to call on their talents."
 									]
 								},
 								{
@@ -236,7 +236,7 @@
 									"type": "entries",
 									"name": "Spellbook",
 									"entries": [
-										"Avarice's spellbook has white leather covers and vellum pages. The tiefling's personal sigil is burned into the front cover. The book contains the spells Avarice has prepared plus the following additional spells: {@spell burning hands}, {@spell cone of cold}, {@spell find familiar}, {@spell ice storm}, {@spell lightning bolt}, {@spell rope trick}, {@spell thunderwave}, {@spell tongues}, {@spell wall of fire}, and {@spell wall of force}."
+										"Avarice's spellbook has white leather covers and vellum pages. The tiefling's personal sigil is burned into the front cover. The book contains the spells Avarice has prepared plus the following additional spells: {@spell burning hands}, {@spell cone of cold}, {@spell find familiar|MOD}, {@spell ice storm}, {@spell lightning bolt}, {@spell rope trick}, {@spell thunderwave|MOD}, {@spell tongues}, {@spell wall of fire}, and {@spell wall of force}."
 									]
 								}
 							]
@@ -318,7 +318,7 @@
 											"name": "Chardalyn Weapons",
 											"entries": [
 												"A chardalyn berserker wields one or more weapons made wholly or partly out of chardalyn that has been tainted by demonic magic. Battleaxes, flails, javelins, and spears are favored weapons, though other weapons are possible.",
-												"A character who claims one or more of these weapons can be corrupted by them. Each day at dawn, roll a {@dice d6} for each such weapon in the character's possession. On a roll of 1, the character must succeed on a {@dc 13} Charisma saving throw or become an evil NPC under the DM's control, unless the character is evil already. This alignment change can be undone by any magic that ends a curse, but after ten days, it can be reversed only by a {@spell wish} spell or divine intervention.",
+												"A character who claims one or more of these weapons can be corrupted by them. Each day at dawn, roll a {@dice d6} for each such weapon in the character's possession. On a roll of 1, the character must succeed on a {@dc 13} Charisma saving throw or become an evil NPC under the DM's control, unless the character is evil already. This alignment change can be undone by any magic that ends a curse, but after ten days, it can be reversed only by a {@spell wish|MOD} spell or divine intervention.",
 												"A creature wounded by one of these chardalyn weapons can feel a sudden sickness creep over them, but it passes quickly."
 											]
 										},
@@ -595,7 +595,7 @@
 					"type": "entries",
 					"entries": [
 						"Unbeknownst to his executioners, Dzaan had used a spell scroll of simulacrum to create a copy of himself. This simulacrum dwells in the sunken Netherese spire, waiting for its creator to return.",
-						"The simulacrum, which looks and acts like Dzaan, has half of Dzaan's hit points and can't regain expended spell slots. It has wasted its 3rd-level spell slots trying to reach Dzaan with {@spell sending} spells, to no avail, and has expended other spell slots to help it survive the perils of the spire. It uses its remaining spell slots sparingly.",
+						"The simulacrum, which looks and acts like Dzaan, has half of Dzaan's hit points and can't regain expended spell slots. It has wasted its 3rd-level spell slots trying to reach Dzaan with {@spell sending|MOD} spells, to no avail, and has expended other spell slots to help it survive the perils of the spire. It uses its remaining spell slots sparingly.",
 						"The sunken Netherese tower contains a special room that can transform the simulacrum into a real person\u2014or any magical illusion into the real thing, for that matter. If this change occurs, the simulacrum effectively becomes a clone of Dzaan, authentic in every way."
 					]
 				}
@@ -649,7 +649,7 @@
 											"type": "entries",
 											"name": "Awakened Companions",
 											"entries": [
-												"A frost druid is often accompanied by one or more beasts, shrubs, or evergreen trees that it has made sentient using the {@spell awaken} spell. These druids favor polar bears and reindeer (use the {@creature elk} stat block in the {@book Monster Manual|MM}) as companions, and such creatures typically share the druid's disposition."
+												"A frost druid is often accompanied by one or more beasts, shrubs, or evergreen trees that it has made sentient using the {@spell awaken|MOD} spell. These druids favor polar bears and reindeer (use the {@creature elk} stat block in the {@book Monster Manual|MM}) as companions, and such creatures typically share the druid's disposition."
 											]
 										},
 										{
@@ -888,7 +888,7 @@
 					"entries": [
 						"Grandolpha Muzgardt, the grand dame of the Muzgardt duergar clan, has recently arrived at the fortress after being invited here by Xardorok. The Muzgardts are based in Gracklstugh, a duergar city in the Underdark. They mass-produce and distribute a filthy duergar ale made from mushrooms. Xardorok has been eager to take a fourth wife and has had his eye on Grandolpha Muzgardt for many years. He asked Grandolpha to his fortress to give her a gift\u2014a pseudodragon made of chardalyn (a pseudo-pseudodragon, if you will)\u2014and make her an offer she can't refuse. Once he conquers Icewind Dale, he wants the Muzgardts to control the ale trade throughout his sunless surface kingdom.",
 						"Grandolpha, for her part, is too canny and jaded to fall for Xardorok's blunt attempt at seduction. She has begun plotting with disenfranchised advisors and warriors in his ranks to overthrow him when the moment is right. Ironically, despite his paranoia, Xardorok is too blinded by his admiration for Grandolpha to foresee her treachery.",
-						"Before entering combat, Grandolpha casts {@spell stoneskin} on herself. Once her guards come to her rescue, she withdraws from combat and uses her {@spell faerie fire} spell to make enemies easier for her guards to hit. The chardalyn pseudodragon defends Grandolpha to the death."
+						"Before entering combat, Grandolpha casts {@spell stoneskin|MOD} on herself. Once her guards come to her rescue, she withdraws from combat and uses her {@spell faerie fire} spell to make enemies easier for her guards to hit. The chardalyn pseudodragon defends Grandolpha to the death."
 					]
 				}
 			],
@@ -1137,7 +1137,7 @@
 				{
 					"type": "entries",
 					"entries": [
-						"Scrivenscry is an arcanaloth who always refers to itself in the third person. It has a fondness for black licorice, strips of which it keeps in the pockets of its robe. The fiend is attended by Kingsport, a blind, albino giant penguin under the effect of an {@spell awaken} spell.",
+						"Scrivenscry is an arcanaloth who always refers to itself in the third person. It has a fondness for black licorice, strips of which it keeps in the pockets of its robe. The fiend is attended by Kingsport, a blind, albino giant penguin under the effect of an {@spell awaken|MOD} spell.",
 						"Scrivenscry's anxious penguin servant, Kingsport, was promised a life of enlightenment. The truth is that Kingsport was turned into Scrivenscry's lackey, who lives in fear of his cruel, unpredictable master. The blind giant penguin hopes to be free of the arcanaloth one day."
 					]
 				}
@@ -1349,21 +1349,21 @@
 									"type": "entries",
 									"name": "Familiar",
 									"entries": [
-										"Nass's magical familiar, a white arctic weasel acclimated to cold weather named Zelennor, watches over the wizard's frozen remains. It uses the {@creature weasel} stat block in the {@book Monster Manual|MM} but is a fey instead of a beast. If Zelennor is reduced to 0 hit points, Nass's ghost is unable to cast the {@spell find familiar} spell in order to get it back."
+										"Nass's magical familiar, a white arctic weasel acclimated to cold weather named Zelennor, watches over the wizard's frozen remains. It uses the {@creature weasel} stat block in the {@book Monster Manual|MM} but is a fey instead of a beast. If Zelennor is reduced to 0 hit points, Nass's ghost is unable to cast the {@spell find familiar|MOD} spell in order to get it back."
 									]
 								},
 								{
 									"type": "entries",
 									"name": "Spellcasting",
 									"entries": [
-										"As a ghost, Nass can cast the spells she prepared prior to her death\u2014except that the ghost can't cast spells that require material components, which limits its options. Its list of prepared spells shows only those spells it can cast. Although it has no 2nd-level spells available, the ghost can use its 2nd-level spell slots to cast upgraded versions of the {@spell thunderwave} spell."
+										"As a ghost, Nass can cast the spells she prepared prior to her death\u2014except that the ghost can't cast spells that require material components, which limits its options. Its list of prepared spells shows only those spells it can cast. Although it has no 2nd-level spells available, the ghost can use its 2nd-level spell slots to cast upgraded versions of the {@spell thunderwave|MOD} spell."
 									]
 								},
 								{
 									"type": "entries",
 									"name": "Spellbook",
 									"entries": [
-										"The wooden covers of Nass's spellbook are bound in nothic hide, and silver clasps hold the book shut. Nass's personal sigil is inscribed on the spine, which also bears the title Lantomir's Traveling Libram. The tome contains the following spells: {@spell clairvoyance}, {@spell cloud of daggers}, {@spell counterspell}, {@spell detect magic}, {@spell detect thoughts}, {@spell find familiar}, {@spell Melf's acid arrow}, {@spell Tenser's floating disk}, and {@spell thunderwave}."
+										"The wooden covers of Nass's spellbook are bound in nothic hide, and silver clasps hold the book shut. Nass's personal sigil is inscribed on the spine, which also bears the title Lantomir's Traveling Libram. The tome contains the following spells: {@spell clairvoyance|MOD}, {@spell cloud of daggers}, {@spell counterspell|MOD}, {@spell detect magic|MOD}, {@spell detect thoughts}, {@spell find familiar|MOD}, {@spell Melf's acid arrow}, {@spell Floating Disk|MOD}, and {@spell thunderwave|MOD}."
 									]
 								}
 							]
@@ -1716,7 +1716,7 @@
 									"type": "entries",
 									"name": "Spellbook",
 									"entries": [
-										"Vellynne's spellbook has black leather covers around pages of ragged parchment, all wrapped in a crimson sash. The necromancer's personal sigil is written in goat's blood on the title page. The tome contains the spells Vellynne has prepared plus the following additional spells: {@spell bestow curse}, {@spell blindness/deafness}, {@spell false life}, {@spell find familiar}, {@spell magic weapon}, {@spell polymorph}, {@spell protection from evil and good}, {@spell remove curse}, {@spell shield}, and {@spell Tenser's floating disk}."
+										"Vellynne's spellbook has black leather covers around pages of ragged parchment, all wrapped in a crimson sash. The necromancer's personal sigil is written in goat's blood on the title page. The tome contains the spells Vellynne has prepared plus the following additional spells: {@spell bestow curse}, {@spell blindness/deafness}, {@spell false life}, {@spell find familiar|MOD}, {@spell magic weapon}, {@spell polymorph|MOD}, {@spell protection from extraplanar beings|MOD}, {@spell remove curse}, {@spell shield}, and {@spell Floating Disk|MOD}."
 									]
 								}
 							]

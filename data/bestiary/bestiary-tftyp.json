@@ -99,7 +99,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The table is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the table must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The table is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the table must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -218,7 +218,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -266,13 +266,13 @@
 								"{@spell cure wounds}",
 								"{@spell entangle}",
 								"{@spell faerie fire}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell barkskin}",
+								"{@spell barkskin|MOD}",
 								"{@spell flaming sphere}"
 							]
 						}
@@ -1320,7 +1320,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2970,7 +2970,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
 								"{@spell prestidigitation}",
@@ -4246,7 +4246,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell poison spray}"
@@ -4255,9 +4255,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell charm person|MOD}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell ray of sickness}"
 							]
 						},
@@ -4266,14 +4266,14 @@
 							"spells": [
 								"{@spell detect thoughts}",
 								"{@spell Melf's acid arrow}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell fear}",
-								"{@spell slow}",
+								"{@spell slow|MOD}",
 								"{@spell stinking cloud}"
 							]
 						},
@@ -4281,7 +4281,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell confusion}",
-								"{@spell Evard's black tentacles}"
+								"{@spell Black Tentacles|MOD}"
 							]
 						},
 						"5": {
@@ -5219,7 +5219,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell color spray}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
 								"{@spell sleep}"
 							]
@@ -5238,7 +5238,7 @@
 				{
 					"name": "Special Equipment",
 					"entries": [
-						"Sharwyn has a {@item spellbook|phb} that contains the spells listed in her Spellcasting trait, plus {@spell detect magic} and {@spell silent image}."
+						"Sharwyn has a {@item spellbook|phb} that contains the spells listed in her Spellcasting trait, plus {@spell detect magic|MOD} and {@spell silent image}."
 					]
 				},
 				{
@@ -5446,10 +5446,10 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell fog cloud}",
 							"{@spell greater invisibility}",
-							"{@spell polymorph} (self only)"
+							"{@spell polymorph|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -5606,7 +5606,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell shocking grasp}"
@@ -5615,22 +5615,22 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell mirror image}",
-								"{@spell web}"
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell fear}",
 								"{@spell haste}",
 								"{@spell stinking cloud}"
@@ -5806,7 +5806,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell shocking grasp}"
@@ -6046,7 +6046,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
@@ -6056,8 +6056,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
 								"{@spell unseen servant}*"
 							]
@@ -6074,29 +6074,29 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell dimension door}*",
-								"{@spell Evard's black tentacles}*"
+								"{@spell Black Tentacles|MOD}*"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
 								"{@spell cloudkill}*",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell circle of death}"
+								"{@spell circle of death|MOD}"
 							]
 						}
 					},
@@ -6407,7 +6407,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
 								"{@spell shocking grasp}"
@@ -6417,7 +6417,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell burning hands}",
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
 								"{@spell shield}"
 							]
@@ -7358,7 +7358,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell burning hands}",
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell mage armor}"
 							]
 						}

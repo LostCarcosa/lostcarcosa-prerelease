@@ -675,7 +675,7 @@
 								"South of the village and surrounded by the river moat is a cone-shaped, flat-topped hill on which stands a stone keep enclosed by a wooden wall. The keep, which overlooks the village, has partially collapsed. A wooden bridge that once connected the keep to the village has also partially collapsed."
 							]
 						},
-						"Nightstone got its name from a massive chunk of obsidian that once stood in the middle of the village square. The obsidian megalith had strange glyphs carved into it and radiated magic under the scrutiny of {@spell detect magic} spells, but its properties and purpose couldn't be ascertained. The villagers assumed it was a relic of some bygone age or kingdom and left it alone.",
+						"Nightstone got its name from a massive chunk of obsidian that once stood in the middle of the village square. The obsidian megalith had strange glyphs carved into it and radiated magic under the scrutiny of {@spell detect magic|MOD} spells, but its properties and purpose couldn't be ascertained. The villagers assumed it was a relic of some bygone age or kingdom and left it alone.",
 						"Three days ago, a cloud giant castle passed over Nightstone and dropped large rocks on the settlement and its keep. Unable to defend themselves against the bombardment, villagers who weren't killed in the attack lowered the drawbridge and fled into the nearby hills, taking refuge in some caves. Once the village was abandoned, four cloud giants descended from the sky, uprooted the nightstone, and bore it back to their castle for further study, believing it to be an Ostorian artifact. The cloud castle then drifted away with its prize.",
 						"The villagers were surprised to find a clan of {@creature Goblin||goblins} and an allied pair of {@creature Ogre||ogres} lurking in the caves. The villagers were ambushed, captured, and brought before Hark, the {@creature goblin boss}. Hark interrogated them, learned of the giant attack on Nightstone, and sent a band of goblins to plunder the abandoned village. Characters who capture and interrogate these {@creature Goblin||goblins} can learn where the villagers are located.",
 						"The following warning signs indicate that all is not well in Nightstone:",
@@ -7141,7 +7141,7 @@
 							"width": 727,
 							"height": 1000
 						},
-						"Map 1.3 shows the tower. The stairs are made of firm cloud stuff and spiral downward, stopping just short of the ground. They are sized for humans and safe to climb. After climbing the stairs for 1,000 feet, the characters stand in front of the tower's entrance, on a cloud that feels as firm and safe as solid ground. If the characters enter the first floor of the tower, a cloud giant wizard named {@creature Zephyros|SKT} descends from the second floor (using a {@spell levitate} spell) to greet them.",
+						"Map 1.3 shows the tower. The stairs are made of firm cloud stuff and spiral downward, stopping just short of the ground. They are sized for humans and safe to climb. After climbing the stairs for 1,000 feet, the characters stand in front of the tower's entrance, on a cloud that feels as firm and safe as solid ground. If the characters enter the first floor of the tower, a cloud giant wizard named {@creature Zephyros|SKT} descends from the second floor (using a {@spell levitate|MOD} spell) to greet them.",
 						"{@creature Zephyros|SKT} is an eccentric cloud giant with windswept white hair, a wispy white beard, and a billowy purple robe adorned with gold stars. He poses no threat to Nightstone or the characters.",
 						{
 							"type": "image",
@@ -7434,9 +7434,9 @@
 									"id": "099",
 									"entries": [
 										"{@creature Zephyros|SKT} casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 17}, +11 to hit with spell attacks):",
-										"At will: {@spell message}, {@spell prestidigitation}, {@spell ray of frost}",
-										"2/day each: {@spell gust of wind}, {@spell levitate}, {@spell magic missile}",
-										"1/day each: {@spell cone of cold}, {@spell contact other plane} (cast as 1 action), {@spell greater invisibility}, {@spell mass suggestion}, {@spell nondetection}, {@spell Otiluke's resilient sphere}, {@spell protection from energy}, {@spell tongues}"
+										"At will: {@spell message|MOD}, {@spell prestidigitation}, {@spell ray of frost}",
+										"2/day each: {@spell gust of wind}, {@spell levitate|MOD}, {@spell magic missile|MOD}",
+										"1/day each: {@spell cone of cold}, {@spell contact other plane} (cast as 1 action), {@spell greater invisibility}, {@spell mass suggestion|MOD}, {@spell nondetection|MOD}, {@spell Resilient Sphere|MOD}, {@spell protection from energy}, {@spell tongues}"
 									]
 								}
 							]
@@ -7488,7 +7488,7 @@
 							"page": 34,
 							"id": "09c",
 							"entries": [
-								"The tower rests atop a cloud that feels solid underfoot. An open archway leads to an empty vestibule, at the back of which hangs a thin, translucent blue curtain that flaps in the breeze. Beyond the curtain lies a 100-foot-high hexagonal chamber containing a giant-sized wooden table and stone chair. Dangling from the ceiling by iron chains are six crystal spheres with {@spell continual flame} spells cast on them. The illuminated spheres keep the room brightly lit.",
+								"The tower rests atop a cloud that feels solid underfoot. An open archway leads to an empty vestibule, at the back of which hangs a thin, translucent blue curtain that flaps in the breeze. Beyond the curtain lies a 100-foot-high hexagonal chamber containing a giant-sized wooden table and stone chair. Dangling from the ceiling by iron chains are six crystal spheres with {@spell continual flame|MOD} spells cast on them. The illuminated spheres keep the room brightly lit.",
 								"The tower's second floor can be seen through a 20-foot-wide hole in the soaring ceiling."
 							]
 						},
@@ -7498,7 +7498,7 @@
 							"page": 34,
 							"id": "09d",
 							"entries": [
-								"This level of the tower has an 80-foot-high ceiling and tall, slender windows set with panes of stained glass. Furnishings include a giant-sized bed and an enormous wooden chest sealed by an {@spell arcane lock} spell. Stone shelves protrude from the walls at heights of 20, 40, and 60 feet, and these shelves bear the weight of {@creature Zephyros|SKT}'s vast collection of journals (see \"Treasure\").",
+								"This level of the tower has an 80-foot-high ceiling and tall, slender windows set with panes of stained glass. Furnishings include a giant-sized bed and an enormous wooden chest sealed by an {@spell arcane lock|MOD} spell. Stone shelves protrude from the walls at heights of 20, 40, and 60 feet, and these shelves bear the weight of {@creature Zephyros|SKT}'s vast collection of journals (see \"Treasure\").",
 								"Floating 10 feet above the floor is a {@item navigation orb|SKT} (see {@adventure appendix B|SKT|14}) that {@creature Zephyros|SKT} uses to control the movement of the tower.",
 								"{@creature Zephyros|SKT} uses magic to move between levels. A 20-foot-diameter hole in the floor allows access to the first level, the floor of which is 100 feet below. A similarly sized hole in the ceiling leads to the aerie.",
 								{
@@ -7507,7 +7507,7 @@
 									"page": 34,
 									"id": "09e",
 									"entries": [
-										"The wooden chest is 9 feet long, 5 feet wide, and 5 feet tall. It contains an assortment of giant-sized robes, a giant pair of sandals, a large electrum comb encrusted with moonstones (worth 750 gp and weighing 25 pounds), and {@creature Zephyros|SKT}'s spellbook. The spellbook weighs 250 pounds has gilded silver covers. It contains all the spells that {@creature Zephyros|SKT} has prepared plus the following additional spells: {@spell arcane eye}, {@spell continual flame}, {@spell fire shield}, {@spell hypnotic pattern}, {@spell mage armor}, {@spell mirror image}, {@spell misty step}, {@spell modify memory}, {@spell shatter}, and {@spell slow}.",
+										"The wooden chest is 9 feet long, 5 feet wide, and 5 feet tall. It contains an assortment of giant-sized robes, a giant pair of sandals, a large electrum comb encrusted with moonstones (worth 750 gp and weighing 25 pounds), and {@creature Zephyros|SKT}'s spellbook. The spellbook weighs 250 pounds has gilded silver covers. It contains all the spells that {@creature Zephyros|SKT} has prepared plus the following additional spells: {@spell arcane eye}, {@spell continual flame|MOD}, {@spell fire shield}, {@spell hypnotic pattern}, {@spell mage armor}, {@spell mirror image}, {@spell misty step}, {@spell modify memory}, {@spell shatter}, and {@spell slow|MOD}.",
 										"{@creature Zephyros|SKT}'s library contains more than five hundred research journals that he wrote himself. For the past fifty years, {@creature Zephyros|SKT} has been drifting around the Moonshae Isles and cataloging its many wonders, both magical and mundane. Each book weighs 100 pounds, consolidates a month's worth of research, and is worth as much as 250 gp."
 									]
 								}
@@ -7612,7 +7612,7 @@
 									"page": 35,
 									"id": "0a5",
 									"entries": [
-										"If a battle erupts between the characters and the cultists, {@creature Zephyros|SKT} (eccentric wizard that he is) watches the chaos unfold from a safe distance. Only if the characters are near defeat does the cloud giant cast a {@spell mass suggestion} spell on the {@creature Cultist||cultists} and the {@creature invisible stalker}, urging them to leave at once and never return.",
+										"If a battle erupts between the characters and the cultists, {@creature Zephyros|SKT} (eccentric wizard that he is) watches the chaos unfold from a safe distance. Only if the characters are near defeat does the cloud giant cast a {@spell mass suggestion|MOD} spell on the {@creature Cultist||cultists} and the {@creature invisible stalker}, urging them to leave at once and never return.",
 										"If the characters allow the {@creature Cultist||cultists} to speak to {@creature Zephyros|SKT}, they offer him the pouch of faerie dust as a gift and urge him to help Yan-C-Bin \"return the world to its primordial state, as it was at the dawn of history.\" The {@creature Cultist||cultists} are hazy on how this can be achieved and more interested in a yes or no from the giant.",
 										"{@creature Zephyros|SKT} accepts whatever counsel the characters wish to offer. Unless the characters advise him to send away the {@creature Cultist||cultists}, {@creature Zephyros|SKT} accepts the cultists' gift and allows them to remain in his tower while he considers their offer. He then retreats to the second floor and casts {@spell contact other plane} to determine the best course of action. If he fails the spell's Intelligence saving throw, he remains catatonic until he finishes a long rest. If the save is successful, he determines with the aid of the spell that the cult's interests are opposed to his own, and politely asks the {@creature Cultist||cultists} to leave. The cultists grudgingly concede to his request and take their leave, but not before Amarath chastises the cloud giant wizard for his \"foolish and shortsighted decision.\"",
 										"After his business with the {@creature Cultist||cultists} is concluded, {@creature Zephyros|SKT} feels bad about keeping their gift and gives the pouch of faerie dust to the characters, believing they might get more use out of it than he will."
@@ -7650,7 +7650,7 @@
 										"Each is equipped with a {@item potion of gaseous form}."
 									]
 								},
-								"The dwarves quaff their {@item Potion of Gaseous Form||potions of gaseous form} upon landing and make their way into the tower, searching for the {@item navigation orb|SKT}. Realizing that the orb isn't on the first floor, they fly up to the second floor. Once the orb is in sight, the dwarves revert to their true forms and attack it. {@creature Zephyros|SKT} does his best to protect the orb without harming any of the dwarves, using spells such as {@spell charm person}, {@spell Otiluke's resilient sphere}, and {@spell mass suggestion} to trap or divert them. Meanwhile, the dragon watches the battle from the aerie and tries to neutralize the cloud giant wizard with its paralyzing breath.",
+								"The dwarves quaff their {@item Potion of Gaseous Form||potions of gaseous form} upon landing and make their way into the tower, searching for the {@item navigation orb|SKT}. Realizing that the orb isn't on the first floor, they fly up to the second floor. Once the orb is in sight, the dwarves revert to their true forms and attack it. {@creature Zephyros|SKT} does his best to protect the orb without harming any of the dwarves, using spells such as {@spell charm person|MOD}, {@spell Resilient Sphere|MOD}, and {@spell mass suggestion|MOD} to trap or divert them. Meanwhile, the dragon watches the battle from the aerie and tries to neutralize the cloud giant wizard with its paralyzing breath.",
 								"The dragon and the dwarves avoid armed conflict with the characters. If the characters kill one or more of the dwarves or deal damage to the dragon, they are accused of conspiring with giants to bring about the downfall of dwarven civilization in the North. The strike team turns on the party, attempting to knock the characters {@condition unconscious} instead of killing them.",
 								{
 									"type": "entries",
@@ -7722,7 +7722,7 @@
 						"The player-controlled NPCs are intentionally simpler and easier to run than the players' own characters, and the NPCs help bring the location to life. The players will be far more inclined to defend the location knowing that its inhabitants are more than just faceless figures with hit points. These NPCs are predisposed to aid in their settlement's defense, but players might try to keep them out of harm's way instead. Each NPC has an ideal, a bond, and a flaw, and though you should encourage players to roleplay these traits accurately, players can portray the NPCs as they choose.",
 						"Rather than have each player roll initiative for a special NPC, assume that the NPC acts on the same initiative count as the player's character, immediately after that character's turn. If an enemy is forced to choose between attacking a player character or an NPC, assume it attacks the NPC unless it has a strong incentive to do otherwise.",
 						"At the end of the battle, regardless of the outcome, take back all the special NPCs. For each NPC who survives, give the characters that NPC's corresponding special quest. A special quest is imparted even if the NPC didn't participate in the battle. These special quests shouldn't be revealed to the players until you're ready to move on to the next part of the adventure. Once the dust has settled, the surviving NPCs approach the characters and present their quests (not necessarily all at once). The characters are under no obligation to accept and complete a quest, though doing so usually leads to some kind of reward.",
-						"The adventurers don't receive any quest (or the reward gained from completing it) that is tied to an NPC who dies and isn't brought back to life using a {@spell revivify} spell or some other means.",
+						"The adventurers don't receive any quest (or the reward gained from completing it) that is tied to an NPC who dies and isn't brought back to life using a {@spell revivify|MOD} spell or some other means.",
 						"If you are running the adventure for inexperienced players, you can run one or more of the special NPCs yourself and use them to assist or advise the player characters, rather than have the players run the NPCs in addition to their own characters. If the NPCs survive the battle, award one special quest per character in the party."
 					]
 				},
@@ -13676,7 +13676,7 @@
 									"entries": [
 										"This chilly, creaking, decrepit wooden rooming house is run by Tolmara Hysstryn (CN female Illuskan human {@creature commoner}), a deranged middle-aged woman. Visitors unable to secure rooms at Everwyvern House or Northshield House might be forced to bunk here, but they rarely stay longer than a night because they quickly discover that Tolmara isn't shy about spying on them through keyholes and listening at doors while chuckling to herself.",
 										"Locked in the Six Windows' attic are the bones of Tolmara's dead husband, Mirak, of whom she rarely speaks. Tolmara hides the key to the attic door in her brassiere. The lock can be picked with thieves' tools and a {@dc 10} Dexterity check. If Mirak's bones are touched, his {@creature skeleton} animates for {@dice 1d4} rounds, after which it clatters to the floor. The effect repeats if the bones are touched again, unless the skeleton is reduced to 0 hit points or the bones are destroyed, in which case they can't animate. The skeleton is unarmed and deals 1 bludgeoning damage on a hit.",
-										"Any character who casts a {@spell speak with dead} spell on Mirak's skull and asks Mirak's spirit how he died learns that Tolmara drugged him and sealed him in a barrel with a poisonous snake, which killed him with its bite. Mirak has no clue why Tolmara killed him, and Tolmara is too addled to remember the incident or the circumstances leading up to it. Casting a {@spell greater restoration} spell on Tolmara restores her sanity, whereupon she confesses to murdering her husband for being unfaithful.",
+										"Any character who casts a {@spell speak with dead} spell on Mirak's skull and asks Mirak's spirit how he died learns that Tolmara drugged him and sealed him in a barrel with a poisonous snake, which killed him with its bite. Mirak has no clue why Tolmara killed him, and Tolmara is too addled to remember the incident or the circumstances leading up to it. Casting a {@spell greater restoration|MOD} spell on Tolmara restores her sanity, whereupon she confesses to murdering her husband for being unfaithful.",
 										"If the characters report Tolmara's crime to {@creature Darathra Shendrel|SKT}, the lord protector has Tolmara arrested and imprisoned pending a trial. Darathra also notifies Mirak's two brothers, who work on a nearby ranch. For years, they were led to believe that Mirak had left town with another woman; they are grateful to the characters for unearthing the truth and offer them a {@item +1 longbow} (a family heirloom) as a reward."
 									]
 								},
@@ -13695,7 +13695,7 @@
 											"page": 57,
 											"id": "118",
 											"entries": [
-												"Kolstaag hides his valuables with the aid of a {@spell Leomund's secret chest} spell. He keeps the tiny replica needed to recall the chest on his person, or on a nearby nightstand while he sleeps. Only Kolstaag can use the replica to recall the chest, which he does before entering combat to gain access to the magic items within. If he's captured, he can be persuaded to recall the chest in exchange for a promise of freedom. The extradimensional chest contains six 500 gp gems, Kolstaag's {@item bracers of defense}, and a {@item +1 wand of the war mage}."
+												"Kolstaag hides his valuables with the aid of a {@spell Secret Chest|MOD} spell. He keeps the tiny replica needed to recall the chest on his person, or on a nearby nightstand while he sleeps. Only Kolstaag can use the replica to recall the chest, which he does before entering combat to gain access to the magic items within. If he's captured, he can be persuaded to recall the chest in exchange for a promise of freedom. The extradimensional chest contains six 500 gp gems, Kolstaag's {@item bracers of defense}, and a {@item +1 wand of the war mage}."
 											]
 										}
 									]
@@ -13748,7 +13748,7 @@
 										"The snobbery of Everwyvern House is equaled by its elegant foppery. The atmosphere in the place is like a parody of the grandest Waterdhavian noble parties. Folk come here to be awed by it, to be amused by it, or to feel at home in it. Minstrels play quiet background music among floating plants and many-hued driftglobes, while startlingly gowned women and dashingly sashed and ruffled men chat, stroll, dance, and sneer at each other. Several of these well-dressed fops are actually escorts (N male and female human {@creature Commoner||commoners} of various ethnicities) employed by the inn's proprietor to enhance the mood. They are coached to speak and parade about like nobles, but they are nothing more than low-paid actors.",
 										"The Everwyvern's condescending peacock of a proprietor, Draven Millovyr (NE male Illuskan human {@creature mage}), tried and failed to gain membership in the Arcane Brotherhood. When that career path didn't pan out, he used his inherited wealth to buy Everwyvern House. The Everwyvern's beds are comfortable but horribly overpriced (15 gp per night), though the fee includes room service and companionship, if desired. The meals on the menu are prepared just as they are in Waterdeep's finest restaurants, but nonetheless they are extraordinarily expensive (25 gp per plate). Draven employs spies to keep him apprised of the latest dining and fashion trends.",
 										"Draven doesn't allow \"nobodies\" to stay at his inn, and he employs six bouncers (NE male Illuskan human {@creature Thug||thugs}) to throw out the trash. Adventurers of noble blood and their servants are welcome; others are not.",
-										"Draven keeps his wealth in his locked quarters, located on the top floor of the Everwyvern's turret. He carries the only key to the door. Its lock can be picked with thieves' tools and a successful {@dc 15} Dexterity check. A {@spell glyph of warding} spell cast on the door is triggered when someone other than Draven opens it. When triggered, the glyph casts a {@spell conjure animals} spell that summons a pair of {@creature Death Dog||death dogs}. They attack anyone not accompanied by Draven.",
+										"Draven keeps his wealth in his locked quarters, located on the top floor of the Everwyvern's turret. He carries the only key to the door. Its lock can be picked with thieves' tools and a successful {@dc 15} Dexterity check. A {@spell glyph of warding|MOD} spell cast on the door is triggered when someone other than Draven opens it. When triggered, the glyph casts a {@spell conjure animals} spell that summons a pair of {@creature Death Dog||death dogs}. They attack anyone not accompanied by Draven.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -13882,7 +13882,7 @@
 									"id": "129",
 									"entries": [
 										"Ildmane clutches a {@item rod of the Vonindod|SKT}, which guides her to {@area area T2|109|x}. When the fire giants arrive there, they use their greatswords like shovels, digging up the ground to reach the Vonindod fragment\u2014a bent and broken band of 2-inch-thick adamantine roughly 11 feet long and weighing 1,000 pounds. It takes ten actions by the giants to unearth the C-shaped fragment, and another action for one of them to pull it free. One fire giant can carry the fragment using both hands or drag it using one hand.",
-										"Any character who inspects the broken adamantine ring can, with a successful {@dc 15} Intelligence ({@skill Arcana}) check, determine that it was once part of some kind of enormous construct. Casting a {@spell detect magic} spell on the fragment reveals a faint, lingering magical aura, though the school of magic can't be ascertained. If the characters obtain the fragment, Alaestra Ulgar (see {@area area T6|10d|x}) and Urlam Stockspool (see {@area area T9|111|x}) each offers to buy it for 5,000 gp (paid in 500 gp gemstones), though its actual value is three times as much."
+										"Any character who inspects the broken adamantine ring can, with a successful {@dc 15} Intelligence ({@skill Arcana}) check, determine that it was once part of some kind of enormous construct. Casting a {@spell detect magic|MOD} spell on the fragment reveals a faint, lingering magical aura, though the school of magic can't be ascertained. If the characters obtain the fragment, Alaestra Ulgar (see {@area area T6|10d|x}) and Urlam Stockspool (see {@area area T9|111|x}) each offers to buy it for 5,000 gp (paid in 500 gp gemstones), though its actual value is three times as much."
 									]
 								},
 								{
@@ -13928,7 +13928,7 @@
 											"page": 61,
 											"id": "12e",
 											"entries": [
-												"After showing them the teleportation circle in Moongleam Tower, Krowen gives the adventurers a small wooden coffer that Darathra sent him for his birthday a few years back. The coffer's interior space is divided into six compartments, each of which contains a rolled-up {@item spell scroll}. The spells written on the scrolls are {@spell dispel magic}, {@spell fly}, {@spell magic weapon}, {@spell sending}, {@spell tongues}, and {@spell water breathing}. (If the characters meet Krowen in Everlund but are not engaged in Darathra's quest, Krowen does not provide the scrolls.)"
+												"After showing them the teleportation circle in Moongleam Tower, Krowen gives the adventurers a small wooden coffer that Darathra sent him for his birthday a few years back. The coffer's interior space is divided into six compartments, each of which contains a rolled-up {@item spell scroll}. The spells written on the scrolls are {@spell dispel magic|MOD}, {@spell fly}, {@spell magic weapon}, {@spell sending|MOD}, {@spell tongues}, and {@spell water breathing}. (If the characters meet Krowen in Everlund but are not engaged in Darathra's quest, Krowen does not provide the scrolls.)"
 											]
 										}
 									]
@@ -14019,7 +14019,7 @@
 											"items": [
 												"The carriage house is a 30-foot-square stone building with two floors. The windowless ground floor that holds the carriage has a big wooden sliding door in the front. The upper floor is an apartment with a floor made of wooden planks and a barred window set into each wall. An open wooden staircase in one corner of the building connects the floors.",
 												"Two human guards with spears are stationed in the upstairs apartment.",
-												"An {@spell arcane lock} spell protects the sliding wooden door.",
+												"An {@spell arcane lock|MOD} spell protects the sliding wooden door.",
 												"The carriage has two {@creature Draft Horse||draft horses} harnessed to it, ready to leave at a moment's notice. The carriage is protected by an {@spell alarm} spell, set to go off when a carriage door is opened.",
 												"The magic items are hidden in a compartment under the passenger seat inside the carriage."
 											]
@@ -18742,7 +18742,7 @@
 								},
 								"The most prominent edifice in Everlund is Moongleam Tower, a keep of black stone that serves as a Harper stronghold in the North. It rises from one of the higher knolls in the city and consists of four narrow, cylindrical towers joined together, surrounded by a dry moat that can be quickly flooded through a system of cisterns and pumps. Crowning the roof is an open turret, where a signaling mirror shaped like a crescent moon stands.",
 								"At any time, from five to fifteen Harpers are in residence, attended by a loyal staff and a private garrison of twenty veterans. Moonlord Daviana Yalrannis (CG female Tethyrian human {@creature knight}) is the master of the tower, charged with its defense and upkeep. A powerful Harper wizard named Krowen Valharrow (CG male Turami human {@creature archmage} with a {@item robe of useful items} and a {@item staff of fire}) also resides in the tower, along with dozens of domesticated {@creature tressym|BGDIA} (see {@adventure appendix C|SKT|15}) and a handful of apprentice {@creature Mage||mages}. Apart from their ability to fly, the tressym behave like normal house cats. If one or more characters show an interest in the tressym, Krowen offers to bequeath one (but no more than one) to the party. The tressym bonds with the first character to earn its trust, which requires some obvious sign of affection accompanied by a successful {@dc 17} Charisma check. A character with proficiency in the {@skill Animal Handling} skill has advantage on the check. The bonded tressym obeys that character's commands and no one else's.",
-								"Near the top of Moongleam Tower is a circular, windowless room that contains a permanent {@spell teleportation circle}, which high-ranking Harpers use to enter and leave the tower unseen (see the \"{@area Inner Circles|280|x}\" section at the end of this chapter).",
+								"Near the top of Moongleam Tower is a circular, windowless room that contains a permanent {@spell teleportation circle|MOD}, which high-ranking Harpers use to enter and leave the tower unseen (see the \"{@area Inner Circles|280|x}\" section at the end of this chapter).",
 								"The city boasts many temples, the most prominent of which are dedicated to Helm, Mielikki, and Corellon Larethian. Everlund also has many fine places to eat and rest, the oldest and largest being Danivarr's House. Once a noble's mansion, this rambling inn is a favorite haunt for adventurers. The Zoar family bought the establishment a few years ago, but leaves the running of Danivarr's House to a one-eyed half-orc named Dral Thelev (LG male half-orc {@creature commoner}). Both the Harpers and the Zhentarim keep a close eye on this place.",
 								{
 									"type": "gallery",
@@ -18818,7 +18818,7 @@
 									"page": 83,
 									"id": "1a2",
 									"entries": [
-										"If the characters received a letter of recommendation from Tamalin Zoar (see the \"{@area Calling Horns|18c|x}\" section) and they show it to Dral Thelev, the half-orc tells them that the Zoar family has power in the city and that the characters can give the letter of recommendation to Dral in exchange for one favor from the Zoars (see the \"{@book Marks of Prestige|DMG|7|Marks of Prestige}\" section in {@book chapter 7|DMG|7} of the {@book Dungeon Master's Guide|DMG}). When the characters decide to call in the favor, Dral contacts his employers, and High Captain Horix Zoar does everything in his power to give the characters what they want, provided it's within his power and isn't likely to burden him or the Zoar family. Examples of what he might provide include a meeting with one or more members of the Council of Elders, an arranged meeting with a Lords' Alliance representative from another city, and a {@item spell scroll} of {@spell raise dead}."
+										"If the characters received a letter of recommendation from Tamalin Zoar (see the \"{@area Calling Horns|18c|x}\" section) and they show it to Dral Thelev, the half-orc tells them that the Zoar family has power in the city and that the characters can give the letter of recommendation to Dral in exchange for one favor from the Zoars (see the \"{@book Marks of Prestige|DMG|7|Marks of Prestige}\" section in {@book chapter 7|DMG|7} of the {@book Dungeon Master's Guide|DMG}). When the characters decide to call in the favor, Dral contacts his employers, and High Captain Horix Zoar does everything in his power to give the characters what they want, provided it's within his power and isn't likely to burden him or the Zoar family. Examples of what he might provide include a meeting with one or more members of the Council of Elders, an arranged meeting with a Lords' Alliance representative from another city, and a {@item spell scroll} of {@spell raise dead|MOD}."
 									]
 								}
 							]
@@ -18999,7 +18999,7 @@
 									"page": 84,
 									"id": "1ad",
 									"entries": [
-										"Casting {@spell detect magic} on the altar reveals a faint aura of divination magic originating from underneath it. The slab weighs several tons and is too large to be lifted or moved by any creature smaller and weaker than a stone giant, but multiple Small or Medium creatures lifting in tandem can move the stone if at least five of them succeed on a {@dc 20} Strength ({@skill Athletics}) check. The altar can be broken in half to get at the ground underneath; it has AC 17, 100 hit points, a damage threshold of 10, and immunity to poison and psychic damage.",
+										"Casting {@spell detect magic|MOD} on the altar reveals a faint aura of divination magic originating from underneath it. The slab weighs several tons and is too large to be lifted or moved by any creature smaller and weaker than a stone giant, but multiple Small or Medium creatures lifting in tandem can move the stone if at least five of them succeed on a {@dc 20} Strength ({@skill Athletics}) check. The altar can be broken in half to get at the ground underneath; it has AC 17, 100 hit points, a damage threshold of 10, and immunity to poison and psychic damage.",
 										"Uthgar's early followers who founded the Elk tribe buried a relic of giantkind under the altar to empower it: a 5-foot-long mithral spear tip weighing 75 pounds. The spear tip is the source of the faint aura of divination magic, though it no longer has the powers it once held."
 									]
 								},
@@ -19074,7 +19074,7 @@
 										},
 										"In either case, the characters encounter the drow in a dusty, 20-foot-wide, 30-foot-high hall lined with 10-foot-tall dwarven statues. Assume the two groups are 60 feet apart when they see each other. The dark elves are making their way toward a secret door set into the wall behind one of the statues, beyond which is a 5-foot-wide, 7-foot-high, mile-long tunnel that the drow intend to use as their escape route. The secret door is between the two groups\u201420 feet from the drow party and 40 feet from the adventuring party at the start of the encounter\u2014and the characters have no prior knowledge of it. So masterfully crafted is the secret door that spotting it requires a careful search of the wall and a successful {@dc 25} Wisdom ({@skill Perception}) check. The drow are already aware of the secret door, having used it to creep into Gauntlgrym undetected.",
 										"The leader of the all-male party is a slippery, never-say-die dark elf named Draac Xorlarrin. Taal, his younger cousin, accompanies him. Both are {@creature Drow Mage||drow mages}. Their escort consists of six male {@creature Drow Elite Warrior||drow elite warriors} and two {@creature Shadow Demon||shadow demons} (one summoned by Draac, the other by Taal).",
-										"Draac and Taal have both used their Summon Demon ability, as well as all of their 5th-level spell slots. They know that they can't afford to spar with adventurers or risk getting caught. On their first turns in combat, Draac and Taal cast {@spell Evard's black tentacles} spells. The tentacles erupt from the floor in front of the characters, filling the two 20-foot squares between them and the secret door. Confident that the tentacles will hold their enemies at bay, the drow mages then head toward the secret door and try to escape. The drow elite warriors and the shadow demons follow the mages, serving as personal bodyguards. Once inside the secret tunnel, the mages use {@spell web} spells to obstruct the passageway behind their party, hoping to ensnare or slow down their pursuers."
+										"Draac and Taal have both used their Summon Demon ability, as well as all of their 5th-level spell slots. They know that they can't afford to spar with adventurers or risk getting caught. On their first turns in combat, Draac and Taal cast {@spell Black Tentacles|MOD} spells. The tentacles erupt from the floor in front of the characters, filling the two 20-foot squares between them and the secret door. Confident that the tentacles will hold their enemies at bay, the drow mages then head toward the secret door and try to escape. The drow elite warriors and the shadow demons follow the mages, serving as personal bodyguards. Once inside the secret tunnel, the mages use {@spell web|MOD} spells to obstruct the passageway behind their party, hoping to ensnare or slow down their pursuers."
 									]
 								},
 								{
@@ -19169,7 +19169,7 @@
 									]
 								},
 								"Characters who travel by air have an easy time spotting the tree and can reach the perimeter of this area without encountering any ground patrols.",
-								"Grandfather Tree has AC 15, 500 hit points, a damage threshold of 15, and immunity to fire and psychic damage. As long as it has 1 hit point remaining, it regenerates 50 hit points on initiative count 0. Although it's a living creature like any plant, Grandfather Tree isn't self-aware and can neither move nor take actions. Creatures tasked with protecting the tree gain the effect of a {@spell bless} spell while they are beneath its great boughs. In addition, any creature that finishes a long rest under the boughs gains the benefit of the {@spell greater restoration} spell.",
+								"Grandfather Tree has AC 15, 500 hit points, a damage threshold of 15, and immunity to fire and psychic damage. As long as it has 1 hit point remaining, it regenerates 50 hit points on initiative count 0. Although it's a living creature like any plant, Grandfather Tree isn't self-aware and can neither move nor take actions. Creatures tasked with protecting the tree gain the effect of a {@spell bless} spell while they are beneath its great boughs. In addition, any creature that finishes a long rest under the boughs gains the benefit of the {@spell greater restoration|MOD} spell.",
 								{
 									"type": "gallery",
 									"images": [
@@ -19960,9 +19960,9 @@
 													"id": "1f7",
 													"entries": [
 														"{@creature Klauth|SKT} casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 22}):",
-														"At will: {@spell comprehend languages}, {@spell detect magic}, {@spell mage hand}, {@spell minor illusion}, {@spell prestidigitation}",
+														"At will: {@spell comprehend languages|MOD}, {@spell detect magic|MOD}, {@spell mage hand}, {@spell minor illusion}, {@spell prestidigitation}",
 														"2/day each: {@spell darkness}, {@spell detect thoughts}, {@spell ice storm}",
-														"1/day each: {@spell banishment}, {@spell cloudkill}, {@spell disintegrate}, {@spell etherealness}, {@spell find the path} (cast as 1 action), {@spell greater invisibility}, {@spell haste}, {@spell locate object}, {@spell mass suggestion}, {@spell mirage arcane} (cast as 1 action), {@spell prismatic spray}"
+														"1/day each: {@spell banishment}, {@spell cloudkill}, {@spell disintegrate}, {@spell etherealness}, {@spell find the path|MOD} (cast as 1 action), {@spell greater invisibility}, {@spell haste}, {@spell locate object}, {@spell mass suggestion|MOD}, {@spell mirage arcane} (cast as 1 action), {@spell prismatic spray}"
 													]
 												}
 											]
@@ -20007,9 +20007,9 @@
 													"id": "1fc",
 													"entries": [
 														"{@creature Claugiyliamatar|SKT} casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 19}):",
-														"At will: {@spell detect magic}, {@spell druidcraft}, {@spell speak with animals}",
-														"2/day each: {@spell animal messenger}, {@spell cure wounds}, {@spell dispel magic}, {@spell entangle}, {@spell invisibility}",
-														"1/day each: {@spell blight}, {@spell legend lore} (cast as 1 action), {@spell locate creature}, {@spell pass without trace}, {@spell protection from energy}, {@spell true seeing}"
+														"At will: {@spell detect magic|MOD}, {@spell druidcraft}, {@spell speak with animals}",
+														"2/day each: {@spell animal messenger}, {@spell cure wounds}, {@spell dispel magic|MOD}, {@spell entangle}, {@spell invisibility}",
+														"1/day each: {@spell blight}, {@spell legend lore|MOD} (cast as 1 action), {@spell locate creature|MOD}, {@spell pass without trace|MOD}, {@spell protection from energy}, {@spell true seeing|MOD}"
 													]
 												}
 											]
@@ -20134,7 +20134,7 @@
 								"In reality, Luskan is anything but that. It's a dirty dive with filthy streets, squat buildings, ramshackle docks, creaky old longships, and crass pirates thinly disguised as sea traders. Rising above the fog and the stench is the Hosttower of the Arcane, home of a league of greedy, power-hungry wizards called the Arcane Brotherhood. Their ghastly tower branches into multiple thinner spires at the top. From a distance, the Hosttower might be mistaken for a giant, leafless tree. To those who have the misfortune of seeing it up close, it looks like a clawed hand bursting out of the ground, each of its fingers a tower with many peering windows.",
 								"Five High Captains rule the city. Each one is a glorified pirate lord who controls a fleet of longships. The five fleets serve many purposes: they defend Luskan against seafaring barbarians and other enemies, they conduct legitimate sea trade up and down the Sword Coast, and they raid and plunder the island kingdoms to the west (and the occasional settlement on the Sword Coast). The High Captains have no influence over the actions of the Arcane Brotherhood, nor is it apparent that the wizards have any allegiance to Luskan.",
 								"Luskan's best-kept secret is that the High Captains are under the sway of Jarlaxle Baenre, the leader of a clandestine brotherhood of drow mercenaries and rogues called Bregan D'aerthe. Jarlaxle is a master schemer (and a master of disguise) who would like to bring Luskan into the Lords' Alliance, but the City of Sails has such an unsavory reputation and so little to offer that most alliance members won't allow it. That doesn't stop Jarlaxle from trying, especially now that the alliance has lost two members: Everlund and Sundabar.",
-								"Characters approaching Luskan for the first time see a thick black cloud of smoke rising from the harbor. The smoke billows out of a frost giant greatship (see the \"{@area Svardborg: General Features|350|x}\" sidebar in chapter 7, \"Berg of the Frost Giants\") that blew into port and rammed several longships, sinking them before a group of wizards emerged from the Hosttower of the Arcane and set the ship ablaze with a flurry of {@spell fireball} spells. The wizards have since returned to their monstrous tower, and the High Captains are waiting for the ship to stop burning before they board and search it. (Given the size of the ship, that could take a while.) Several charred frost giant corpses float facedown in the frigid water around the burning wreck, and the greatship's deck is strewn with other dead giants.",
+								"Characters approaching Luskan for the first time see a thick black cloud of smoke rising from the harbor. The smoke billows out of a frost giant greatship (see the \"{@area Svardborg: General Features|350|x}\" sidebar in chapter 7, \"Berg of the Frost Giants\") that blew into port and rammed several longships, sinking them before a group of wizards emerged from the Hosttower of the Arcane and set the ship ablaze with a flurry of {@spell fireball|MOD} spells. The wizards have since returned to their monstrous tower, and the High Captains are waiting for the ship to stop burning before they board and search it. (Given the size of the ship, that could take a while.) Several charred frost giant corpses float facedown in the frigid water around the burning wreck, and the greatship's deck is strewn with other dead giants.",
 								"For a map of Luskan and more information about it, see the {@book Sword Coast Adventurer's Guide|SCAG}."
 							]
 						},
@@ -20574,11 +20574,11 @@
 									"page": 103,
 									"id": "225",
 									"entries": [
-										"Casting a {@spell detect magic} spell on the boulder reveals an aura of transmutation magic emanating from it. The boulder itself is a relic of giantkind that was shaped, carved, and abandoned long ago by a stone giant earth shaman. Uthgar and his followers found it in its shrunken form and brought it here. Any character who succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can tell that the engraved lines adorning its outer surface are carefully designed to channel magical energy. Casting an {@spell identify} spell on the boulder allows one to learn its magical properties, each of which is activated by tracing specific lines on its surface:",
+										"Casting a {@spell detect magic|MOD} spell on the boulder reveals an aura of transmutation magic emanating from it. The boulder itself is a relic of giantkind that was shaped, carved, and abandoned long ago by a stone giant earth shaman. Uthgar and his followers found it in its shrunken form and brought it here. Any character who succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can tell that the engraved lines adorning its outer surface are carefully designed to channel magical energy. Casting an {@spell identify|MOD} spell on the boulder allows one to learn its magical properties, each of which is activated by tracing specific lines on its surface:",
 										{
 											"type": "list",
 											"items": [
-												"A creature can use an action to cast the {@spell control weather} spell or the {@spell divination} spell from the stone. Once either spell is cast, this property can't be used again for 7 days.",
+												"A creature can use an action to cast the {@spell control weather} spell or the {@spell divination|MOD} spell from the stone. Once either spell is cast, this property can't be used again for 7 days.",
 												"A creature can use an action to shrink the stone to the size of a 6-inch-diameter orb weighing 25 pounds, or enlarge the boulder to its normal size (15-foot diameter) and weight (12 tons). Anything the enlarged boulder falls on takes 55 ({@dice 10d10}) bludgeoning damage. A creature can avoid taking this damage by tumbling out of the way with a successful {@dc 15} Dexterity saving throw. Once the reducing or enlarging effect is used, this property can't be used again for 24 hours."
 											]
 										}
@@ -20809,7 +20809,7 @@
 									"page": 105,
 									"id": "235",
 									"entries": [
-										"Two ancient giant relics are buried here\u2014one in the ground before the giant stone raven, and another under the Gray Wolves' altar. Uthgar's early followers planted these objects here to empower and ward their spirit mound. A {@spell detect magic} spell reveals an aura of conjuration magic emanating from the ground in front of the giant stone raven, and an aura of transmutation magic from underneath the altar. The ground in both locations is frozen solid year-round.",
+										"Two ancient giant relics are buried here\u2014one in the ground before the giant stone raven, and another under the Gray Wolves' altar. Uthgar's early followers planted these objects here to empower and ward their spirit mound. A {@spell detect magic|MOD} spell reveals an aura of conjuration magic emanating from the ground in front of the giant stone raven, and an aura of transmutation magic from underneath the altar. The ground in both locations is frozen solid year-round.",
 										"Without the aid of magic, it takes 5 hours for one character to dig up the relic hidden in the ground by the giant stone raven; reduce the amount of time proportionately if other party members help. The relic is a ring of hardened magma sized for a fire giant's finger. When a creature attunes to the ring, it magically shrinks to fit that creature's index finger, and warm orange light spills from minuscule cracks that form on its outer surface. The ring has 6 charges left. While attuned to the ring, a creature can expend 1 charge to cast {@spell conjure minor elementals} (summoning either four {@creature Magma Mephit||magma mephits} or four {@creature Magmin||magmins}, as the wearer wishes) or {@spell fire shield} (warm shield version only) from the ring. Once all of its charges are spent, the ring loses its spellcasting properties but retains its resizing property.",
 										"To reach the relic buried under the Gray Wolves' altar, the characters must smash through the altar or burrow underneath it. One character can accomplish either task in 10 hours; reduce the amount of time proportionately if other party members help. The buried relic is a 14-foot-long, 250-pound red dragon's thighbone. Part of the bone is wrapped in old leather, suggesting that it was once used as a giant's greatclub. If a creature attunes to the greatclub, it magically shrinks to a size that the creature can wield effectively. The greatclub is considered a magic weapon that deals an extra {@dice 2d8} bludgeoning damage whenever it hits a dragon (including any creature of the dragon type)."
 									]
@@ -20998,8 +20998,8 @@
 											"id": "242",
 											"entries": [
 												"{@creature Turlang|SKT} casts one of the following spells, requiring no material spell components and using Wisdom as the spellcasting ability (spell save {@dc 15}):",
-												"At will: {@spell druidcraft}, {@spell guidance}, {@spell resistance}, {@spell speak with plants}",
-												"2/day each: {@spell animal messenger}, {@spell detect magic}, {@spell entangle}, {@spell goodberry}, {@spell gust of wind}, {@spell pass without trace}, {@spell speak with animals}",
+												"At will: {@spell druidcraft}, {@spell guidance|MOD}, {@spell resistance|MOD}, {@spell speak with plants}",
+												"2/day each: {@spell animal messenger}, {@spell detect magic|MOD}, {@spell entangle}, {@spell goodberry|MOD}, {@spell gust of wind}, {@spell pass without trace|MOD}, {@spell speak with animals}",
 												"1/day each: {@spell commune with nature} (cast as 1 action), {@spell conjure woodland beings}, {@spell hallucinatory terrain} (cast as 1 action)"
 											]
 										}
@@ -21301,7 +21301,7 @@
 									"page": 109,
 									"id": "252",
 									"entries": [
-										"Early followers of Uthgar buried a relic of giantkind under the central mound, believing that its magic would empower and protect the oak tree. The tree's roots wrap around the ancient relic, which is actually a source of unrest for the Uthgardt ghosts that languish here (see \"Suggested Encounter\"). A {@spell detect magic} spell cast within range of the tree reveals an aura of necromancy magic emanating from underneath it. To reach the relic, characters must dig under the tree and hack away at its roots. This exercise takes a single character 40 hours to accomplish; multiple party members working together can reduce the amount of time accordingly. The buried relic is the skull of Gurt, Lord of the Pale Giants, a frost giant that Uthgar defeated in single combat at the site of Morgur's Mound. The skull weighs 100 pounds. If it is taken from Stone Stand, the ghosts that haunt the spirit mound are finally laid to rest."
+										"Early followers of Uthgar buried a relic of giantkind under the central mound, believing that its magic would empower and protect the oak tree. The tree's roots wrap around the ancient relic, which is actually a source of unrest for the Uthgardt ghosts that languish here (see \"Suggested Encounter\"). A {@spell detect magic|MOD} spell cast within range of the tree reveals an aura of necromancy magic emanating from underneath it. To reach the relic, characters must dig under the tree and hack away at its roots. This exercise takes a single character 40 hours to accomplish; multiple party members working together can reduce the amount of time accordingly. The buried relic is the skull of Gurt, Lord of the Pale Giants, a frost giant that Uthgar defeated in single combat at the site of Morgur's Mound. The skull weighs 100 pounds. If it is taken from Stone Stand, the ghosts that haunt the spirit mound are finally laid to rest."
 									]
 								},
 								{
@@ -21609,7 +21609,7 @@
 									"page": 113,
 									"id": "26b",
 									"entries": [
-										"If the characters defeat the giants, they can plunder the giants' possessions. Countess Mulara wears two bejeweled necklaces (each worth 7,500 gp and weighing 125 pounds). Both she and the count own a collection of twenty ornate masks made of painted gold (each worth 750 gp and weighing 50 pounds). Among the furnishings in their bedchamber is an alabaster chest containing 800 pp and {@dice 1d3} magic items, determined by rolling on {@table Magic Item Table F} in {@book chapter 7|DMG|7} of the {@book Dungeon Master's Guide|DMG}. The chest weighs 500 pounds and has an {@spell arcane lock} spell cast on it.",
+										"If the characters defeat the giants, they can plunder the giants' possessions. Countess Mulara wears two bejeweled necklaces (each worth 7,500 gp and weighing 125 pounds). Both she and the count own a collection of twenty ornate masks made of painted gold (each worth 750 gp and weighing 50 pounds). Among the furnishings in their bedchamber is an alabaster chest containing 800 pp and {@dice 1d3} magic items, determined by rolling on {@table Magic Item Table F} in {@book chapter 7|DMG|7} of the {@book Dungeon Master's Guide|DMG}. The chest weighs 500 pounds and has an {@spell arcane lock|MOD} spell cast on it.",
 										{
 											"type": "image",
 											"href": {
@@ -21734,7 +21734,7 @@
 									"items": [
 										"If the characters are looking for an individual in the city whose location isn't well known, the Hand of Yartar can reliably track down that person in {@dice 4d6} hours.",
 										"If the characters need to sell loot, the Hand of Yartar can find (not necessarily honest) buyers for them.",
-										"If the characters come to Yartar seeking an expeditious means of travel, the Hand of Yartar tells them about a not-so-secret {@spell teleportation circle} guarded by a wizard named Kolbaz (see the \"{@area Inner Circles|280|x}\" section at the end of this chapter)."
+										"If the characters come to Yartar seeking an expeditious means of travel, the Hand of Yartar tells them about a not-so-secret {@spell teleportation circle|MOD} guarded by a wizard named Kolbaz (see the \"{@area Inner Circles|280|x}\" section at the end of this chapter)."
 									]
 								},
 								"The greatest threat facing Yartar is the Kraken Society (see the \"{@area Factions in the North|00d|x}\" section in the introduction), which is trying to seize control of the city from within and turn it into a stronghold. One of Yartar's nobles is a Kraken Society member named {@creature Khaspere Drylund|SKT}. Lord Drylund is eager to displace Ruthiol as the city's Waterbaron. He can't have Ruthiol eliminated, however, until he has gathered enough support to guarantee victory in the election to determine her successor. He hopes to win votes by identifying and bribing (or blackmailing) Yartar's most corruptible officials, and by hosting extravagant parties aboard his private, splendidly decorated riverboat. For more information on Lord Drylund and his boat, see {@adventure chapter 11|SKT|12|The Grand Dame}."
@@ -21912,12 +21912,12 @@
 									"width": 727,
 									"height": 1000
 								},
-								"Krowen isn't very adventurous himself, but he's fond of adventurers and uses them to do his dirty work. If the characters explain that they're trying to thwart the giants, Krowen grants the party free access to a secret network of {@spell teleportation circle}s that he and his fellow Harper wizards use for travel. He also gives the characters a sheet of parchment that shows all six circles and their sigil addresses (show the players figure 3.1). The circles are located in Everlund, Loudwater, Mirabar, Neverwinter, Waterdeep, and Yartar. The specific locations of these circles are briefly described below, and a Harper spellcaster stands ready at each site to cast the {@spell teleportation circle} spell should the party require it. Each spellcaster has the statistics of a {@creature mage}, with the following changes:",
+								"Krowen isn't very adventurous himself, but he's fond of adventurers and uses them to do his dirty work. If the characters explain that they're trying to thwart the giants, Krowen grants the party free access to a secret network of {@spell teleportation circle|MOD}s that he and his fellow Harper wizards use for travel. He also gives the characters a sheet of parchment that shows all six circles and their sigil addresses (show the players figure 3.1). The circles are located in Everlund, Loudwater, Mirabar, Neverwinter, Waterdeep, and Yartar. The specific locations of these circles are briefly described below, and a Harper spellcaster stands ready at each site to cast the {@spell teleportation circle|MOD} spell should the party require it. Each spellcaster has the statistics of a {@creature mage}, with the following changes:",
 								{
 									"type": "list",
 									"items": [
 										"Each spellcaster speaks Common, Draconic, Dwarvish, and Elvish.",
-										"Each spellcaster has the {@spell teleportation circle} spell prepared instead of {@spell cone of cold}."
+										"Each spellcaster has the {@spell teleportation circle|MOD} spell prepared instead of {@spell cone of cold}."
 									]
 								},
 								{
@@ -21926,7 +21926,7 @@
 									"page": 118,
 									"id": "281",
 									"entries": [
-										"The {@spell teleportation circle} in Everlund is located inside a circular chamber in Moongleam Tower. An {@spell arcane lock} spell has been cast on the chamber door, though tower mages can bypass it. Krowen has assigned a brusque but reliable apprentice named Nespril Menk (LG male Damaran human {@creature mage}) to watch over this circle during the day, and a lazy, sleep-deprived apprentice named Flewen Aldhark (NG male Chondathan human {@creature mage}) to mind the circle at night. If the characters arrive while Flewen is on duty, there is a 90 percent chance he's propped up in a chair, sound asleep."
+										"The {@spell teleportation circle|MOD} in Everlund is located inside a circular chamber in Moongleam Tower. An {@spell arcane lock|MOD} spell has been cast on the chamber door, though tower mages can bypass it. Krowen has assigned a brusque but reliable apprentice named Nespril Menk (LG male Damaran human {@creature mage}) to watch over this circle during the day, and a lazy, sleep-deprived apprentice named Flewen Aldhark (NG male Chondathan human {@creature mage}) to mind the circle at night. If the characters arrive while Flewen is on duty, there is a 90 percent chance he's propped up in a chair, sound asleep."
 									]
 								},
 								{
@@ -21935,7 +21935,7 @@
 									"page": 118,
 									"id": "282",
 									"entries": [
-										"The {@spell teleportation circle} in Loudwater is located in a 30-foot-square cellar under a tavern called the Smiling Satyr. Tucked underneath a wooden staircase is an unmade bed where the circle's attending mage sleeps. His name is Revil Slombarr (CG male Chondathan human {@creature mage}). He's a heavyset young man who shirks his duties from time to time to visit nearby festhalls. There is a 50 percent chance that Revil is absent when the characters arrive, in which case he returns after {@dice 1d4} hours.",
+										"The {@spell teleportation circle|MOD} in Loudwater is located in a 30-foot-square cellar under a tavern called the Smiling Satyr. Tucked underneath a wooden staircase is an unmade bed where the circle's attending mage sleeps. His name is Revil Slombarr (CG male Chondathan human {@creature mage}). He's a heavyset young man who shirks his duties from time to time to visit nearby festhalls. There is a 50 percent chance that Revil is absent when the characters arrive, in which case he returns after {@dice 1d4} hours.",
 										"The stairs leads up to a secret door that opens inside a large wooden trunk bolted to the floor above. Characters who climb out of the trunk find themselves in a curtained cloakroom near the taproom. A Harper sympathizer named Gharwin Umbryl (LG male human {@creature commoner}) runs the Smiling Satyr and does his best to cover for Revil."
 									]
 								},
@@ -21945,7 +21945,7 @@
 									"page": 118,
 									"id": "283",
 									"entries": [
-										"The Mirabarran authorities would be angry to learn that the Harpers have compromised the city's security by constructing a permanent {@spell teleportation circle} within Mirabar's walls. The circle is inscribed in a stable house loft and can be quickly hidden under hay. The circle's attendant, Zazspar Bronzefire (LG male shield dwarf {@creature mage}), poses as a stable hand, complete with leather overalls and straw in his beard."
+										"The Mirabarran authorities would be angry to learn that the Harpers have compromised the city's security by constructing a permanent {@spell teleportation circle|MOD} within Mirabar's walls. The circle is inscribed in a stable house loft and can be quickly hidden under hay. The circle's attendant, Zazspar Bronzefire (LG male shield dwarf {@creature mage}), poses as a stable hand, complete with leather overalls and straw in his beard."
 									]
 								},
 								{
@@ -21963,7 +21963,7 @@
 									"page": 118,
 									"id": "285",
 									"entries": [
-										"The Waterdeep circle is located inside a raised crypt in Waterdeep's walled cemetery, the City of the Dead. The crypt has two levels, and the name Myrna is inscribed above its entrance (which is sealed with an {@spell arcane lock} spell). The topmost level is the crypt itself, which contains a stone sarcophagus watched over by a {@creature shield guardian} that is trained to lift the lid whenever someone speaks the name Myrna aloud. The sarcophagus contains a stone staircase leading down to a magically lit room. The circle is on the floor of this chamber, which also includes a small study alcove and a cot for its attending mage, a pale wisp of a girl named Thestryl Mellardin (LG female Chondathan human {@creature mage}). She wears the shield guardian's {@item Master's Amulet|MM|control amulet} around her neck."
+										"The Waterdeep circle is located inside a raised crypt in Waterdeep's walled cemetery, the City of the Dead. The crypt has two levels, and the name Myrna is inscribed above its entrance (which is sealed with an {@spell arcane lock|MOD} spell). The topmost level is the crypt itself, which contains a stone sarcophagus watched over by a {@creature shield guardian} that is trained to lift the lid whenever someone speaks the name Myrna aloud. The sarcophagus contains a stone staircase leading down to a magically lit room. The circle is on the floor of this chamber, which also includes a small study alcove and a cot for its attending mage, a pale wisp of a girl named Thestryl Mellardin (LG female Chondathan human {@creature mage}). She wears the shield guardian's {@item Master's Amulet|MM|control amulet} around her neck."
 									]
 								},
 								{
@@ -21972,7 +21972,7 @@
 									"page": 118,
 									"id": "286",
 									"entries": [
-										"The Harpers purchased a villa in the heart of Yartar that was about to be torn down. Behind the dilapidated building is a 40-foot-square garden patio enclosed by an 8-foot-high wall of ivy-covered stone. A {@spell hallucinatory terrain} spell conceals not only the {@spell teleportation circle} inscribed in the middle of the patio but also the broken benches, weed-infested flowerbeds, and shattered statuary that surround the circle. While the {@spell hallucinatory terrain} spell is in effect, the garden looks as it did in its heyday, with statues of frolicking dryads and satyrs situated among the flowers and stone benches. A cantankerous old Harper named Kolbaz (NG male Calishite human {@creature mage}) dwells in the villa and renews the {@spell hallucinatory terrain} spell every day at highsun (he has that spell prepared instead of {@spell ice storm}). He uses his cantrips to frighten away squatters and other unwanted intruders."
+										"The Harpers purchased a villa in the heart of Yartar that was about to be torn down. Behind the dilapidated building is a 40-foot-square garden patio enclosed by an 8-foot-high wall of ivy-covered stone. A {@spell hallucinatory terrain} spell conceals not only the {@spell teleportation circle|MOD} inscribed in the middle of the patio but also the broken benches, weed-infested flowerbeds, and shattered statuary that surround the circle. While the {@spell hallucinatory terrain} spell is in effect, the garden looks as it did in its heyday, with statues of frolicking dryads and satyrs situated among the flowers and stone benches. A cantankerous old Harper named Kolbaz (NG male Calishite human {@creature mage}) dwells in the villa and renews the {@spell hallucinatory terrain} spell every day at highsun (he has that spell prepared instead of {@spell ice storm}). He uses his cantrips to frighten away squatters and other unwanted intruders."
 									]
 								}
 							]
@@ -23860,7 +23860,7 @@
 							"id": "295",
 							"entries": [
 								"If the characters haven't confronted the Uthgardt barbarians in {@area area 4|29a|x}, they hear the barbarians' grunts when they reach this point. The tunnel is 40 feet wide, 40 feet tall, and level. Characters who have a passive Wisdom ({@skill Perception}) score of 14 or higher notice gaps in the ceiling, suggesting the presence of two hanging blocks of stone. Characters who search for traps and succeed on a {@dc 14} Wisdom ({@skill Perception}) check also notice these blocks, which constitute the temple's outer defenses.",
-								"Each block is a 40-foot-tall, 40-foot-wide, 20-foot-thick slab held up by mechanisms buried in the mountainside. When the lever in {@area area 2A|296|x} is moved to the down position, the block of stone closer to the entrance ({@area area 1|28d|x}) falls, sealing off the tunnel. When the lever in {@area area 2B|297|x} is moved to the down position, the inner block does the same thing. Each block takes about 6 seconds to drop to the floor, allowing time for creatures to get out of the way. Any creature that doesn't get out of the way takes 132 ({@dice 24d10}) bludgeoning damage and is knocked {@condition prone} and pinned underneath the block, or crushed to a pulp if the damage reduces its hit points to 0. A creature pinned under a block is {@condition restrained} until the block is lifted (by raising the appropriate lever). {@spell Knock} spells and similar magic have no effect on these gigantic barricades.",
+								"Each block is a 40-foot-tall, 40-foot-wide, 20-foot-thick slab held up by mechanisms buried in the mountainside. When the lever in {@area area 2A|296|x} is moved to the down position, the block of stone closer to the entrance ({@area area 1|28d|x}) falls, sealing off the tunnel. When the lever in {@area area 2B|297|x} is moved to the down position, the inner block does the same thing. Each block takes about 6 seconds to drop to the floor, allowing time for creatures to get out of the way. Any creature that doesn't get out of the way takes 132 ({@dice 24d10}) bludgeoning damage and is knocked {@condition prone} and pinned underneath the block, or crushed to a pulp if the damage reduces its hit points to 0. A creature pinned under a block is {@condition restrained} until the block is lifted (by raising the appropriate lever). {@spell Knock|MOD} spells and similar magic have no effect on these gigantic barricades.",
 								{
 									"type": "entries",
 									"name": "2A. Northwest Guard Room",
@@ -23890,7 +23890,7 @@
 							"entries": [
 								"The ceiling in this hall is 60 feet high, sloping down to 40 feet as it moves toward {@area area 2|295|x}. Although the ceiling remains level heading eastward, its distance from the floor decreases to 40 feet on the landing in front of {@area area 4|29a|x} because of the staircase leading up to that location.",
 								"Overlooking the hall to the north and south are unguarded 20-foot-high ledges that have no railings or battlements. Giants once stood atop these ledges, ready to hurl rocks at interlopers that passed below.",
-								"Five niches are carved into the back wall of each ledge. Each one holds an iron sconce that radiates a faint aura of conjuration magic under the scrutiny of a {@spell detect magic} spell. Touching a sconce with an open flame causes a spectral fire to materialize above the sconce. This flame sheds light and heat like a normal torch, and it burns until smothered. If a sconce is taken from its niche, it loses its magic forever. Lighting a sconce in this hall alerts the berserkers in {@area area 4|29a|x}, who investigate.",
+								"Five niches are carved into the back wall of each ledge. Each one holds an iron sconce that radiates a faint aura of conjuration magic under the scrutiny of a {@spell detect magic|MOD} spell. Touching a sconce with an open flame causes a spectral fire to materialize above the sconce. This flame sheds light and heat like a normal torch, and it burns until smothered. If a sconce is taken from its niche, it loses its magic forever. Lighting a sconce in this hall alerts the berserkers in {@area area 4|29a|x}, who investigate.",
 								{
 									"type": "entries",
 									"name": "Barbarians at the Gate",
@@ -23908,7 +23908,7 @@
 							"page": 124,
 							"id": "29a",
 							"entries": [
-								"A 40-foot-long flight of steps leading east ascends 20 feet to a landing, next to which stands a pair of 30-foot-tall granite doors carved with images of giant gods locked in battle with dragons. The doors are impervious to all types of damage and coated with ice on the inside. Any Huge or larger creature with a Strength of 23 or higher can throw its weight against the doors and force them open. If {@creature Harshnag|SKT} is with the party, he does exactly that if given the chance. Smaller creatures can't open the doors until the ice on the other side is chipped away or melted (see {@area area 6|2a0|x}). {@spell Knock} spells and similar magic are likewise ineffective until the ice is removed.",
+								"A 40-foot-long flight of steps leading east ascends 20 feet to a landing, next to which stands a pair of 30-foot-tall granite doors carved with images of giant gods locked in battle with dragons. The doors are impervious to all types of damage and coated with ice on the inside. Any Huge or larger creature with a Strength of 23 or higher can throw its weight against the doors and force them open. If {@creature Harshnag|SKT} is with the party, he does exactly that if given the chance. Smaller creatures can't open the doors until the ice on the other side is chipped away or melted (see {@area area 6|2a0|x}). {@spell Knock|MOD} spells and similar magic are likewise ineffective until the ice is removed.",
 								"Pushing on the doors are six {@creature Berserker||berserkers} (CE male and female Uthgardt humans) of the Great Worm tribe. Overseeing them is Wormblod, a bloodthirsty {@creature berserker} (CE male Uthgardt human with 90 hit points) who is also the Great Chief of the Great Worm tribe. He keeps an enslaved {@creature white dragon wyrmling} for a pet and a female {@creature Uthgardt shaman|SKT} (see {@adventure appendix C|SKT|15}) of the Great Worm tribe as an advisor. She carries a lit torch in one hand and has a sacred bundle slung over her back.",
 								"Wormblod and his barbarians have come to the Eye of the All-Father to find a missing member of their tribe (see {@area area 9A|2b1|x}). The chieftain is secretly hoping to use this opportunity as an excuse to plunder the temple of its treasures, but his berserkers have been unable to get through these doors. The Uthgardt and their leader are hostile toward anyone who isn't a member of their tribe, and they fight to the death. This is true even if the characters open the doors or offer to do so.",
 								{
@@ -23937,7 +23937,7 @@
 							"page": 124,
 							"id": "29d",
 							"entries": [
-								"A heavy iron portcullis 20 feet wide by 30 feet tall, with a 30-foot-high wall above it, blocks this 60-foot-high passage. The portcullis can be lifted with a successful {@dc 25} Strength ({@skill Athletics}) check. It can also be raised with a {@spell knock} spell or by moving an iron lever hidden in one of two secret rooms ({@area area 5A|29e|x} or 5B, whichever is closer). The bars of the portcullis are ice cold to the touch and spaced far enough apart that a Small creature can squeeze between them.",
+								"A heavy iron portcullis 20 feet wide by 30 feet tall, with a 30-foot-high wall above it, blocks this 60-foot-high passage. The portcullis can be lifted with a successful {@dc 25} Strength ({@skill Athletics}) check. It can also be raised with a {@spell knock|MOD} spell or by moving an iron lever hidden in one of two secret rooms ({@area area 5A|29e|x} or 5B, whichever is closer). The bars of the portcullis are ice cold to the touch and spaced far enough apart that a Small creature can squeeze between them.",
 								{
 									"type": "entries",
 									"name": "5A. Northeast Guard Room",
@@ -23981,9 +23981,9 @@
 										"The archway is 40 feet wide and 40 feet tall. Six different runes are carved into it, each one inlaid with mithral, and a glowing mist fills the arch. Niches in the walls on either side of it contain empty, ice-covered sconces made of iron."
 									]
 								},
-								"The double doors that lead to this chamber are 30 feet tall and open into the room. The double doors leading to areas 4 and 7 are covered with a 4-inch-thick layer of ice that must be chipped away or melted before the doors can be pulled open from this side (either physically or with the aid of knock spells or a chime of opening). A {@spell fireball} spell produces enough heat to melt the ice on one set of doors. Otherwise, it takes a character using a weapon, a pick, or a similar tool 1 hour to chip away the ice covering one set of doors, or 1 hour to melt the ice with a torch. Multiple characters working together to remove the ice shorten the time proportionately.",
+								"The double doors that lead to this chamber are 30 feet tall and open into the room. The double doors leading to areas 4 and 7 are covered with a 4-inch-thick layer of ice that must be chipped away or melted before the doors can be pulled open from this side (either physically or with the aid of knock spells or a chime of opening). A {@spell fireball|MOD} spell produces enough heat to melt the ice on one set of doors. Otherwise, it takes a character using a weapon, a pick, or a similar tool 1 hour to chip away the ice covering one set of doors, or 1 hour to melt the ice with a torch. Multiple characters working together to remove the ice shorten the time proportionately.",
 								"Characters who search the temple for secret doors and succeed on a {@dc 20} Wisdom ({@skill Perception}) check find two secret doors behind the frost that covers the west wall. These slabs of stone are 40 feet tall by 20 feet wide, and each pushes open to reveal a chamber beyond ({@area area 5A|29e|x} or 5B). Each secret door requires a successful {@dc 20} Strength ({@skill Athletics}) check to open or close.",
-								"The iron sconces are bolted to their niches and radiate faint auras of conjuration magic under the scrutiny of a {@spell detect magic} spell. Touching a sconce with an open flame causes a spectral fire to appear above the sconce. This flame sheds light and heat like a normal torch, and it burns until smothered. If a sconce is taken from its niche, it loses its magic forever.",
+								"The iron sconces are bolted to their niches and radiate faint auras of conjuration magic under the scrutiny of a {@spell detect magic|MOD} spell. Touching a sconce with an open flame causes a spectral fire to appear above the sconce. This flame sheds light and heat like a normal torch, and it burns until smothered. If a sconce is taken from its niche, it loses its magic forever.",
 								{
 									"type": "entries",
 									"name": "Statues",
@@ -24081,8 +24081,8 @@
 											"height": 750
 										},
 										"Six mithral-inlaid runes empower the archway. Prying out the mithral or defacing the runes causes the archway's mist to fade away and renders the archway inoperable. The runes are arranged in an arc around the opening, as shown in figure 4.1.",
-										"The six runes include a haug (hill) rune, a stein (stone) rune, an ise (frost) rune, an ild (fire) rune, a skye (cloud) rune, and an uvar (storm) rune. The characters have to figure out which rune is which through trial and error, or with the aid of magic such as the {@spell divination} spell. A character who has proficiency in the {@skill Arcana} skill can tell that the runes are magical, but not what the runes mean. {@creature Harshnag|SKT} is familiar with the ise rune and can identify it; the other runes are unknown to him. {@creature Iymrith|SKT}, {@creature Klauth|SKT}, {@creature Claugiyliamatar|SKT}, and most other ancient dragons know all of these runes by name and appearance.",
-										"The mist in the archway dimly illuminates the temple. A {@spell detect magic} spell reveals an aura of conjuration magic around the archway, but nothing happens when something enters the mist While the archway is inactive, cold rock wall can be felt beyond the churning mist.",
+										"The six runes include a haug (hill) rune, a stein (stone) rune, an ise (frost) rune, an ild (fire) rune, a skye (cloud) rune, and an uvar (storm) rune. The characters have to figure out which rune is which through trial and error, or with the aid of magic such as the {@spell divination|MOD} spell. A character who has proficiency in the {@skill Arcana} skill can tell that the runes are magical, but not what the runes mean. {@creature Harshnag|SKT} is familiar with the ise rune and can identify it; the other runes are unknown to him. {@creature Iymrith|SKT}, {@creature Klauth|SKT}, {@creature Claugiyliamatar|SKT}, and most other ancient dragons know all of these runes by name and appearance.",
+										"The mist in the archway dimly illuminates the temple. A {@spell detect magic|MOD} spell reveals an aura of conjuration magic around the archway, but nothing happens when something enters the mist While the archway is inactive, cold rock wall can be felt beyond the churning mist.",
 										"The archway is a portal that connects the temple to the divine oracle ({@area area 11|2b7|x}), allowing instantaneous two-way travel once it is activated. To activate the portal, a giant of the hill, stone, frost, fire, cloud, or storm variety (or a creature polymorphed into one of these forms) must take a weapon from one of the statues of the six lesser giant gods and touch it to the appropriate rune on the archway. The wielder must use the weapon belonging to the god that corresponds to the wielder's physical form; for example, {@creature Harshnag|SKT} (a frost giant) can activate the portal only by using Thrym's steel greataxe, and only by touching it to the ise (frost) rune. As soon as the archway activates, the weapon vanishes and reappears in the hands of the statue it came from, unless that statue has been destroyed, in which case the weapon disappears.",
 										"Touching a rune with the wrong weapon triggers a spell effect, as described in the Rune Traps table. The effect also occurs when a non-giant touches a rune.",
 										"When the portal activates, the glowing mist transforms into churning thunderclouds lit by flashing but harmless lightning, and creatures can see another room ({@area area 11|2b7|x}) beyond the clouds. The sound of rolling thunder fills the temple, loud enough to be heard throughout the complex. Any creature that steps into the archway appears in {@area area 11|2b7|x}. The archway remains active for 1 hour. Any creature still in {@area area 11|2b7|x} when the archway becomes inactive again is trapped there unless it has some means of escape (such as a {@spell teleport} spell). If the portal closes, it can be reopened from the temple side."
@@ -24135,7 +24135,7 @@
 												[
 													"Uvar",
 													"Storm",
-													"A {@spell storm of vengeance} spell activates, affecting the entire room (save {@dc 15}). No other area is affected. The storm lasts for 10 rounds."
+													"A {@spell storm of vengeance|MOD} spell activates, affecting the entire room (save {@dc 15}). No other area is affected. The storm lasts for 10 rounds."
 												]
 											]
 										}
@@ -24181,7 +24181,7 @@
 							"entries": [
 								"This part of the temple contains quarters where visiting giants used to rest, with two sets of stairs leading to an upper level ({@area area 10|2b4|x}).",
 								"A 60-foot-high hall stretches northward. The hall is inclined at a slight angle, so that the floor in the north end of the hall is higher than in the south end. The slope isn't so great that the frost on the floor presents a hazard. Fourteen 30-foot-tall archways spaced along the west and east walls lead to 60-foot-square chambers furnished with frost-covered stone couches that serve as beds. Some of these beds have tattered furs atop them. A fissure in the back wall of the center room on the west side leads to a network of natural tunnels ({@area area 9|2ae|x}).",
-								"This hallway contains a magical trap, and a {@spell detect magic} spell can reveal certain clues, as described in areas 8A and 8B. The trap triggers when one or more creatures that aren't giants enter {@area area 8B|2ac|x}, a 40-foot-square section of the hallway. It triggers even if they fly over or move invisibly through that area. {@creature Harshnag|SKT} is unaware of this trap and can't warn the party about it.",
+								"This hallway contains a magical trap, and a {@spell detect magic|MOD} spell can reveal certain clues, as described in areas 8A and 8B. The trap triggers when one or more creatures that aren't giants enter {@area area 8B|2ac|x}, a 40-foot-square section of the hallway. It triggers even if they fly over or move invisibly through that area. {@creature Harshnag|SKT} is unaware of this trap and can't warn the party about it.",
 								"When the trap activates, walls of stone (created by {@spell wall of stone} spells) seal off the archways along the west and east walls. When that happens, all creatures in the hallway or the adjacent rooms must roll initiative. On initiative count 15, a 40-foot-diameter sphere of solid granite phases out of the north wall at {@area area 8C|2ad|x} and rolls southward down the corridor. It rolls 200 feet on each of its turns until it reaches the end of the hall. The sphere can move through creatures' spaces, and creatures can move through its space, treating it as {@quickref difficult terrain||3}. Whenever the sphere enters a creature's space or a creature enters its space while it's rolling, that creature must succeed on a {@dc 12} Dexterity saving throw or take 55 ({@dice 10d10}) bludgeoning damage and be knocked {@condition prone}. The sphere can't harm creatures above it.",
 								"When the sphere reaches the south end of the hallway, the {@creature stone giant statue|SKT} ({@area area 8A|2ab|x}) animates and uses its outstretched arms to stop the sphere before it slams into the wall around the alcove. Each round thereafter on initiative count 15, the statue moves 20 feet northward, rolling the sphere ahead of it. The statue and sphere move slowly enough that creatures can easily get out of the way. When the statue reaches the north end of the hallway, it pushes the sphere back into the wall (the sphere melds with the stone as it comes into contact with it). The statue then lumbers back toward its alcove, moving 60 feet on each of its turns. While the giant is out of its alcove, the magic trap is disabled. The trap resets when the statue returns to its alcove. The walls of stone disappear when the trap resets.",
 								{
@@ -24190,7 +24190,7 @@
 									"page": 127,
 									"id": "2ab",
 									"entries": [
-										"Standing in an alcove at the eastern end of the hall is a life-size statue of a stone giant that radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic} spell. Its arms are lifted up with hands outstretched and palms facing the west end of the hall.",
+										"Standing in an alcove at the eastern end of the hall is a life-size statue of a stone giant that radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic|MOD} spell. Its arms are lifted up with hands outstretched and palms facing the west end of the hall.",
 										"The {@creature Stone Giant Statue|SKT|statue} is immobile until activated and has the statistics of a {@creature stone golem}, with the following changes:",
 										{
 											"type": "list",
@@ -24209,7 +24209,7 @@
 									"page": 127,
 									"id": "2ac",
 									"entries": [
-										"A {@spell detect magic} spell reveals conjuration magic filling this 40-foot section of hallway. Successfully casting {@spell dispel magic} ({@dc 18}) on the area disables the trap."
+										"A {@spell detect magic|MOD} spell reveals conjuration magic filling this 40-foot section of hallway. Successfully casting {@spell dispel magic|MOD} ({@dc 18}) on the area disables the trap."
 									]
 								},
 								{
@@ -24230,7 +24230,7 @@
 							"id": "2ae",
 							"entries": [
 								"{@creature Harshnag|SKT} doesn't know about these tunnels and caves, which were formed by earth tremors and aren't part of the dungeon's original construction. In recent years, they have become a haunt for ice spiders. Ice spiders have red eyes and white fur covering their bodies, and they weave liquid webs that crystallize quickly, forming frosty sheets and icy cocoons.",
-								"The tunnels are 10-foot-high, 5-foot-wide cracks in the mountain rock (too narrow for {@creature Harshnag|SKT}). Due to the icy and uneven floors, the tunnels are {@quickref difficult terrain||3}. Creatures that have the Spider Climb trait (or that are under the effect of a {@spell spider climb} spell) can move through the tunnels at a normal pace. A thin layer of frost coats the walls, floor, and ceiling throughout.",
+								"The tunnels are 10-foot-high, 5-foot-wide cracks in the mountain rock (too narrow for {@creature Harshnag|SKT}). Due to the icy and uneven floors, the tunnels are {@quickref difficult terrain||3}. Creatures that have the Spider Climb trait (or that are under the effect of a {@spell spider climb|MOD} spell) can move through the tunnels at a normal pace. A thin layer of frost coats the walls, floor, and ceiling throughout.",
 								"The westernmost tunnel branch opens high upon the mountainside. The slope is so steep that a creature falling from this height would tumble almost 400 feet down the mountainside before landing on any sort of ledge. Although there are abundant handholds, the slope is icy and treacherous, requiring a successful {@dc 15} Strength ({@skill Athletics}) check to climb without gear. There is no view of the entrance ({@area area 1|28d|x}) from this tunnel exit.",
 								"The easternmost tunnel branch opens into the back wall of a giant dormitory ({@area area 8|2aa|x}).",
 								{
@@ -24351,11 +24351,11 @@
 										"Beyond the thundering archway lies a hexagonal chamber whose walls rise 50 feet before tapering to a 90-foot-high apex. Standing in each corner of the room is a life-size statue of a giant holding up a heavy, iron lantern with one raised arm. Each type of giant is represented: hill, stone, frost, fire, cloud, and storm. A cold, magical light radiates from each lantern, illuminating a giant corpse lying on the floor beneath a shroud of frost in the middle of the room. The corpse looks like it has been here for some time, preserved by the cold. Next to the body rests a giant, frost-covered morningstar."
 									]
 								},
-								"This chamber allows communion with a divine proxy of Annam the All-Father. It's called the Eye of Annam because ancient giants thought the chamber enabled them to gain wisdom from him directly. Casting {@spell detect magic} reveals an aura of divination magic in the room.",
+								"This chamber allows communion with a divine proxy of Annam the All-Father. It's called the Eye of Annam because ancient giants thought the chamber enabled them to gain wisdom from him directly. Casting {@spell detect magic|MOD} reveals an aura of divination magic in the room.",
 								"The corpse belongs to a {@creature young cloud giant|SKT} named Eigeron, whose father, Blagothkus, betrayed and murdered him. If the characters disturb Eigeron's body or come within 10 feet of it, the giant's ghost rises up from the corpse (see \"{@creature Eigeron's Ghost|SKT}\").",
 								"The dead giant wears a golden breastplate (see \"Treasure\"). His morningstar is nonmagical and made for a Huge creature. Characters close enough to touch the cloud giant's corpse or the morningstar notice a rune-inscribed circle carved into the floor, obscured by frost (see the \"Words of the Divine Oracle\" section).",
 								"The teleportation archway looks much the same as it does when viewed from {@area area 6|2a0|x}, except it bears no runes, and it can't be activated from this side. Characters who study the arch and succeed on a {@dc 17} Intelligence ({@skill Arcana}) check can sense that the archway will remain open for a short time only, perhaps as long as an hour.",
-								"The statues are impressive and harmless. The lights in their lanterns are created by {@spell continual flame} spells.",
+								"The statues are impressive and harmless. The lights in their lanterns are created by {@spell continual flame|MOD} spells.",
 								{
 									"type": "image",
 									"href": {
@@ -24419,7 +24419,7 @@
 					"entries": [
 						"Etched into the floor of {@area area 11|2b7|x} and hidden under a thin layer of frost is a 20-foot-diameter, mithral-inlaid circle inscribed with the kong (king) rune (see \"{@area Giant Runes|002|x}\" in the Introduction) and the words \"Ask Your Question and Know Truth\" in Dethek, the Dwarvish script. The kong rune, which is nearly as big as the circle enclosing it, is often associated with Annam the All-Father. Characters spot the circle and the rune as soon as they come within 5 feet of either. Otherwise, the frost must be cleared away to reveal the presence of the circle and its rune.",
 						"The oracle has 6 charges. Any creature in the circle that asks a question receives a truthful, thundering answer in the Giant tongue (even if the question was asked in another language). Each answer the oracle gives expends 1 charge and causes one of the six lanterns in the room to go out. The oracle regains all expended charges at dawn, whereupon the lanterns relight. If a question is asked and the oracle lacks charges, it gives no answer.",
-						"The oracle's power is similar to a {@spell divination} spell. If creatures ask different questions simultaneously, the oracle chooses one of them at random to answer.",
+						"The oracle's power is similar to a {@spell divination|MOD} spell. If creatures ask different questions simultaneously, the oracle chooses one of them at random to answer.",
 						"Answers to several likely questions are presented here, although you can tweak these answers to make them more clear or cryptic, as you see fit.",
 						{
 							"type": "inset",
@@ -24816,7 +24816,7 @@
 									"id": "2d0",
 									"entries": [
 										"In the middle of the upper deck is a 10-foot-tall, cylindrical bronze furnace with a {@creature fire elemental} magically trapped inside it. A narrow hatch in the front of the furnace has a small grill through which the elemental can be seen, and the heat pouring out through the grill helps keep the deck crew warm on cold days and nights. An iron wheel on the starboard side of the furnace opens and closes a bronze valve at the top of the cylinder, which has the effect of increasing or reducing the size of the fire spilling out of the furnace. The more heat that is allowed to fill the balloon, the higher the ship can rise.",
-										"Opening the hatch or the valve doesn't release the fire elemental, but destroying the furnace does, as does successfully casting {@spell dispel magic} ({@dc 19}) on it. The furnace has AC 15, 30 hit points, a damage threshold of 10, and immunity to fire, poison, and psychic damage. The fire elemental goes berserk if released, attacking all other creatures it sees. Inside or outside the furnace, it can be banished using a {@spell banishment} spell or similar magic, or trapped inside an {@item iron flask} or a similar device. If the furnace is destroyed or the elemental released from within it, the air inside the balloon cools, causing the airship to descend at a rate of 10 feet per round.",
+										"Opening the hatch or the valve doesn't release the fire elemental, but destroying the furnace does, as does successfully casting {@spell dispel magic|MOD} ({@dc 19}) on it. The furnace has AC 15, 30 hit points, a damage threshold of 10, and immunity to fire, poison, and psychic damage. The fire elemental goes berserk if released, attacking all other creatures it sees. Inside or outside the furnace, it can be banished using a {@spell banishment} spell or similar magic, or trapped inside an {@item iron flask} or a similar device. If the furnace is destroyed or the elemental released from within it, the air inside the balloon cools, causing the airship to descend at a rate of 10 feet per round.",
 										"While the furnace chamber is intact, a fire elemental under the control of another creature can be trapped in the furnace, until it is released as described above. The furnace can contain only one fire elemental at a time."
 									]
 								},
@@ -27348,7 +27348,7 @@
 											"entries": [
 												"The giant meditates for 1 hour, during which time it can do nothing else. At the end of the hour, provided the giant's meditation has been uninterrupted, it becomes petrified for 8 hours. At the end of this time, the giant is no longer petrified and gains tremorsense out to a range of 30 feet, as well as a measure of innate spellcasting ability based on Wisdom. For the next 24 hours, it can innately cast the following spells, requiring no material components:",
 												"3/day: {@spell meld into stone}, {@spell stone shape}",
-												"1/day: {@spell stoneskin}, {@spell time stop}"
+												"1/day: {@spell stoneskin|MOD}, {@spell time stop|MOD}"
 											]
 										}
 									]
@@ -31736,7 +31736,7 @@
 									"page": 149,
 									"id": "332",
 									"entries": [
-										"This pool of thick, magical mud is treated as quicksand (see the \"{@book Wilderness Hazards|DMG|5|Wilderness Hazards}\" section in chapter 5 of the {@i Dungeon Master's Guide}), and it also can petrify creatures that become immersed in it. A creature that ends its turn in an area of gorgon mud must succeed on a {@dc 12} Constitution saving throw or be petrified. Gorgon mud removed from its pool becomes ordinary mud. The pool radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic} spell.",
+										"This pool of thick, magical mud is treated as quicksand (see the \"{@book Wilderness Hazards|DMG|5|Wilderness Hazards}\" section in chapter 5 of the {@i Dungeon Master's Guide}), and it also can petrify creatures that become immersed in it. A creature that ends its turn in an area of gorgon mud must succeed on a {@dc 12} Constitution saving throw or be petrified. Gorgon mud removed from its pool becomes ordinary mud. The pool radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic|MOD} spell.",
 										"A petrified creature can be pulled out of the mud. For simplicity's sake, assume that a petrified Small character weighs 250 pounds and a petrified Medium character weighs 600 pounds."
 									]
 								}
@@ -31778,14 +31778,14 @@
 							"page": 149,
 							"id": "336",
 							"entries": [
-								"This cave is unfurnished. A {@creature stone giant} stands guard here and passes the time by chiseling pictograms into a wall and then using its {@spell stone shape} spell to wipe the wall clean and start over. This giant has gained the benefits of the Olach Morrah feature (see \"The Great Stillness\" section earlier in this chapter). When it spots intruders, it tilts its head and gives them a quizzical look before casting {@spell stoneskin} on itself and advancing to attack.",
+								"This cave is unfurnished. A {@creature stone giant} stands guard here and passes the time by chiseling pictograms into a wall and then using its {@spell stone shape} spell to wipe the wall clean and start over. This giant has gained the benefits of the Olach Morrah feature (see \"The Great Stillness\" section earlier in this chapter). When it spots intruders, it tilts its head and gives them a quizzical look before casting {@spell stoneskin|MOD} on itself and advancing to attack.",
 								{
 									"type": "entries",
 									"name": "Development",
 									"page": 150,
 									"id": "337",
 									"entries": [
-										"If the stone giant hears the roc screeching in {@area area 2|32c|x}, the giant casts {@spell stoneskin} on itself and then investigates. It takes 2 rounds for the giant to reach the end of the south tunnel."
+										"If the stone giant hears the roc screeching in {@area area 2|32c|x}, the giant casts {@spell stoneskin|MOD} on itself and then investigates. It takes 2 rounds for the giant to reach the end of the south tunnel."
 									]
 								}
 							]
@@ -34397,7 +34397,7 @@
 									"page": 158,
 									"id": "36a",
 									"entries": [
-										"The frost giants have tracked snow into this great hall, which is illuminated by {@spell continual flame} spells cast on torches that are mounted to the walls and wooden pillars. These cold fires bathe the hall in a bluish light.",
+										"The frost giants have tracked snow into this great hall, which is illuminated by {@spell continual flame|MOD} spells cast on torches that are mounted to the walls and wooden pillars. These cold fires bathe the hall in a bluish light.",
 										"Six massive wooden tables, each one 5 feet tall, are arranged about the room. The frost giants sit around them to eat. Wooden goblets and scraps of frozen meat lie strewn upon the tables as well as underneath them. In the center of the hall is the thawing carcass of a mammoth suspended on a giant wooden spit. Three large, empty ale barrels also stand about the room.",
 										"Perched on the frozen rafters 30 feet overhead are eight {@creature Ice Mephit||ice mephits}. They watch intruders closely but don't attack unless one or more of them are harmed."
 									]
@@ -34444,7 +34444,7 @@
 											"page": 159,
 											"id": "36f",
 											"entries": [
-												"Nilraun wears a wolf fur cloak (worth 25 gp), wields a {@item wand of fireballs}, and has a {@item spell scroll} of {@spell sending} in a wooden scroll tube fastened to his belt. He also carries a spellbook in which are written the spells he has prepared (see the {@creature mage} in the {@i Monster Manual})."
+												"Nilraun wears a wolf fur cloak (worth 25 gp), wields a {@item wand of fireballs}, and has a {@item spell scroll} of {@spell sending|MOD} in a wooden scroll tube fastened to his belt. He also carries a spellbook in which are written the spells he has prepared (see the {@creature mage} in the {@i Monster Manual})."
 											]
 										}
 									]
@@ -34464,7 +34464,7 @@
 									"page": 159,
 									"id": "371",
 									"entries": [
-										"Icicles hang from the rafters of this ice-glazed hall, which is illuminated by bluish {@spell continual flame} spells. An ivory drinking horn rests atop a frozen table in the middle of the room. South of the table are a rug made from the hide of a white saber-toothed tiger and a throne carved from ice. Lying on the seat of the throne is a large conch (see \"Treasure\"). Against the walls stand three shelving units heaped with furs and packed with bottles of wine, stoppered jugs, and casks of mead.",
+										"Icicles hang from the rafters of this ice-glazed hall, which is illuminated by bluish {@spell continual flame|MOD} spells. An ivory drinking horn rests atop a frozen table in the middle of the room. South of the table are a rug made from the hide of a white saber-toothed tiger and a throne carved from ice. Lying on the seat of the throne is a large conch (see \"Treasure\"). Against the walls stand three shelving units heaped with furs and packed with bottles of wine, stoppered jugs, and casks of mead.",
 										"Snowy wind blows in through a pillared opening in the south wall that leads to a balcony with no railing.",
 										"{@creature Jarl Storvald|SKT} retires here when he's not plying the northern waters. He isn't here when the characters first arrive at Svardborg. Instead, two {@creature Frost Giant||frost giants} and two {@creature Winter Wolf||winter wolves} stand guard here, watching over seven frost-covered white dragon eggs in the northeast corner of the room. Each egg is 4 feet tall, weighs 300 pounds, and is covered with an icy glaze. An egg has AC 14 and 20 hit points. When an egg is broken, there is a 50 percent chance that the {@creature white dragon wyrmling} inside hatches and is able to attack; otherwise, it is dead.",
 										"A wooden ladder ascends 40 feet to {@area area 1H|374|x}; the rungs of the ladder are 5 feet apart.",
@@ -34484,7 +34484,7 @@
 											"page": 159,
 											"id": "373",
 											"entries": [
-												"Nilraun hasn't placed his fate entirely in the hands of the frost giants. Hiding on a nearby iceberg are two Zhentarim {@creature Scout||scouts} (NE female Illuskan humans) and three {@creature Manticore||manticores}. If Nilraun ever thinks his life is in jeopardy, he uses his {@item spell scroll} of {@spell sending} to contact the scouts and waits for them on the balcony. Each scout rides a manticore and provides aerial support while Nilraun mounts the third manticore and uses it to escape. Nilraun and his escorts return to the mainland and report what they've seen to their superiors.",
+												"Nilraun hasn't placed his fate entirely in the hands of the frost giants. Hiding on a nearby iceberg are two Zhentarim {@creature Scout||scouts} (NE female Illuskan humans) and three {@creature Manticore||manticores}. If Nilraun ever thinks his life is in jeopardy, he uses his {@item spell scroll} of {@spell sending|MOD} to contact the scouts and waits for them on the balcony. Each scout rides a manticore and provides aerial support while Nilraun mounts the third manticore and uses it to escape. Nilraun and his escorts return to the mainland and report what they've seen to their superiors.",
 												"Nothing about Nilraun's appearance suggests that he's a member of the Zhentarim. If Nilraun learns that one or more characters work for the Black Network, he reveals his allegiance to the faction but advises the characters to leave Svardborg before the {@i Krigvind} returns. Nilraun isn't looking out for anyone's interests but his own; he wants the {@item Ring of Winter|ToA} for himself and doesn't trust other Zhents to help him get it.",
 												"Unless you decide otherwise, the {@i Krigvind} returns after the characters obtain the conch but before they have time to attune to it. The bellows of the {@i Krigvind}'s crew can be heard in the throne room as the ship approaches (see \"The {@i Krigvind}\" section at the end of this chapter)."
 											]
@@ -34556,7 +34556,7 @@
 									"id": "378",
 									"entries": [
 										"Three {@creature Frost Giant||frost giants} (one male and two females) are engaged in a drinking contest in this area and are so inebriated that they are considered {@condition poisoned} (see {@condition poisoned||appendix A} in the {@i Player's Handbook}). Despite their present condition, they are spoiling for a fight and hoist their greataxes when intruders appear. After the first round of combat, it occurs to one of the giants that she should sound the warning horn. She staggers up a flight of wooden stairs to blow the horn ({@area area 2C|37b|x}) while the other giants keep fighting. If the characters react quickly enough, they can prevent her from reaching the horn. If they keep the giant from sounding the horn, the other inhabitants of Svardborg aren't placed on alert.",
-										"The frost giants have tracked a lot of snow through the main doors. Torch sconces mounted to wooden pillars have {@spell continual flame} spells cast on them, shedding cold blue light. Mounted on the walls of the lodge are the severed heads of polar bears, giant walruses, young white dragons, and remorhazes. A long wooden table and four smaller round tables take up much of the floor space, their tops strewn with wooden mugs and scraps of leftover food. A few empty barrels and crates sit near a wall.",
+										"The frost giants have tracked a lot of snow through the main doors. Torch sconces mounted to wooden pillars have {@spell continual flame|MOD} spells cast on them, shedding cold blue light. Mounted on the walls of the lodge are the severed heads of polar bears, giant walruses, young white dragons, and remorhazes. A long wooden table and four smaller round tables take up much of the floor space, their tops strewn with wooden mugs and scraps of leftover food. A few empty barrels and crates sit near a wall.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -34574,7 +34574,7 @@
 									"page": 162,
 									"id": "37a",
 									"entries": [
-										"Each of these two rooms is lit by a {@spell continual flame} spell cast on a sconce and contains four hammocks. Each hammock is suspended between a hook on a central pillar and another hook on one of the surrounding walls."
+										"Each of these two rooms is lit by a {@spell continual flame|MOD} spell cast on a sconce and contains four hammocks. Each hammock is suspended between a hook on a central pillar and another hook on one of the surrounding walls."
 									]
 								},
 								{
@@ -34982,7 +34982,7 @@
 							"page": 166,
 							"id": "39e",
 							"entries": [
-								"While {@creature Cryovain|SKT} is chained to the deck, he is {@condition restrained}. Two chains are secured to an iron collar around his neck. Two more chains secure his back legs. A creature can use a bonus action on its turn to magically release the four chains by speaking a command word (\"uvenfetter\") while within 60 feet of the dragon. Only Storvald and Nilraun know the command word. A {@spell knock} spell or a similar effect can unlock a single collar, and a creature can break a single chain by using an action and succeeding on a {@dc 27} Strength ({@skill Athletics}) check, or by reducing the chain to 0 hit points. Each chain has AC 20, 20 hit points, a damage threshold of 20, and immunity to cold, fire, psychic, poison, and thunder damage.",
+								"While {@creature Cryovain|SKT} is chained to the deck, he is {@condition restrained}. Two chains are secured to an iron collar around his neck. Two more chains secure his back legs. A creature can use a bonus action on its turn to magically release the four chains by speaking a command word (\"uvenfetter\") while within 60 feet of the dragon. Only Storvald and Nilraun know the command word. A {@spell knock|MOD} spell or a similar effect can unlock a single collar, and a creature can break a single chain by using an action and succeeding on a {@dc 27} Strength ({@skill Athletics}) check, or by reducing the chain to 0 hit points. Each chain has AC 20, 20 hit points, a damage threshold of 20, and immunity to cold, fire, psychic, poison, and thunder damage.",
 								"Storvald frees the dragon if the {@i Krigvind} is boarded or if the ship is attacked from the air. The jarl commands the dragon to fight as his ally. While Storvald has the dragon's mate and eggs as prisoners, {@creature Cryovain|SKT} does as the jarl commands. If {@creature Cryovain|SKT}'s mate and young are liberated, the dragon turns on Storvald and his giants.",
 								"{@creature Cryovain|SKT} is a mean creature who doesn't make deals with puny humanoids or show mercy toward creatures that are kind to him (including those who try to free him). Once he is freed, he reunites with his mate, and the two of them try to reclaim Svardborg as their lair.",
 								"{@creature Cryovain|SKT} doesn't gain lair actions and can't cause regional effects in the vicinity of his lair."
@@ -37528,7 +37528,7 @@
 							"id": "3e1",
 							"entries": [
 								"Wide iron gantries extend a short distance into a vast chamber. Two lit braziers illuminate the western gantry, which has iron stairs leading down to the floor of {@area area 28|403|x}. The steps are iron grills with holes large enough for a human fist to pass through. The steps provide {@quickref Cover||3||three-quarters cover} against any ranged attack that must pass through them to hit its target. The northern and eastern gantries are unlit. The ceiling is 40 feet above the gantries, the floor 50 feet below. The rattling of the bucket chain fills the room. Four cable towers support the bucket chain as it moves through this area.",
-								"Hanging in midair, held in place by chains bolted to the floor and ceiling, is the helmed head and upper torso of the Vonindod. Cranes extending out from the western and eastern gantries have two other fragments of the colossus hanging from them: an enormous greatsword and a giant gauntlet-like hand and forearm. These fragments are hanging at the same level as the gantries. They are too heavy for the characters to unhitch, but each crane has a winch that can be released, causing the fragment to fall to the floor with a crash that can be heard throughout Ironslag. If they haven't already been defeated or lured elsewhere, the creatures in areas 12 and 15 investigate the sound, arriving on the northern and eastern gantries in 2 and 3 rounds, respectively. Releasing the catch on a winch requires a {@spell knock} spell. A creature can also use its action to make a {@dc 15} Strength ({@skill Athletics}) check, releasing the catch on a success. Any creature under the greatsword or the gauntlet when it falls must succeed on a {@dc 15} Dexterity saving throw or take 55 ({@dice 10d10}) bludgeoning damage and be knocked {@condition prone} and {@condition restrained} under the fragment. A creature in this predicament can use its action to make a {@dc 20} Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) check, extricating itself on a success.",
+								"Hanging in midair, held in place by chains bolted to the floor and ceiling, is the helmed head and upper torso of the Vonindod. Cranes extending out from the western and eastern gantries have two other fragments of the colossus hanging from them: an enormous greatsword and a giant gauntlet-like hand and forearm. These fragments are hanging at the same level as the gantries. They are too heavy for the characters to unhitch, but each crane has a winch that can be released, causing the fragment to fall to the floor with a crash that can be heard throughout Ironslag. If they haven't already been defeated or lured elsewhere, the creatures in areas 12 and 15 investigate the sound, arriving on the northern and eastern gantries in 2 and 3 rounds, respectively. Releasing the catch on a winch requires a {@spell knock|MOD} spell. A creature can also use its action to make a {@dc 15} Strength ({@skill Athletics}) check, releasing the catch on a success. Any creature under the greatsword or the gauntlet when it falls must succeed on a {@dc 15} Dexterity saving throw or take 55 ({@dice 10d10}) bludgeoning damage and be knocked {@condition prone} and {@condition restrained} under the fragment. A creature in this predicament can use its action to make a {@dc 20} Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) check, extricating itself on a success.",
 								"Set into the south wall at the top of the stairs, close to another lit brazier, is an iron portcullis. Beyond the portcullis is a dark hallway that leads to {@area area 23|3f6|x}.",
 								{
 									"type": "entries",
@@ -38509,7 +38509,7 @@
 											"id": "3fd",
 											"entries": [
 												"The duke's wardrobe contains a cloak (worth 2,500 gp and weighing 250 pounds) made from a red dragon's scaly hide and wings, with a necklace of engraved gold plates draped over its broad shoulders. The duchess's wardrobe contains a gown made of gold ingots and rings (worth 7,500 gp and weighing 750 pounds). The items atop the basalt table include a bejeweled obsidian hair brush with wire bristles (worth 750 gp and weighing 75 pounds), a tinderbox made of ebony inlaid with flames of melted gold (worth 750 gp and weighing 75 pounds), a hand mirror with a gilded iron handle and frame (worth 250 gp and weighing 125 pounds), and a bronze jewelry chest (worth 250 gp and weighing 250 pounds) that contains six giant-sized gold rings with gemstones set into them (each worth 2,500 gp and weighing 25 pounds).",
-												"The iron chest under the table is 9 feet long, 6 feet tall, and 6 feet wide, and it weighs 600 pounds. A crude combination lock is built into it. The lock has three tumblers, each one displaying the ten Dwarvish (Dethek) glyphs for the numbers from 0 to 9. The lock's combination is 7-2-7. {@creature Duke Zalto|SKT} and {@creature Duchess Brimskarda|SKT} are the only ones who know it. The lock can be picked with thieves' tools and a successful {@dc 21} Dexterity check, or it can be opened with a {@spell knock} spell or similar magic.",
+												"The iron chest under the table is 9 feet long, 6 feet tall, and 6 feet wide, and it weighs 600 pounds. A crude combination lock is built into it. The lock has three tumblers, each one displaying the ten Dwarvish (Dethek) glyphs for the numbers from 0 to 9. The lock's combination is 7-2-7. {@creature Duke Zalto|SKT} and {@creature Duchess Brimskarda|SKT} are the only ones who know it. The lock can be picked with thieves' tools and a successful {@dc 21} Dexterity check, or it can be opened with a {@spell knock|MOD} spell or similar magic.",
 												"If the chest is opened without using the combination, the act releases a cloud of incendiary gas that ignites on contact with the air and fills a 20-foot-radius sphere centered on the chest. Any creature in the area must succeed on a {@dc 15} Dexterity saving throw, taking 45 ({@dice 10d8}) fire damage on a failed saving throw, or half as much damage on a successful one. The trap can't be disabled from outside the chest and is triggered only once.",
 												"Inside the chest, resting on a bed of ashes, is a giant-sized adamantine crown set with six black opals (worth 7,500 gp and weighing 150 pounds). Under the ashes are 6,300 gp, {@creature Duke Zalto|SKT}'s {@item conch of teleportation|SKT} (see {@adventure appendix B|SKT|14}), and {@dice 1d4} magic items. Roll on Magic Item Table F in chapter 7 of the {@book Dungeon Master's Guide|DMG|7|Random Magic Items} for the first item and on Table D for any others."
 											]
@@ -38577,7 +38577,7 @@
 							"id": "401",
 							"entries": [
 								"A basalt table, its base sculpted to look like a fountain of black fire, stands in the middle of this well-lit room. Bare marble shelves jut from the walls at heights of 10 and 15 feet. Standing against the northwest wall is an {@creature iron golem} with a rune-carved iron ingot embedded in its forehead (see \"Treasure\"). Although golems normally have elemental spirits of earth trapped within them, this golem holds an elemental spirit of fire. The golem is deactivated and {@condition incapacitated}, although that fact isn't readily apparent.",
-								"Activating the iron golem requires one to speak the proper command word. Not even {@creature Duke Zalto|SKT} knows it. Casting an {@spell identify} spell on the golem reveals the long-lost command word, which is \"ildstryke.\"",
+								"Activating the iron golem requires one to speak the proper command word. Not even {@creature Duke Zalto|SKT} knows it. Casting an {@spell identify|MOD} spell on the golem reveals the long-lost command word, which is \"ildstryke.\"",
 								"When the golem is activated, fires burn in its eyes, and sulfurous smoke billows from vents in its shoulder pauldrons. Any creature that activates the golem can issue commands to it. The elemental spirit that animates it is compelled to obey the commands of fire giants; as a result, a command issued by a fire giant supersedes any other commands the golem has received. The golem is magically programmed to shut down after 1 hour. Once it shuts down, the golem can't be reactivated for 1 hour.",
 								{
 									"type": "entries",
@@ -38621,7 +38621,7 @@
 									"page": 183,
 									"id": "405",
 									"entries": [
-										"Set into the southeast wall is a pair of 50-foot-tall adamantine doors sealed by ancient magic. The doors are airtight and soundproof. They open only when a fire giant standing within 50 feet of them speaks, in Giant, the phrase \"By Surtur's flame, I command these doors to open!\" The doors remain open until a fire giant standing within 50 feet of them speaks, in Giant, the phrase \"By Surtur's flame, I command these doors to close!\" in Giant. The doors can also be closed manually with a {@dc 25} Strength ({@skill Athletics}) check. {@spell Knock} spells and similar magic have no effect on these doors, though a {@spell legend lore} spell or similar magic reveals how the doors can be opened and closed. A clever character can fool the magic on the doors by creating an illusory fire giant and having it speak the pass phrase. Characters can also try to hide and wait for a fire giant to open the doors (see the \"Reinforcements\" section earlier in this chapter)."
+										"Set into the southeast wall is a pair of 50-foot-tall adamantine doors sealed by ancient magic. The doors are airtight and soundproof. They open only when a fire giant standing within 50 feet of them speaks, in Giant, the phrase \"By Surtur's flame, I command these doors to open!\" The doors remain open until a fire giant standing within 50 feet of them speaks, in Giant, the phrase \"By Surtur's flame, I command these doors to close!\" in Giant. The doors can also be closed manually with a {@dc 25} Strength ({@skill Athletics}) check. {@spell Knock|MOD} spells and similar magic have no effect on these doors, though a {@spell legend lore|MOD} spell or similar magic reveals how the doors can be opened and closed. A clever character can fool the magic on the doors by creating an illusory fire giant and having it speak the pass phrase. Characters can also try to hide and wait for a fire giant to open the doors (see the \"Reinforcements\" section earlier in this chapter)."
 									]
 								},
 								{
@@ -38749,7 +38749,7 @@
 							"id": "40f",
 							"entries": [
 								"One basalt pillar supports the ceiling of this room, which contains wooden crates and barrels that the fire giants brought with them to Ironslag. The crates contain food, and the barrels contain water, rock salt, and ale.",
-								"Resting against the east wall is a wooden chest, 10 feet long by 6 feet tall by 8 feet wide. The chest feels cold to the touch, and a {@spell detect magic} spell reveals an aura of transmutation magic around the chest. Its interior stays as cold as an icebox regardless of the temperature outside, and it currently holds the frozen carcasses of an elk and a wolf."
+								"Resting against the east wall is a wooden chest, 10 feet long by 6 feet tall by 8 feet wide. The chest feels cold to the touch, and a {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the chest. Its interior stays as cold as an icebox regardless of the temperature outside, and it currently holds the frozen carcasses of an elk and a wolf."
 							]
 						},
 						{
@@ -38887,7 +38887,7 @@
 				"One such noble is {@creature Countess Sansuri|SKT}, who believes that her destiny lies buried in the past, waiting for her to unearth it. Sansuri's ancient ancestors, anticipating the fall of their great empire, reportedly hid their magical knowledge and wealth in vaults and left markers for future generations to find them. The greatest of these troves was a cache of \"dragon magic\"\u2014spells and artifacts plundered from the lairs of powerful wyrms. Sansuri wants to find this cache and use her newfound power to destroy her ambitious rivals and convince the rest of giantkind to kneel before her. Sansuri believes the gods will reward her appropriately for doing so. When that day comes, all other cloud giants will thank her for doing what they could only dream of.",
 				"After using telescopes to scour the land below for clues, Sansuri has come to the realization that her maps are woefully out of date. She hasn't found a single marker pointing the way to the trove she seeks. When a curious and danger-prone bronze dragon named {@creature Felgolos|SKT} paid her a visit some weeks ago, Sansuri played the role of benevolent host. She tricked the dragon into helping her and, when its guard was down, captured and imprisoned it. When the adventurers come knocking, Sansuri is in the midst of torturing the bronze dragon for information, hoping it knows where one of the ancient Ostorian markers might be. The dragon's roars of pain can be heard for miles.",
 				"In this part of their mission, the characters travel to Lyn Armaal, Sansuri's cloud castle, and meet the countess and her family. The countess shares the place with her castellan and consort, {@creature Cressaro|SKT}; her younger brother, {@creature Count Thullen|SKT}; and her twin children, {@creature Alastrah|SKT} and {@creature Kaaltar|SKT}. The castle can be anywhere you want it to be. If you have no particular location in mind, assume that it's hovering one mile above the Evermoors (its default location).",
-				"The characters' primary goal is to find the {@item conch of teleportation|SKT} that {@creature King Hekaton|SKT} gave to Sansuri, so that they can use it to travel to Maelstrom, Hekaton's undersea citadel (see chapter 10, \"{@adventure Hold of the Storm Giants|SKT|11}\"). There's a catch: the conch is hidden inside a {@spell Leomund's secret chest} created by the countess, and only she can summon it.",
+				"The characters' primary goal is to find the {@item conch of teleportation|SKT} that {@creature King Hekaton|SKT} gave to Sansuri, so that they can use it to travel to Maelstrom, Hekaton's undersea citadel (see chapter 10, \"{@adventure Hold of the Storm Giants|SKT|11}\"). There's a catch: the conch is hidden inside a {@spell Secret Chest|MOD} created by the countess, and only she can summon it.",
 				{
 					"type": "section",
 					"name": "Cloud Giants",
@@ -38915,7 +38915,7 @@
 								"In a noncombat situation, Sansuri plays the part of the proud hostess but can't quite hide her impatience. She has no time to entertain unexpected visitors and would prefer to see them quickly on their way. If the characters ask to borrow or use her {@item conch of teleportation|SKT}, she demands to know why but ultimately refuses to help them, even if they offer to buy it or trade for it. Simply put, she doesn't trust \"puny folk\" and won't lower herself to negotiate with them, nor will she give them the means to reach Maelstrom.",
 								"If the characters pry into her business, she tells them that she's conducting an extensive survey to update her maps of the lands below. If the characters ask about the dragon, Sansuri replies coldly, \"It's not your concern.\" Clever characters might claim to possess knowledge useful to Sansuri, such as the locations of ancient Ostorian way-markers that point the way to long-lost treasures. Sansuri regards any such claims with great suspicion, and ability checks made to deceive her have disadvantage.",
 								"Sansuri attacks characters who are clearly being disrespectful or deceptive. She also turns on those who seem intent on robbing her. If she loses more than half her hit points, Sansuri casts a {@spell fly} spell on herself, retreats to her tower (areas 31\u201333), and leaves the castle's other denizens to fend for themselves. If her defeat seems inevitable, Sansuri bargains for her life and, under such circumstances, is willing to relinquish her {@item conch of teleportation|SKT} (see {@area area 33|467|x}). She also gives up the conch to protect the lives of her children (see areas 22\u201323).",
-								"If the characters are defeated in combat, Sansuri has them stripped of their armor, weapons, and other equipment. Such items are stored in {@area area 2|433|x} until Sansuri has the time and wherewithal to inspect them more thoroughly with the aid of {@spell detect magic} spells. Dead characters are unceremoniously dropped through the hole in the audience chamber floor. Living captives are confined to cages in the dungeon ({@area area 8|43c|x}) and left unguarded. Unless the prisoners manage to escape, Sansuri feeds them to her griffons in {@area area 7|43b|x} the next day."
+								"If the characters are defeated in combat, Sansuri has them stripped of their armor, weapons, and other equipment. Such items are stored in {@area area 2|433|x} until Sansuri has the time and wherewithal to inspect them more thoroughly with the aid of {@spell detect magic|MOD} spells. Dead characters are unceremoniously dropped through the hole in the audience chamber floor. Living captives are confined to cages in the dungeon ({@area area 8|43c|x}) and left unguarded. Unless the prisoners manage to escape, Sansuri feeds them to her griffons in {@area area 7|43b|x} the next day."
 							]
 						},
 						{
@@ -38930,7 +38930,7 @@
 									"type": "list",
 									"items": [
 										"Each simulacrum has 6 hit points and a challenge rating of 1/8 (25 XP).",
-										"When a simulacrum drops to 0 hit points or is subjected to a successful {@spell dispel magic} spell ({@dc 17}), it reverts to ice and snow and is destroyed."
+										"When a simulacrum drops to 0 hit points or is subjected to a successful {@spell dispel magic|MOD} spell ({@dc 17}), it reverts to ice and snow and is destroyed."
 									]
 								}
 							]
@@ -39011,7 +39011,7 @@
 											"page": 189,
 											"id": "427",
 											"entries": [
-												"All indoor areas are brightly lit, either by sunlight filtered through windows or arrow slits, or by magical flames (created by {@spell continual flame} spells) that blaze in golden sconces along the walls. A golden sconce is worth 250 gp and weighs 25 pounds. Outdoor areas have natural lighting."
+												"All indoor areas are brightly lit, either by sunlight filtered through windows or arrow slits, or by magical flames (created by {@spell continual flame|MOD} spells) that blaze in golden sconces along the walls. A golden sconce is worth 250 gp and weighs 25 pounds. Outdoor areas have natural lighting."
 											]
 										},
 										{
@@ -41502,7 +41502,7 @@
 									"page": 190,
 									"id": "432",
 									"entries": [
-										"Seventy-two gemstones decorate Sansuri's throne. There are thirty 50 gp gemstones, twenty 100 gp gemstones, fifteen 500 gp gemstones, and six 1,000 gp gemstones, plus a black sapphire (worth 5,000 gp) set into the top of the throne, in the middle of a sun-shaped marble fitting engraved with runes. A character can use an action to pry loose a gemstone. Removing the black sapphire triggers a {@spell glyph of warding} (explosive runes) spell placed on the throne. The effect deals 36 ({@dice 8d8}) cold damage to all creatures in the spell's area."
+										"Seventy-two gemstones decorate Sansuri's throne. There are thirty 50 gp gemstones, twenty 100 gp gemstones, fifteen 500 gp gemstones, and six 1,000 gp gemstones, plus a black sapphire (worth 5,000 gp) set into the top of the throne, in the middle of a sun-shaped marble fitting engraved with runes. A character can use an action to pry loose a gemstone. Removing the black sapphire triggers a {@spell glyph of warding|MOD} (explosive runes) spell placed on the throne. The effect deals 36 ({@dice 8d8}) cold damage to all creatures in the spell's area."
 									]
 								}
 							]
@@ -41521,7 +41521,7 @@
 									"page": 191,
 									"id": "434",
 									"entries": [
-										"If the characters are captured, their equipment is placed atop the table in this room, where it remains until Sansuri finds time to examine it with the aid of her {@spell detect magic} spell. Any magic items found in the party's gear are stored in one of the cabinets, which Sansuri then secures with an {@spell arcane lock} spell."
+										"If the characters are captured, their equipment is placed atop the table in this room, where it remains until Sansuri finds time to examine it with the aid of her {@spell detect magic|MOD} spell. Any magic items found in the party's gear are stored in one of the cabinets, which Sansuri then secures with an {@spell arcane lock|MOD} spell."
 									]
 								}
 							]
@@ -41600,7 +41600,7 @@
 							"id": "43c",
 							"entries": [
 								"{@creature Felgolos|SKT}, an {@creature adult bronze dragon}, is chained to the back wall and floor of this spacious, windowless cell. Two locked manacles bind the dragon's hind legs, preventing him from moving more than a few feet in any direction. He has a locked collar around his neck and a locked iron muzzle covering his snout. The muzzle, the collar, and the manacles are all designed to hold a dragon of his size and aren't useful on creatures of other shapes and sizes. The bonds are strengthened by magic, and as such they can't be broken by physical force. The magic on {@creature Felgolos|SKT}'s collar prevents him from using his Change Shape ability, and he can't use his Frightful Presence ability while chained up. While he is muzzled, {@creature Felgolos|SKT} can speak with some difficulty, but the range of his breath weapons is reduced to 5 feet. The dragon is bleeding from multiple wounds and has 160 hit points when the characters find him.",
-								"A {@spell knock} spell can unlock the shackles around one of the dragon's legs or unlock the dragon's muzzle or collar. Any of these locks can be picked open using thieves' tools, though it requires an action to do so and a successful {@dc 20} Dexterity check.",
+								"A {@spell knock|MOD} spell can unlock the shackles around one of the dragon's legs or unlock the dragon's muzzle or collar. Any of these locks can be picked open using thieves' tools, though it requires an action to do so and a successful {@dc 20} Dexterity check.",
 								"Across from the dragon, stashed in a corner of the room, are three empty iron cages sized for humanoid prisoners. The cages have bars that are 1 inch thick with 4-inch gaps between them. Any party members captured by the cloud giants are stripped of their gear and locked in the cages. The oversized padlock on each cage door is too big to be picked using thieves' tools, but a character outside a cage can use an action to reach into the locking mechanism of the cage's padlock and manually pick the lock, doing so with a successful {@dc 20} Dexterity check. Sansuri keeps the key to the padlocks in her workshop ({@area area 2|433|x}).",
 								{
 									"type": "entries",
@@ -41631,8 +41631,8 @@
 													"id": "43f",
 													"entries": [
 														"Sansuri casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 15}; +7 to hit with spell attacks):",
-														"At will: {@spell mage hand}, {@spell message}, {@spell prestidigitation}, {@spell ray of frost}",
-														"2/day each: {@spell arcane lock}, {@spell gust of wind}, {@spell invisibility}, {@spell magic missile}, {@spell unseen servant}",
+														"At will: {@spell mage hand}, {@spell message|MOD}, {@spell prestidigitation}, {@spell ray of frost}",
+														"2/day each: {@spell arcane lock|MOD}, {@spell gust of wind}, {@spell invisibility}, {@spell magic missile|MOD}, {@spell unseen servant}",
 														"1/day each: {@spell globe of invulnerability}, {@spell haste}, {@spell hypnotic pattern}, {@spell ice storm}, {@spell lightning bolt}, {@spell Mordenkainen's sword}, {@spell wall of force}"
 													]
 												}
@@ -41838,7 +41838,7 @@
 							"id": "453",
 							"entries": [
 								"Like most wizards, Sansuri has acquired books covering a broad range of subjects. Six of the tomes in her library are of considerable worth (see \"Treasure\"). These valuable tomes are kept on the highest shelves, 25 feet above floor level, and are enormous, with metal covers that are 5 feet tall, 4 feet wide, and 1 inch thick. Each book weighs 150 pounds.",
-								"A large wooden table, its legs carved to look like rearing pegasi, dominates the room. An ornate bronze lantern hanging above the table has a {@spell continual flame} spell cast within it.",
+								"A large wooden table, its legs carved to look like rearing pegasi, dominates the room. An ornate bronze lantern hanging above the table has a {@spell continual flame|MOD} spell cast within it.",
 								{
 									"type": "entries",
 									"name": "Treasure",
@@ -41851,12 +41851,12 @@
 											"type": "inset",
 											"id": "455",
 											"entries": [
-												"1st level: {@spell alarm}, {@spell identify}, {@spell magic missile}, {@spell shield}, {@spell thunderwave}, {@spell unseen servant}",
-												"2nd level: {@spell arcane lock}, {@spell continual flame}, {@spell gust of wind}, {@spell invisibility}, {@spell knock}, {@spell mirror image}",
-												"3rd level: {@spell dispel magic}, {@spell glyph of warding}, {@spell haste}, {@spell hypnotic pattern}, {@spell lightning bolt}, {@spell sending}",
-												"4th level: {@spell fabricate}, {@spell ice storm}, {@spell Leomund's secret chest}, {@spell Mordenkainen's faithful hound}, {@spell stoneskin}",
-												"5th level: {@spell Bigby's hand}, {@spell cloudkill}, {@spell geas}, {@spell wall of force}",
-												"6th level: {@spell globe of invulnerability}, {@spell guards and wards}, {@spell true seeing}",
+												"1st level: {@spell alarm}, {@spell identify|MOD}, {@spell magic missile|MOD}, {@spell shield}, {@spell thunderwave|MOD}, {@spell unseen servant}",
+												"2nd level: {@spell arcane lock|MOD}, {@spell continual flame|MOD}, {@spell gust of wind}, {@spell invisibility}, {@spell knock|MOD}, {@spell mirror image}",
+												"3rd level: {@spell dispel magic|MOD}, {@spell glyph of warding|MOD}, {@spell haste}, {@spell hypnotic pattern}, {@spell lightning bolt}, {@spell sending|MOD}",
+												"4th level: {@spell fabricate}, {@spell ice storm}, {@spell Secret Chest|MOD}, {@spell Mordenkainen's faithful hound}, {@spell stoneskin|MOD}",
+												"5th level: {@spell Arcane Hand|MOD}, {@spell cloudkill}, {@spell geas|MOD}, {@spell wall of force}",
+												"6th level: {@spell globe of invulnerability}, {@spell guards and wards}, {@spell true seeing|MOD}",
 												"7th level: {@spell Mordenkainen's sword}, {@spell reverse gravity}, Sansuri's {@spell simulacrum} (see below)"
 											]
 										},
@@ -41898,7 +41898,7 @@
 									"page": 197,
 									"id": "458",
 									"entries": [
-										"If the characters capture one or both children and use them as leverage to obtain Sansuri's {@item conch of teleportation|SKT}, she gives them what they want, even though bowing to their demands infuriates her. She must retrieve the conch from the {@spell Leomund's secret chest} in her bedchamber ({@area area 33|467|x}). If the characters get greedy and ask for more than the conch, Sansuri is willing to part with just about anything else except her spellbook (see {@area area 21|453|x}), her castle, and the {@item navigation orb|SKT} (see {@area area 30|462|x}). She would even agree to release {@creature Felgolos|SKT} from custody. She has no honor, however, and will break her word or attempt to reclaim what's hers as soon as the children are safely returned to her.",
+										"If the characters capture one or both children and use them as leverage to obtain Sansuri's {@item conch of teleportation|SKT}, she gives them what they want, even though bowing to their demands infuriates her. She must retrieve the conch from the {@spell Secret Chest|MOD} in her bedchamber ({@area area 33|467|x}). If the characters get greedy and ask for more than the conch, Sansuri is willing to part with just about anything else except her spellbook (see {@area area 21|453|x}), her castle, and the {@item navigation orb|SKT} (see {@area area 30|462|x}). She would even agree to release {@creature Felgolos|SKT} from custody. She has no honor, however, and will break her word or attempt to reclaim what's hers as soon as the children are safely returned to her.",
 										"If any harm befalls either child, Sansuri won't rest until those responsible are crushed to a pulp. The same is true for Thullen (see {@area area 28|45d|x}), who loves the children even more than his sister does."
 									]
 								}
@@ -41921,7 +41921,7 @@
 							"id": "45a",
 							"entries": [
 								"Sansuri retires to this opulent chamber when she needs to relax and clear her mind. A 5-foot-tall table of varnished wood stands in the middle of the room. Arranged atop it are several items: a hookah, a blue crystal decanter filled with fine wine, and a wooden plate covered with a mountain of figs. Blue crystal flute glasses are stored on shelves on either side of a door that leads to the library ({@area area 21|453|x}). Two padded chairs covered in yeti hide with blue-dyed seat cushions are turned to face the table. The chairs flank a marble fireplace carved with images of birds. Above the mantelpiece is a stuffed and mounted aarakocra with blue plumage. This poor creature is the remains of Jakka (see the \"Aarakocra Simulacra\" section earlier in this chapter).",
-								"A {@spell detect magic} spell reveals a faint aura of conjuration magic surrounding the fireplace. Any creature that points at the fireplace and speaks the word \"ild\" causes a magical, crackling fire to erupt within it. The fire lasts for 1 hour before it dies out. This property can be activated at will. Casting an {@spell identify} spell on the fireplace reveals both its property and the command word needed to activate it."
+								"A {@spell detect magic|MOD} spell reveals a faint aura of conjuration magic surrounding the fireplace. Any creature that points at the fireplace and speaks the word \"ild\" causes a magical, crackling fire to erupt within it. The fire lasts for 1 hour before it dies out. This property can be activated at will. Casting an {@spell identify|MOD} spell on the fireplace reveals both its property and the command word needed to activate it."
 							]
 						},
 						{
@@ -41958,7 +41958,7 @@
 									"type": "list",
 									"items": [
 										"Thullen's alignment is neutral good.",
-										"When Thullen casts {@spell barkskin} on himself, his AC improves to 16.",
+										"When Thullen casts {@spell barkskin|MOD} on himself, his AC improves to 16.",
 										"He has an Intelligence score of 18 (+4) and gains the Spellcasting feature described below.",
 										"He speaks Common, Draconic, Druidic, and Giant.",
 										"He has a challenge rating of 10 (5,900 XP)."
@@ -41976,10 +41976,10 @@
 											"entries": [
 												"Thullen is a 9th-level spellcaster. His spellcasting ability is Wisdom (spell save {@dc 15}; +7 to hit with spell attacks). He has the following druid spells prepared:",
 												"Cantrips (at will): {@spell druidcraft}, {@spell mending}, {@spell produce flame}",
-												"1st level (4 slots): {@spell cure wounds}, {@spell entangle}, {@spell thunderwave}",
-												"2nd level (3 slots): {@spell animal messenger}, {@spell barkskin}, {@spell gust of wind}",
+												"1st level (4 slots): {@spell cure wounds}, {@spell entangle}, {@spell thunderwave|MOD}",
+												"2nd level (3 slots): {@spell animal messenger}, {@spell barkskin|MOD}, {@spell gust of wind}",
 												"3rd level (3 slots): {@spell call lightning}, {@spell conjure animals}, {@spell speak with plants}",
-												"4th level (3 slots): {@spell freedom of movement}, {@spell grasping vine}",
+												"4th level (3 slots): {@spell freedom of movement}, {@spell grasping vine|MOD}",
 												"5th level (1 slot): {@spell conjure elemental}"
 											]
 										}
@@ -42013,7 +42013,7 @@
 							"page": 199,
 							"id": "462",
 							"entries": [
-								"Sansuri has cast an {@spell arcane lock} spell on the door to this stone building, which has no other entrances or windows. Floating 10 feet above the floor in the middle of this circular room is the castle's {@item navigation orb|SKT} (see {@adventure appendix B|SKT|14}), which Sansuri uses to control the movement of Lyn Armaal. The inside wall of the room is painted with a lavish mural of a cloud giant city made up of dozens of joined cloud castles. The domed ceiling is made up of overlapping shells of thin, black metal with glowing shards of crystal set into star-shaped sockets. The crystals represent the stars in the night sky, and the overlapping shells magically reposition themselves so that the artificial sky inside the dome exactly matches the night sky wherever the castle happens to be."
+								"Sansuri has cast an {@spell arcane lock|MOD} spell on the door to this stone building, which has no other entrances or windows. Floating 10 feet above the floor in the middle of this circular room is the castle's {@item navigation orb|SKT} (see {@adventure appendix B|SKT|14}), which Sansuri uses to control the movement of Lyn Armaal. The inside wall of the room is painted with a lavish mural of a cloud giant city made up of dozens of joined cloud castles. The domed ceiling is made up of overlapping shells of thin, black metal with glowing shards of crystal set into star-shaped sockets. The crystals represent the stars in the night sky, and the overlapping shells magically reposition themselves so that the artificial sky inside the dome exactly matches the night sky wherever the castle happens to be."
 							]
 						},
 						{
@@ -42023,7 +42023,7 @@
 							"id": "463",
 							"entries": [
 								"Masks are popular collectibles among cloud giant nobles, who wear them to reflect their moods. A cloud giant noble typically owns several, each one a valuable art object and each one's expression capturing a particular emotion, be it joy, melancholy, sorrow, anger, or something more subtle. Sansuri's collection of masks is displayed here.",
-								"This room forms the bottom floor of Sansuri's tower, with a door providing access from the rooftop lawn. If Sansuri is forced to retreat to her tower, she casts an {@spell arcane lock} spell on the door after moving through it. A central pillar supports the roof, and an ornate, wooden spiral staircase curls up to {@area area 32|465|x}.",
+								"This room forms the bottom floor of Sansuri's tower, with a door providing access from the rooftop lawn. If Sansuri is forced to retreat to her tower, she casts an {@spell arcane lock|MOD} spell on the door after moving through it. A central pillar supports the roof, and an ornate, wooden spiral staircase curls up to {@area area 32|465|x}.",
 								{
 									"type": "image",
 									"href": {
@@ -42050,7 +42050,7 @@
 							"page": 199,
 							"id": "465",
 							"entries": [
-								"Sansuri researches new spells and hones her wizardly craft here. Furnishings include a table and a 25-foot-tall wooden cabinet with an {@spell arcane lock} spell cast on its doors. A staircase descends to {@area area 31|463|x} and ascends to {@area area 33|467|x}.",
+								"Sansuri researches new spells and hones her wizardly craft here. Furnishings include a table and a 25-foot-tall wooden cabinet with an {@spell arcane lock|MOD} spell cast on its doors. A staircase descends to {@area area 31|463|x} and ascends to {@area area 33|467|x}.",
 								"Two {@creature Invisible Stalker||invisible stalkers} lurk here silently and attack any creature other than a cloud giant that crosses the room.",
 								{
 									"type": "entries",
@@ -42063,7 +42063,7 @@
 											"type": "list",
 											"items": [
 												"Six giant-sized potions ({@item Potion of Clairvoyance||clairvoyance}, {@item Potion of Diminution||diminution}, {@item Potion of Fire Resistance||fire resistance}, {@item Potion of Lightning Resistance||lightning resistance}, {@item Potion of Storm Giant Strength||storm giant strength}, and {@item Potion of Supreme Healing||supreme healing}). Each potion is contained in a 1-foot-tall crystal flask that weighs 15 pounds while full, or 5 pounds when empty. A giant potion must be consumed in its entirety to gain its effect, and it takes a Medium or Small character 1 minute to chug one down.",
-												"Five {@item Spell Scroll||spell scrolls} ({@spell animate objects}, {@spell chain lightning}, {@spell dominate monster}, {@spell legend lore}, and {@spell phantasmal killer}). Each scroll is written on a 12-foot-long, 5-foot-wide rolled sheet of vellum. Normal-sized characters can use the scrolls despite their size.",
+												"Five {@item Spell Scroll||spell scrolls} ({@spell animate objects|MOD}, {@spell chain lightning}, {@spell dominate monster|MOD}, {@spell legend lore|MOD}, and {@spell phantasmal killer}). Each scroll is written on a 12-foot-long, 5-foot-wide rolled sheet of vellum. Normal-sized characters can use the scrolls despite their size.",
 												"Three normal-sized magic items. Roll on Magic Item Table F in chapter 7 of the {@book Dungeon Master's Guide|DMG|7|Random Magic Items} for the first two items and on Table G for the third."
 											]
 										}
@@ -42078,7 +42078,7 @@
 							"id": "467",
 							"entries": [
 								"Sansuri has adorned her bedchamber with decorations befitting her noble status. Her mattress is filled with the softest down, and her bed's wooden frame is inlaid with gold tracery and gemstones. (These and other precious items are described in the \"Treasure\" section that follows.) The chamber's conical roof reaches its apex 60 feet overhead. Hanging from the rafters is Sansuri's bizarre \"merry-go-round,\" which is made up of seven stuffed pegasi hanging from a ring-shaped \"track\" made of steel. The ring magically turns so that the winged horses \"glide\" overhead continually in a counterclockwise direction.",
-								"Hidden in the bed's headboard is a secret compartment that can be found with a {@dc 15} Wisdom ({@skill Perception}) check. It contains a small, bejeweled chest made of gold with platinum filigree. This chest is a miniature replica of a much larger chest that Sansuri uses as the main component of a {@spell Leomund's secret chest} spell. By touching the replica, Sansuri can recall the larger chest (see \"Treasure\"), causing it to appear within 5 feet of her. No other creature can summon the full-sized chest in this manner, which means the characters must persuade Sansuri to summon it for them if they want to obtain its contents (see \"Development\").",
+								"Hidden in the bed's headboard is a secret compartment that can be found with a {@dc 15} Wisdom ({@skill Perception}) check. It contains a small, bejeweled chest made of gold with platinum filigree. This chest is a miniature replica of a much larger chest that Sansuri uses as the main component of a {@spell Secret Chest|MOD} spell. By touching the replica, Sansuri can recall the larger chest (see \"Treasure\"), causing it to appear within 5 feet of her. No other creature can summon the full-sized chest in this manner, which means the characters must persuade Sansuri to summon it for them if they want to obtain its contents (see \"Development\").",
 								{
 									"type": "entries",
 									"name": "Treasure",
@@ -42086,7 +42086,7 @@
 									"id": "468",
 									"entries": [
 										"The gold tracery that adorns Sansuri's bed, if it is all pried loose, is worth only 100 gp, but the fifty gemstones embedded in the bed frame are worth 100 gp each. Prying out a single gem requires an action. Six gold-spun tapestries (each worth 2,500 gp and weighing 750 pounds) adorn the walls. Sansuri also has a freestanding mirror with an electrum frame (worth 1,500 gp and weighing 500 pounds) and a three-fold wooden privacy screen carved to look like trees with blowing leaves made of thinly pressed gold and platinum (worth 2,500 gp and weighing 500 pounds).",
-										"The full-sized {@spell Leomund's secret chest} is worth 5,000 gp. Its smaller replica is worth 50 gp. Inside the full-sized chest are Sansuri's {@item conch of teleportation|SKT} (see {@adventure appendix B|SKT|14}), 500 pp, and six pieces of jewelry: four platinum bracelets (worth 750 gp each), a gold pendant necklace set with a fist-sized amethyst (worth 7,500 gp), and a diamond-encrusted diadem (worth 7,500 gp)."
+										"The full-sized {@spell Secret Chest|MOD} is worth 5,000 gp. Its smaller replica is worth 50 gp. Inside the full-sized chest are Sansuri's {@item conch of teleportation|SKT} (see {@adventure appendix B|SKT|14}), 500 pp, and six pieces of jewelry: four platinum bracelets (worth 750 gp each), a gold pendant necklace set with a fist-sized amethyst (worth 7,500 gp), and a diamond-encrusted diadem (worth 7,500 gp)."
 									]
 								},
 								{
@@ -42095,7 +42095,7 @@
 									"page": 200,
 									"id": "469",
 									"entries": [
-										"The characters need some kind of influence to make Sansuri use the replica chest to summon the full-size {@spell Leomund's secret chest}. They can use a {@spell suggestion} spell or similar magic to compel Sansuri to summon the chest. They can also hold one or both of her children hostage and use them as leverage to get what they want. If the characters defeat Sansuri in combat but keep her alive, she agrees to summon the chest and give up its contents in exchange for her life.",
+										"The characters need some kind of influence to make Sansuri use the replica chest to summon the full-size {@spell Secret Chest|MOD}. They can use a {@spell suggestion|MOD} spell or similar magic to compel Sansuri to summon the chest. They can also hold one or both of her children hostage and use them as leverage to get what they want. If the characters defeat Sansuri in combat but keep her alive, she agrees to summon the chest and give up its contents in exchange for her life.",
 										"If the characters kill Sansuri before realizing that they need her help to obtain the {@item conch of teleportation|SKT}, they must either restore her to life, seek out another {@item conch of teleportation|SKT}, or find some other way to reach Maelstrom."
 									]
 								}
@@ -42263,7 +42263,7 @@
 									"page": 202,
 									"id": "476",
 									"entries": [
-										"All interior spaces are dimly lit. Air-filled chambers have wall sconces with {@spell continual flame} spells cast on them or oval windows of transparent crystal that allow light from the bioluminescent coral reef to enter. Bioluminescent fish dimly illuminate submerged areas."
+										"All interior spaces are dimly lit. Air-filled chambers have wall sconces with {@spell continual flame|MOD} spells cast on them or oval windows of transparent crystal that allow light from the bioluminescent coral reef to enter. Bioluminescent fish dimly illuminate submerged areas."
 									]
 								},
 								{
@@ -46110,7 +46110,7 @@
 									"entries": [
 										"In a short time, {@creature Iymrith|SKT} has established herself as a surrogate mother figure to all three of Hekaton's daughters. {@creature Iymrith|SKT} tries to squash any alliance between the storm giants and the small folk by telling {@creature Princess Serissa|SKT|Serissa} that the adventurers can't be trusted, adding hastily, \"For all we know, they're the ones who murdered your mother and abducted your father!\" {@creature Iymrith|SKT} realizes almost instantly that she has chosen those words poorly, for how could she know that Hekaton has been abducted? If the players fail to pick up on her self-incriminating words, have {@creature Princess Serissa|SKT|Serissa} and all characters present make a {@dc 15} Wisdom ({@skill Insight}) check. Those who succeed on the check realize that {@creature Iymrith|SKT} knows more than she's letting on.",
 										"If the characters accuse {@creature Iymrith|SKT} of being a dragon in disguise, she expresses outrage at the accusation and tries to convince {@creature Princess Serissa|SKT|Serissa} that this claim is a ploy to sow discord in the storm giants' court. Heedless of {@creature Iymrith|SKT}'s words, {@creature Princess Serissa|SKT|Serissa} is inclined to give the characters the benefit of the doubt. When it becomes clear to {@creature Iymrith|SKT} that {@creature Princess Serissa|SKT|Serissa}'s fondness for small folk can't be undone with mere words, the dragon begins plotting her exit strategy.",
-										"Casting {@spell dispel magic} on {@creature Iymrith|SKT} doesn't reveal her true form, but contact with an {@spell antimagic field} causes her to revert to her dragon form. It's unlikely that characters will have access to such powerful magic, but if all else fails, they can simply attack her. {@creature Iymrith|SKT} doesn't revert to dragon form in this encounter. On her first turn in combat, she curses the characters in Draconic, declares that all giants and small folk are doomed, and snatches the {@item Korolnor Scepter|SKT} from around {@creature Princess Serissa|SKT|Serissa}'s neck. On her next turn, she teleports away. If she is unable to cast her {@spell teleport} spell for some reason, she flees through the circular pool in the floor and swims out of the stronghold to the surface. (As long as she remains in storm giant form, {@creature Iymrith|SKT} can breathe underwater.) If {@creature Princess Serissa|SKT|Serissa} is seated on the {@item Wyrmskull Throne|SKT} when the scepter is stolen from her, {@creature Princess Serissa|SKT|Serissa} is {@condition paralyzed} (see the throne's description in {@adventure appendix B|SKT|14} for details).",
+										"Casting {@spell dispel magic|MOD} on {@creature Iymrith|SKT} doesn't reveal her true form, but contact with an {@spell antimagic field} causes her to revert to her dragon form. It's unlikely that characters will have access to such powerful magic, but if all else fails, they can simply attack her. {@creature Iymrith|SKT} doesn't revert to dragon form in this encounter. On her first turn in combat, she curses the characters in Draconic, declares that all giants and small folk are doomed, and snatches the {@item Korolnor Scepter|SKT} from around {@creature Princess Serissa|SKT|Serissa}'s neck. On her next turn, she teleports away. If she is unable to cast her {@spell teleport} spell for some reason, she flees through the circular pool in the floor and swims out of the stronghold to the surface. (As long as she remains in storm giant form, {@creature Iymrith|SKT} can breathe underwater.) If {@creature Princess Serissa|SKT|Serissa} is seated on the {@item Wyrmskull Throne|SKT} when the scepter is stolen from her, {@creature Princess Serissa|SKT|Serissa} is {@condition paralyzed} (see the throne's description in {@adventure appendix B|SKT|14} for details).",
 										"If the characters do nothing to force {@creature Iymrith|SKT}'s hand, she allows them to leave and pursue {@creature Princess Serissa|SKT|Serissa}'s quest, convinced that they will never find {@creature King Hekaton|SKT}. At the same time, {@creature Princess Serissa|SKT|Serissa}'s confidence in the characters' abilities sows doubt in {@creature Iymrith|SKT}'s mind (see \"Development\")."
 									]
 								},
@@ -46130,7 +46130,7 @@
 									"id": "4aa",
 									"entries": [
 										"If the characters forge an alliance with {@creature Princess Serissa|SKT|Serissa} or expose {@creature Iymrith|SKT} as a villainous deceiver, the blue dragon returns to her lair in the Anauroch desert and isn't encountered again until chapter 12, \"{@adventure Doom of the Desert|SKT|13}.\"",
-										"It's possible that the characters might come into possession of a {@item spell scroll} of {@spell resurrection} at some point in the adventure, in which case they could offer to cast the spell on Queen Neri and bring her back from the dead. If they make such an offer, {@creature Princess Serissa|SKT|Serissa} leads them to her mother's sunken tomb ({@area area 24|4bb|x}) or has the queen's body brought to them. If Neri is returned to life, she replaces {@creature Iymrith|SKT} as {@creature Princess Serissa|SKT|Serissa}'s advisor, and {@creature Princess Serissa|SKT|Serissa} rewards the characters by giving them the magic items in the sea chest in the royal treasury ({@area area 16|4ab|x}). Queen Neri, like {@creature Princess Serissa|SKT|Serissa}, has a fondness for the small folk, and she's just as eager to find out what happened to Hekaton."
+										"It's possible that the characters might come into possession of a {@item spell scroll} of {@spell resurrection|MOD} at some point in the adventure, in which case they could offer to cast the spell on Queen Neri and bring her back from the dead. If they make such an offer, {@creature Princess Serissa|SKT|Serissa} leads them to her mother's sunken tomb ({@area area 24|4bb|x}) or has the queen's body brought to them. If Neri is returned to life, she replaces {@creature Iymrith|SKT} as {@creature Princess Serissa|SKT|Serissa}'s advisor, and {@creature Princess Serissa|SKT|Serissa} rewards the characters by giving them the magic items in the sea chest in the royal treasury ({@area area 16|4ab|x}). Queen Neri, like {@creature Princess Serissa|SKT|Serissa}, has a fondness for the small folk, and she's just as eager to find out what happened to Hekaton."
 									]
 								}
 							]
@@ -46181,16 +46181,16 @@
 							"page": 211,
 							"id": "4af",
 							"entries": [
-								"This naturally formed cave has bioluminescent lichen, coral, snails, and starfish clinging to its damp walls. The area radiates overlapping auras of conjuration, divination, and evocation magic when scrutinized with a {@spell detect magic} spell. Over the years, the storm giants have learned how to become attuned to the magic of this cave and harness its innate magical properties.",
+								"This naturally formed cave has bioluminescent lichen, coral, snails, and starfish clinging to its damp walls. The area radiates overlapping auras of conjuration, divination, and evocation magic when scrutinized with a {@spell detect magic|MOD} spell. Over the years, the storm giants have learned how to become attuned to the magic of this cave and harness its innate magical properties.",
 								"Becoming attuned to the cave requires a creature to spend a short rest meditating inside the cave. While meditating, the creature can't engage in any strenuous activity. If the short rest is interrupted, the attunement fails. Otherwise, at the end of the short rest, the creature becomes aware of the cave's magical properties and can use them as described here.",
-								"Only one creature can be attuned to the cave at a time. A creature's attunement to the cave ends as soon as it leaves the cave. A creature that is attuned to the cave can use an action to cast one of the following spells, requiring no material components: {@spell clairvoyance}, {@spell identify}, {@spell sending}, or {@spell teleport}.",
+								"Only one creature can be attuned to the cave at a time. A creature's attunement to the cave ends as soon as it leaves the cave. A creature that is attuned to the cave can use an action to cast one of the following spells, requiring no material components: {@spell clairvoyance|MOD}, {@spell identify|MOD}, {@spell sending|MOD}, or {@spell teleport}.",
 								{
 									"type": "entries",
 									"name": "Development",
 									"page": 211,
 									"id": "4b0",
 									"entries": [
-										"{@creature King Hekaton|SKT} often used the {@spell sending} property of the cave to arrange meetings with lesser giants and used the {@spell teleport} property from time to time to send guests to far-flung destinations. If {@creature Princess Serissa|SKT|Serissa} is on speaking terms with the party, she can use the cave's {@spell teleport} property to send the characters wherever they wish to go, once their business in Maelstrom is concluded."
+										"{@creature King Hekaton|SKT} often used the {@spell sending|MOD} property of the cave to arrange meetings with lesser giants and used the {@spell teleport} property from time to time to send guests to far-flung destinations. If {@creature Princess Serissa|SKT|Serissa} is on speaking terms with the party, she can use the cave's {@spell teleport} property to send the characters wherever they wish to go, once their business in Maelstrom is concluded."
 									]
 								}
 							]
@@ -46286,8 +46286,8 @@
 							"page": 212,
 							"id": "4ba",
 							"entries": [
-								"The central feature of this air-filled chamber is a semicircular basin 20 feet in diameter and 10 feet deep in the middle. Fresh water fills the basin. The raised stone lip surrounding the pool is 5 feet high and equally thick. A {@spell detect magic} spell cast on the basin reveals an aura of divination magic.",
-								"The basin has 3 charges. As long as the water in the basin is unpolluted, a creature can touch the basin and expend 1 charge to cast a {@spell scrying} spell from the basin. The subject of the spell appears in the water's surface. The basin regains all expended charges daily at dawn.",
+								"The central feature of this air-filled chamber is a semicircular basin 20 feet in diameter and 10 feet deep in the middle. Fresh water fills the basin. The raised stone lip surrounding the pool is 5 feet high and equally thick. A {@spell detect magic|MOD} spell cast on the basin reveals an aura of divination magic.",
+								"The basin has 3 charges. As long as the water in the basin is unpolluted, a creature can touch the basin and expend 1 charge to cast a {@spell scrying|MOD} spell from the basin. The subject of the spell appears in the water's surface. The basin regains all expended charges daily at dawn.",
 								"The northwest wall has a giant-sized secret door set into it. It leads to a spiral staircase that climbs to {@area area 31|4c8|x} and descends to {@area area 6|48b|x}."
 							]
 						},
@@ -46322,7 +46322,7 @@
 									"page": 212,
 									"id": "4be",
 									"entries": [
-										"Five rocks have the following wizard spells inscribed on them: {@spell antimagic field}, {@spell conjure elemental}, {@spell fabricate}, {@spell legend lore}, and {@spell stone shape}. The rocks function like pages of a spellbook, but each weighs 600 pounds. A character who has a spellbook can record these spells in it."
+										"Five rocks have the following wizard spells inscribed on them: {@spell antimagic field}, {@spell conjure elemental}, {@spell fabricate}, {@spell legend lore|MOD}, and {@spell stone shape}. The rocks function like pages of a spellbook, but each weighs 600 pounds. A character who has a spellbook can record these spells in it."
 									]
 								}
 							]
@@ -47323,7 +47323,7 @@
 					"page": 215,
 					"id": "4d9",
 					"entries": [
-						"The wooden coin given to the characters by {@creature Princess Serissa|SKT} is fairly unremarkable and easy to produce. It's half again the size of a typical gold coin, and there's nothing magical about it. A {@spell legend lore} spell provides no clues as to its origin, since the coin isn't legendary.",
+						"The wooden coin given to the characters by {@creature Princess Serissa|SKT} is fairly unremarkable and easy to produce. It's half again the size of a typical gold coin, and there's nothing magical about it. A {@spell legend lore|MOD} spell provides no clues as to its origin, since the coin isn't legendary.",
 						{
 							"type": "image",
 							"href": {
@@ -47916,7 +47916,7 @@
 							"width": 727,
 							"height": 1000
 						},
-						"{@creature Pow Ming|SKT} keeps hundreds of golden goose chips in her {@item bag of holding}. The bag is also where she keeps the money she receives in trade. At any given time, the bag holds {@dice 1d10 × 100} gp. When the ship returns to port, {@creature Pow Ming|SKT} pays out the winners, collects all the golden goose chips, and gives the remaining spoils to Lord Drylund, who places them in a locked chest (in {@area area 13|4ea|x}). If {@creature Pow Ming|SKT} suspects that a guest might be cheating, she casts a {@spell detect thoughts} spell to confirm or put to rest her suspicions. If she becomes convinced that someone is cheating, she uses her {@spell suggestion} spell to convince the individual to take a flying leap off the deck of the ship.",
+						"{@creature Pow Ming|SKT} keeps hundreds of golden goose chips in her {@item bag of holding}. The bag is also where she keeps the money she receives in trade. At any given time, the bag holds {@dice 1d10 × 100} gp. When the ship returns to port, {@creature Pow Ming|SKT} pays out the winners, collects all the golden goose chips, and gives the remaining spoils to Lord Drylund, who places them in a locked chest (in {@area area 13|4ea|x}). If {@creature Pow Ming|SKT} suspects that a guest might be cheating, she casts a {@spell detect thoughts} spell to confirm or put to rest her suspicions. If she becomes convinced that someone is cheating, she uses her {@spell suggestion|MOD} spell to convince the individual to take a flying leap off the deck of the ship.",
 						"Assuming that nothing happens to prevent its launch, the ship begins a slow, scenic journey upriver at dusk. Two deckhands oversee the rowers in {@area area 4|4e0|x}. Captain Storn and his six remaining deckhands take turns on the bridge ({@area area 11|4e8|x}). {@creature Pow Ming|SKT} spends most of her evening in the gambling hall, keeping an eye on the guests ({@area area 9|4e5|x}). In the wee hours of the morning, the rowers turn the ship and head back to port so that guests and workers can disembark at dawn. Lord Drylund gives Storn money to pay the workers as they disembark.",
 						"Lord Drylund remains in his cabin ({@area area 13|4ea|x}) throughout the day, then emerges once the ship leaves port to greet every guest with a smile and a handshake, offering his favorites handfuls of free gambling chips. If he doesn't recognize one or more visitors, he questions them to see if they're worth keeping aboard. Drylund caters to those who have political influence in the city of Yartar, but he's eager to meet anyone with a lot of money. He expects his guests to be splendidly dressed\u2014and unarmed. Those who are caught carrying concealed weapons are advised to cast their weapons overboard. Those who refuse to do so are unceremoniously thrown off the deck of the ship by the crew.",
 						{
@@ -48103,7 +48103,7 @@
 					"page": 219,
 					"id": "4ef",
 					"entries": [
-						"The characters might kill Lord Drylund before he can be interrogated. If Lord Drylund dies before the characters learn {@creature King Hekaton|SKT}'s whereabouts, they can still learn where the storm giant king is being held by casting a {@spell speak with dead} spell on Lord Drylund's corpse. If that option is unavailable to them, they can raise Lord Drylund from the dead. If they lack the means to do so themselves, they can bring Lord Drylund's body to a temple in any major city and pay to have the {@spell raise dead} spell cast. The party must provide the material component of the spell (a diamond worth at least 500 gp) and make a donation of 500 gp to the temple. If one or more of the characters are members of the Lords' Alliance, they can muster the resources to acquire a {@item spell scroll} of {@spell raise dead} free of charge, as long as they're in Yartar or another settlement that's part of the Lords' Alliance (see \"{@area The Lords' Alliance|00f|x}\" section in chapter 1).",
+						"The characters might kill Lord Drylund before he can be interrogated. If Lord Drylund dies before the characters learn {@creature King Hekaton|SKT}'s whereabouts, they can still learn where the storm giant king is being held by casting a {@spell speak with dead} spell on Lord Drylund's corpse. If that option is unavailable to them, they can raise Lord Drylund from the dead. If they lack the means to do so themselves, they can bring Lord Drylund's body to a temple in any major city and pay to have the {@spell raise dead|MOD} spell cast. The party must provide the material component of the spell (a diamond worth at least 500 gp) and make a donation of 500 gp to the temple. If one or more of the characters are members of the Lords' Alliance, they can muster the resources to acquire a {@item spell scroll} of {@spell raise dead|MOD} free of charge, as long as they're in Yartar or another settlement that's part of the Lords' Alliance (see \"{@area The Lords' Alliance|00f|x}\" section in chapter 1).",
 						"{@creature Slarkrethel|SKT} has cast a powerful spell on the {@i Morkoth}, its crew, and their prisoner, hiding them all from divination magic. Neither the ship nor anyone aboard it can be targeted by any form of divination magic or perceived through magical scrying sensors.",
 						{
 							"type": "entries",
@@ -48600,15 +48600,15 @@
 											"type": "inset",
 											"id": "500",
 											"entries": [
-												"1st level: {@spell detect magic}, {@spell disguise self}, {@spell identify}, {@spell mage armor}, {@spell magic missile}, {@spell thunderwave}",
-												"2nd level: {@spell darkvision}, {@spell detect thoughts}, {@spell mirror image}, {@spell misty step}, {@spell suggestion}",
-												"3rd level: {@spell counterspell}, {@spell fly}, {@spell lightning bolt}, {@spell sending}, {@spell water breathing}",
-												"4th level: {@spell arcane eye}, {@spell banishment}, {@spell fire shield}, {@spell ice storm}, {@spell stoneskin}",
-												"5th level: {@spell cone of cold}, {@spell scrying}, {@spell seeming}, {@spell teleportation circle}, {@spell wall of force}",
+												"1st level: {@spell detect magic|MOD}, {@spell disguise self}, {@spell identify|MOD}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell thunderwave|MOD}",
+												"2nd level: {@spell darkvision|MOD}, {@spell detect thoughts}, {@spell mirror image}, {@spell misty step}, {@spell suggestion|MOD}",
+												"3rd level: {@spell counterspell|MOD}, {@spell fly}, {@spell lightning bolt}, {@spell sending|MOD}, {@spell water breathing}",
+												"4th level: {@spell arcane eye}, {@spell banishment}, {@spell fire shield}, {@spell ice storm}, {@spell stoneskin|MOD}",
+												"5th level: {@spell cone of cold}, {@spell scrying|MOD}, {@spell seeming}, {@spell teleportation circle|MOD}, {@spell wall of force}",
 												"6th level: {@spell chain lightning}, {@spell flesh to stone}, {@spell globe of invulnerability}",
 												"7th level: {@spell prismatic spray}, {@spell teleport}",
-												"8th level: {@spell dominate monster}, {@spell mind blank}",
-												"9th level: {@spell time stop}"
+												"8th level: {@spell dominate monster|MOD}, {@spell mind blank}",
+												"9th level: {@spell time stop|MOD}"
 											]
 										}
 									]
@@ -48691,9 +48691,9 @@
 									"id": "508",
 									"entries": [
 										"{@creature Slarkrethel|SKT} casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 22}):",
-										"At will: {@spell detect magic}, {@spell detect thoughts}, {@spell sending}",
+										"At will: {@spell detect magic|MOD}, {@spell detect thoughts}, {@spell sending|MOD}",
 										"2/day each: {@spell control weather} (cast as 1 action), {@spell fly}, {@spell ice storm}",
-										"1/day each: {@spell arcane eye}, {@spell chain lightning}, {@spell feeblemind}, {@spell foresight}, {@spell locate creature}, {@spell mass suggestion}, {@spell nondetection}, {@spell power word kill}, {@spell scrying} (cast as 1 action), {@spell sequester}, {@spell telekinesis}, {@spell teleport}"
+										"1/day each: {@spell arcane eye}, {@spell chain lightning}, {@spell feeblemind}, {@spell foresight}, {@spell locate creature|MOD}, {@spell mass suggestion|MOD}, {@spell nondetection|MOD}, {@spell power word kill}, {@spell scrying|MOD} (cast as 1 action), {@spell sequester|MOD}, {@spell telekinesis}, {@spell teleport}"
 									]
 								}
 							]
@@ -49413,7 +49413,7 @@
 							"entries": [
 								"{@creature Iymrith|SKT} dug this cavern out of the sand, clay, and rock and uses it to store her treasure. In the middle of the cavern are two 10-foot-high sandstone walls. A giant pile of gold coins lies in the sand where the two walls meet.",
 								"When a creature other than {@creature Iymrith|SKT} approaches within 10 feet of the treasure pile, the gold coins are swept up into four whirlwinds. These vortexes are four {@creature Air Elemental||air elementals} that deal extra damage because of the gold coins swirling inside them at high velocity. Each slam attack deals 18 ({@dice 3d8 + 5}) bludgeoning damage, and the elementals' whirlwind attack deals 20 ({@dice 4d8 + 2}) bludgeoning damage (half damage on a successful save, as normal). When an air elemental is destroyed, the gold coins contained within it tumble to the floor (see \"Treasure\").",
-								"The most prized treasures of {@creature Iymrith|SKT}'s hoard are contained in six stone sarcophagi buried 10 feet under the sandy floor and scattered about the room. Each sarcophagus has a {@spell sequester} spell cast upon it, rendering it {@condition invisible} and impervious to magical detection. The {@spell sequester} spell on a given sarcophagus ends when a creature comes in direct contact with it. A creature that spends an hour digging in this cavern has a 10 percent chance of finding a sarcophagus. A group of characters working together must spend at least 10 minutes clearing the sand around the sarcophagus before it can be opened. Then and only then can a character use an action to try to pry open the lid of a sarcophagus, doing so with a successful {@dc 13} Strength ({@skill Athletics}) check. Using a crowbar or a similar tool grants advantage on the check.",
+								"The most prized treasures of {@creature Iymrith|SKT}'s hoard are contained in six stone sarcophagi buried 10 feet under the sandy floor and scattered about the room. Each sarcophagus has a {@spell sequester|MOD} spell cast upon it, rendering it {@condition invisible} and impervious to magical detection. The {@spell sequester|MOD} spell on a given sarcophagus ends when a creature comes in direct contact with it. A creature that spends an hour digging in this cavern has a 10 percent chance of finding a sarcophagus. A group of characters working together must spend at least 10 minutes clearing the sand around the sarcophagus before it can be opened. Then and only then can a character use an action to try to pry open the lid of a sarcophagus, doing so with a successful {@dc 13} Strength ({@skill Athletics}) check. Using a crowbar or a similar tool grants advantage on the check.",
 								{
 									"type": "entries",
 									"name": "Treasure",

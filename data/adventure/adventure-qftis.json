@@ -28,7 +28,7 @@
 					"id": "001",
 					"entries": [
 						"{@i Quests from the Infinite Staircase} contains six classic D&D adventures updated for the game's fifth edition. A cosmic thread pervades these tales, whose stories involve falling stars, archmages of multiversal renown, and the remnants of futuristic societies.",
-						"This book provides a means of traveling between these and other adventures: the Infinite Staircase. Unlike spells such as {@spell Plane Shift}, the staircase can be accessed by characters of any class or level. It merely requires happening on the right door.",
+						"This book provides a means of traveling between these and other adventures: the Infinite Staircase. Unlike spells such as {@spell Plane Shift|MOD}, the staircase can be accessed by characters of any class or level. It merely requires happening on the right door.",
 						"The adventures in {@i Quests from the Infinite Staircase} can be worked into ongoing campaigns. Additionally, these adventures complement those in other D&D anthologies, such as {@adventure Keys from the Golden Vault|KftGV}, {@adventure Journeys through the Radiant Citadel|JttRC}, and {@adventure Tales from the Yawning Portal|TftYP-TSC}\u2014you can use the staircase to ferry the characters between the worlds in which those quests take place.",
 						{
 							"type": "entries",
@@ -238,8 +238,8 @@
 							"page": 8,
 							"id": "015",
 							"entries": [
-								"Areas of the staircase plagued by the Iron Shadow appear cold and lifeless and are shrouded in palls of magical gloom. A creature that enters the gloom for the first time on a turn or starts its turn there must succeed on a {@dc 10} Constitution saving throw or gain 1 level of {@condition exhaustion}. If this effect increases a creature's level of {@condition exhaustion} above 5, the creature becomes a {@creature shadow} under the Iron Shadow's control. Nothing short of a {@spell Wish} spell or divine intervention can reverse this transformation.",
-								"If an area of bright light created by a spell of 3rd level or higher overlaps with an area of gloom, that gloom disappears for 1 hour. Only a {@spell Wish} spell can permanently expunge a patch of the Iron Shadow from the staircase."
+								"Areas of the staircase plagued by the Iron Shadow appear cold and lifeless and are shrouded in palls of magical gloom. A creature that enters the gloom for the first time on a turn or starts its turn there must succeed on a {@dc 10} Constitution saving throw or gain 1 level of {@condition exhaustion}. If this effect increases a creature's level of {@condition exhaustion} above 5, the creature becomes a {@creature shadow} under the Iron Shadow's control. Nothing short of a {@spell Wish|MOD} spell or divine intervention can reverse this transformation.",
+								"If an area of bright light created by a spell of 3rd level or higher overlaps with an area of gloom, that gloom disappears for 1 hour. Only a {@spell Wish|MOD} spell can permanently expunge a patch of the Iron Shadow from the staircase."
 							]
 						},
 						{
@@ -685,7 +685,7 @@
 										{
 											"type": "item",
 											"name": "Wish",
-											"entry": "Nafas grants the characters one to three castings of the {@spell Wish} spell on their behalf. The djinni might require the characters to complete multiple adventures before allotting such a handsome gift."
+											"entry": "Nafas grants the characters one to three castings of the {@spell Wish|MOD} spell on their behalf. The djinni might require the characters to complete multiple adventures before allotting such a handsome gift."
 										}
 									]
 								},
@@ -2939,7 +2939,7 @@
 									"page": 30,
 									"id": "09c",
 									"entries": [
-										"The door to this ceremonial chamber is engraved with three lightning bolts limned in blue light. The door is locked and magically trapped. As an action, a character can pick the lock with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. A {@spell Detect Magic} spell reveals an aura of evocation magic around the door. If a creature outside the chamber picks the lock or touches the trapped door without first speaking the words \"by the great god Gorm,\" the creature takes 4 ({@dice 1d8}) lightning damage.",
+										"The door to this ceremonial chamber is engraved with three lightning bolts limned in blue light. The door is locked and magically trapped. As an action, a character can pick the lock with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools. A {@spell Detect Magic|MOD} spell reveals an aura of evocation magic around the door. If a creature outside the chamber picks the lock or touches the trapped door without first speaking the words \"by the great god Gorm,\" the creature takes 4 ({@dice 1d8}) lightning damage.",
 										"When the characters enter, read or paraphrase:",
 										{
 											"type": "insetReadaloud",
@@ -3614,7 +3614,7 @@
 												"A coffin adorned with glass stars rests atop a square dais in this burial chamber. Magical flames dance above two brass jars, one at each end of the coffin, illuminating scenes on the ceiling of an astrologer creating maps of both the sky and this realm."
 											]
 										},
-										"This burial chamber is brightly lit by two {@spell Continual Flame} spells cast on brass jars at the coffin's head and foot. Inside the coffin lies the astrologer's body.",
+										"This burial chamber is brightly lit by two {@spell Continual Flame|MOD} spells cast on brass jars at the coffin's head and foot. Inside the coffin lies the astrologer's body.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -4595,7 +4595,7 @@
 											"page": 36,
 											"id": "0ee",
 											"entries": [
-												"One of the ogres carries an oversized leather sack containing the corpse of an explorer, a {@item Spell Scroll} of {@spell Comprehend Languages}, a {@item dagger|PHB} clearly used as a toothpick, and 80 gp."
+												"One of the ogres carries an oversized leather sack containing the corpse of an explorer, a {@item Spell Scroll} of {@spell Comprehend Languages|MOD}, a {@item dagger|PHB} clearly used as a toothpick, and 80 gp."
 											]
 										}
 									]
@@ -4650,7 +4650,7 @@
 											]
 										},
 										"The women atop the dais are {@creature Jackalwere||jackalweres} disguised as human Cynidiceans. Sisters and charlatans, the two happened on the ziggurat and began scouring it for valuables. The siblings are insufferably vain but ultimately indifferent toward the characters.",
-										"When the sisters notice the characters, they bow and introduce themselves as Chana and Vana, potion sellers extraordinaire. The charlatans try to sell the characters fake potions\u2014glittering bottles advertised as \"rare and magical elixirs\" with outlandish properties\u2014for anything precious the characters can offer. A {@spell Detect Magic} spell reveals the potions as fakes. If confronted, the sisters flee, defending themselves as necessary. Failing that, they attempt to wangle their freedom through bribery and deceit.",
+										"When the sisters notice the characters, they bow and introduce themselves as Chana and Vana, potion sellers extraordinaire. The charlatans try to sell the characters fake potions\u2014glittering bottles advertised as \"rare and magical elixirs\" with outlandish properties\u2014for anything precious the characters can offer. A {@spell Detect Magic|MOD} spell reveals the potions as fakes. If confronted, the sisters flee, defending themselves as necessary. Failing that, they attempt to wangle their freedom through bribery and deceit.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -4734,7 +4734,7 @@
 											"page": 38,
 											"id": "0fb",
 											"entries": [
-												"The box's padlock breaks if touched. Inside is a {@item Spell Scroll} of {@spell Levitate||Levitation} and 200 sp."
+												"The box's padlock breaks if touched. Inside is a {@item Spell Scroll} of {@spell Levitate|MOD|Levitation} and 200 sp."
 											]
 										}
 									]
@@ -6411,7 +6411,7 @@
 											"page": 42,
 											"id": "11c",
 											"entries": [
-												"Three of the chests contain gold masks of Zargon worth 50 gp each. Another contains a {@item Spell Scroll} of {@spell Evard's Black Tentacles}."
+												"Three of the chests contain gold masks of Zargon worth 50 gp each. Another contains a {@item Spell Scroll} of {@spell Black Tentacles|MOD}."
 											]
 										}
 									]
@@ -10635,7 +10635,7 @@
 										{
 											"type": "item",
 											"name": "Lighting",
-											"entry": "The tower uses wall-mounted torches lit with {@spell Continual Flame} spells, while the hostel uses ordinary lamps. The hostel's rooms are brightly lit during the day and dark at night, while the tower's rooms are always brightly lit."
+											"entry": "The tower uses wall-mounted torches lit with {@spell Continual Flame|MOD} spells, while the hostel uses ordinary lamps. The hostel's rooms are brightly lit during the day and dark at night, while the tower's rooms are always brightly lit."
 										}
 									]
 								}
@@ -12079,14 +12079,14 @@
 											]
 										},
 										"This library contains the less important books of the tower. Sage pupils Porro (lawful evil, halfling {@creature tower sage|QftIS}) and Cipolla (lawful evil, silver dragonborn {@creature tower sage|QftIS}) research in this room, accompanied by four {@creature Tower Hand|QftIS|tower hands} sworn to protect them (see {@area appendix B|5bf|x} for both stat blocks). All are loyal to the illegitimate elder sage, Piyarz, and enforce his will.",
-										"When the characters enter, Cipolla and Porro silently direct the hands to attack. Meanwhile, the sages flee toward Piyarz in the scholars' hall ({@area area T17|1e2|x}), where they can more freely use their magic. Once there, Cipolla or Porro casts the {@spell Arcane Lock} spell on the door to buy themselves time.",
+										"When the characters enter, Cipolla and Porro silently direct the hands to attack. Meanwhile, the sages flee toward Piyarz in the scholars' hall ({@area area T17|1e2|x}), where they can more freely use their magic. Once there, Cipolla or Porro casts the {@spell Arcane Lock|MOD} spell on the door to buy themselves time.",
 										{
 											"type": "entries",
 											"name": "Silence",
 											"page": 66,
 											"id": "1d6",
 											"entries": [
-												"A permanent {@spell Silence} spell pervades the library, eliminating all sound in this area. A {@spell Dispel Magic} spell ends the effect. The magical silence prevents casting spells with verbal components."
+												"A permanent {@spell Silence} spell pervades the library, eliminating all sound in this area. A {@spell Dispel Magic|MOD} spell ends the effect. The magical silence prevents casting spells with verbal components."
 											]
 										},
 										{
@@ -12130,7 +12130,7 @@
 											"page": 66,
 											"id": "1db",
 											"entries": [
-												"The desk drawer contains quills, ink, paper, a pouch holding 60 gp, and Lurg's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Illusory Script}, and {@spell Unseen Servant}."
+												"The desk drawer contains quills, ink, paper, a pouch holding 60 gp, and Lurg's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Illusory Script|MOD}, and {@spell Unseen Servant}."
 											]
 										}
 									]
@@ -12156,7 +12156,7 @@
 											"page": 66,
 											"id": "1de",
 											"entries": [
-												"The desk drawer contains quills, ink, paper, a small necklace of emerald beads (worth 160 gp), a pouch holding 30 gp, and Porro's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Disguise Self}, and {@spell Nystul's Magic Aura}."
+												"The desk drawer contains quills, ink, paper, a small necklace of emerald beads (worth 160 gp), a pouch holding 30 gp, and Porro's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Disguise Self}, and {@spell Mask Aura|MOD}."
 											]
 										}
 									]
@@ -12182,7 +12182,7 @@
 											"page": 67,
 											"id": "1e1",
 											"entries": [
-												"The desk drawer contains quills, ink, paper, a small horse figurine carved from coral (worth 100 gp), a pouch holding 50 gp, and Cipolla's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Fog Cloud}, and {@spell Magic Mouth}."
+												"The desk drawer contains quills, ink, paper, a small horse figurine carved from coral (worth 100 gp), a pouch holding 50 gp, and Cipolla's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Fog Cloud}, and {@spell Magic Mouth|MOD}."
 											]
 										}
 									]
@@ -12202,7 +12202,7 @@
 											]
 										},
 										"Piyarz is here with two {@creature Tower Hand|QftIS|tower hands}. His loyal {@creature imp} rests smugly on his shoulder in the form of a raven. Piyarz is a lawful evil {@creature tower sage|QftIS} who wears a {@item Ring of Fire Resistance}, granting him resistance to fire damage.",
-										"If Cipolla or Porro successfully fled {@area area T1|1bc|x}2, they're here as well, and one of them has cast the {@spell Arcane Lock} spell on the south door to buy time.",
+										"If Cipolla or Porro successfully fled {@area area T1|1bc|x}2, they're here as well, and one of them has cast the {@spell Arcane Lock|MOD} spell on the south door to buy time.",
 										{
 											"type": "entries",
 											"name": "Confronting Piyarz",
@@ -12255,7 +12255,7 @@
 											"page": 68,
 											"id": "1e8",
 											"entries": [
-												"The desk has a drawer containing parchment, quills, and ink. The coffer is unlocked and contains two {@item Potion of Greater Healing||Potions of Healing (greater)}, a {@item Folding Boat}, 3,600 gp, and Piyarz's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Find Familiar}, {@spell Locate Object}, {@spell Magic Missile}, and {@spell Sleep}."
+												"The desk has a drawer containing parchment, quills, and ink. The coffer is unlocked and contains two {@item Potion of Greater Healing||Potions of Healing (greater)}, a {@item Folding Boat}, 3,600 gp, and Piyarz's {@item spellbook|PHB}. The spellbook contains the spells in the {@creature tower sage|QftIS} stat block plus the following: {@spell Color Spray}, {@spell Find Familiar|MOD}, {@spell Locate Object}, {@spell Magic Missile|MOD}, and {@spell Sleep}."
 											]
 										}
 									]
@@ -12300,7 +12300,7 @@
 									"page": 68,
 									"id": "1ed",
 									"entries": [
-										"Shalfey (lawful good, human {@creature tower sage|QftIS} with 4 levels of {@condition exhaustion}; see {@area appendix B|5bf|x}) has locked himself inside this room and threatened to burn the Books of Prophecy if Piyarz breaks in. Both doors are under the effects of {@spell Arcane Lock} spells that allow only Shalfey to open the doors normally. Shalfey has also reinforced each door with a barricade.",
+										"Shalfey (lawful good, human {@creature tower sage|QftIS} with 4 levels of {@condition exhaustion}; see {@area appendix B|5bf|x}) has locked himself inside this room and threatened to burn the Books of Prophecy if Piyarz breaks in. Both doors are under the effects of {@spell Arcane Lock|MOD} spells that allow only Shalfey to open the doors normally. Shalfey has also reinforced each door with a barricade.",
 										"A character outside the library who introduces themself can make a {@dc 20} Charisma ({@skill Persuasion}) check to convince Shalfey to let them in. Characters who recite Shalfey's secret phrase (see the \"{@area Flood of Memories|14c|x}\" section earlier in this adventure) have advantage on this check. On a failed check, Shalfey condemns the character as an agent of Piyarz and orders them to step away from the door\u2014or else.",
 										{
 											"type": "entries",
@@ -15789,8 +15789,8 @@
 											"page": 80,
 											"id": "238",
 											"entries": [
-												"The magic of the Feywild whispers into the cavern, offering aid to those in true need and without selfish intent. When such a creature requests help in this area, the cavern can offer answers or intervene by duplicating any spell of 8th level or lower (your choice, not the creature's). The most common assistance provided by the cave comes in the form of the {@spell Greater Restoration}, {@spell Heal}, and {@spell Plane Shift} (to the Eternal Garden only) spells; when duplicating the effect of a spell, the cavern targets the creature that requested its aid.",
-												"A creature that asks a question here receives a truthful, albeit cryptic, answer in Common with clues to its goals. Those who can help themselves, such as the characters, receive only this benefit from the cavern. If the characters inquire about the whereabouts of Juliana and Orlando, disembodied voices tell them their quarry is just beyond the crystal cave ({@area area C6|243|x}). The cave's oracular power is similar to a {@spell Divination} spell.",
+												"The magic of the Feywild whispers into the cavern, offering aid to those in true need and without selfish intent. When such a creature requests help in this area, the cavern can offer answers or intervene by duplicating any spell of 8th level or lower (your choice, not the creature's). The most common assistance provided by the cave comes in the form of the {@spell Greater Restoration|MOD}, {@spell Heal}, and {@spell Plane Shift|MOD} (to the Eternal Garden only) spells; when duplicating the effect of a spell, the cavern targets the creature that requested its aid.",
+												"A creature that asks a question here receives a truthful, albeit cryptic, answer in Common with clues to its goals. Those who can help themselves, such as the characters, receive only this benefit from the cavern. If the characters inquire about the whereabouts of Juliana and Orlando, disembodied voices tell them their quarry is just beyond the crystal cave ({@area area C6|243|x}). The cave's oracular power is similar to a {@spell Divination|MOD} spell.",
 												"A creature that makes a selfish or destructive request causes thunderous reprimands to reverberate through the chamber, triggering the effects of loud echoes (see the \"Loud Echoes\" section). Once a creature asks a question here and receives a benefit, no matter how small, the creature can't do so again for 1 year and 1 day."
 											]
 										}
@@ -15984,8 +15984,8 @@
 														"{@spell Control Water} parts or raises the waterfall for the spell's duration.",
 														"{@spell Create or Destroy Water} cast to destroy part of the waterfall destroys a 5-foot-cube of water, which fills in after 1 minute.",
 														"Teleportation bypasses the waterfall as normal.",
-														"A creature under the effect of a {@spell Slow} spell more closely matches the waterfall's altered time and can move through the waterfall as if it were {@book difficult terrain|PHB|8|Difficult Terrain}.",
-														"A successful {@spell Dispel Magic} spell ({@dc 15}) cast on the waterfall causes it to flow normally for 1 minute, during which time creatures can move through the water as if it were difficult terrain."
+														"A creature under the effect of a {@spell Slow|MOD} spell more closely matches the waterfall's altered time and can move through the waterfall as if it were {@book difficult terrain|PHB|8|Difficult Terrain}.",
+														"A successful {@spell Dispel Magic|MOD} spell ({@dc 15}) cast on the waterfall causes it to flow normally for 1 minute, during which time creatures can move through the water as if it were difficult terrain."
 													]
 												},
 												"At the DM's discretion, other solutions to bypassing the waterfall might exist."
@@ -16014,7 +16014,7 @@
 											"page": 83,
 											"id": "24b",
 											"entries": [
-												"This alcove is a fey crossing, a place of beauty where the Material Plane and the Feywild converge. Its walls are carved with a triptych woodland scene depicting forest animals and reveling satyrs, pixies, and sprites. The alcove radiates an aura of conjuration magic if observed with a {@spell Detect Magic} spell, and any creature that moves into it vanishes, transported to {@area area G1|254|x} of the Eternal Garden (detailed later in this adventure)."
+												"This alcove is a fey crossing, a place of beauty where the Material Plane and the Feywild converge. Its walls are carved with a triptych woodland scene depicting forest animals and reveling satyrs, pixies, and sprites. The alcove radiates an aura of conjuration magic if observed with a {@spell Detect Magic|MOD} spell, and any creature that moves into it vanishes, transported to {@area area G1|254|x} of the Eternal Garden (detailed later in this adventure)."
 											]
 										}
 									]
@@ -16157,7 +16157,7 @@
 										{
 											"type": "item",
 											"name": "Memory Loss",
-											"entry": "Unless otherwise stated, a creature that leaves the domain must make a {@dc 10} Wisdom saving throw; Fey creatures and creatures with the Fey Ancestry trait automatically succeed on the saving throw. On a failed save, the creature remembers nothing of its time in the garden or the Palace of Spires. On a successful save, the creature's memories remain intact, but they're hazy and dreamlike. A {@spell Remove Curse} or {@spell Greater Restoration} spell restores the creature's memories."
+											"entry": "Unless otherwise stated, a creature that leaves the domain must make a {@dc 10} Wisdom saving throw; Fey creatures and creatures with the Fey Ancestry trait automatically succeed on the saving throw. On a failed save, the creature remembers nothing of its time in the garden or the Palace of Spires. On a successful save, the creature's memories remain intact, but they're hazy and dreamlike. A {@spell Remove Curse} or {@spell Greater Restoration|MOD} spell restores the creature's memories."
 										},
 										{
 											"type": "item",
@@ -16699,7 +16699,7 @@
 											"page": 86,
 											"id": "257",
 											"entries": [
-												"The toadstools form a fairy ring that acts as a permanent teleportation circle, which can serve as the destination of teleportation magic and spells such as {@spell Plane Shift}. Though the fairy ring once provided an exit from the garden, the fey crossing is now one-way, allowing exit only with a special key (see the \"Returning to the Garden\" section of this adventure's conclusion for more on exiting through the fairy ring)."
+												"The toadstools form a fairy ring that acts as a permanent teleportation circle, which can serve as the destination of teleportation magic and spells such as {@spell Plane Shift|MOD}. Though the fairy ring once provided an exit from the garden, the fey crossing is now one-way, allowing exit only with a special key (see the \"Returning to the Garden\" section of this adventure's conclusion for more on exiting through the fairy ring)."
 											]
 										},
 										{
@@ -17076,7 +17076,7 @@
 											"page": 90,
 											"id": "278",
 											"entries": [
-												"The fountain's waters are cool, pure, refreshing\u2014and a potent magical elixir. A creature that drinks from the basin gains the benefits of both the {@spell Greater Restoration} spell (all its benefits) and the {@spell Heal} spell, and any entities possessing the drinker are forced out.",
+												"The fountain's waters are cool, pure, refreshing\u2014and a potent magical elixir. A creature that drinks from the basin gains the benefits of both the {@spell Greater Restoration|MOD} spell (all its benefits) and the {@spell Heal} spell, and any entities possessing the drinker are forced out.",
 												"Any water scooped from the basin must be drunk immediately to benefit from its properties. If bottled or removed from the fountain, the water loses its magic and turns into gravel."
 											]
 										},
@@ -17086,7 +17086,7 @@
 											"page": 90,
 											"id": "279",
 											"entries": [
-												"A creature that drinks from the fountain must succeed on a {@dc 18} Wisdom saving throw or permanently lose all desire to leave the {@area Eternal Garden|24c|x}. Fey and creatures with the Fey Ancestry trait automatically succeed on the saving throw. An affected creature resists any attempt to forcibly remove it from the garden. If the creature is removed from the garden, it is overcome with an irresistible desire to return. This effect can be removed only by a {@spell Wish} spell (such as those granted in the {@area Palace of Spires|2a9|x}, detailed later in this adventure); a carefully worded wish can free multiple creatures from the water's trance."
+												"A creature that drinks from the fountain must succeed on a {@dc 18} Wisdom saving throw or permanently lose all desire to leave the {@area Eternal Garden|24c|x}. Fey and creatures with the Fey Ancestry trait automatically succeed on the saving throw. An affected creature resists any attempt to forcibly remove it from the garden. If the creature is removed from the garden, it is overcome with an irresistible desire to return. This effect can be removed only by a {@spell Wish|MOD} spell (such as those granted in the {@area Palace of Spires|2a9|x}, detailed later in this adventure); a carefully worded wish can free multiple creatures from the water's trance."
 											]
 										},
 										{
@@ -17458,7 +17458,7 @@
 											]
 										},
 										"This is the Gardener's home. The tunnel leads into a roughly hewn stone room with terraced shelves and many soil beds on the floor. Plants, mushrooms, moss, and lichen of all kinds grow in the beds. A door in the back wall leads to a room with a moss bed and stacks of books from other worlds, all discussing botany and nature.",
-										"{@creature The Gardener|QftIS} is present the first time the characters arrive. The archfey is friendly toward the characters and curiously inquires as to their business in the domain. After some initial investigation of the characters' intentions, the Gardener offers refreshment. If the characters have behaved peacefully toward the garden's denizens, the Gardener also casts the {@spell Heroes' Feast} spell to produce a repast of delicious vegetables for the characters.",
+										"{@creature The Gardener|QftIS} is present the first time the characters arrive. The archfey is friendly toward the characters and curiously inquires as to their business in the domain. After some initial investigation of the characters' intentions, the Gardener offers refreshment. If the characters have behaved peacefully toward the garden's denizens, the Gardener also casts the {@spell Heroes' Feast|MOD} spell to produce a repast of delicious vegetables for the characters.",
 										"If the characters attack the Gardener, the archfey defends themself, all the while admonishing the characters for their rudeness and offering several chances to have a more polite discussion.",
 										{
 											"type": "entries",
@@ -17603,7 +17603,7 @@
 										{
 											"type": "item",
 											"name": "Lighting",
-											"entry": "Soft light permeates the demiplane. Light outside the palace matches that of the Eternal Garden (see the \"{@area Eternal Garden Features|252|x}\" section), while interior areas are brightly lit by {@spell Continual Flame} spells."
+											"entry": "Soft light permeates the demiplane. Light outside the palace matches that of the Eternal Garden (see the \"{@area Eternal Garden Features|252|x}\" section), while interior areas are brightly lit by {@spell Continual Flame|MOD} spells."
 										},
 										{
 											"type": "item",
@@ -18495,7 +18495,7 @@
 											"page": 96,
 											"id": "2b6",
 											"entries": [
-												"The words above the door appear written in the preferred language of whoever reads them. The doors open for a creature only if that creature approaches the doors with no weapons bared. A character can force the doors open with a successful {@dc 25} Strength ({@skill Athletics}) check or with a {@spell Knock} spell, but doing so prompts the guardians to attack."
+												"The words above the door appear written in the preferred language of whoever reads them. The doors open for a creature only if that creature approaches the doors with no weapons bared. A character can force the doors open with a successful {@dc 25} Strength ({@skill Athletics}) check or with a {@spell Knock|MOD} spell, but doing so prompts the guardians to attack."
 											]
 										}
 									]
@@ -18570,7 +18570,7 @@
 											"page": 97,
 											"id": "2bd",
 											"entries": [
-												"Juliana and Orlando are under the enchantment of the Fountain All Heal and regard the palace as their new home. Until they're freed from the domain's allure\u2014such as by a {@spell Wish} spell granted in the tomb (see {@area area P12|2ce|x})\u2014they won't entertain any notion of leaving. If the effect on them is broken, the couple entertains reasonable arguments to return home and speak to their worried families."
+												"Juliana and Orlando are under the enchantment of the Fountain All Heal and regard the palace as their new home. Until they're freed from the domain's allure\u2014such as by a {@spell Wish|MOD} spell granted in the tomb (see {@area area P12|2ce|x})\u2014they won't entertain any notion of leaving. If the effect on them is broken, the couple entertains reasonable arguments to return home and speak to their worried families."
 											]
 										},
 										{
@@ -18776,7 +18776,7 @@
 											"page": 100,
 											"id": "2d3",
 											"entries": [
-												"The true treasure of the tomb is indicated by the inscription. If a creature visits the tomb but leaves its sarcophagus undisturbed, the magic of the palace grants the creature one casting of the {@spell Wish} spell, fulfilled by the spirits of Caerwyn and Porphura on the creature's behalf. As the creature departs the tomb, a pair of joyful voices whisper to it in unison. The voices thank the creature for its respect and inform the creature that its next wish spoken aloud before it leaves the garden will be granted. A creature can gain only one wish from the tomb, no matter how many times it visits.",
+												"The true treasure of the tomb is indicated by the inscription. If a creature visits the tomb but leaves its sarcophagus undisturbed, the magic of the palace grants the creature one casting of the {@spell Wish|MOD} spell, fulfilled by the spirits of Caerwyn and Porphura on the creature's behalf. As the creature departs the tomb, a pair of joyful voices whisper to it in unison. The voices thank the creature for its respect and inform the creature that its next wish spoken aloud before it leaves the garden will be granted. A creature can gain only one wish from the tomb, no matter how many times it visits.",
 												"The tomb errs toward the spirit of a wish rather than the strict letter and doesn't twist the wisher's intent, especially if the wish is made to free a creature from the {@area Fountain All Heal's|276|x} enchanting draught. Feel free to allow wishes to be partially granted, or to simply inform a player their stated wish isn't fulfilled and they can try again.",
 												"If a creature opens the sarcophagus, the palace grants no further wishes, and any it has granted within the last 24 hours are immediately undone.",
 												"Inside the sarcophagus lie the perfectly preserved bodies of Caerwyn and Porphura in each other's arms as if only sleeping. Dressed in simple, white, linen robes, they wear matching gold rings (100 gp each). The interred lovers have no wish to return to life, and any magic used to resurrect them or speak to their corpses fails."
@@ -19214,7 +19214,7 @@
 										{
 											"type": "item",
 											"name": "Hieroglyphs",
-											"entry": "The ancient people of Bakar wrote in hieroglyphs, symbols representing letters, sounds, and words. A character can translate a passage of hieroglyphs with 10 minutes of study and a successful {@dc 13} Intelligence ({@skill History}) check. Passages in different instances of boxed text require separate checks to translate. A creature under the effect of a {@spell Comprehend Languages} spell can read hieroglyphs instantly (no check required)."
+											"entry": "The ancient people of Bakar wrote in hieroglyphs, symbols representing letters, sounds, and words. A character can translate a passage of hieroglyphs with 10 minutes of study and a successful {@dc 13} Intelligence ({@skill History}) check. Passages in different instances of boxed text require separate checks to translate. A creature under the effect of a {@spell Comprehend Languages|MOD} spell can read hieroglyphs instantly (no check required)."
 										},
 										{
 											"type": "item",
@@ -19918,7 +19918,7 @@
 												"A domed ceiling caps this well-lit room. Burning wall sconces illuminate ancient script along the walls. To the north, a twenty-foot-tall statue of Amun Sa, arms outstretched, holds an enormous altar bowl of blazing fire. A stone staircase ascends to the bowl, with hieroglyphs carved into the face of the lowest step."
 											]
 										},
-										"This room is brightly lit by {@spell Continual Flame} spells cast on wall sconces. When Amun Sa was interred, his most loyal priests dutifully locked themselves inside the pyramid's upper floors. In the brief period between Amun Sa's death and the collapse of Bakar, the people of Bakar brought food and drink to this room. They believed they were bringing offerings for the gods, but in truth, they were sending sustenance to the priests in the pyramid.",
+										"This room is brightly lit by {@spell Continual Flame|MOD} spells cast on wall sconces. When Amun Sa was interred, his most loyal priests dutifully locked themselves inside the pyramid's upper floors. In the brief period between Amun Sa's death and the collapse of Bakar, the people of Bakar brought food and drink to this room. They believed they were bringing offerings for the gods, but in truth, they were sending sustenance to the priests in the pyramid.",
 										{
 											"type": "entries",
 											"name": "Hieroglyphs",
@@ -19941,7 +19941,7 @@
 											"page": 109,
 											"id": "305",
 											"entries": [
-												"The bowl's flame gives off neither heat nor smoke. Whenever an object or creature enters the bowl, the flames surge around the object or creature, concealing it completely and teleporting it to {@area area P13|31b|x} of the pyramid's second floor. To an onlooker, the object or creature appears to be consumed by the flame, vanishing in an instant. An onlooker who succeeds on a {@dc 14} Intelligence ({@skill Arcana}) check can tell that the bowl teleported its contents somewhere else. A {@spell Detect Magic} spell reveals an aura of conjuration magic around the bowl."
+												"The bowl's flame gives off neither heat nor smoke. Whenever an object or creature enters the bowl, the flames surge around the object or creature, concealing it completely and teleporting it to {@area area P13|31b|x} of the pyramid's second floor. To an onlooker, the object or creature appears to be consumed by the flame, vanishing in an instant. An onlooker who succeeds on a {@dc 14} Intelligence ({@skill Arcana}) check can tell that the bowl teleported its contents somewhere else. A {@spell Detect Magic|MOD} spell reveals an aura of conjuration magic around the bowl."
 											]
 										}
 									]
@@ -20861,7 +20861,7 @@
 												}
 											]
 										},
-										"To deactivate the magnetic field, all the levers in the room must be reset to their downward position, at which point creatures and objects naturally fall to the floor. Casting {@spell Dispel Magic} on the ceiling deactivates the magnetic field permanently. The levers are lightweight and easily maneuvered. A creature can attempt to move a lever by hitting it with a ranged attack; each lever has Armor Class 10, and on a hit, the attack deals no damage and instead switches the lever's position."
+										"To deactivate the magnetic field, all the levers in the room must be reset to their downward position, at which point creatures and objects naturally fall to the floor. Casting {@spell Dispel Magic|MOD} on the ceiling deactivates the magnetic field permanently. The levers are lightweight and easily maneuvered. A creature can attempt to move a lever by hitting it with a ranged attack; each lever has Armor Class 10, and on a hit, the attack deals no damage and instead switches the lever's position."
 									]
 								},
 								{
@@ -20992,7 +20992,7 @@
 											"page": 112,
 											"id": "329",
 											"entries": [
-												"A leather knapsack lies on the floor next to a door. It contains a {@item Spell Scroll} of {@spell Fly}, a {@item Spell Scroll} of {@spell Fireball}, and a pouch containing 30 pp."
+												"A leather knapsack lies on the floor next to a door. It contains a {@item Spell Scroll} of {@spell Fly}, a {@item Spell Scroll} of {@spell Fireball|MOD}, and a pouch containing 30 pp."
 											]
 										},
 										{
@@ -21528,7 +21528,7 @@
 									"page": 115,
 									"id": "34d",
 									"entries": [
-										"Magical darkness fills this room. A {@spell Dispel Magic} spell cast on the darkness dispels it, as does the {@spell Illuminate|MOD} spell.",
+										"Magical darkness fills this room. A {@spell Dispel Magic|MOD} spell cast on the darkness dispels it, as does the {@spell Illuminate|MOD} spell.",
 										"A locked chest rests against the west wall. Two {@creature Black Pudding||black puddings} cling to the ceiling above it. The oozes drop from the ceiling to ambush any creature that approach the chest.",
 										{
 											"type": "entries",
@@ -24863,7 +24863,7 @@
 														{
 															"type": "item",
 															"name": "Center Landing",
-															"entry": "A 30-foot-tall, 50-foot-wide wall of flame erupts from the floor in the middle of this landing, dividing the northern and southern halves of the room. The wall is opaque and lasts for 1 minute or until dispelled by a {@spell Dispel Magic} spell ({@dc 15}). A creature that passes through the wall must make a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) fire damage on a failed save or half as much damage on a successful one."
+															"entry": "A 30-foot-tall, 50-foot-wide wall of flame erupts from the floor in the middle of this landing, dividing the northern and southern halves of the room. The wall is opaque and lasts for 1 minute or until dispelled by a {@spell Dispel Magic|MOD} spell ({@dc 15}). A creature that passes through the wall must make a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) fire damage on a failed save or half as much damage on a successful one."
 														},
 														{
 															"type": "item",
@@ -25273,7 +25273,7 @@
 											"page": 126,
 											"id": "3c1",
 											"entries": [
-												"This magic mural is a portal. A character who inspects the mural and succeeds on a {@dc 14} Intelligence ({@skill Arcana}) check can tell that the mural is magical, and a {@spell Detect Magic} spell reveals an aura of conjuration magic around it.",
+												"This magic mural is a portal. A character who inspects the mural and succeeds on a {@dc 14} Intelligence ({@skill Arcana}) check can tell that the mural is magical, and a {@spell Detect Magic|MOD} spell reveals an aura of conjuration magic around it.",
 												"Passing through the mural teleports a creature to {@area area P67|3c2|x}, thousands of feet above the pyramid. A character who touches the painting finds that their hand passes right through it, and they feel cold air on the other side. A character who sticks their head through it finds themself looking out over the desert landscape, as if through a window in the sky."
 											]
 										}
@@ -30622,7 +30622,7 @@
 											"entries": [
 												"A 20-foot-wide section of the ceiling over the skeleton contains a crushing deadfall. A character who examines the ceiling and succeeds on a {@dc 17} Wisdom ({@skill Perception}) check notices bits of decayed flesh stuck to the ceiling, which is flat and made of stone.",
 												"Whenever a creature enters the area marked on the map, the trap magically triggers. That section of the ceiling rapidly drops, crushing anything in its path. Creatures in that area must make a {@dc 17} Dexterity saving throw. On a failed save, a creature takes 55 ({@dice 10d10}) bludgeoning damage and has the {@condition prone} condition. On a successful save, it takes half as much damage only and is pushed to the nearest unoccupied space outside the trap's area. Objects wedged under the trap are destroyed. The stone then retracts into the ceiling, and the trap resets.",
-												"A successful {@spell Dispel Magic} spell ({@dc 17}) suppresses the trap and its illusions for 24 hours."
+												"A successful {@spell Dispel Magic|MOD} spell ({@dc 17}) suppresses the trap and its illusions for 24 hours."
 											]
 										},
 										{
@@ -30842,7 +30842,7 @@
 											"page": 140,
 											"id": "415",
 											"entries": [
-												"Stashed beneath the fomorians' beds are two ivory mammoth tusks (each is worth 600 gp and weighs 100 pounds), a {@item Spell Scroll} of {@spell Levitate}, and a beaten copper bowl with lapis lazuli handles, which is worth 750 gp."
+												"Stashed beneath the fomorians' beds are two ivory mammoth tusks (each is worth 600 gp and weighs 100 pounds), a {@item Spell Scroll} of {@spell Levitate|MOD}, and a beaten copper bowl with lapis lazuli handles, which is worth 750 gp."
 											]
 										}
 									]
@@ -30867,7 +30867,7 @@
 											"page": 141,
 											"id": "418",
 											"entries": [
-												"The vessel is a {@item Folding Boat} created to traverse the lake and the rivers that branch from it. In addition to its usual properties, the boat has an extra command word that functions only while the boat is within the Lost Caverns. A character who knows this extra command word (\"Shrimpkin\")\u2014discovered by casting the {@spell Identify} spell on the boat or by examining clues in the boat's intricate designs and succeeding on a {@dc 16} Intelligence ({@skill Arcana}) check\u2014can command the boat to row itself in a particular direction at a speed of 30 feet or to hold its position in defiance of the water's swiftest currents."
+												"The vessel is a {@item Folding Boat} created to traverse the lake and the rivers that branch from it. In addition to its usual properties, the boat has an extra command word that functions only while the boat is within the Lost Caverns. A character who knows this extra command word (\"Shrimpkin\")\u2014discovered by casting the {@spell Identify|MOD} spell on the boat or by examining clues in the boat's intricate designs and succeeding on a {@dc 16} Intelligence ({@skill Arcana}) check\u2014can command the boat to row itself in a particular direction at a speed of 30 feet or to hold its position in defiance of the water's swiftest currents."
 											]
 										}
 									]
@@ -30955,7 +30955,7 @@
 											"page": 141,
 											"id": "422",
 											"entries": [
-												"The remains of a {@condition petrified} adventurer stand among the stalagmites. A {@item Bag of Holding} hangs from the drab statue, which is missing its head. The bag contains a set of robes, 9 days of rations, a lacquered pipe, and a scorched {@item spellbook|PHB} containing the following spells: {@spell Darkvision}, {@spell Fog Cloud}, {@spell Grease}, {@spell Identify}, and {@spell Web}.",
+												"The remains of a {@condition petrified} adventurer stand among the stalagmites. A {@item Bag of Holding} hangs from the drab statue, which is missing its head. The bag contains a set of robes, 9 days of rations, a lacquered pipe, and a scorched {@item spellbook|PHB} containing the following spells: {@spell Darkvision|MOD}, {@spell Fog Cloud}, {@spell Grease}, {@spell Identify|MOD}, and {@spell Web|MOD}.",
 												"Piled atop the ledge above the entrance is a small heap of treasure containing 900 gp and 700 sp."
 											]
 										}
@@ -31183,7 +31183,7 @@
 													"items": [
 														"A creature native to the Plane of Earth\u2014such as one of the pechs in {@area area L6|401|x}\u2014can easily break the cage as if it were made of fragile clay.",
 														"If the dust of a slain dao is scattered over the lake, the cage instantly rusts away.",
-														"A successful {@spell Dispel Magic} ({@dc 18}) spell cast on the cage causes it to crumble."
+														"A successful {@spell Dispel Magic|MOD} ({@dc 18}) spell cast on the cage causes it to crumble."
 													]
 												},
 												"Kasdu'ul has had many years to contemplate the cage's magical construction. She might propose one of these methods to the party from inside the cage."
@@ -36633,7 +36633,7 @@
 											"page": 144,
 											"id": "444",
 											"entries": [
-												"Scattered on the floor at the far end of the chamber are 480 gp, 800 sp, twenty assorted gems worth 50 gp each, and a sealed scroll tube with a {@item Spell Scroll} of {@spell Raise Dead}.",
+												"Scattered on the floor at the far end of the chamber are 480 gp, 800 sp, twenty assorted gems worth 50 gp each, and a sealed scroll tube with a {@item Spell Scroll} of {@spell Raise Dead|MOD}.",
 												{
 													"type": "image",
 													"href": {
@@ -36866,7 +36866,7 @@
 											"page": 147,
 											"id": "459",
 											"entries": [
-												"Each of the pillars has Armor Class 17, 50 hit points, immunity to poison and psychic damage, and vulnerability to radiant damage. Destroying the pillars prevents them from emitting Abyssal energy. A {@spell Hallow} spell cleanses the pillars, accomplishing the same feat."
+												"Each of the pillars has Armor Class 17, 50 hit points, immunity to poison and psychic damage, and vulnerability to radiant damage. Destroying the pillars prevents them from emitting Abyssal energy. A {@spell Hallow|MOD} spell cleanses the pillars, accomplishing the same feat."
 											]
 										}
 									]
@@ -37051,7 +37051,7 @@
 											"page": 149,
 											"id": "464",
 											"entries": [
-												"Shaydun wears a magic necklace adorned with a small silver horseshoe. The necklace allows the creature wearing it to cast the {@spell Plane Shift} spell once, after which the necklace loses its magic.",
+												"Shaydun wears a magic necklace adorned with a small silver horseshoe. The necklace allows the creature wearing it to cast the {@spell Plane Shift|MOD} spell once, after which the necklace loses its magic.",
 												"In exchange for helping the centaurs escape the canyon, Shaydun gifts the characters her necklace. If a character uses the necklace to return to the Lost Caverns, they do so unerringly, appearing in front of {@area area G9|45a|x}."
 											]
 										}
@@ -37098,8 +37098,8 @@
 											"id": "469",
 											"entries": [
 												"A 10-foot-diameter, 20-foot-tall cylinder of magical force surrounds each pentacle, confining a creature within its bounds. Skeletons of creatures that never escaped the magical prisons dot the pentacles along the infinite hall. Fortunately for the characters, Iggwilv built a fail-safe into the pentacles when she created them ages ago in case her enemies ever tried to use them against her.",
-												"A {@spell Levitate} spell allows a creature imprisoned in one of the pentacles to rise through the prison's area of effect and up to the ceiling. This exception doesn't apply to other forms of flight, such as the {@spell Fly} spell or wings.",
-												"A character who examines the pentacle beneath them and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check notices smudges along the metal, suggesting someone traced the shape in the past. If the character traces the shape of the pentacle imprisoning them, they gain the effects of a {@spell Levitate} spell for 1 minute, with no concentration required."
+												"A {@spell Levitate|MOD} spell allows a creature imprisoned in one of the pentacles to rise through the prison's area of effect and up to the ceiling. This exception doesn't apply to other forms of flight, such as the {@spell Fly} spell or wings.",
+												"A character who examines the pentacle beneath them and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check notices smudges along the metal, suggesting someone traced the shape in the past. If the character traces the shape of the pentacle imprisoning them, they gain the effects of a {@spell Levitate|MOD} spell for 1 minute, with no concentration required."
 											]
 										},
 										{
@@ -37116,12 +37116,12 @@
 														{
 															"type": "item",
 															"name": "Dispelling the Circle",
-															"entry": "A successful {@spell Dispel Magic} spell ({@dc 15}) cast on the pentacle suppresses its magic for 1 hour, freeing the creature inside."
+															"entry": "A successful {@spell Dispel Magic|MOD} spell ({@dc 15}) cast on the pentacle suppresses its magic for 1 hour, freeing the creature inside."
 														},
 														{
 															"type": "item",
 															"name": "Levitation",
-															"entry": "A {@spell Levitate} spell allows a character to rise out of the pentacle's area of effect."
+															"entry": "A {@spell Levitate|MOD} spell allows a character to rise out of the pentacle's area of effect."
 														},
 														{
 															"type": "item",
@@ -37230,7 +37230,7 @@
 														{
 															"type": "item",
 															"name": "Dispelling the Book",
-															"entry": "A {@spell Dispel Magic} spell cast on the book suppresses its magic for 1 hour."
+															"entry": "A {@spell Dispel Magic|MOD} spell cast on the book suppresses its magic for 1 hour."
 														}
 													]
 												},
@@ -37402,7 +37402,7 @@
 											"page": 152,
 											"id": "486",
 											"entries": [
-												"This haven was made long ago by one of Iggwilv's enemies. A permanent {@spell Hallow} spell (save {@dc 17}) blankets the cave, with the following extra effect: Fiends and Undead can't see inside the cavern. The Corrupted Region feature of the greater caverns (see the \"{@area Greater Caverns Features|43c|x}\" section) doesn't extend to this area."
+												"This haven was made long ago by one of Iggwilv's enemies. A permanent {@spell Hallow|MOD} spell (save {@dc 17}) blankets the cave, with the following extra effect: Fiends and Undead can't see inside the cavern. The Corrupted Region feature of the greater caverns (see the \"{@area Greater Caverns Features|43c|x}\" section) doesn't extend to this area."
 											]
 										}
 									]
@@ -37422,7 +37422,7 @@
 											]
 										},
 										"This chamber is yet another trap devised to foil would-be plunderers. The demonic idol uses the {@creature stone golem} stat block but is carved in the likeness of a nalfeshnee. While the idol remains motionless, it's indistinguishable from an ordinary statue.",
-										"When the characters enter the chamber, a {@spell Magic Mouth} spell cast on the idol utters the following:",
+										"When the characters enter the chamber, a {@spell Magic Mouth|MOD} spell cast on the idol utters the following:",
 										{
 											"type": "insetReadaloud",
 											"id": "489",
@@ -38073,7 +38073,7 @@
 									"page": 162,
 									"id": "4b0",
 									"entries": [
-										"The ship's doors are rectangular slabs of polished metal that slide into recesses in the walls. Most doors are unlocked and can be opened by interacting with a panel beside them, but some require key cards to enter (see the \"{@area Key Cards|4b4|x}\" section). Trim on each door matches the color of the key card needed to open it. Locked doors can't be bypassed with thieves' tools, though a {@spell Knock} spell or similar magic opens them as normal."
+										"The ship's doors are rectangular slabs of polished metal that slide into recesses in the walls. Most doors are unlocked and can be opened by interacting with a panel beside them, but some require key cards to enter (see the \"{@area Key Cards|4b4|x}\" section). Trim on each door matches the color of the key card needed to open it. Locked doors can't be bypassed with thieves' tools, though a {@spell Knock|MOD} spell or similar magic opens them as normal."
 									]
 								},
 								{
@@ -43163,7 +43163,7 @@
 											"id": "546",
 											"entries": [
 												"This is a storage facility for maintenance. It contains inert cleaning compounds, towels, and weightlifting equipment.",
-												"A skeleton on the floor clutches a diary scrawled in an unknown language. If translated with a {@spell Comprehend Languages} spell or similar magic, the diary gives a first-hand account of the ship's mission and the mold outbreak (detailed in this adventure's {@area background|49b|x}) from the perspective of a maintenance worker. On the last page of the diary, the worker noted their doubts about the loyalty of the ship's machines. The skeleton also carries a {@area violet key card.|4b4|x}"
+												"A skeleton on the floor clutches a diary scrawled in an unknown language. If translated with a {@spell Comprehend Languages|MOD} spell or similar magic, the diary gives a first-hand account of the ship's mission and the mold outbreak (detailed in this adventure's {@area background|49b|x}) from the perspective of a maintenance worker. On the last page of the diary, the worker noted their doubts about the loyalty of the ship's machines. The skeleton also carries a {@area violet key card.|4b4|x}"
 											]
 										}
 									]

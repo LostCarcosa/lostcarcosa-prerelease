@@ -47,7 +47,7 @@
 							"items": {
 								"name": "Detention Orb",
 								"entries": [
-									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
+									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic|MOD} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
 								]
 							}
 						}
@@ -238,7 +238,7 @@
 							"items": {
 								"name": "Detention Orb",
 								"entries": [
-									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
+									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic|MOD} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
 								]
 							}
 						}
@@ -419,7 +419,7 @@
 						"Asteria casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell Guidance}",
+						"{@spell Guidance|MOD}",
 						"{@spell Light}",
 						"{@spell Thaumaturgy}"
 					],
@@ -427,10 +427,10 @@
 						"2e": [
 							"{@spell Bless}",
 							"{@spell Freedom of Movement}",
-							"{@spell Greater Restoration}",
-							"{@spell Plane Shift} (self only)",
-							"{@spell Protection from Evil and Good}",
-							"{@spell Revivify}"
+							"{@spell Greater Restoration|MOD}",
+							"{@spell Plane Shift|MOD} (self only)",
+							"{@spell Protection from Extraplanar Beings|MOD}",
+							"{@spell Revivify|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -625,13 +625,13 @@
 						"Aurnozci casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 20}):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Heat Metal} (7th-level version)"
 					],
 					"daily": {
 						"2e": [
 							"{@spell Darkness}",
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Hold Person}"
 						]
 					},
@@ -1770,13 +1770,13 @@
 					],
 					"will": [
 						"{@spell Druidcraft}",
-						"{@spell Pass without Trace}"
+						"{@spell Pass without Trace|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell Goodberry}",
+							"{@spell Goodberry|MOD}",
 							"{@spell Lesser Restoration}",
-							"{@spell Locate Creature}",
+							"{@spell Locate Creature|MOD}",
 							"{@spell Move Earth}",
 							"{@spell Transport via Plants}"
 						]
@@ -1835,7 +1835,7 @@
 				{
 					"name": "Petrifying Gaze {@recharge 4}",
 					"entries": [
-						"Euryale unleashes petrifying magic from her eyes in a 30-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw if it doesn't have the {@condition blinded} condition. If the saving throw fails by 5 or more, the creature has the {@condition petrified} condition. Otherwise, on a failed save, the creature takes 14 ({@damage 4d6}) force damage, begins to turn to stone, and has the {@condition restrained} condition. The {@condition restrained} creature must repeat the saving throw at the end of its next turn. On a failed save, it has the {@condition petrified} condition, and on a successful save, the effect ends on it, The petrification lasts until the creature is freed by the {@spell Greater Restoration} spell or other magic A creature can use its reaction, if available, to shut its eyes to avoid the saving throw. If the creature does so, it has the {@condition blinded} condition until the end of its next turn."
+						"Euryale unleashes petrifying magic from her eyes in a 30-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw if it doesn't have the {@condition blinded} condition. If the saving throw fails by 5 or more, the creature has the {@condition petrified} condition. Otherwise, on a failed save, the creature takes 14 ({@damage 4d6}) force damage, begins to turn to stone, and has the {@condition restrained} condition. The {@condition restrained} creature must repeat the saving throw at the end of its next turn. On a failed save, it has the {@condition petrified} condition, and on a successful save, the effect ends on it, The petrification lasts until the creature is freed by the {@spell Greater Restoration|MOD} spell or other magic A creature can use its reaction, if available, to shut its eyes to avoid the saving throw. If the creature does so, it has the {@condition blinded} condition until the end of its next turn."
 					]
 				}
 			],
@@ -1957,15 +1957,15 @@
 					],
 					"will": [
 						"{@spell Bless}",
-						"{@spell Guidance}",
+						"{@spell Guidance|MOD}",
 						"{@spell Silent Image}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell Bane}",
 							"{@spell Bestow Curse}",
-							"{@spell Divination}",
-							"{@spell Scrying} (as an action)"
+							"{@spell Divination|MOD}",
+							"{@spell Scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "wis",
@@ -1982,7 +1982,7 @@
 				{
 					"name": "Trace the Threads (1/Day)",
 					"entries": [
-						"The hag can cast the {@spell Legend Lore} spell, requiring no material components and using Wisdom as the spellcasting ability."
+						"The hag can cast the {@spell Legend Lore|MOD} spell, requiring no material components and using Wisdom as the spellcasting ability."
 					]
 				}
 			],
@@ -2153,11 +2153,11 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell Slow}"
+							"{@spell Slow|MOD}"
 						],
 						"2e": [
 							"{@spell Bestow Curse}",
-							"{@spell Dispel Magic}"
+							"{@spell Dispel Magic|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2670,7 +2670,7 @@
 						"The champion casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Mage Armor} (self only)"
 					],
 					"daily": {
@@ -2680,7 +2680,7 @@
 						],
 						"1e": [
 							"{@spell Cloudkill}",
-							"{@spell Contagion}"
+							"{@spell Contagion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2839,7 +2839,7 @@
 				{
 					"name": "Plane Shift (2/Day)",
 					"entries": [
-						"The hawk casts {@spell Plane Shift} on itself, requiring no spell components and using Wisdom as the spellcasting ability."
+						"The hawk casts {@spell Plane Shift|MOD} on itself, requiring no spell components and using Wisdom as the spellcasting ability."
 					]
 				}
 			],
@@ -3006,7 +3006,7 @@
 							"items": {
 								"name": "Detention Orb",
 								"entries": [
-									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
+									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic|MOD} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
 								]
 							}
 						}
@@ -3094,7 +3094,7 @@
 					],
 					"will": [
 						"{@spell Light}",
-						"{@spell Spare the Dying}",
+						"{@spell Spare the Dying|MOD}",
 						"{@spell Thaumaturgy}"
 					],
 					"daily": {
@@ -3103,8 +3103,8 @@
 						],
 						"1e": [
 							"{@spell Blade Barrier}",
-							"{@spell Divination}",
-							"{@spell Greater Restoration}"
+							"{@spell Divination|MOD}",
+							"{@spell Greater Restoration|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -3115,7 +3115,7 @@
 				{
 					"name": "Devotion's Call (1/Day)",
 					"entries": [
-						"The medusa can cast the {@spell Resurrection} spell, requiring no material components and using Wisdom as the spellcasting ability."
+						"The medusa can cast the {@spell Resurrection|MOD} spell, requiring no material components and using Wisdom as the spellcasting ability."
 					]
 				},
 				{
@@ -3161,7 +3161,7 @@
 				{
 					"name": "Petrifying Gaze {@recharge 4}",
 					"entries": [
-						"The medusa unleashes petrifying magic from its eyes in a 30-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw if it doesn't have the {@condition blinded} condition. If the saving throw fails by 5 or more, the creature has the {@condition petrified} condition. Otherwise, on a failed save, the creature takes 10 ({@damage 3d6}) force damage, begins to turn to stone, and has the {@condition restrained} condition. The {@condition restrained} creature must repeat the saving throw at the end of its next turn. On a failed save, it has the {@condition petrified} condition, and on a successful save, the effect ends on it. The petrification lasts until the creature is freed by the {@spell Greater Restoration} spell or other magic.",
+						"The medusa unleashes petrifying magic from its eyes in a 30-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw if it doesn't have the {@condition blinded} condition. If the saving throw fails by 5 or more, the creature has the {@condition petrified} condition. Otherwise, on a failed save, the creature takes 10 ({@damage 3d6}) force damage, begins to turn to stone, and has the {@condition restrained} condition. The {@condition restrained} creature must repeat the saving throw at the end of its next turn. On a failed save, it has the {@condition petrified} condition, and on a successful save, the effect ends on it. The petrification lasts until the creature is freed by the {@spell Greater Restoration|MOD} spell or other magic.",
 						"A creature can use its reaction, if available, to shut its eyes to avoid the saving throw. If the creature does so, it has the {@condition blinded} condition until the end of its next turn."
 					]
 				}
@@ -3317,7 +3317,7 @@
 					"daily": {
 						"1e": [
 							"{@spell Dimension Door}",
-							"{@spell Mass Suggestion}"
+							"{@spell Mass Suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -3515,14 +3515,14 @@
 						"Hulgaz casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell Charm Person}"
+						"{@spell Charm Person|MOD}"
 					],
 					"daily": {
 						"1": [
 							"{@spell Teleport}"
 						],
 						"2e": [
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Fog Cloud}"
 						]
 					},
@@ -3580,7 +3580,7 @@
 				{
 					"name": "Charm",
 					"entries": [
-						"Hulgaz uses Spellcasting to cast {@spell Charm Person}."
+						"Hulgaz uses Spellcasting to cast {@spell Charm Person|MOD}."
 					]
 				},
 				{
@@ -3695,8 +3695,8 @@
 					"daily": {
 						"1e": [
 							"{@spell Dimension Door}",
-							"{@spell Divination}",
-							"{@spell Enthrall}"
+							"{@spell Divination|MOD}",
+							"{@spell Enthrall|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -3835,8 +3835,8 @@
 							"{@spell Cure Wounds}"
 						],
 						"1e": [
-							"{@spell Divination}",
-							"{@spell Greater Restoration}"
+							"{@spell Divination|MOD}",
+							"{@spell Greater Restoration|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -4433,7 +4433,7 @@
 				{
 					"name": "Fortune Teller",
 					"entries": [
-						"Oddlewin can cast the {@spell Augury} spell as a ritual, using cards as the material component."
+						"Oddlewin can cast the {@spell Augury|MOD} spell as a ritual, using cards as the material component."
 					]
 				},
 				{
@@ -4768,12 +4768,12 @@
 					"daily": {
 						"2e": [
 							"{@spell Calm Emotions}",
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Invisibility}"
 						],
 						"1e": [
 							"{@spell Mass Cure Wounds}",
-							"{@spell Revivify}"
+							"{@spell Revivify|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -4933,7 +4933,7 @@
 							"items": {
 								"name": "Detention Orb",
 								"entries": [
-									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
+									"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic|MOD} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
 								]
 							}
 						}
@@ -5153,7 +5153,7 @@
 				{
 					"name": "Plane Shift",
 					"entries": [
-						"The riffler casts the {@spell Plane Shift} spell targeting only itself, requiring no material components and using Charisma as the spellcasting ability."
+						"The riffler casts the {@spell Plane Shift|MOD} spell targeting only itself, requiring no material components and using Charisma as the spellcasting ability."
 					]
 				}
 			],
@@ -5470,8 +5470,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell Greater Restoration}",
-							"{@spell Sending}",
+							"{@spell Greater Restoration|MOD}",
+							"{@spell Sending|MOD}",
 							"{@spell Word of Recall} (the prepared sanctuary is the Solar Bastion)"
 						]
 					},

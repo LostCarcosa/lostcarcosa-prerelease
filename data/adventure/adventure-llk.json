@@ -1642,7 +1642,7 @@
 											"id": "056",
 											"entries": [
 												"The throne is an assemblage of magical-mechanical parts backed by a standing metallic arch set with complex filigree. The armrests of the throne are set with a complicated array of instruments, though many of the controls have been stripped away. (The throne was once the control center of the archway\u2014the gate Kwalish opened to the Nine Hells, crafted from the technology of the crashed planar craft.)",
-												"A character who sits on the throne notes that many of its instruments are still operational, allowing them to track the comings and goings of the merrenoloth's ferry. If a creature seated in the throne wears the bone devil's crown and holds its scepter, that creature can attempt a {@dc 15} Intelligence ({@skill Arcana}) check to reopen the archway. Treat a successful check as if the character had cast the {@spell gate} spell to open a gate to the Nine Hells."
+												"A character who sits on the throne notes that many of its instruments are still operational, allowing them to track the comings and goings of the merrenoloth's ferry. If a creature seated in the throne wears the bone devil's crown and holds its scepter, that creature can attempt a {@dc 15} Intelligence ({@skill Arcana}) check to reopen the archway. Treat a successful check as if the character had cast the {@spell gate|MOD} spell to open a gate to the Nine Hells."
 											]
 										},
 										{
@@ -1967,7 +1967,7 @@
 							"page": 18,
 							"id": "075",
 							"entries": [
-								"The route to the treasury takes characters out across a series of ten magical floating disks\u2014all of which are suspended hundreds of feet in the open air above the valley floor. All the disks are kept active by default, unless they are specifically deactivated by one of the brains in jars in area M8. Each disk is identical to the effect created by a {@spell Tenser's floating disk} spell\u2014a circular, horizontal plane of force 3 feet in diameter and 1 inch thick. The disks are set in a line and spaced 5 feet apart. If any disks are deactivated, a not-insignificant leap is required to cross the empty space between them.",
+								"The route to the treasury takes characters out across a series of ten magical floating disks\u2014all of which are suspended hundreds of feet in the open air above the valley floor. All the disks are kept active by default, unless they are specifically deactivated by one of the brains in jars in area M8. Each disk is identical to the effect created by a {@spell Floating Disk|MOD} spell\u2014a circular, horizontal plane of force 3 feet in diameter and 1 inch thick. The disks are set in a line and spaced 5 feet apart. If any disks are deactivated, a not-insignificant leap is required to cross the empty space between them.",
 								{
 									"type": "entries",
 									"id": "076",
@@ -2991,7 +2991,7 @@
 											"page": 23,
 											"id": "095",
 											"entries": [
-												"On the ground floor of the temple tower, beneath the ooze where it fills the lower levels of the building, is a standing arch that is a match to the arch in the central abbey of the monastery ({@area area M3|04e|x}), but without the throne. If the crown and scepter from that area are worn and held by a creature within 5 feet of the arch (including a creature within an {@item Apparatus of Kwalish} or similar device), that creature can attempt a {@dc 15} Intelligence ({@skill Arcana}) check to open the archway. Treat this as if the character had cast the {@spell gate} spell to open a gate to the 222nd layer of the Abyss."
+												"On the ground floor of the temple tower, beneath the ooze where it fills the lower levels of the building, is a standing arch that is a match to the arch in the central abbey of the monastery ({@area area M3|04e|x}), but without the throne. If the crown and scepter from that area are worn and held by a creature within 5 feet of the arch (including a creature within an {@item Apparatus of Kwalish} or similar device), that creature can attempt a {@dc 15} Intelligence ({@skill Arcana}) check to open the archway. Treat this as if the character had cast the {@spell gate|MOD} spell to open a gate to the 222nd layer of the Abyss."
 											]
 										},
 										{
@@ -3005,7 +3005,7 @@
 												{
 													"type": "list",
 													"items": [
-														"{@item Spell Scroll||Spell scrolls} of {@spell animate dead}, {@i flock of familiars} (see {@adventure appendix E|LLK|7}), and {@spell greater restoration}.",
+														"{@item Spell Scroll||Spell scrolls} of {@spell animate dead}, {@i flock of familiars} (see {@adventure appendix E|LLK|7}), and {@spell greater restoration|MOD}.",
 														"One of Kwalish's completed experiments\u2014a set of clockwork-enhanced footwear that act as {@item Boots of Striding and Springing}",
 														"A collection of tiny glass statues of creatures, including a pseudodragon, an imp, and several will-o'-wisps, as well as several glass statues of hearts and brains\u2014all vitrified creatures and once-living organs. The collection is worth 2,000 gp, but is very fragile."
 													]
@@ -3196,7 +3196,7 @@
 											"id": "0a7",
 											"entries": [
 												"The suit of armor at the end of the room is clearly the focus of the lab's current experimentation, connected to various pieces of equipment by more silver wire recognizable as a form of astral cord. If the characters end the adventure on friendly terms with Kwalish, he indicates that although the {@i powered armor} is still being researched, it requires a test subject. He is thus willing to loan the armor to any character, provided they use it as their sole suit of armor and report back to him periodically so as to gauge its efficacy.",
-												"A character who accepts this offer automatically falls under the effect of a high-level {@spell geas} spell, with instructions to report back to Kwalish at least once every three levels, and to return the {@i powered armor} to the inventor if they ever desire to wear some other armor instead.",
+												"A character who accepts this offer automatically falls under the effect of a high-level {@spell geas|MOD} spell, with instructions to report back to Kwalish at least once every three levels, and to return the {@i powered armor} to the inventor if they ever desire to wear some other armor instead.",
 												"If Kwalish is missing (see the \"{@area Meeting Kwalish|0aa|x}\" section below), a character can simply don the armor themselves. However, this might lead to its own complications. See {@adventure appendix B|LLK|5} and {@adventure appendix D|LLK|7} for more information."
 											]
 										},
@@ -3833,7 +3833,7 @@
 					"page": 36,
 					"id": "0d1",
 					"entries": [
-						"Opening either of these devices (in the central abbey or the tomb of the medusa) creates the effect of casting a {@spell gate} spell. As per that spell, the characters might wish to name a specific creature from the plane the gate leads to, hoping to interact with it. Or you might have a creature Kwalish previously met through the gate arrive in response to it being opened. That creature might have knowledge to impart, a debt to repay, or a grudge to have righted. You could even have creatures from the two gates know of each another\u2014and, as with the monastery's sphinx and brains in jars\u2014attempt to work with the characters against one another.",
+						"Opening either of these devices (in the central abbey or the tomb of the medusa) creates the effect of casting a {@spell gate|MOD} spell. As per that spell, the characters might wish to name a specific creature from the plane the gate leads to, hoping to interact with it. Or you might have a creature Kwalish previously met through the gate arrive in response to it being opened. That creature might have knowledge to impart, a debt to repay, or a grudge to have righted. You could even have creatures from the two gates know of each another\u2014and, as with the monastery's sphinx and brains in jars\u2014attempt to work with the characters against one another.",
 						"Additionally, the extradimensional portal Kwalish used to open a gate to the Abyss from Daoine Gloine might be reversible. If the characters meet descendants of the city's original inhabitants, they might be asked to free the city of the ooze, perhaps in exchange for valuable lost lore. Kwalish might also ask for their aid in restoring the city to its former state.",
 						"If the undead medusa guarding area O4 is overcome, the crown and scepter recovered from the monastery can be used to open the temple gate, as noted in the adventure. A follow-up successful {@dc 15} Intelligence ({@skill Religion}) check can then trigger ritual magic that reverses the flood of ooze and sends it back to the Slime Pits. However, if this check is failed by 5 or more, the botched ritual summons forth a new plague of acidic slime\u2014so potent that it quickly melts the stone of the city away, destroying Daoine Gloine for all time.",
 						"To raise the stakes for characters attempting to activate or reverse the abyssal gate, you can also require that the character wearing the crown and holding the scepter must be in physical contact with the standing arch\u2014making it impossible to activate the gate from inside the {@item Apparatus of Kwalish} or any similar protective device."

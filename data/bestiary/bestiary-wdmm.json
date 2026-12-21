@@ -188,7 +188,7 @@
 				{
 					"name": "Staff of Frost",
 					"entries": [
-						"The staff has 10 charges. It can expend 1 or more of its charges to cast one of the following spells (save {@dc 12}): {@spell cone of cold} (5 charges), {@spell fog cloud} (1 charge), {@spell ice storm} (4 charges), or {@spell wall of ice} (4 charges). It regains {@dice 1d6 + 4} expended charges daily at dawn. If the staff expends its last charge, roll a {@dice d20}. On a 1, the staff turns to water and is destroyed."
+						"The staff has 10 charges. It can expend 1 or more of its charges to cast one of the following spells (save {@dc 12}): {@spell cone of cold} (5 charges), {@spell fog cloud} (1 charge), {@spell ice storm} (4 charges), or {@spell wall of ice|MOD} (4 charges). It regains {@dice 1d6 + 4} expended charges daily at dawn. If the staff expends its last charge, roll a {@dice d20}. On a 1, the staff turns to water and is destroyed."
 					]
 				},
 				{
@@ -404,10 +404,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -422,23 +422,23 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}",
-								"{@spell slow}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}",
+								"{@spell slow|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell blight}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell animate objects}",
+								"{@spell animate objects|MOD}",
 								"{@spell telekinesis}"
 							]
 						},
@@ -460,7 +460,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell feeblemind}",
-								"{@spell maze}"
+								"{@spell maze|MOD}"
 							]
 						},
 						"9": {
@@ -527,7 +527,7 @@
 					"daily": {
 						"1e": [
 							"{@spell alarm}",
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell gaseous form}",
 							"{@spell misty step}",
 							"{@spell passwall}",
@@ -639,7 +639,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
@@ -649,10 +649,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell identify}",
+								"{@spell detect magic|MOD}",
+								"{@spell identify|MOD}",
 								"{@spell mage armor}*",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -666,7 +666,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -674,16 +674,16 @@
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell polymorph}",
+								"{@spell polymorph|MOD}",
 								"{@spell fire shield}",
-								"{@spell stoneskin}*"
+								"{@spell stoneskin|MOD}*"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
 								"{@spell cone of cold}",
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell wall of force}"
 							]
 						},
@@ -708,7 +708,7 @@
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -1092,7 +1092,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
@@ -1102,10 +1102,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell identify}",
+								"{@spell detect magic|MOD}",
+								"{@spell identify|MOD}",
 								"{@spell mage armor}*",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -1119,7 +1119,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -1129,14 +1129,14 @@
 							"spells": [
 								"{@spell phantasmal killer}",
 								"{@spell fire shield}",
-								"{@spell stoneskin}*"
+								"{@spell stoneskin|MOD}*"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
 								"{@spell cone of cold}",
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell wall of force}"
 							]
 						},
@@ -1161,7 +1161,7 @@
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -1424,7 +1424,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell compelled duel}",
+								"{@spell compelled duel|MOD}",
 								"{@spell searing smite}"
 							]
 						},
@@ -1438,14 +1438,14 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
-								"{@spell elemental weapon}"
+								"{@spell dispel magic|MOD}",
+								"{@spell elemental weapon|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell locate creature}",
+								"{@spell locate creature|MOD}",
 								"{@spell staggering smite}"
 							]
 						},
@@ -1633,10 +1633,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -1652,9 +1652,9 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -1668,7 +1668,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -1688,7 +1688,7 @@
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate monster}",
+								"{@spell dominate monster|MOD}",
 								"{@spell power word stun}"
 							]
 						},
@@ -2048,7 +2048,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2072,7 +2072,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell dispel magic}"
+								"{@spell dispel magic|MOD}"
 							]
 						},
 						"4": {
@@ -2085,7 +2085,7 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell contagion}",
+								"{@spell contagion|MOD}",
 								"{@spell insect plague}"
 							]
 						},
@@ -2253,7 +2253,7 @@
 						"0": {
 							"spells": [
 								"{@spell dancing lights}",
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -2263,7 +2263,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
 								"{@spell silent image}"
 							]
@@ -2271,18 +2271,18 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell arcane lock}",
+								"{@spell arcane lock|MOD}",
 								"{@spell cloud of daggers}",
-								"{@spell darkvision}",
-								"{@spell knock}"
+								"{@spell darkvision|MOD}",
+								"{@spell knock|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -2290,14 +2290,14 @@
 							"spells": [
 								"{@spell confusion}",
 								"{@spell hallucinatory terrain}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell Bigby's hand}",
-								"{@spell geas}",
+								"{@spell Arcane Hand|MOD}",
+								"{@spell geas|MOD}",
 								"{@spell wall of force}"
 							]
 						},
@@ -2306,21 +2306,21 @@
 							"spells": [
 								"{@spell chain lightning}",
 								"{@spell globe of invulnerability}",
-								"{@spell programmed illusion}"
+								"{@spell programmed illusion|MOD}"
 							]
 						},
 						"7": {
 							"slots": 2,
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell symbol}",
+								"{@spell symbol|MOD}",
 								"{@spell teleport}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell maze}",
+								"{@spell maze|MOD}",
 								"{@spell mind blank}"
 							]
 						},
@@ -2328,7 +2328,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell meteor swarm}",
-								"{@spell wish}"
+								"{@spell wish|MOD}"
 							]
 						}
 					},
@@ -2344,7 +2344,7 @@
 					"name": "Special Equipment",
 					"entries": [
 						"Halaster wears a {@item robe of eyes} that lets him see in all directions, gives him darkvision out to a range of 120 feet, grants advantage on Wisdom ({@skill Perception}) checks that rely on sight, and allows him to see {@condition invisible} creatures and objects, as well as into the Ethereal Plane, out to a range of 120 feet.",
-						"Halaster wields a {@item blast scepter|WDMM} (a very rare magic item that requires attunement). It can be used as an arcane focus. Whoever is attuned to the blast scepter gains resistance to fire and lightning damage and can, as an action, use it to cast {@spell thunderwave} as a 4th-level spell (save {@dc 16}) without expending a spell slot.",
+						"Halaster wields a {@item blast scepter|WDMM} (a very rare magic item that requires attunement). It can be used as an arcane focus. Whoever is attuned to the blast scepter gains resistance to fire and lightning damage and can, as an action, use it to cast {@spell thunderwave|MOD} as a 4th-level spell (save {@dc 16}) without expending a spell slot.",
 						"Halaster also wears a horned ring (a very rare magic item that requires attunement), which allows an attuned wearer to ignore Undermountain's magical restrictions (see \"Alterations to Magic\")."
 					]
 				},
@@ -2371,7 +2371,7 @@
 				{
 					"name": "Blast Scepter",
 					"entries": [
-						"Halaster uses his blast scepter to cast {@spell thunderwave} as a 4th-level spell. Each creature in a 15-foot cube originating from him must make a {@dc 16} Constitution saving throw. On a failed save, a creature takes {@damage 5d8} thunder damage and is pushed 10 feet away. On a successful save, the creature takes half as much damage and isn't pushed"
+						"Halaster uses his blast scepter to cast {@spell thunderwave|MOD} as a 4th-level spell. Each creature in a 15-foot cube originating from him must make a {@dc 16} Constitution saving throw. On a failed save, a creature takes {@damage 5d8} thunder damage and is pushed 10 feet away. On a successful save, the creature takes half as much damage and isn't pushed"
 					]
 				}
 			],
@@ -2469,7 +2469,7 @@
 						"items": {
 							"name": "Spell Immunity",
 							"entries": [
-								"The Halaster horror is immune to the {@spell cone of cold}, {@spell disintegrate}, and {@spell fireball} spells."
+								"The Halaster horror is immune to the {@spell cone of cold}, {@spell disintegrate}, and {@spell fireball|MOD} spells."
 							]
 						}
 					}
@@ -2538,7 +2538,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The puppet is destroyed if a successful {@spell dispel magic} spell ({@dc 15}) is cast on it"
+						"The puppet is destroyed if a successful {@spell dispel magic|MOD} spell ({@dc 15}) is cast on it"
 					]
 				}
 			],
@@ -2958,9 +2958,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2986,7 +2986,7 @@
 							"spells": [
 								"{@spell animate dead}",
 								"{@spell bestow curse}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell spirit guardians}"
 							]
 						},
@@ -2994,8 +2994,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell blight}",
-								"{@spell death ward}",
-								"{@spell divination}"
+								"{@spell death ward|MOD}",
+								"{@spell divination|MOD}"
 							]
 						},
 						"5": {
@@ -3716,7 +3716,7 @@
 							"spells": [
 								"{@spell expeditious retreat}",
 								"{@spell fog cloud}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -3724,16 +3724,16 @@
 							"slots": 3,
 							"spells": [
 								"{@spell darkness}",
-								"{@spell knock}",
+								"{@spell knock|MOD}",
 								"{@spell see invisibility}",
-								"{@spell spider climb}"
+								"{@spell spider climb|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell lightning bolt}"
 							]
 						},
@@ -3741,20 +3741,20 @@
 							"slots": 3,
 							"spells": [
 								"{@spell greater invisibility}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell animate objects}",
+								"{@spell animate objects|MOD}",
 								"{@spell wall of force}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell create undead}",
+								"{@spell create undead|MOD}",
 								"{@spell flesh to stone}"
 							]
 						},
@@ -3965,8 +3965,8 @@
 							],
 							"5": [
 								{
-									"replace": "{@spell scrying}",
-									"with": "{@spell Rary's telepathic bond}"
+									"replace": "{@spell scrying|MOD}",
+									"with": "{@spell Telepathic Bond|MOD}"
 								}
 							]
 						}
@@ -5227,7 +5227,7 @@
 						"1": {
 							"slots": 3,
 							"spells": [
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -5306,7 +5306,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
 							]
@@ -5314,8 +5314,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -5331,9 +5331,9 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell haste}"
 							]
 						},
@@ -5347,9 +5347,9 @@
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell animate objects}",
-								"{@spell Bigby's hand}",
-								"{@spell scrying}"
+								"{@spell animate objects|MOD}",
+								"{@spell Arcane Hand|MOD}",
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -5526,7 +5526,7 @@
 							"4": [
 								{
 									"replace": "{@spell banishment}",
-									"with": "{@spell Otiluke's Resilient Sphere}"
+									"with": "{@spell Resilient Sphere|MOD}"
 								}
 							]
 						}
@@ -5952,7 +5952,7 @@
 							"4": [
 								{
 									"replace": "{@spell banishment}",
-									"with": "{@spell locate creature}"
+									"with": "{@spell locate creature|MOD}"
 								}
 							]
 						}

@@ -1019,7 +1019,7 @@
 										{
 											"type": "item",
 											"name": "Death Ray:",
-											"entry": "{@spell circle of death} (10-foot-radius sphere; {@dice 4d6} necrotic damage to all creatures in the area), {@spell feeblemind}"
+											"entry": "{@spell circle of death|MOD} (10-foot-radius sphere; {@dice 4d6} necrotic damage to all creatures in the area), {@spell feeblemind}"
 										},
 										{
 											"type": "item",
@@ -1029,12 +1029,12 @@
 										{
 											"type": "item",
 											"name": "Enervation Ray:",
-											"entry": "{@spell create undead} (usable regardless of the time of day), {@spell polymorph} (1 minute)"
+											"entry": "{@spell create undead|MOD} (usable regardless of the time of day), {@spell polymorph|MOD} (1 minute)"
 										},
 										{
 											"type": "item",
 											"name": "Fear Ray:",
-											"entry": "{@spell gaseous form} (self or willing creature only), {@spell moonbeam}"
+											"entry": "{@spell gaseous form} (self or willing creature only), {@spell moonbeam|MOD}"
 										},
 										{
 											"type": "item",
@@ -1044,7 +1044,7 @@
 										{
 											"type": "item",
 											"name": "Petrification Ray:",
-											"entry": "{@spell Otto's irresistible dance} (1 minute), {@spell wall of ice} (1 minute; one 10-foot-square panel)"
+											"entry": "{@spell Irresistible Dance|MOD} (1 minute), {@spell wall of ice|MOD} (1 minute; one 10-foot-square panel)"
 										},
 										{
 											"type": "item",
@@ -1054,12 +1054,12 @@
 										{
 											"type": "item",
 											"name": "Slowing Ray:",
-											"entry": "{@spell bestow curse} (1 minute), {@spell sleet storm} (one 10-foot-cube)"
+											"entry": "{@spell bestow curse} (1 minute), {@spell sleet storm|MOD} (one 10-foot-cube)"
 										},
 										{
 											"type": "item",
 											"name": "Telekinesis Ray:",
-											"entry": "{@spell geas} (1 hour), {@spell wall of force} (1 minute; one 10-foot-square panel)"
+											"entry": "{@spell geas|MOD} (1 hour), {@spell wall of force} (1 minute; one 10-foot-square panel)"
 										}
 									]
 								}
@@ -4821,11 +4821,11 @@
 													"style": "list-no-bullets",
 													"items": [
 														"1st level (4 slots): {@spell false life}, {@spell inflict wounds}",
-														"2nd level (3 slots): {@spell gentle repose}, {@spell ray of enfeeblement}",
-														"3rd level (3 slots): {@spell animate dead} {@spell revivify}, {@spell speak with dead}",
-														"4th level (3 slots): {@spell blight}, {@spell death ward}",
-														"5th level (2 slots): {@spell contagion}, {@spell raise dead}",
-														"6th level (1 slot): {@spell circle of death}"
+														"2nd level (3 slots): {@spell gentle repose|MOD}, {@spell ray of enfeeblement}",
+														"3rd level (3 slots): {@spell animate dead} {@spell revivify|MOD}, {@spell speak with dead}",
+														"4th level (3 slots): {@spell blight}, {@spell death ward|MOD}",
+														"5th level (2 slots): {@spell contagion|MOD}, {@spell raise dead|MOD}",
+														"6th level (1 slot): {@spell circle of death|MOD}"
 													]
 												}
 											],
@@ -4842,9 +4842,9 @@
 													"style": "list-no-bullets",
 													"items": [
 														"1st level (4 slots): {@spell entangle}, {@spell speak with animals}",
-														"2nd level (3 slots): {@spell flaming sphere}, {@spell moonbeam}, {@spell spike growth}",
+														"2nd level (3 slots): {@spell flaming sphere}, {@spell moonbeam|MOD}, {@spell spike growth}",
 														"3rd level (3 slots): {@spell call lightning}, {@spell plant growth}",
-														"4th level (3 slots): {@spell dominate beast}, {@spell grasping vine}",
+														"4th level (3 slots): {@spell dominate beast}, {@spell grasping vine|MOD}",
 														"5th level (2 slots): {@spell insect plague}, {@spell tree stride}",
 														"6th level (1 slot): {@spell wall of thorns}"
 													]
@@ -4863,11 +4863,11 @@
 													"style": "list-no-bullets",
 													"items": [
 														"1st level (4 slots): {@spell bane}, {@spell bless}",
-														"2nd level (3 slots): {@spell augury}, {@spell detect thoughts}",
-														"3rd level (3 slots): {@spell clairvoyance}, {@spell dispel magic}, {@spell nondetection}",
-														"4th level (3 slots): {@spell arcane eye}, {@spell locate creature}",
-														"5th level (2 slots): {@spell geas}, {@spell legend lore}",
-														"6th level (1 slot): {@spell true seeing}"
+														"2nd level (3 slots): {@spell augury|MOD}, {@spell detect thoughts}",
+														"3rd level (3 slots): {@spell clairvoyance|MOD}, {@spell dispel magic|MOD}, {@spell nondetection|MOD}",
+														"4th level (3 slots): {@spell arcane eye}, {@spell locate creature|MOD}",
+														"5th level (2 slots): {@spell geas|MOD}, {@spell legend lore|MOD}",
+														"6th level (1 slot): {@spell true seeing|MOD}"
 													]
 												}
 											],
@@ -6335,7 +6335,7 @@
 							"page": 75,
 							"entries": [
 								"The \"writing\" of mind flayers, known as Qualith, isn't as simple as a set of symbols representing sounds or ideas. An inscription in Qualith captures the thoughts of its creator and psionically transmits the thoughts to a mind flayer who later reads the inscription by touching it with its tentacles. Mind flayers write in Qualith by psionically imprinting their messages on nonmagical, nonliving material they grasp or caress with their tentacles. The imprinting causes imperceptible surface changes to the object, and abrasion or degradation of the material can cause the inscription to fade and fail.",
-								"An expression in Qualith is made up of four-line stanzas packed into interlocking blocks, creating complex patterns that are indecipherable by other creatures. Someone that touches a Qualith inscription, however, can receive fragmentary insight into the multilayered thoughts contained within it. A non-illithid that wants to understand a Qualith inscription can make an Intelligence check (DC based on the complexity of the contained thoughts) to try to derive some of the inscription's meaning. Multiple successful attempts might uncover different aspects about the illithid author, its intended meaning, and its intended audience. A failed attempt results in a crushing headache and, in extreme cases, madness. A {@spell comprehend languages} spell provides understanding of the inscription roughly equivalent to what a mind flayer would get from it."
+								"An expression in Qualith is made up of four-line stanzas packed into interlocking blocks, creating complex patterns that are indecipherable by other creatures. Someone that touches a Qualith inscription, however, can receive fragmentary insight into the multilayered thoughts contained within it. A non-illithid that wants to understand a Qualith inscription can make an Intelligence check (DC based on the complexity of the contained thoughts) to try to derive some of the inscription's meaning. Multiple successful attempts might uncover different aspects about the illithid author, its intended meaning, and its intended audience. A failed attempt results in a crushing headache and, in extreme cases, madness. A {@spell comprehend languages|MOD} spell provides understanding of the inscription roughly equivalent to what a mind flayer would get from it."
 							],
 							"id": "125"
 						},

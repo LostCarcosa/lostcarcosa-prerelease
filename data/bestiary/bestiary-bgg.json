@@ -796,7 +796,7 @@
 						"The giant casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 20}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}",
 						"{@spell minor illusion}"
@@ -951,7 +951,7 @@
 						"The giant casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}"
 					],
@@ -2266,13 +2266,13 @@
 						"The giant casts one of the following spells, using Intelligence as the spellcasting ability:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage armor}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell speak with dead}",
-							"{@spell Tenser's floating disk}"
+							"{@spell Floating Disk|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2942,8 +2942,8 @@
 					"daily": {
 						"1e": [
 							"{@spell create or destroy water}",
-							"{@spell detect magic}",
-							"{@spell pass without trace}"
+							"{@spell detect magic|MOD}",
+							"{@spell pass without trace|MOD}"
 						]
 					},
 					"ability": "int",
@@ -3099,7 +3099,7 @@
 					"daily": {
 						"1e": [
 							"{@spell commune with nature} (as an action)",
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell disguise self}"
 						]
 					},
@@ -3243,10 +3243,10 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell disguise self}",
-							"{@spell dispel magic}",
-							"{@spell polymorph}"
+							"{@spell dispel magic|MOD}",
+							"{@spell polymorph|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -3660,7 +3660,7 @@
 				{
 					"name": "Soul Taker",
 					"entries": [
-						"A Giant or a Humanoid that is reduced to 0 hit points by the hellion dies, and its soul rises as a lemure (see the Monster Manual) on Avernus, one of the Nine Hells, in {@dice 1d4} hours. If the creature isn't revived before then, it can be restored to life only by a {@spell wish} spell or by killing the lemure and casting true resurrection on the creature's original body."
+						"A Giant or a Humanoid that is reduced to 0 hit points by the hellion dies, and its soul rises as a lemure (see the Monster Manual) on Avernus, one of the Nine Hells, in {@dice 1d4} hours. If the creature isn't revived before then, it can be restored to life only by a {@spell wish|MOD} spell or by killing the lemure and casting true resurrection on the creature's original body."
 					]
 				}
 			],
@@ -4172,9 +4172,9 @@
 						"1e": [
 							"{@spell chain lightning}",
 							"{@spell cone of cold} (6th-level version)",
-							"{@spell fireball} (6th-level version)",
+							"{@spell fireball|MOD} (6th-level version)",
 							"{@spell fly}",
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int",
@@ -4299,15 +4299,15 @@
 						"The fomorian casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell mage hand}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell detect thoughts}",
-							"{@spell suggestion}",
+							"{@spell suggestion|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -5295,7 +5295,7 @@
 				{
 					"name": "Lynx's Sight (1/Day)",
 					"entries": [
-						"The lynx can cast {@spell clairvoyance}, requiring no spell components and using Wisdom as the spellcasting ability."
+						"The lynx can cast {@spell clairvoyance|MOD}, requiring no spell components and using Wisdom as the spellcasting ability."
 					]
 				},
 				{
@@ -5945,7 +5945,7 @@
 					],
 					"will": [
 						"{@spell druidcraft}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -8887,17 +8887,17 @@
 						"The giant casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 21}, {@hit 13} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell control water}",
 							"{@spell control weather} (as an action)",
-							"{@spell dispel magic}",
-							"{@spell plane shift}",
-							"{@spell sending}",
-							"{@spell time stop}"
+							"{@spell dispel magic|MOD}",
+							"{@spell plane shift|MOD}",
+							"{@spell sending|MOD}",
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -8926,7 +8926,7 @@
 				{
 					"name": "Scrying (Requires Storm Rune)",
 					"entries": [
-						"The giant can use its crystal ball to cast the {@spell scrying} spell (save {@dc 17})."
+						"The giant can use its crystal ball to cast the {@spell scrying|MOD} spell (save {@dc 17})."
 					]
 				},
 				{
@@ -9079,7 +9079,7 @@
 						"The herald casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 21}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell mage hand} (the hand is invisible)"
 					],
@@ -9087,7 +9087,7 @@
 						"1e": [
 							"{@spell control water}",
 							"{@spell control weather} (as an action)",
-							"{@spell sending}"
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",

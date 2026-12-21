@@ -2506,7 +2506,7 @@
 							"name": "Inside the House",
 							"page": 45,
 							"entries": [
-								"House Dimir has a clandestine aspect hidden from all but its most important members. The guildmaster, {@creature Lazav|GGR}, and his direct contacts guide and manipulate the covert operations of the guild. Members of House Dimir ultimately receive their orders from this source without having any idea of who issued the order or why. Messages to agents are funneled through thought strands (see \"Spell: {@spell Encode Thoughts|GGR}\" later in this section) and telepathic couriers.",
+								"House Dimir has a clandestine aspect hidden from all but its most important members. The guildmaster, {@creature Lazav|GGR}, and his direct contacts guide and manipulate the covert operations of the guild. Members of House Dimir ultimately receive their orders from this source without having any idea of who issued the order or why. Messages to agents are funneled through thought strands (see \"Spell: {@spell Encode Thoughts|MOD}\" later in this section) and telepathic couriers.",
 								"By design, you don't have much interaction with other members of your guild. You might never meet your primary guild contact face to face, instead receiving assignments and sending reports by way of secret message drops and codes.",
 								{
 									"type": "entries",
@@ -4868,7 +4868,7 @@
 									"name": "Sewers",
 									"page": 102,
 									"entries": [
-										"A vast, winding sewer network runs under the Tenth District, lit by {@spell continual flame} spells. Some of the tunnels are simply storm sewers, meant to carry rainwater (and the debris it washes from the streets) into great cisterns, where it is purified and sent into the pipes in the plumbing system that serves Ravnica's nicer neighborhoods. Others carry waste and refuse out of those neighborhoods, depositing it in different cisterns or dumping it into the subterranean oceans of the undercity."
+										"A vast, winding sewer network runs under the Tenth District, lit by {@spell continual flame|MOD} spells. Some of the tunnels are simply storm sewers, meant to carry rainwater (and the debris it washes from the streets) into great cisterns, where it is purified and sent into the pipes in the plumbing system that serves Ravnica's nicer neighborhoods. Others carry waste and refuse out of those neighborhoods, depositing it in different cisterns or dumping it into the subterranean oceans of the undercity."
 									],
 									"id": "0e9"
 								},
@@ -11269,12 +11269,12 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"Cantrips (at will): {@spell friends}, {@spell mage hand}, {@spell message}",
+												"Cantrips (at will): {@spell friends}, {@spell mage hand}, {@spell message|MOD}",
 												"1st level (4 slots): {@spell command}, {@spell ensnaring strike}, {@spell shield}",
-												"2nd level (3 slots): {@spell calm emotions}, {@spell hold person}, {@spell suggestion}",
-												"3rd level (3 slots): {@spell clairvoyance}, {@spell counterspell}, {@spell dispel magic}",
-												"4th level (3 slots): {@spell banishment}, {@spell divination}",
-												"5th level (1 slot): {@spell dominate person}"
+												"2nd level (3 slots): {@spell calm emotions}, {@spell hold person}, {@spell suggestion|MOD}",
+												"3rd level (3 slots): {@spell clairvoyance|MOD}, {@spell counterspell|MOD}, {@spell dispel magic|MOD}",
+												"4th level (3 slots): {@spell banishment}, {@spell divination|MOD}",
+												"5th level (1 slot): {@spell dominate person|MOD}"
 											]
 										},
 										{

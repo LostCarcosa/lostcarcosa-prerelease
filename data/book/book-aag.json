@@ -369,7 +369,7 @@
 											"page": 17,
 											"id": "05b",
 											"entries": [
-												"Although nonmagical fire cannot exist in the vacuum of Wildspace, magical fire (such as that created by a {@spell fireball} spell) does burn in a vacuum. Magical fire does not cause objects to burst into flame, however, because there is no air to make ignition possible."
+												"Although nonmagical fire cannot exist in the vacuum of Wildspace, magical fire (such as that created by a {@spell fireball|MOD} spell) does burn in a vacuum. Magical fire does not cause objects to burst into flame, however, because there is no air to make ignition possible."
 											]
 										}
 									]
@@ -459,7 +459,7 @@
 							"height": 1100,
 							"credit": "CoupleOfKooks"
 						},
-						"Wildspace is where the Astral Plane overlaps with the Material Plane. Creatures and objects in Wildspace age normally and exist on both planes simultaneously. This overlap enables creatures to use spells such as {@spell teleport} and {@spell teleportation circle} to travel from Wildspace to a nearby world, or vice versa.",
+						"Wildspace is where the Astral Plane overlaps with the Material Plane. Creatures and objects in Wildspace age normally and exist on both planes simultaneously. This overlap enables creatures to use spells such as {@spell teleport} and {@spell teleportation circle|MOD} to travel from Wildspace to a nearby world, or vice versa.",
 						"Diagram 2.2 illustrates how the Astral Sea surrounds all the Wildspace systems, as well as the astral dominions of gods and the floating remains of dead gods (see the \"Astral Dominions and Dead Gods\" sidebar). Many Wildspace systems have names; for example, Realmspace is a Wildspace system that contains, among other things, the planet Toril\u2014home of the Forgotten Realms setting.",
 						"The following sections describe how astral travelers can get from one Wildspace system to another, as well as features of the Astral Plane that are likely to come into play.",
 						{
@@ -971,7 +971,7 @@
 													"1,000 gp"
 												],
 												[
-													"{@spell Legend lore}",
+													"{@spell Legend lore|MOD}",
 													"1,500 gp"
 												],
 												[
@@ -979,7 +979,7 @@
 													"150 gp"
 												],
 												[
-													"{@spell Raise dead}",
+													"{@spell Raise dead|MOD}",
 													"2,000 gp"
 												],
 												[
@@ -987,7 +987,7 @@
 													"250 gp"
 												],
 												[
-													"{@spell Scrying}",
+													"{@spell Scrying|MOD}",
 													"1,000 gp"
 												]
 											]

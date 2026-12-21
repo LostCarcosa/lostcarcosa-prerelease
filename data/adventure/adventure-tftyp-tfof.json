@@ -659,7 +659,7 @@
 							"name": "Vanquish the Orc Raiders",
 							"page": 34,
 							"entries": [
-								"In the mining town of Blasingdell, the characters learn that orc raiders have been pillaging isolated farmsteads and camps in the hills north of the town. The local militia captured an orc warrior left for dead by its comrades and brought it back for questioning. Under the influence of a {@spell charm person} spell, the orc divulged the location of the monsters' lair, a lonely hill called the Stone Tooth. The mayor offers a bounty of 25 gp per orc, dead or alive, and the gratitude of the townsfolk to any who can permanently end the threat.",
+								"In the mining town of Blasingdell, the characters learn that orc raiders have been pillaging isolated farmsteads and camps in the hills north of the town. The local militia captured an orc warrior left for dead by its comrades and brought it back for questioning. Under the influence of a {@spell charm person|MOD} spell, the orc divulged the location of the monsters' lair, a lonely hill called the Stone Tooth. The mayor offers a bounty of 25 gp per orc, dead or alive, and the gratitude of the townsfolk to any who can permanently end the threat.",
 								{
 									"type": "inset",
 									"name": "The Mining Town of Blasingdell",
@@ -8129,7 +8129,7 @@
 											"page": 45,
 											"entries": [
 												"{@creature Kaarghaz|TftYP} is a 4th-level spellcaster. His spellcasting ability is Charisma (spell save {@dc 12}, +4 to hit with spell attacks). He knows the following sorcerer spells:",
-												"Cantrips (at will): {@spell fire bolt}, {@spell mage hand}, {@spell poison spray}, {@spell prestidigitation}, {@spell ray of frost}",
+												"Cantrips (at will): {@spell fire bolt|MOD}, {@spell mage hand}, {@spell poison spray}, {@spell prestidigitation}, {@spell ray of frost}",
 												"1st level (6 slots): {@spell burning hands}, {@spell shield}, {@spell sleep}",
 												"2nd level (3 slots): {@spell invisibility}, {@spell scorching ray}",
 												"If the characters make a lot of noise or tip off their presence in some other way, {@creature Kaarghaz|TftYP} begins this encounter {@condition invisible} (see below). Otherwise, read:",
@@ -11329,7 +11329,7 @@
 											"page": 52,
 											"entries": [
 												"The secret door behind the east statue is well hidden, requiring a successful {@dc 18} Wisdom ({@skill Perception}) check to spot. If the characters detected the faint trail that leads there, a successful {@dc 10} Wisdom ({@skill Perception}) check locates the door. Beyond is a flight of stone stairs that leads upward.",
-												"The stairs have been warded with a magical alarm. When a creature ascends past the halfway point of the staircase, a {@spell magic mouth} spell calls out in Dwarvish, \"Alert! Alert! Intruders approach!\" This sound warns the duergar guards in area 36."
+												"The stairs have been warded with a magical alarm. When a creature ascends past the halfway point of the staircase, a {@spell magic mouth|MOD} spell calls out in Dwarvish, \"Alert! Alert! Intruders approach!\" This sound warns the duergar guards in area 36."
 											],
 											"id": "101"
 										}
@@ -11362,7 +11362,7 @@
 											"name": "Creatures",
 											"page": 52,
 											"entries": [
-												"Two {@creature duergar} guards and Ghared, a {@creature duergar spy|TftYP} (see {@adventure appendix B|TftYP-THSoT|3}), stand watch here. Unless the party climbed the stairs from area 35 without triggering the {@spell magic mouth}, the duergar are {@condition invisible}."
+												"Two {@creature duergar} guards and Ghared, a {@creature duergar spy|TftYP} (see {@adventure appendix B|TftYP-THSoT|3}), stand watch here. Unless the party climbed the stairs from area 35 without triggering the {@spell magic mouth|MOD}, the duergar are {@condition invisible}."
 											],
 											"id": "105"
 										},
@@ -11443,7 +11443,7 @@
 															"page": 53,
 															"entries": [
 																"{@creature Snurrevin|TftYP} is a 3rd-level spellcaster. His spellcasting ability is Intelligence (spell save {@dc 12}, +4 to hit with spell attacks). He has the following wizard spells prepared:",
-																"Cantrips (at will): {@spell fire bolt}, {@spell mage hand}, {@spell minor illusion}, {@spell shocking grasp}",
+																"Cantrips (at will): {@spell fire bolt|MOD}, {@spell mage hand}, {@spell minor illusion}, {@spell shocking grasp}",
 																"1st level (4 slots): {@spell color spray}, {@spell shield}, {@spell silent image}",
 																"2nd level (2 slots): {@spell hold person}, {@spell shatter}"
 															],
@@ -11697,7 +11697,7 @@
 											"name": "Treasure",
 											"page": 55,
 											"entries": [
-												"The orcs looted the shrine after the fall of Khundrukar, but two members of the previous expedition fell to the undead defenders with valuables in their possession. Under a scattering of bones near the altar can be found a sack that holds 280 gp and a bone case that contains a {@item spell scroll} of {@spell web} and a {@item spell scroll} of {@spell spider climb}."
+												"The orcs looted the shrine after the fall of Khundrukar, but two members of the previous expedition fell to the undead defenders with valuables in their possession. Under a scattering of bones near the altar can be found a sack that holds 280 gp and a bone case that contains a {@item spell scroll} of {@spell web|MOD} and a {@item spell scroll} of {@spell spider climb|MOD}."
 											],
 											"id": "128"
 										}

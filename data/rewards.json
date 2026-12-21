@@ -81,7 +81,7 @@
 			],
 			"entries": [
 				"{@i Piety 3+ Athreos trait}",
-				"Your life is intertwined with the fate of the dead. You can cast {@spell gentle repose} with this trait, requiring no material components, a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell."
+				"Your life is intertwined with the fate of the dead. You can cast {@spell gentle repose|MOD} with this trait, requiring no material components, a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell."
 			]
 		},
 		{
@@ -153,7 +153,7 @@
 				}
 			],
 			"entries": [
-				"When you activate this charm, you can cast the {@spell hold person} (3rd-level version), {@spell command}, or {@spell counterspell} spell. The charm vanishes after you activate it."
+				"When you activate this charm, you can cast the {@spell hold person} (3rd-level version), {@spell command}, or {@spell counterspell|MOD} spell. The charm vanishes after you activate it."
 			]
 		},
 		{
@@ -585,7 +585,7 @@
 			"page": 232,
 			"type": "Boon",
 			"entries": [
-				"When you gain this boon, choose a plane of existence other than the Material Plane. You can now use an action to cast the {@spell plane shift} spell (no spell slot or components required), targeting yourself only, and travel to the chosen plane, or from that plane back to the Material Plane. Once you use this boon, you can't use it again until you finish a short rest."
+				"When you gain this boon, choose a plane of existence other than the Material Plane. You can now use an action to cast the {@spell plane shift|MOD} spell (no spell slot or components required), targeting yourself only, and travel to the chosen plane, or from that plane back to the Material Plane. Once you use this boon, you can't use it again until you finish a short rest."
 			]
 		},
 		{
@@ -723,7 +723,7 @@
 				}
 			],
 			"entries": [
-				"You have immunity to lightning and thunder damage. You can also cast {@spell thunderwave} (save {@dc 15}) at will, without using a spell slot or any components."
+				"You have immunity to lightning and thunder damage. You can also cast {@spell thunderwave|MOD} (save {@dc 15}) at will, without using a spell slot or any components."
 			]
 		},
 		{
@@ -1183,7 +1183,7 @@
 				}
 			],
 			"entries": [
-				"This charm allows you to cast the {@spell darkvision} spell as an action, no components required. Once used three times, the charm goes away."
+				"This charm allows you to cast the {@spell darkvision|MOD} spell as an action, no components required. Once used three times, the charm goes away."
 			]
 		},
 		{
@@ -1496,7 +1496,7 @@
 				}
 			],
 			"entries": [
-				"This charm has 6 charges. You can use an action to expend some of its charges to cast one of the following spells: {@spell greater restoration} (4 charges) or {@spell lesser restoration} (2 charges). Once all its charges have been expended, the charm vanishes from you."
+				"This charm has 6 charges. You can use an action to expend some of its charges to cast one of the following spells: {@spell greater restoration|MOD} (4 charges) or {@spell lesser restoration} (2 charges). Once all its charges have been expended, the charm vanishes from you."
 			]
 		},
 		{
@@ -1553,7 +1553,7 @@
 				}
 			],
 			"entries": [
-				"This charm allows you to cast the {@spell sending} spell as an action, no components required. Once used, this charm vanishes from you."
+				"This charm allows you to cast the {@spell sending|MOD} spell as an action, no components required. Once used, this charm vanishes from you."
 			]
 		},
 		{
@@ -1620,7 +1620,7 @@
 				}
 			],
 			"entries": [
-				"You can cast {@spell Otiluke's Resilient Sphere}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). Once used three times, the charm vanishes from you."
+				"You can cast {@spell Resilient Sphere|MOD}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). Once used three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -1641,7 +1641,7 @@
 				}
 			],
 			"entries": [
-				"You can cast {@spell Clairvoyance} as an action, without using a spell slot and requiring no material components. Once used three times, the charm vanishes."
+				"You can cast {@spell Clairvoyance|MOD} as an action, without using a spell slot and requiring no material components. Once used three times, the charm vanishes."
 			]
 		},
 		{
@@ -1721,7 +1721,7 @@
 				}
 			],
 			"entries": [
-				"This charm allows you to cast the {@spell heroes' feast} spell as an action, no components required. Once used, this charm goes away."
+				"This charm allows you to cast the {@spell heroes' feast|MOD} spell as an action, no components required. Once used, this charm goes away."
 			]
 		},
 		{
@@ -1856,7 +1856,7 @@
 				}
 			],
 			"entries": [
-				"You can cast {@spell Mislead}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). When you cast the spell in this way, it lasts its full duration with no concentration required. Once used three times, the charm vanishes from you."
+				"You can cast {@spell Mislead|MOD}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). When you cast the spell in this way, it lasts its full duration with no concentration required. Once used three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -1878,7 +1878,7 @@
 				}
 			],
 			"entries": [
-				"You can cast {@spell Divination}, requiring no material components and using your Intelligence as the spellcasting ability. Once you cast the spell three times, the charm vanishes from you."
+				"You can cast {@spell Divination|MOD}, requiring no material components and using your Intelligence as the spellcasting ability. Once you cast the spell three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -2037,7 +2037,7 @@
 				}
 			],
 			"entries": [
-				"As an action, you can cast {@spell Dispel Magic}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). If you successfully end any spells with it, you gain {@dice 1d6} {@book temporary hit points|PHB|9|Temporary Hit Points} for each spell level of the highest-level spell ended. Once used three times, the charm vanishes from you."
+				"As an action, you can cast {@spell Dispel Magic|MOD}, requiring no spell components and using your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice). If you successfully end any spells with it, you gain {@dice 1d6} {@book temporary hit points|PHB|9|Temporary Hit Points} for each spell level of the highest-level spell ended. Once used three times, the charm vanishes from you."
 			]
 		},
 		{
@@ -2119,7 +2119,7 @@
 				}
 			],
 			"entries": [
-				"This charm allows you to cast the {@spell vicious mockery} cantrip (5th-level version; save {@dc 15}) as an action. Once used three times, this charm vanishes from you."
+				"This charm allows you to cast the {@spell vicious mockery|MOD} cantrip (5th-level version; save {@dc 15}) as an action. Once used three times, this charm vanishes from you."
 			]
 		},
 		{
@@ -2215,7 +2215,7 @@
 			"page": 192,
 			"type": "Charm",
 			"entries": [
-				"Dahlver-Nar's gift is the power to live many lives. Upon receiving this dark gift, the beneficiary instantly reincarnates when it dies, as though it was the target of a {@spell reincarnate} spell. The new body appears within 10 feet of the old one. After it has been used three times, the dark gift vanishes.",
+				"Dahlver-Nar's gift is the power to live many lives. Upon receiving this dark gift, the beneficiary instantly reincarnates when it dies, as though it was the target of a {@spell reincarnate|MOD} spell. The new body appears within 10 feet of the old one. After it has been used three times, the dark gift vanishes.",
 				"The beneficiary of this dark gift loses all of its teeth until it reincarnates for the third and final time."
 			]
 		},
@@ -2245,7 +2245,7 @@
 			"page": 191,
 			"type": "Charm",
 			"entries": [
-				"Fekre's gift is the power of spreading disease. This dark gift allows its beneficiary to cast the {@spell contagion} spell as an action. After it has been used three times, the dark gift vanishes.",
+				"Fekre's gift is the power of spreading disease. This dark gift allows its beneficiary to cast the {@spell contagion|MOD} spell as an action. After it has been used three times, the dark gift vanishes.",
 				"The beneficiary of this dark gift reeks of filth."
 			]
 		},
@@ -2265,7 +2265,7 @@
 			"page": 193,
 			"type": "Charm",
 			"entries": [
-				"Khirad's gift is the power of divination. This gift allows its beneficiary to cast the {@spell scrying} spell as an action. After it has been used three times, the dark gift vanishes.",
+				"Khirad's gift is the power of divination. This gift allows its beneficiary to cast the {@spell scrying|MOD} spell as an action. After it has been used three times, the dark gift vanishes.",
 				"The beneficiary's voice becomes a low whisper, and its smile becomes cruel and evil."
 			]
 		},
@@ -2305,7 +2305,7 @@
 			"page": 192,
 			"type": "Charm",
 			"entries": [
-				"Shami-Amourae's gift is the power of persuasion. This dark gift allows its beneficiary to cast the {@spell suggestion} spell as an action, and saving throws against the spell have disadvantage. After it has been used three times, the dark gift vanishes.",
+				"Shami-Amourae's gift is the power of persuasion. This dark gift allows its beneficiary to cast the {@spell suggestion|MOD} spell as an action, and saving throws against the spell have disadvantage. After it has been used three times, the dark gift vanishes.",
 				"The beneficiary of this dark gift gains an extra finger on each hand, as well as the following flaw: \"I can't get enough pleasure. I desire others to create beauty for me at all times.\""
 			]
 		},
@@ -2315,7 +2315,7 @@
 			"page": 192,
 			"type": "Charm",
 			"entries": [
-				"Sykane's gift is the power to raise the recently deceased. This dark gift allows its beneficiary to cast the {@spell raise dead} spell as an action. After it has been used three times, the dark gift vanishes.",
+				"Sykane's gift is the power to raise the recently deceased. This dark gift allows its beneficiary to cast the {@spell raise dead|MOD} spell as an action. After it has been used three times, the dark gift vanishes.",
 				"As soon as this dark gift is received, the beneficiary's eyes glow a sickly yellow until the dark gift vanishes. The beneficiary also gains the following flaw: \"If I help someone, I expect payment in return.\""
 			]
 		},
@@ -2421,7 +2421,7 @@
 			],
 			"entries": [
 				"You gain the aid of a draconic familiar, which might be a splinter of the consciousness of a dragon that invested you with power.",
-				"You can cast the {@spell find familiar} spell as a ritual without using any material components. When you cast the spell in this way, your familiar always takes the form of a {@creature pseudodragon}.",
+				"You can cast the {@spell find familiar|MOD} spell as a ritual without using any material components. When you cast the spell in this way, your familiar always takes the form of a {@creature pseudodragon}.",
 				"Additionally, when you take the {@action Attack} action on your turn, you can forgo one of your own attacks to allow your pseudodragon familiar to make one attack of its own with its reaction."
 			]
 		},
@@ -2511,7 +2511,7 @@
 			],
 			"entries": [
 				"{@i Piety 3+ Ephara trait}",
-				"Ephara grants you insight into how people communicate. You can cast {@spell comprehend languages} with this trait, requiring no material component, a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest. Intelligence is your spellcasting ability for this spell."
+				"Ephara grants you insight into how people communicate. You can cast {@spell comprehend languages|MOD} with this trait, requiring no material component, a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest. Intelligence is your spellcasting ability for this spell."
 			]
 		},
 		{
@@ -2879,7 +2879,7 @@
 				}
 			],
 			"entries": [
-				"When you activate this charm, you can cast the {@spell dispel magic}, {@spell false life} (3rd-level version), or {@spell stinking cloud} spell. The charm vanishes after you activate it."
+				"When you activate this charm, you can cast the {@spell dispel magic|MOD}, {@spell false life} (3rd-level version), or {@spell stinking cloud} spell. The charm vanishes after you activate it."
 			]
 		},
 		{
@@ -2902,7 +2902,7 @@
 				}
 			],
 			"entries": [
-				"When you activate this charm, you can cast the {@spell heroism} or {@spell thunderwave} spell (3rd-level versions). Alternatively, as a reaction when you miss with a weapon attack, you can make another attack against the target you missed. The charm vanishes after you activate it."
+				"When you activate this charm, you can cast the {@spell heroism} or {@spell thunderwave|MOD} spell (3rd-level versions). Alternatively, as a reaction when you miss with a weapon attack, you can make another attack against the target you missed. The charm vanishes after you activate it."
 			]
 		},
 		{
@@ -3063,7 +3063,7 @@
 			],
 			"entries": [
 				"{@i Piety 3+ Iroas trait}",
-				"As a devotee of Iroas, you have earned his favor through victories won in his name. You can cast {@spell compelled duel} with this trait a number of times equal to your Charisma modifier (minimum of once). You regain all expended uses when you finish a long rest. Charisma is your spellcasting ability for this spell."
+				"As a devotee of Iroas, you have earned his favor through victories won in his name. You can cast {@spell compelled duel|MOD} with this trait a number of times equal to your Charisma modifier (minimum of once). You regain all expended uses when you finish a long rest. Charisma is your spellcasting ability for this spell."
 			]
 		},
 		{
@@ -3121,7 +3121,7 @@
 				}
 			],
 			"entries": [
-				"When you activate this charm, you can cast the {@spell dispel magic} or {@spell lightning bolt} spell. Alternatively, as an action, you can regain one expended spell slot of 3rd level or lower. The charm vanishes after you activate it."
+				"When you activate this charm, you can cast the {@spell dispel magic|MOD} or {@spell lightning bolt} spell. Alternatively, as an action, you can regain one expended spell slot of 3rd level or lower. The charm vanishes after you activate it."
 			]
 		},
 		{
@@ -3289,7 +3289,7 @@
 			],
 			"entries": [
 				"{@i Piety 10+ Klothys trait}",
-				"You can cast {@spell clairvoyance} with this trait, requiring no material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Wisdom is your spellcasting ability for this spell.",
+				"You can cast {@spell clairvoyance|MOD} with this trait, requiring no material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Wisdom is your spellcasting ability for this spell.",
 				"In addition, you have advantage on saving throws against being {@condition charmed}."
 			]
 		},
@@ -3319,7 +3319,7 @@
 			],
 			"entries": [
 				"{@i Piety 3+ Kruphix trait}",
-				"As a devotee of Kruphix, you have proven yourself a devotee of reality's mysteries and laws. You can cast {@spell detect magic} with this trait a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest.",
+				"As a devotee of Kruphix, you have proven yourself a devotee of reality's mysteries and laws. You can cast {@spell detect magic|MOD} with this trait a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest.",
 				"In addition, you know the {@spell mage hand} cantrip. Intelligence is your spellcasting ability for these spells."
 			]
 		},
@@ -4111,7 +4111,7 @@
 				}
 			],
 			"entries": [
-				"When you activate this charm, you can cast the {@spell aura of vitality} or {@spell conjure animals} spell. Alternatively, as an action, you can give up to three creatures of your choice within 30 feet of you resistance to bludgeoning, piercing, and slashing damage until the end of your next turn. The charm vanishes after you activate it."
+				"When you activate this charm, you can cast the {@spell aura of vitality|MOD} or {@spell conjure animals} spell. Alternatively, as an action, you can give up to three creatures of your choice within 30 feet of you resistance to bludgeoning, piercing, and slashing damage until the end of your next turn. The charm vanishes after you activate it."
 			]
 		},
 		{
@@ -4388,7 +4388,7 @@
 			"page": 227,
 			"type": "Charm",
 			"entries": [
-				"You gain 1 foot of height every hour and become proportionately heavier until you stand 21 feet tall and weigh 7,700 pounds. When you are 9 feet tall, your Strength becomes 19 unless it is already higher. For every 3 additional feet of height you gain, your Strength increases by 1, to a maximum of 23. Armor and clothing you are wearing and weapons you are carrying magically increase in size to match your growth. If you are the recipient of a {@spell greater restoration} spell or similar magic, this charm vanishes from you, and you immediately shrink back to normal size, along with any armor, clothing, and weapons in your possession."
+				"You gain 1 foot of height every hour and become proportionately heavier until you stand 21 feet tall and weigh 7,700 pounds. When you are 9 feet tall, your Strength becomes 19 unless it is already higher. For every 3 additional feet of height you gain, your Strength increases by 1, to a maximum of 23. Armor and clothing you are wearing and weapons you are carrying magically increase in size to match your growth. If you are the recipient of a {@spell greater restoration|MOD} spell or similar magic, this charm vanishes from you, and you immediately shrink back to normal size, along with any armor, clothing, and weapons in your possession."
 			]
 		},
 		{
@@ -4461,7 +4461,7 @@
 				}
 			],
 			"entries": [
-				"A human can be transformed into a yuan-ti pureblood. The transformation can be undone only by a {@spell wish} spell or divine intervention. A character who survives it gains a random form of {@table indefinite madness} (see \"{@book Madness|DMG|8|Madness}\" in chapter 8 of the {@i Dungeon Master's Guide}). A human that undergoes and survives the ritual retains its traits and gains the following yuan-ti racial traits.",
+				"A human can be transformed into a yuan-ti pureblood. The transformation can be undone only by a {@spell wish|MOD} spell or divine intervention. A character who survives it gains a random form of {@table indefinite madness} (see \"{@book Madness|DMG|8|Madness}\" in chapter 8 of the {@i Dungeon Master's Guide}). A human that undergoes and survives the ritual retains its traits and gains the following yuan-ti racial traits.",
 				{
 					"type": "entries",
 					"name": "Darkvision",
@@ -4473,7 +4473,7 @@
 					"type": "entries",
 					"name": "Innate Spellcasting",
 					"entries": [
-						"You know the {@spell poison spray} cantrip. You can cast {@spell animal friendship} an unlimited number of times with this trait, but you can target only snakes with it. Starting at 3rd level, you can also cast {@spell suggestion} with this trait. Once you cast it, you can't do so again until you finish a long rest. Charisma is your spellcasting ability for these spells."
+						"You know the {@spell poison spray} cantrip. You can cast {@spell animal friendship} an unlimited number of times with this trait, but you can target only snakes with it. Starting at 3rd level, you can also cast {@spell suggestion|MOD} with this trait. Once you cast it, you can't do so again until you finish a long rest. Charisma is your spellcasting ability for these spells."
 					]
 				},
 				{

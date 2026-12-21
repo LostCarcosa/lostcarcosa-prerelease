@@ -195,7 +195,7 @@
 										{
 											"type": "item",
 											"name": "Treasure",
-											"entry": "If a character has Vezska as a contact, or if there is a member of the Golgari in the group, Vezska gives that character a rust-covered pendant with the Golgari symbol on it, a {@reward Golgari charm|GGR}. When activated, the charm can cast either {@spell dispel magic}, {@spell false life} (3rd-level version), or {@spell stinking cloud} once before vanishing. More information on guild charms can be found in {@book Guildmaster's Guide to Ravnica|ggr|5|guild charms}. She only has one charm to give and she favors a Golgari member over all others."
+											"entry": "If a character has Vezska as a contact, or if there is a member of the Golgari in the group, Vezska gives that character a rust-covered pendant with the Golgari symbol on it, a {@reward Golgari charm|GGR}. When activated, the charm can cast either {@spell dispel magic|MOD}, {@spell false life} (3rd-level version), or {@spell stinking cloud} once before vanishing. More information on guild charms can be found in {@book Guildmaster's Guide to Ravnica|ggr|5|guild charms}. She only has one charm to give and she favors a Golgari member over all others."
 										}
 									]
 								},
@@ -215,7 +215,7 @@
 									"page": 4,
 									"entries": [
 										"This dark blue vial allows you to read another's surface thoughts and capture them as thought strands, storing the strands within the vial. As an action, you can activate the vial to target a creature you can see within 10 feet of you to learn its surface thoughts and pull the thoughts learned out of the creature's head as a tangible glowing string of energy known as a thought strand. The strands can be stored in the vial for up to 24 hours or until the vial reaches capacity, in which case the oldest strands dissipate. A creature affected by the vial knows that its thoughts are being probed.",
-										"The vial can also store thought strands created by the {@spell encode thoughts|GGR} cantrip. It does not extend the duration of those strands beyond 8 hours, but stored strands do not disappear if you cast {@spell encode thoughts|GGR} again during the duration of the cantrip.",
+										"The vial can also store thought strands created by the {@spell encode thoughts|MOD} cantrip. It does not extend the duration of those strands beyond 8 hours, but stored strands do not disappear if you cast {@spell encode thoughts|MOD} again during the duration of the cantrip.",
 										"The vial has 3 charges and can store up to 3 thought strands. It regains all its charges daily at dusk."
 									],
 									"id": "009"
@@ -335,7 +335,7 @@
 									"type": "list",
 									"items": [
 										"Two spies create a distraction nearby (such as overturning a cart, starting an argument, etc.) while the thought spy moves in using {@skill Stealth} and {@skill Sleight of Hand} to steal it. If the party is suitably distracted, opposed rolls by the characters to detect the theft are at disadvantage.",
-										"The thought spy casts {@spell disguise self} to appear as an innocuous individual (a shopkeep, librarian, etc.) and walks up to the character with the vial and asks to accompany the disguised spy back to their place for help. The thought spy takes them to a nearby House Dimir safehouse (where the other spies are waiting) and attempts to obtain the item through a Dexterity ({@skill Sleight of Hand}) check, {@spell charm person} spell, or by force. If the retrieval team resorts to using force, a {@creature flying horror|ggr} arrives as backup after one round of combat.",
+										"The thought spy casts {@spell disguise self} to appear as an innocuous individual (a shopkeep, librarian, etc.) and walks up to the character with the vial and asks to accompany the disguised spy back to their place for help. The thought spy takes them to a nearby House Dimir safehouse (where the other spies are waiting) and attempts to obtain the item through a Dexterity ({@skill Sleight of Hand}) check, {@spell charm person|MOD} spell, or by force. If the retrieval team resorts to using force, a {@creature flying horror|ggr} arrives as backup after one round of combat.",
 										"If the spies outnumber the group with the vial (such as if the party decides to split up), they might attempt to ambush them down an alley hidden from public view. The spies do not attack to kill, having orders only to obtain the item. Any character reduced to 0 hit points by their attacks is knocked {@condition unconscious} instead of dying.",
 										"Captured spies know only that they were brought in to retrieve the vial and drop it off at a secure location in the undercity. The secretive cells of the Dimir ensure that no unneeded information is passed on to operatives in the field."
 									]
@@ -499,7 +499,7 @@
 									],
 									"id": "01f"
 								},
-								"For anyone to hear anything in the lab, characters must yell or find some other way to communicate (such as a {@spell message} cantrip). Delrim doesn't wait long for the characters to initiate conversation before yelling \"ARE YOU READY? LET'S BEGIN!\" He then throws a switch near the apparatus and the conduction coils crackle with electricity.",
+								"For anyone to hear anything in the lab, characters must yell or find some other way to communicate (such as a {@spell message|MOD} cantrip). Delrim doesn't wait long for the characters to initiate conversation before yelling \"ARE YOU READY? LET'S BEGIN!\" He then throws a switch near the apparatus and the conduction coils crackle with electricity.",
 								{
 									"type": "image",
 									"href": {
@@ -645,7 +645,7 @@
 												{
 													"type": "item",
 													"name": "Charm",
-													"entry": "A character could use magic such as {@spell charm person} to get the answer from Herringbone, although the Gruul may attack the party if one of the anarchs can tell if Herringbone has been {@condition charmed}, requiring an anarch to succeed on a {@dc 10} Wisdom ({@skill Insight}) check."
+													"entry": "A character could use magic such as {@spell charm person|MOD} to get the answer from Herringbone, although the Gruul may attack the party if one of the anarchs can tell if Herringbone has been {@condition charmed}, requiring an anarch to succeed on a {@dc 10} Wisdom ({@skill Insight}) check."
 												},
 												{
 													"type": "item",

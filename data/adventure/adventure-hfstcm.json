@@ -193,7 +193,7 @@
 									"name": "Ingredient: Mustard Seeds",
 									"id": "010",
 									"entries": [
-										"Near the house, three-foot-high mustard plants grow in raised beds among other herbs; a character who searches the garden and succeeds on a {@dc 12} Wisdom ({@skill Perception}) check spots them. A character can harvest the seeds from the mustard plants with a few minutes of work and a successful {@dc 15} Intelligence ({@skill Nature}) check, rolling the seed pods between their fingers so the seeds fall out into a bag. A {@spell Detect Magic} spell reveals that a faint aura of enchantment magic emanates from the seeds."
+										"Near the house, three-foot-high mustard plants grow in raised beds among other herbs; a character who searches the garden and succeeds on a {@dc 12} Wisdom ({@skill Perception}) check spots them. A character can harvest the seeds from the mustard plants with a few minutes of work and a successful {@dc 15} Intelligence ({@skill Nature}) check, rolling the seed pods between their fingers so the seeds fall out into a bag. A {@spell Detect Magic|MOD} spell reveals that a faint aura of enchantment magic emanates from the seeds."
 									]
 								},
 								{
@@ -696,7 +696,7 @@
 											"name": "Treasure",
 											"id": "022",
 											"entries": [
-												"Two rare cacao trees stand in the north end of the greenhouse, near the shambling mounds. The trees have broad flat leaves and yellowish gourds that hang in bunches from the highest branches. A {@spell Detect Magic} spell reveals the trees carry a faint aura of enchantment magic. A character investigating the greenhouse who succeeds on a {@dc 17} Intelligence ({@skill Nature}) identifies the trees and knows how to gather the precious cocoa beans that grow in clusters within the gourds. Each cacao gourd holds a few dozen beans covered in white pulp. When cleaned off, the beans are dark brown and have a rich chocolate scent. They have the same magical aura as the trees.",
+												"Two rare cacao trees stand in the north end of the greenhouse, near the shambling mounds. The trees have broad flat leaves and yellowish gourds that hang in bunches from the highest branches. A {@spell Detect Magic|MOD} spell reveals the trees carry a faint aura of enchantment magic. A character investigating the greenhouse who succeeds on a {@dc 17} Intelligence ({@skill Nature}) identifies the trees and knows how to gather the precious cocoa beans that grow in clusters within the gourds. Each cacao gourd holds a few dozen beans covered in white pulp. When cleaned off, the beans are dark brown and have a rich chocolate scent. They have the same magical aura as the trees.",
 												"Kaga will pay the party 2,500 gp for the magical cocoa beans. Ignis won't stop the party from collecting the beans."
 											]
 										}
@@ -716,7 +716,7 @@
 									"name": "Ingredient: Milk",
 									"id": "024",
 									"entries": [
-										"Inside the barn, cows chew away on troughs of Arthur's special bovine feed. A {@spell Detect Magic} spell reveals that a faint aura of abjuration magic emanates from the feed. The barn has milking stations equipped with buckets and milk cans. A character can try to milk a cow, doing so with a successful {@dc 10} Wisdom ({@skill Animal Handling}) check. The buckets and cans can be used to store the milk for the short trip back to Daggerford."
+										"Inside the barn, cows chew away on troughs of Arthur's special bovine feed. A {@spell Detect Magic|MOD} spell reveals that a faint aura of abjuration magic emanates from the feed. The barn has milking stations equipped with buckets and milk cans. A character can try to milk a cow, doing so with a successful {@dc 10} Wisdom ({@skill Animal Handling}) check. The buckets and cans can be used to store the milk for the short trip back to Daggerford."
 									]
 								},
 								{
@@ -751,7 +751,7 @@
 									"name": "7: Cheese Storage Room",
 									"id": "028",
 									"entries": [
-										"Arthur's cheese storage room holds shelves of aging cheese wheels. A {@spell Detect Magic} spell reveals that the room emanates a faint aura of conjuration magic. There are nine shelves in the room, each with a numbered label that denotes how many seasons the cheese on that shelf has aged."
+										"Arthur's cheese storage room holds shelves of aging cheese wheels. A {@spell Detect Magic|MOD} spell reveals that the room emanates a faint aura of conjuration magic. There are nine shelves in the room, each with a numbered label that denotes how many seasons the cheese on that shelf has aged."
 									]
 								},
 								{

@@ -342,7 +342,7 @@
 								{
 									"type": "item",
 									"name": "3: Journey",
-									"entry": "Jennifer draws the {@card Fool|Deck of Many More Things|DMTCRG} card reversed. She opts to use the person signifier\u2014a con artist\u2014for an encounter during the journey. As the characters travel to where the rampaging monster was last seen. they're targeted by a con artist who pretends to be a refugee displaced by the monster. Jennifer decides this con artist is a {@creature bard|MPMM} (whose stat block appears in Mordenkainen Presents: Monsters of the Multiverse) who uses the {@spell Charm Person} and {@spell Sleep} spells to try to overcome the characters and steal their belongings."
+									"entry": "Jennifer draws the {@card Fool|Deck of Many More Things|DMTCRG} card reversed. She opts to use the person signifier\u2014a con artist\u2014for an encounter during the journey. As the characters travel to where the rampaging monster was last seen. they're targeted by a con artist who pretends to be a refugee displaced by the monster. Jennifer decides this con artist is a {@creature bard|MPMM} (whose stat block appears in Mordenkainen Presents: Monsters of the Multiverse) who uses the {@spell Charm Person|MOD} and {@spell Sleep} spells to try to overcome the characters and steal their belongings."
 								},
 								{
 									"type": "item",
@@ -1109,7 +1109,7 @@
 										{
 											"type": "item",
 											"name": "Creature or Trap",
-											"entry": "A trap involving written runes (such as a {@spell Glyph of Warding} or {@spell Symbol} spell)."
+											"entry": "A trap involving written runes (such as a {@spell Glyph of Warding|MOD} or {@spell Symbol|MOD} spell)."
 										},
 										{
 											"type": "item",
@@ -4311,7 +4311,7 @@
 										{
 											"type": "item",
 											"name": "Treasure",
-											"entry": "An art object depicting a road or path, or a magic item that allows divination (such as a {@item Crystal Ball} or a {@item Spell Scroll (6th Level)|DMG|Spell Scroll} of {@spell Find the Path})."
+											"entry": "An art object depicting a road or path, or a magic item that allows divination (such as a {@item Crystal Ball} or a {@item Spell Scroll (6th Level)|DMG|Spell Scroll} of {@spell Find the Path|MOD})."
 										},
 										{
 											"type": "item",

@@ -213,9 +213,9 @@
 						"The nullifier's innate spellcasting ability is Charisma (spell save {@dc 16}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell counterspell} (see \"Reactions\" below)",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell counterspell|MOD} (see \"Reactions\" below)",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell see invisibility}"
 					],
 					"daily": {
@@ -781,14 +781,14 @@
 						"Bol'bara's innate spellcasting ability is Charisma (spell save {@dc 12}, {@hit 4} to hit with spell attacks). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell eldritch blast}",
+						"{@spell eldritch blast|MOD}",
 						"{@spell false life}",
 						"{@spell mage armor}",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell hex}",
 							"{@spell hold person}",
 							"{@spell invisibility}"
@@ -2674,7 +2674,7 @@
 							"spells": [
 								"{@spell cure wounds}",
 								"{@spell fog cloud}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -2688,9 +2688,9 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell lightning bolt} (see \"Actions\" below)",
-								"{@spell sleet storm}"
+								"{@spell sleet storm|MOD}"
 							]
 						}
 					},
@@ -2871,8 +2871,8 @@
 					],
 					"rest": {
 						"1": [
-							"{@spell suggestion}",
-							"{@spell divination}"
+							"{@spell suggestion|MOD}",
+							"{@spell divination|MOD}"
 						]
 					}
 				}
@@ -3140,8 +3140,8 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							]
 						},
 						"1": {
@@ -3162,8 +3162,8 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell dispel magic}",
-								"{@spell revivify}"
+								"{@spell dispel magic|MOD}",
+								"{@spell revivify|MOD}"
 							]
 						}
 					},
@@ -3272,14 +3272,14 @@
 						"The warlock's innate spellcasting ability is Charisma (spell save {@dc 13}, {@hit 5} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell eldritch blast} (see \"Actions\" below)",
+						"{@spell eldritch blast|MOD} (see \"Actions\" below)",
 						"{@spell minor illusion}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell armor of Agathys}",
-							"{@spell arms of Hadar}",
-							"{@spell counterspell}",
+							"{@spell arms of Hadar|MOD}",
+							"{@spell counterspell|MOD}",
 							"{@spell crown of madness}",
 							"{@spell invisibility}",
 							"{@spell hunger of Hadar}"
@@ -3510,13 +3510,13 @@
 						"The sea fury's innate spellcasting ability is Charisma (spell save {@dc 16}, {@hit 8} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell witch bolt}"
+						"{@spell witch bolt|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell bestow curse}",
 							"{@spell fear}",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -3897,7 +3897,7 @@
 						"0": {
 							"spells": [
 								"{@spell produce flame}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thorn whip}"
 							]
 						},

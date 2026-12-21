@@ -285,7 +285,7 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person} (as 5th-level spell)",
+							"{@spell charm person|MOD} (as 5th-level spell)",
 							"{@spell color spray}",
 							"{@spell detect thoughts}",
 							"{@spell hold person} (as 3rd-level spell)"
@@ -330,7 +330,7 @@
 				{
 					"name": "Eat Memories",
 					"entries": [
-						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 15} Wisdom saving throw or take 18 ({@damage 4d8}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration} or {@spell heal} spell. Constructs, oozes, plants, and undead succeed on the save automatically.",
+						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 15} Wisdom saving throw or take 18 ({@damage 4d8}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration|MOD} or {@spell heal} spell. Constructs, oozes, plants, and undead succeed on the save automatically.",
 						"While memory drained, the target must roll a {@dice d4} and subtract the number rolled from any ability check or attack roll it makes. Each time the target is memory drained beyond the first, the die size increases by one: the {@dice d4} becomes a {@dice d6}, the {@dice d6} becomes a {@dice d8}, and so on until the die becomes a {@dice d20}, at which point the target becomes {@condition unconscious} for 1 hour. The effect then ends.",
 						"When an oblex causes a target to become memory drained, the oblex learns all the languages the target knows and gains all its proficiencies, except for any saving throw proficiencies."
 					]
@@ -950,16 +950,16 @@
 						"The amnizu's innate spellcasting ability is Intelligence (spell save {@dc 19}, {@hit 11} to hit with spell attacks). The amnizu can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell command}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dominate person}",
-							"{@spell fireball}"
+							"{@spell dominate person|MOD}",
+							"{@spell fireball|MOD}"
 						],
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell feeblemind}"
 						]
 					},
@@ -1336,7 +1336,7 @@
 				{
 					"name": "Demiplanar Donjon",
 					"entries": [
-						"Any creature or object that the astral dreadnought swallows is transported to a demiplane that can be entered by no other means except a {@spell wish} spell or this creature's Donjon Visit ability. A creature can leave the demiplane only by using magic that enables planar travel, such as the {@spell plane shift} spell. The demiplane resembles a stone cave roughly 1,000 feet in diameter with a ceiling 100 feet high. Like a stomach, it contains the remains of the dreadnought's past meals.",
+						"Any creature or object that the astral dreadnought swallows is transported to a demiplane that can be entered by no other means except a {@spell wish|MOD} spell or this creature's Donjon Visit ability. A creature can leave the demiplane only by using magic that enables planar travel, such as the {@spell plane shift|MOD} spell. The demiplane resembles a stone cave roughly 1,000 feet in diameter with a ceiling 100 feet high. Like a stomach, it contains the remains of the dreadnought's past meals.",
 						"The dreadnought can't be harmed from within the demiplane. If the dreadnought dies, the demiplane disappears, and everything inside it appears around the corpse. The demiplane is otherwise indestructible."
 					]
 				},
@@ -1518,9 +1518,9 @@
 							"{@spell lesser restoration}"
 						],
 						"1e": [
-							"{@spell greater restoration}",
+							"{@spell greater restoration|MOD}",
 							"{@spell heal}",
-							"{@spell raise dead}"
+							"{@spell raise dead|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -1715,23 +1715,23 @@
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
 						"{@spell animate dead}",
-						"{@spell charm person}",
-						"{@spell detect magic}",
+						"{@spell charm person|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell inflict wounds} (as an 8th-level spell)",
 						"{@spell invisibility} (self only)",
 						"{@spell major image}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell counterspell}",
-							"{@spell dispel magic}",
+							"{@spell counterspell|MOD}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fly}",
-							"{@spell suggestion}",
+							"{@spell suggestion|MOD}",
 							"{@spell wall of fire}"
 						],
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell symbol} (stunning only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell symbol|MOD} (stunning only)"
 						]
 					},
 					"ability": "cha"
@@ -1805,7 +1805,7 @@
 				{
 					"name": "Awaken Greed",
 					"entries": [
-						"Bael casts {@spell charm person} or major image."
+						"Bael casts {@spell charm person|MOD} or major image."
 					]
 				},
 				{
@@ -2141,17 +2141,17 @@
 						"Baphomet's spellcasting ability is Charisma (spell save {@dc 18}). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1": [
 							"{@spell teleport}"
 						],
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell dominate beast}",
 							"{@spell hunter's mark}",
-							"{@spell maze}",
+							"{@spell maze|MOD}",
 							"{@spell wall of stone}"
 						]
 					},
@@ -2168,7 +2168,7 @@
 				{
 					"name": "Labyrinthine Recall",
 					"entries": [
-						"Baphomet can perfectly recall any path he has traveled, and he is immune to the {@spell maze} spell."
+						"Baphomet can perfectly recall any path he has traveled, and he is immune to the {@spell maze|MOD} spell."
 					]
 				},
 				{
@@ -2366,7 +2366,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -2696,7 +2696,7 @@
 							"spells": [
 								"{@spell friends}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell minor illusion}",
 								"{@spell shocking grasp}"
 							]
@@ -2704,12 +2704,12 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell disguise self}",
 								"{@spell expeditious retreat}",
-								"{@spell magic missile}",
-								"{@spell charm person}",
-								"{@spell thunderwave}"
+								"{@spell magic missile|MOD}",
+								"{@spell charm person|MOD}",
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -2723,7 +2723,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell fear}",
 								"{@spell lightning bolt}"
 							]
@@ -3920,7 +3920,7 @@
 						"The deathlock's innate spellcasting ability is Charisma (spell save {@dc 13}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell mage armor}"
 					],
@@ -3935,8 +3935,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast}",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell mage hand}"
 							]
 						},
@@ -3944,12 +3944,12 @@
 							"lower": 1,
 							"slots": 2,
 							"spells": [
-								"{@spell arms of Hadar}",
-								"{@spell dispel magic}",
+								"{@spell arms of Hadar|MOD}",
+								"{@spell dispel magic|MOD}",
 								"{@spell hold person}",
 								"{@spell hunger of Hadar}",
 								"{@spell invisibility}",
-								"{@spell spider climb}"
+								"{@spell spider climb|MOD}"
 							]
 						}
 					},
@@ -3983,7 +3983,7 @@
 							"style": "list-hang-notitle",
 							"items": [
 								"Archfey patron: {@spell blink}, {@spell faerie fire}, {@spell hunger of Hadar}, {@spell hypnotic pattern}, {@spell phantasmal force}, {@spell sleep}",
-								"Fiend patron: {@spell blindness/deafness}, {@spell burning hands}, {@spell command}, {@spell fireball}, {@spell hellish rebuke}, {@spell scorching ray}",
+								"Fiend patron: {@spell blindness/deafness}, {@spell burning hands}, {@spell command}, {@spell fireball|MOD}, {@spell hellish rebuke}, {@spell scorching ray}",
 								"Great Old One patron: {@spell armor of Agathys}, {@spell detect thoughts}, {@spell dissonant whispers}, {@spell hunger of Hadar}, {@spell Tasha's hideous laughter}, {@spell phantasmal force}"
 							]
 						}
@@ -4046,8 +4046,8 @@
 								"spells": {
 									"0": {
 										"spells": [
-											"{@spell chill touch}",
-											"{@spell eldritch blast}",
+											"{@spell grave assault|MOD}",
+											"{@spell eldritch blast|MOD}",
 											"{@spell mage hand}"
 										]
 									},
@@ -4085,8 +4085,8 @@
 								"spells": {
 									"0": {
 										"spells": [
-											"{@spell chill touch}",
-											"{@spell eldritch blast}",
+											"{@spell grave assault|MOD}",
+											"{@spell eldritch blast|MOD}",
 											"{@spell mage hand}"
 										]
 									},
@@ -4097,7 +4097,7 @@
 											"{@spell blindness/deafness}",
 											"{@spell burning hands}",
 											"{@spell command}",
-											"{@spell fireball}",
+											"{@spell fireball|MOD}",
 											"{@spell hellish rebuke}",
 											"{@spell scorching ray}"
 										]
@@ -4124,8 +4124,8 @@
 								"spells": {
 									"0": {
 										"spells": [
-											"{@spell chill touch}",
-											"{@spell eldritch blast}",
+											"{@spell grave assault|MOD}",
+											"{@spell eldritch blast|MOD}",
 											"{@spell mage hand}"
 										]
 									},
@@ -4235,7 +4235,7 @@
 						"The deathlock's innate spellcasting ability is Charisma (spell save {@dc 14}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell mage armor}"
 					],
@@ -4250,7 +4250,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell poison spray}"
@@ -4260,13 +4260,13 @@
 							"lower": 1,
 							"slots": 2,
 							"spells": [
-								"{@spell arms of Hadar}",
+								"{@spell arms of Hadar|MOD}",
 								"{@spell blight}",
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell crown of madness}",
 								"{@spell darkness}",
 								"{@spell dimension door}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell fly}",
 								"{@spell hold monster}",
 								"{@spell invisibility}"
@@ -4308,9 +4308,9 @@
 							"type": "list",
 							"style": "list-hang-notitle",
 							"items": [
-								"Archfey patron: {@spell blink}, {@spell dominate beast}, {@spell dominate person}, {@spell faerie fire}, {@spell greater invisibility}, {@spell hunger of Hadar}, {@spell hypnotic pattern}, {@spell phantasmal force}, {@spell seeming}, {@spell sleep}",
-								"Fiend patron: {@spell blindness/deafness}, {@spell burning hands}, {@spell command}, {@spell fire shield}, {@spell fireball}, {@spell flame strike}, {@spell hellish rebuke}, {@spell scorching ray}, {@spell stinking cloud}, {@spell wall of fire}",
-								"Great Old One patron: {@spell clairvoyance}, {@spell detect thoughts}, {@spell dissonant whispers}, {@spell dominate person}, {@spell Evard's black tentacles}, {@spell hunger of Hadar}, {@spell phantasmal force}, {@spell sending}, {@spell Tasha's hideous laughter}, {@spell telekinesis}"
+								"Archfey patron: {@spell blink}, {@spell dominate beast}, {@spell dominate person|MOD}, {@spell faerie fire}, {@spell greater invisibility}, {@spell hunger of Hadar}, {@spell hypnotic pattern}, {@spell phantasmal force}, {@spell seeming}, {@spell sleep}",
+								"Fiend patron: {@spell blindness/deafness}, {@spell burning hands}, {@spell command}, {@spell fire shield}, {@spell fireball|MOD}, {@spell flame strike}, {@spell hellish rebuke}, {@spell scorching ray}, {@spell stinking cloud}, {@spell wall of fire}",
+								"Great Old One patron: {@spell clairvoyance|MOD}, {@spell detect thoughts}, {@spell dissonant whispers}, {@spell dominate person|MOD}, {@spell Black Tentacles|MOD}, {@spell hunger of Hadar}, {@spell phantasmal force}, {@spell sending|MOD}, {@spell Tasha's hideous laughter}, {@spell telekinesis}"
 							]
 						}
 					]
@@ -4382,7 +4382,7 @@
 								"spells": {
 									"0": {
 										"spells": [
-											"{@spell chill touch}",
+											"{@spell grave assault|MOD}",
 											"{@spell mage hand}",
 											"{@spell minor illusion}",
 											"{@spell poison spray}"
@@ -4394,7 +4394,7 @@
 										"spells": [
 											"{@spell blink}",
 											"{@spell dominate beast}",
-											"{@spell dominate person}",
+											"{@spell dominate person|MOD}",
 											"{@spell faerie fire}",
 											"{@spell greater invisibility}",
 											"{@spell hunger of Hadar}",
@@ -4426,7 +4426,7 @@
 								"spells": {
 									"0": {
 										"spells": [
-											"{@spell chill touch}",
+											"{@spell grave assault|MOD}",
 											"{@spell mage hand}",
 											"{@spell minor illusion}",
 											"{@spell poison spray}"
@@ -4440,7 +4440,7 @@
 											"{@spell burning hands}",
 											"{@spell command}",
 											"{@spell fire shield}",
-											"{@spell fireball}",
+											"{@spell fireball|MOD}",
 											"{@spell flame strike}",
 											"{@spell hellish rebuke}",
 											"{@spell scorching ray}",
@@ -4470,7 +4470,7 @@
 								"spells": {
 									"0": {
 										"spells": [
-											"{@spell chill touch}",
+											"{@spell grave assault|MOD}",
 											"{@spell mage hand}",
 											"{@spell minor illusion}",
 											"{@spell poison spray}"
@@ -4480,14 +4480,14 @@
 										"lower": 1,
 										"slots": 2,
 										"spells": [
-											"{@spell clairvoyance}",
+											"{@spell clairvoyance|MOD}",
 											"{@spell detect thoughts}",
 											"{@spell dissonant whispers}",
-											"{@spell dominate person}",
-											"{@spell Evard's black tentacles}",
+											"{@spell dominate person|MOD}",
+											"{@spell Black Tentacles|MOD}",
 											"{@spell hunger of Hadar}",
 											"{@spell phantasmal force}",
-											"{@spell sending}",
+											"{@spell sending|MOD}",
 											"{@spell Tasha's hideous laughter}",
 											"{@spell telekinesis}"
 										]
@@ -4585,7 +4585,7 @@
 						"The wight's innate spellcasting ability is Charisma (spell save {@dc 13}). It can innately cast the following spells, requiring no verbal or material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell mage armor}"
 					],
@@ -4769,18 +4769,18 @@
 						"Demogorgon's spellcasting ability is Charisma (spell save {@dc 23}). Demogorgon can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell major image}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fear}",
 							"{@spell telekinesis}"
 						],
 						"1e": [
 							"{@spell feeblemind}",
-							"{@spell project image}"
+							"{@spell project image|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -5093,9 +5093,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}"
 							]
@@ -5104,7 +5104,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell burning hands}",
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell sleep}"
 							]
 						},
@@ -5112,7 +5112,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell invisibility}",
-								"{@spell spider climb}"
+								"{@spell spider climb|MOD}"
 							]
 						},
 						"3": {
@@ -5604,7 +5604,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -5619,14 +5619,14 @@
 						"1": [
 							"{@spell eyebite}",
 							"{@spell etherealness}",
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						]
 					},
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast}",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell mage hand}",
 								"{@spell poison spray}"
 							]
@@ -5638,16 +5638,16 @@
 								"{@spell conjure animals} (spiders only)",
 								"{@spell crown of madness}",
 								"{@spell dimension door}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell fear}",
 								"{@spell fly}",
-								"{@spell giant insect}",
+								"{@spell giant insect|MOD}",
 								"{@spell hold monster}",
 								"{@spell insect plague}",
 								"{@spell invisibility}",
 								"{@spell vampiric touch}",
-								"{@spell web}",
-								"{@spell witch bolt}"
+								"{@spell web|MOD}",
+								"{@spell witch bolt|MOD}"
 							]
 						}
 					},
@@ -5860,7 +5860,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -5875,7 +5875,7 @@
 						"0": {
 							"spells": [
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell poison spray}",
 								"{@spell shocking grasp}",
 								"{@spell ray of frost}"
@@ -5886,7 +5886,7 @@
 							"spells": [
 								"{@spell burning hands}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -5902,8 +5902,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell haste}"
 							]
 						},
@@ -5911,7 +5911,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell dimension door}",
-								"{@spell Otiluke's resilient sphere}"
+								"{@spell Resilient Sphere|MOD}"
 							]
 						},
 						"5": {
@@ -6119,7 +6119,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -6312,17 +6312,17 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell darkness}",
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)",
-							"{@spell suggestion}"
+							"{@spell levitate|MOD} (self only)",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -6336,10 +6336,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
-								"{@spell message}",
+								"{@spell guidance|MOD}",
+								"{@spell message|MOD}",
 								"{@spell poison spray}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -6363,22 +6363,22 @@
 							"slots": 3,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell dispel magic}",
-								"{@spell magic circle}"
+								"{@spell dispel magic|MOD}",
+								"{@spell magic circle|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell banishment}",
-								"{@spell divination}",
+								"{@spell divination|MOD}",
 								"{@spell freedom of movement}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell contagion}",
+								"{@spell contagion|MOD}",
 								"{@spell dispel evil and good}",
 								"{@spell insect plague}"
 							]
@@ -6387,7 +6387,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell harm}",
-								"{@spell true seeing}"
+								"{@spell true seeing|MOD}"
 							]
 						}
 					},
@@ -6591,17 +6591,17 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell darkness}",
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)",
-							"{@spell suggestion}"
+							"{@spell levitate|MOD} (self only)",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -6615,10 +6615,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell resistance}",
-								"{@spell sacred flame}",
+								"{@spell resistance|MOD}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -6643,8 +6643,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell clairvoyance}",
-								"{@spell dispel magic}",
+								"{@spell clairvoyance|MOD}",
+								"{@spell dispel magic|MOD}",
 								"{@spell spirit guardians}"
 							]
 						},
@@ -6652,7 +6652,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell banishment}",
-								"{@spell death ward}",
+								"{@spell death ward|MOD}",
 								"{@spell freedom of movement}",
 								"{@spell guardian of faith}"
 							]
@@ -6660,9 +6660,9 @@
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell contagion}",
+								"{@spell contagion|MOD}",
 								"{@spell flame strike}",
-								"{@spell geas}",
+								"{@spell geas|MOD}",
 								"{@spell mass cure wounds}"
 							]
 						},
@@ -6677,19 +6677,19 @@
 							"slots": 2,
 							"spells": [
 								"{@spell divine word}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell holy aura}"
+								"{@spell holy aura|MOD}"
 							]
 						},
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell gate}"
+								"{@spell gate|MOD}"
 							]
 						}
 					},
@@ -6913,7 +6913,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -7109,7 +7109,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell counterspell}",
+							"{@spell counterspell|MOD}",
 							"{@spell misty step}",
 							"{@spell stinking cloud}"
 						]
@@ -8892,7 +8892,7 @@
 						"The oblex's innate spellcasting ability is Intelligence (spell save {@dc 18}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person} (as 5th-level spell)",
+						"{@spell charm person|MOD} (as 5th-level spell)",
 						"{@spell detect thoughts}",
 						"{@spell hold person}"
 					],
@@ -8900,7 +8900,7 @@
 						"3e": [
 							"{@spell confusion}",
 							"{@spell dimension door}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell fear}",
 							"{@spell hallucinatory terrain}",
 							"{@spell hold monster}",
@@ -8947,7 +8947,7 @@
 				{
 					"name": "Eat Memories",
 					"entries": [
-						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 18} Wisdom saving throw or take 44 ({@damage 8d10}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration} or {@spell heal} spell. Constructs, oozes, plants, and undead succeed on the save automatically.",
+						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 18} Wisdom saving throw or take 44 ({@damage 8d10}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration|MOD} or {@spell heal} spell. Constructs, oozes, plants, and undead succeed on the save automatically.",
 						"While memory drained, the target must roll a {@dice d4} and subtract the number rolled from any ability check or attack roll it makes. Each time the target is memory drained beyond the first, the die size increases by one: the {@dice d4} becomes a {@dice d6}, the {@dice d6} becomes a {@dice d8}, and so on until the die becomes a {@dice d20}, at which point the target becomes {@condition unconscious} for 1 hour. The effect then ends.",
 						"When an oblex causes a target to become memory drained, the oblex learns all the languages the target knows and gains all its proficiencies, except any saving throw proficiencies."
 					]
@@ -9549,22 +9549,22 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell phantasmal force}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell confusion}",
 							"{@spell dream}",
-							"{@spell mislead}",
-							"{@spell programmed illusion}",
+							"{@spell mislead|MOD}",
+							"{@spell programmed illusion|MOD}",
 							"{@spell seeming}"
 						],
 						"1e": [
 							"{@spell mirage arcane}",
 							"{@spell modify memory}",
-							"{@spell project image}"
+							"{@spell project image|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -9913,18 +9913,18 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
-						"{@spell detect magic}",
-						"{@spell geas}",
+						"{@spell detect magic|MOD}",
+						"{@spell geas|MOD}",
 						"{@spell ice storm}",
 						"{@spell invisibility} (self only)",
 						"{@spell locate object}",
-						"{@spell suggestion}",
-						"{@spell wall of ice}"
+						"{@spell suggestion|MOD}",
+						"{@spell wall of ice|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell divine word}",
-							"{@spell symbol} (pain only)"
+							"{@spell symbol|MOD} (pain only)"
 						]
 					},
 					"ability": "cha"
@@ -10312,10 +10312,10 @@
 						"3e": [
 							"{@spell jump}",
 							"{@spell misty step}",
-							"{@spell nondetection} (self only)"
+							"{@spell nondetection|MOD} (self only)"
 						],
 						"1e": [
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -10332,7 +10332,7 @@
 							"spells": [
 								"{@spell blade ward}",
 								"{@spell light}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell true strike}"
 							]
 						},
@@ -10340,9 +10340,9 @@
 							"slots": 4,
 							"spells": [
 								"{@spell expeditious retreat}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell sleep}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -10350,14 +10350,14 @@
 							"spells": [
 								"{@spell blur}",
 								"{@spell invisibility}",
-								"{@spell levitate}"
+								"{@spell levitate|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell haste}"
 							]
 						},
@@ -10508,10 +10508,10 @@
 							"{@spell blur}",
 							"{@spell jump}",
 							"{@spell misty step}",
-							"{@spell nondetection} (self only)"
+							"{@spell nondetection|MOD} (self only)"
 						],
 						"1e": [
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -10658,14 +10658,14 @@
 					"daily": {
 						"3e": [
 							"{@spell jump}",
-							"{@spell levitate} (self only)",
+							"{@spell levitate|MOD} (self only)",
 							"{@spell misty step}",
-							"{@spell nondetection} (self only)"
+							"{@spell nondetection|MOD} (self only)"
 						],
 						"1e": [
-							"{@spell Bigby's hand}",
-							"{@spell mass suggestion}",
-							"{@spell plane shift}",
+							"{@spell Arcane Hand|MOD}",
+							"{@spell mass suggestion|MOD}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -10833,8 +10833,8 @@
 						],
 						"1e": [
 							"{@spell globe of invulnerability}",
-							"{@spell plane shift}",
-							"{@spell teleportation circle}",
+							"{@spell plane shift|MOD}",
+							"{@spell teleportation circle|MOD}",
 							"{@spell wall of force}"
 						]
 					},
@@ -10994,7 +10994,7 @@
 						],
 						"1e": [
 							"{@spell haste}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell teleport}"
 						]
 					},
@@ -11141,9 +11141,9 @@
 						"1e": [
 							"{@spell arcane gate}",
 							"{@spell bane}",
-							"{@spell compulsion}",
+							"{@spell compulsion|MOD}",
 							"{@spell confusion}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -11159,8 +11159,8 @@
 							"spells": [
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
-								"{@spell chill touch}",
-								"{@spell eldritch blast}*"
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}*"
 							]
 						},
 						"5": {
@@ -11177,7 +11177,7 @@
 								"{@spell major image}",
 								"{@spell contact other plane}",
 								"{@spell vampiric touch}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						}
 					},
@@ -11488,23 +11488,23 @@
 						"Graz'zt's spellcasting ability is Charisma (spell save {@dc 23}). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell crown of madness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell dissonant whispers}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell counterspell}",
+							"{@spell counterspell|MOD}",
 							"{@spell darkness}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell sanctuary}",
 							"{@spell telekinesis}",
 							"{@spell teleport}"
 						],
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell greater invisibility}"
 						]
 					},
@@ -11728,14 +11728,14 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell detect thoughts}",
 							"{@spell fear}"
 						],
 						"1e": [
 							"{@spell confusion}",
-							"{@spell dominate person}",
-							"{@spell mass suggestion}"
+							"{@spell dominate person|MOD}",
+							"{@spell mass suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -11962,7 +11962,7 @@
 								}
 							]
 						},
-						"If the chosen option kills a creature, the creature's soul rises from the River Styx as a lemure in Avernus in {@dice 1d4} hours. If the creature isn't revived before then, only a {@spell wish} spell or killing the lemure and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
+						"If the chosen option kills a creature, the creature's soul rises from the River Styx as a lemure in Avernus in {@dice 1d4} hours. If the creature isn't revived before then, only a {@spell wish|MOD} spell or killing the lemure and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
 					]
 				}
 			],
@@ -12230,20 +12230,20 @@
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
 						"{@spell animate dead}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell hold monster}",
 						"{@spell invisibility} (self only)",
 						"{@spell lightning bolt}",
-						"{@spell suggestion}",
+						"{@spell suggestion|MOD}",
 						"{@spell wall of fire}"
 					],
 					"daily": {
 						"3": [
-							"{@spell dispel magic}"
+							"{@spell dispel magic|MOD}"
 						],
 						"1e": [
 							"{@spell heal}",
-							"{@spell symbol} (hopelessness only)"
+							"{@spell symbol|MOD} (hopelessness only)"
 						]
 					},
 					"ability": "cha"
@@ -12507,8 +12507,8 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)",
 						"{@spell water walk}"
 					],
@@ -12518,7 +12518,7 @@
 							"{@spell crown of madness}",
 							"{@spell fear}",
 							"{@spell phantasmal killer}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int"
@@ -12578,7 +12578,7 @@
 				{
 					"name": "Steal Memory (1/Day)",
 					"entries": [
-						"The hydroloth targets one creature it can see within 60 feet of it. The target takes {@damage 4d6} psychic damage, and it must make a {@dc 16} Intelligence saving throw. On a successful save, the target becomes immune to this hydroloth's Steal Memory for 24 hours. On a failed save, the target loses all proficiencies, it can't cast spells, it can't understand language, and if its Intelligence and Charisma scores are higher than 5, they become 5. Each time the target finishes a long rest, it can repeat the saving throw, ending the effect on itself on a success. A {@spell greater restoration} or {@spell remove curse} spell cast on the target ends this effect early."
+						"The hydroloth targets one creature it can see within 60 feet of it. The target takes {@damage 4d6} psychic damage, and it must make a {@dc 16} Intelligence saving throw. On a successful save, the target becomes immune to this hydroloth's Steal Memory for 24 hours. On a failed save, the target loses all proficiencies, it can't cast spells, it can't understand language, and if its Intelligence and Charisma scores are higher than 5, they become 5. Each time the target finishes a long rest, it can repeat the saving throw, ending the effect on itself on a success. A {@spell greater restoration|MOD} or {@spell remove curse} spell cast on the target ends this effect early."
 					]
 				},
 				{
@@ -12867,13 +12867,13 @@
 						"Juiblex's spellcasting ability is Charisma (spell save {@dc 18}, {@hit 10} to hit with spell attacks). Juiblex can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell acid splash} (17th level)",
-						"{@spell detect magic}"
+						"{@spell acid splash|MOD} (17th level)",
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell blight}",
-							"{@spell contagion}",
+							"{@spell contagion|MOD}",
 							"{@spell gaseous form}"
 						]
 					},
@@ -12942,7 +12942,7 @@
 				{
 					"name": "Acid Splash",
 					"entries": [
-						"Juiblex casts {@spell acid splash}."
+						"Juiblex casts {@spell acid splash|MOD}."
 					]
 				},
 				{
@@ -13525,7 +13525,7 @@
 						"The marut's innate spellcasting ability is Intelligence (spell save {@dc 20}). The marut can innately cast the following spell, requiring no material components."
 					],
 					"will": [
-						"{@spell plane shift} (self only)"
+						"{@spell plane shift|MOD} (self only)"
 					],
 					"ability": "int"
 				}
@@ -14139,10 +14139,10 @@
 						"The merrenoloth's innate spellcasting ability is Intelligence (spell save {@dc 13}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell gust of wind}"
 					],
 					"daily": {
@@ -14354,18 +14354,18 @@
 						"{@spell animate dead}",
 						"{@spell burning hands} (as a 7th-level spell)",
 						"{@spell confusion}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fly}",
-						"{@spell geas}",
+						"{@spell geas|MOD}",
 						"{@spell major image}",
 						"{@spell stinking cloud}",
-						"{@spell suggestion}",
+						"{@spell suggestion|MOD}",
 						"{@spell wall of fire}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell flame strike}",
-							"{@spell symbol} (stunning only)"
+							"{@spell symbol|MOD} (stunning only)"
 						]
 					},
 					"ability": "cha"
@@ -14618,14 +14618,14 @@
 						"The molydeus' innate spellcasting ability is Charisma (spell save {@dc 22}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell dispel magic}",
-						"{@spell polymorph}",
+						"{@spell dispel magic|MOD}",
+						"{@spell polymorph|MOD}",
 						"{@spell telekinesis}",
 						"{@spell teleport}"
 					],
 					"daily": {
 						"1": [
-							"{@spell imprisonment}"
+							"{@spell imprisonment|MOD}"
 						],
 						"3": [
 							"{@spell lightning bolt}"
@@ -14676,7 +14676,7 @@
 				{
 					"name": "Snakebite",
 					"entries": [
-						"{@atk mw} {@hit 16} to hit, reach 15 ft., one creature. {@h}12 ({@damage 1d6 + 9}) piercing damage, and the target must succeed on a {@dc 22} Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target transforms into a {@creature manes} if this reduces its hit point maximum to 0. This transformation can be ended only by a {@spell wish} spell."
+						"{@atk mw} {@hit 16} to hit, reach 15 ft., one creature. {@h}12 ({@damage 1d6 + 9}) piercing damage, and the target must succeed on a {@dc 22} Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target transforms into a {@creature manes} if this reduces its hit point maximum to 0. This transformation can be ended only by a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -14852,7 +14852,7 @@
 				{
 					"name": "Devour Soul",
 					"entries": [
-						"A nabassu can eat the soul of a creature it has killed within the last hour, provided that creature is neither a construct nor an undead. The devouring requires the nabassu to be within 5 feet of the corpse for at least 10 minutes, after which it gains a number of Hit Dice ({@dice d8}s) equal to half the creature's number of Hit Dice. Roll those dice, and increase the nabassu's hit points by the numbers rolled. For every 4 Hit Dice the nabassu gains in this way, its attacks deal an extra 3 ({@damage 1d6}) damage on a hit. The nabassu retains these benefits for 6 days. A creature devoured by a nabassu can be restored to life only by a {@spell wish} spell."
+						"A nabassu can eat the soul of a creature it has killed within the last hour, provided that creature is neither a construct nor an undead. The devouring requires the nabassu to be within 5 feet of the corpse for at least 10 minutes, after which it gains a number of Hit Dice ({@dice d8}s) equal to half the creature's number of Hit Dice. Roll those dice, and increase the nabassu's hit points by the numbers rolled. For every 4 Hit Dice the nabassu gains in this way, its attacks deal an extra 3 ({@damage 1d6}) damage on a hit. The nabassu retains these benefits for 6 days. A creature devoured by a nabassu can be restored to life only by a {@spell wish|MOD} spell."
 					]
 				},
 				{
@@ -15004,20 +15004,20 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell fire bolt}",
+								"{@spell grave assault|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell minor illusion}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
-								"{@spell detect magic}",
-								"{@spell protection from evil and good}",
-								"{@spell witch bolt}"
+								"{@spell charm person|MOD}",
+								"{@spell detect magic|MOD}",
+								"{@spell protection from extraplanar beings|MOD}",
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -15025,14 +15025,14 @@
 							"spells": [
 								"{@spell hold person}",
 								"{@spell ray of enfeeblement}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -15047,15 +15047,15 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell dominate person}",
+								"{@spell dominate person|MOD}",
 								"{@spell dream}",
-								"{@spell geas}"
+								"{@spell geas|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell circle of death}",
+								"{@spell circle of death|MOD}",
 								"{@spell disintegrate}"
 							]
 						},
@@ -15280,7 +15280,7 @@
 					"name": "Hellfire Lance",
 					"entries": [
 						"{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}11 ({@damage 1d12 + 5}) piercing damage plus 16 ({@damage 3d10}) fire damage. If this damage kills a creature, the creature's soul rises from the River Styx as a lemure in Avernus in {@dice 1d4} hours.",
-						"If the creature isn't revived before then, only a {@spell wish} spell or killing the lemure and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
+						"If the creature isn't revived before then, only a {@spell wish|MOD} spell or killing the lemure and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
 					]
 				},
 				{
@@ -15420,7 +15420,7 @@
 				{
 					"name": "Life Eater",
 					"entries": [
-						"A creature reduced to 0 hit points from damage dealt by the nightwalker dies and can't be revived by any means short of a {@spell wish} spell."
+						"A creature reduced to 0 hit points from damage dealt by the nightwalker dies and can't be revived by any means short of a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -16313,8 +16313,8 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)"
 					],
 					"daily": {
@@ -16322,7 +16322,7 @@
 							"{@spell feeblemind}",
 							"{@spell globe of invulnerability}",
 							"{@spell wall of fire}",
-							"{@spell wall of ice}"
+							"{@spell wall of ice|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -16366,7 +16366,7 @@
 				{
 					"name": "Corrupted Healing {@recharge}",
 					"entries": [
-						"The oinoloth touches one willing creature within 5 feet of it. The target regains all its hit points. In addition, the oinoloth can end one disease on the target or remove one of the following conditions from it: {@condition blinded}, {@condition deafened}, {@condition paralyzed}, or {@condition poisoned}. The target then gains 1 level of {@condition exhaustion}, and its hit point maximum is reduced by 7 ({@dice 2d6}). This reduction can be removed only by a {@spell wish} spell or by casting {@spell greater restoration} on the target three times within the same hour. The target dies if its hit point maximum is reduced to 0."
+						"The oinoloth touches one willing creature within 5 feet of it. The target regains all its hit points. In addition, the oinoloth can end one disease on the target or remove one of the following conditions from it: {@condition blinded}, {@condition deafened}, {@condition paralyzed}, or {@condition poisoned}. The target then gains 1 level of {@condition exhaustion}, and its hit point maximum is reduced by 7 ({@dice 2d6}). This reduction can be removed only by a {@spell wish|MOD} spell or by casting {@spell greater restoration|MOD} on the target three times within the same hour. The target dies if its hit point maximum is reduced to 0."
 					]
 				},
 				{
@@ -16548,16 +16548,16 @@
 						"Orcus's spellcasting ability is Charisma (spell save {@dc 23}, {@hit 15} to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell chill touch} (17th level)",
-						"{@spell detect magic}"
+						"{@spell grave assault|MOD} (17th level)",
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						],
 						"3e": [
-							"{@spell create undead}",
-							"{@spell dispel magic}"
+							"{@spell create undead|MOD}",
+							"{@spell dispel magic|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -16567,7 +16567,7 @@
 				{
 					"name": "Wand of Orcus",
 					"entries": [
-						"The wand has 7 charges, and any of its properties that require a saving throw have a save DC of 18. While holding it, Orcus can use an action to cast {@spell animate dead}, {@spell blight}, or {@spell speak with dead}. Alternatively, he can expend 1 or more of the wand's charges to cast one of the following spells from it: {@spell circle of death} (1 charge), {@spell finger of death} (1 charge), or {@spell power word kill} (2 charges). The wand regains {@dice 1d4 + 3} charges daily at dawn.",
+						"The wand has 7 charges, and any of its properties that require a saving throw have a save DC of 18. While holding it, Orcus can use an action to cast {@spell animate dead}, {@spell blight}, or {@spell speak with dead}. Alternatively, he can expend 1 or more of the wand's charges to cast one of the following spells from it: {@spell circle of death|MOD} (1 charge), {@spell finger of death} (1 charge), or {@spell power word kill} (2 charges). The wand regains {@dice 1d4 + 3} charges daily at dawn.",
 						"While holding the wand, Orcus can use an action to conjure undead creatures whose combined average hit points don't exceed 500. These undead magically rise up from the ground or otherwise form in unoccupied spaces within 300 feet of Orcus and obey his commands until they are destroyed or until he dismisses them as an action. Once this property of the wand is used, the property can't be used again until the next dawn."
 					]
 				},
@@ -16592,7 +16592,7 @@
 				{
 					"name": "Master of Undeath",
 					"entries": [
-						"When Orcus casts {@spell animate dead} or {@spell create undead}, he chooses the level at which the spell is cast, and the creatures created by the spells remain under his control indefinitely. Additionally, he can cast {@spell create undead} even when it isn't night."
+						"When Orcus casts {@spell animate dead} or {@spell create undead|MOD}, he chooses the level at which the spell is cast, and the creatures created by the spells remain under his control indefinitely. Additionally, he can cast {@spell create undead|MOD} even when it isn't night."
 					]
 				}
 			],
@@ -16626,7 +16626,7 @@
 				{
 					"name": "A Taste of Undeath",
 					"entries": [
-						"Orcus casts {@spell chill touch} (17th level)."
+						"Orcus casts {@spell grave assault|MOD} (17th level)."
 					]
 				},
 				{
@@ -17356,8 +17356,8 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell plane shift} (only self and up to one incapacitated creature which is considered willing for the spell)",
-							"{@spell web}"
+							"{@spell plane shift|MOD} (only self and up to one incapacitated creature which is considered willing for the spell)",
+							"{@spell web|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -17643,7 +17643,7 @@
 				{
 					"name": "Bite",
 					"entries": [
-						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}12 ({@damage 3d6 + 2}) piercing damage. If the target is a creature, it must succeed on a {@dc 13} Constitution saving throw against disease or become {@condition poisoned}. At the end of each long rest, the {@condition poisoned} target can repeat the saving throw, ending the effect on itself on a success. If the target is reduced to 0 hit points while {@condition poisoned} in this way, it dies and instantly transforms into a living {@creature abyssal wretch|mtf}. The transformation of the body can be undone only by a {@spell wish} spell."
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}12 ({@damage 3d6 + 2}) piercing damage. If the target is a creature, it must succeed on a {@dc 13} Constitution saving throw against disease or become {@condition poisoned}. At the end of each long rest, the {@condition poisoned} target can repeat the saving throw, ending the effect on itself on a success. If the target is reduced to 0 hit points while {@condition poisoned} in this way, it dies and instantly transforms into a living {@creature abyssal wretch|mtf}. The transformation of the body can be undone only by a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -18069,9 +18069,9 @@
 						"The sibriex's innate spellcasting ability is Charisma (spell save {@dc 21}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell command}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell hold monster}"
 					],
 					"daily": {
@@ -18130,7 +18130,7 @@
 				{
 					"name": "Warp Creature",
 					"entries": [
-						"The sibriex targets up to three creatures it can see within 120 feet of it. Each target must make a {@dc 20} Constitution saving throw. On a successful save, a creature becomes immune to this sibriex's Warp Creature. On a failed save, the target is {@condition poisoned}, which causes it to also gain 1 level of {@condition exhaustion}. While {@condition poisoned} in this way, the target must repeat the saving throw at the start of each of its turns. Three successful saves against the poison end it, and ending the poison removes any levels of {@condition exhaustion} caused by it. Each failed save causes the target to suffer another level of {@condition exhaustion}. Once the target reaches 6 levels of {@condition exhaustion}, it dies and instantly transforms into a living {@creature abyssal wretch|mtf} under the sibriex's control. The transformation of the body can be undone only by a {@spell wish} spell."
+						"The sibriex targets up to three creatures it can see within 120 feet of it. Each target must make a {@dc 20} Constitution saving throw. On a successful save, a creature becomes immune to this sibriex's Warp Creature. On a failed save, the target is {@condition poisoned}, which causes it to also gain 1 level of {@condition exhaustion}. While {@condition poisoned} in this way, the target must repeat the saving throw at the start of each of its turns. Three successful saves against the poison end it, and ending the poison removes any levels of {@condition exhaustion} caused by it. Each failed save causes the target to suffer another level of {@condition exhaustion}. Once the target reaches 6 levels of {@condition exhaustion}, it dies and instantly transforms into a living {@creature abyssal wretch|mtf} under the sibriex's control. The transformation of the body can be undone only by a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -18519,8 +18519,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell fire bolt}",
+								"{@spell grave assault|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
 								"{@spell ray of frost}",
@@ -18530,9 +18530,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell expeditious retreat}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -18763,7 +18763,7 @@
 						"The soul monger's innate spellcasting ability is Intelligence (spell save {@dc 16}, {@hit 8} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell chill touch}",
+						"{@spell grave assault|MOD}",
 						"{@spell poison spray}"
 					],
 					"daily": {
@@ -19107,18 +19107,18 @@
 						"The eladrin's innate spellcasting ability is Charisma (spell save {@dc 16}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell Tasha's hideous laughter}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell confusion}",
-							"{@spell enthrall}",
-							"{@spell suggestion}"
+							"{@spell enthrall|MOD}",
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
 							"{@spell hallucinatory terrain}",
-							"{@spell Otto's irresistible dance}"
+							"{@spell Irresistible Dance|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -19522,15 +19522,15 @@
 						"The larva mage's innate spellcasting ability is Charisma (spell save {@dc 16}, {@hit 8} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell eldritch blast}*",
+						"{@spell eldritch blast|MOD}*",
 						"{@spell minor illusion}"
 					],
 					"daily": {
 						"1": [
-							"{@spell circle of death}"
+							"{@spell circle of death|MOD}"
 						],
 						"3": [
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						]
 					},
 					"footerEntries": [
@@ -20008,7 +20008,7 @@
 					"daily": {
 						"3e": [
 							"{@spell dimension door} (self only)",
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "wis"
@@ -21477,18 +21477,18 @@
 						"{@spell confusion}",
 						"{@spell major image}",
 						"{@spell modify memory}",
-						"{@spell nondetection}",
-						"{@spell sending}",
-						"{@spell suggestion}"
+						"{@spell nondetection|MOD}",
+						"{@spell sending|MOD}",
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell greater invisibility} (self only)",
-							"{@spell mislead}"
+							"{@spell mislead|MOD}"
 						],
 						"1e": [
 							"{@spell feeblemind}",
-							"{@spell symbol} (discord or sleep only)"
+							"{@spell symbol|MOD} (discord or sleep only)"
 						]
 					},
 					"ability": "cha"
@@ -21838,7 +21838,7 @@
 						"0": {
 							"spells": [
 								"{@spell druidcraft}",
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell produce flame}"
 							]
 						},
@@ -21848,13 +21848,13 @@
 								"{@spell animal friendship}",
 								"{@spell cure wounds}",
 								"{@spell speak with animals}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell darkvision}",
+								"{@spell darkvision|MOD}",
 								"{@spell hold person}"
 							]
 						}
@@ -22994,10 +22994,10 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"3": [
@@ -23216,14 +23216,14 @@
 						"Yeenoghu's spellcasting ability is Charisma (spell save {@dc 17}, {@hit 9} to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1": [
 							"{@spell teleport}"
 						],
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fear}",
 							"{@spell invisibility}"
 						]
@@ -23782,8 +23782,8 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing her appearance)",
-						"{@spell detect evil and good}",
-						"{@spell fireball}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell fireball|MOD}",
 						"{@spell invisibility} (self only)",
 						"{@spell wall of fire}"
 					],
@@ -24051,13 +24051,13 @@
 						"Zuggtmoy's spellcasting ability is Charisma (spell save {@dc 22}). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell locate animals or plants}",
 						"{@spell ray of sickness}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell ensnaring strike}",
 							"{@spell entangle}",
 							"{@spell plant growth}"

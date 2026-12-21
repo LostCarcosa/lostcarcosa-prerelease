@@ -1444,7 +1444,7 @@
 									"type": "insetReadaloud",
 									"id": "084",
 									"entries": [
-										"\"Maccath reported her progress to the Hosttower by way of {@spell sending} spells. Her last report spoke of seeing Ice Hunters paddling their sealskin boats toward a huge iceberg, flattened like a plateau across its surface, but ringed by icy peaks. She had intended to follow the Ice Hunters and investigate the iceberg. After that, no more reports came.",
+										"\"Maccath reported her progress to the Hosttower by way of {@spell sending|MOD} spells. Her last report spoke of seeing Ice Hunters paddling their sealskin boats toward a huge iceberg, flattened like a plateau across its surface, but ringed by icy peaks. She had intended to follow the Ice Hunters and investigate the iceberg. After that, no more reports came.",
 										"\"Attempts to find Maccath using scrying and other magical means located only her ship, adrift and heavily damaged. Some of the ship's crew were seen dead, but no sign of the tiefling sorcerer was ever found. However, the lair of a dragon as powerful as Arauthator is no doubt protected against scrying magic. If Maccath is alive, in addition to the lore she can share regarding the {@item Draakhorn|RoT}, the Arcane Brotherhood would be most grateful to get her back.\""
 									]
 								}
@@ -3391,7 +3391,7 @@
 											]
 										},
 										"When Maccath arrived at Oyaviggaton three years ago, Arauthator would normally have killed her without a second thought. However, the brooch of the Arcane Brotherhood she wore suggested to Arauthator that the tiefling might present a solution to two problems. First, the dragon possessed numerous items stolen from the Arcane Brotherhood, some of which defied his understanding even after decades of study. Second, Arauthator had long sought to help his mate Arveiaturace overcome her grief over the death of the wizard she once served. Replacing that wizard with a member of the Arcane Brotherhood seemed a perfect solution.",
-										"Maccath was smart enough to convince the dragon that his offer had won her over, expecting that she would eventually be able to seek a means of escape from the iceberg. However, she has so far been thwarted by Arauthator's potent magic\u2014including spells and rituals stolen from the Arcane Brotherhood\u2014which have kept her sealed and helpless in Oyaviggaton, invisible to scrying and unable to use {@spell sending} to call for help. Before he turns Maccath over to Arveiaturace, Arauthator has had the tiefling deciphering his stolen writings, though the work has gone slowly thanks to the inherent complexity and danger of the material. Maccath is studying one of the stolen scrolls when the characters walk in.",
+										"Maccath was smart enough to convince the dragon that his offer had won her over, expecting that she would eventually be able to seek a means of escape from the iceberg. However, she has so far been thwarted by Arauthator's potent magic\u2014including spells and rituals stolen from the Arcane Brotherhood\u2014which have kept her sealed and helpless in Oyaviggaton, invisible to scrying and unable to use {@spell sending|MOD} to call for help. Before he turns Maccath over to Arveiaturace, Arauthator has had the tiefling deciphering his stolen writings, though the work has gone slowly thanks to the inherent complexity and danger of the material. Maccath is studying one of the stolen scrolls when the characters walk in.",
 										"If the characters announced their presence by fighting the {@creature ice troll|RoT}, the 2 {@creature Kobold||kobolds} will be visibly agitated, even though Maccath shows little concern. The kobolds have been directed to stay with the tiefling and follow her orders, which mostly means undertaking errands to the scriptorium (area 11). She also relies on them for cooking, housekeeping, and other mundane chores. The moment the characters make it clear that they are here to rescue Maccath, the kobolds make a dash for {@area area 12|0c1|x}. They alert the ice trolls unless they are stopped.",
 										{
 											"type": "entries",
@@ -3450,7 +3450,7 @@
 											"page": 120,
 											"id": "0bf",
 											"entries": [
-												"Arcane spellcasters can find much of value in this scriptorium, along with much that's worthless. Arauthator has collected many spellbooks from slain wizards over the centuries. More importantly for the party's immediate benefit, he also collected dozens of scrolls. Though many of those here have deteriorated from dampness or age, characters who spend a few minutes searching can find ten {@item Spell Scroll||spell scrolls}: {@spell gaseous form}, {@spell haste}, {@spell protection from energy}, {@spell water breathing}, {@spell Evard's black tentacles}, {@spell fire shield}, {@spell wall of fire}, {@spell hold monster}, {@spell chain lightning}, and {@spell disintegrate}."
+												"Arcane spellcasters can find much of value in this scriptorium, along with much that's worthless. Arauthator has collected many spellbooks from slain wizards over the centuries. More importantly for the party's immediate benefit, he also collected dozens of scrolls. Though many of those here have deteriorated from dampness or age, characters who spend a few minutes searching can find ten {@item Spell Scroll||spell scrolls}: {@spell gaseous form}, {@spell haste}, {@spell protection from energy}, {@spell water breathing}, {@spell Black Tentacles|MOD}, {@spell fire shield}, {@spell wall of fire}, {@spell hold monster}, {@spell chain lightning}, and {@spell disintegrate}."
 											]
 										},
 										{
@@ -3640,8 +3640,8 @@
 									"page": 122,
 									"id": "0d3",
 									"entries": [
-										"This narrow passage is rigged with a magic trap. When the first character moves through the narrowest point of the passage, a {@spell slow} spell is triggered, targeting every creature in the area. Creatures affected by the spell suffer its effects for 1 minute.",
-										"Arauthator immediately becomes aware of intruders if the {@spell slow} spell is triggered. The dragon does not set off the trap if it moves through the area."
+										"This narrow passage is rigged with a magic trap. When the first character moves through the narrowest point of the passage, a {@spell slow|MOD} spell is triggered, targeting every creature in the area. Creatures affected by the spell suffer its effects for 1 minute.",
+										"Arauthator immediately becomes aware of intruders if the {@spell slow|MOD} spell is triggered. The dragon does not set off the trap if it moves through the area."
 									]
 								},
 								{
@@ -4767,7 +4767,7 @@
 											"page": 127,
 											"id": "0f8",
 											"entries": [
-												"When the first adventurer passes the halfway point of the room, the sound of grinding stone announces the statues turning their cowled heads to follow the characters' movements. The characters must not look into the darkness in the statues' hoods. Any character who does must make a {@dc 15} Wisdom saving throw against a {@spell suggestion} spell. Success indicates that the character shrugs off the statue's magic, while failure indicates the character is held by the dark gaze within the stony cowl for 1 round. During this time, the statue whispers impossible secrets to the character, which carry both benefit and burden.",
+												"When the first adventurer passes the halfway point of the room, the sound of grinding stone announces the statues turning their cowled heads to follow the characters' movements. The characters must not look into the darkness in the statues' hoods. Any character who does must make a {@dc 15} Wisdom saving throw against a {@spell suggestion|MOD} spell. Success indicates that the character shrugs off the statue's magic, while failure indicates the character is held by the dark gaze within the stony cowl for 1 round. During this time, the statue whispers impossible secrets to the character, which carry both benefit and burden.",
 												"The character must then make a {@dc 15} Intelligence saving throw. On a failed save, the character cannot grasp the secrets it was shown, and there is no effect. On a success, the character understands the world more accurately, gaining advantage on Intelligence checks for the next 24 hours. However, the character is also driven temporarily insane for 1 minute. An insane creature can't take actions or reactions, can't understand what other creatures say, can't read, and speaks only in gibberish. You control the creature's movement, which is erratic."
 											]
 										}
@@ -4910,7 +4910,7 @@
 									"id": "106",
 									"entries": [
 										"A throne on a massive dais resembles a floating cloud concealing a golden sun. Seated on the throne is a twelve-foot-tall, regal and well-muscled humanoid male with a flowing white beard and purple toga\u2014in reality, a {@creature clay golem} that {@creature Diderius|RoT} used to receive favored guests in this area.",
-										"The golem has been imbued with castings of {@spell magic mouth}. When any character first approaches it, the creature speaks in a soothing, magnificent voice, saying, \"Ye who seek {@creature Diderius|RoT}'s insight must first furnish tribute, that {@creature Diderius|RoT} might work his mighty magic. Lay such tribute at my feet or depart.\"",
+										"The golem has been imbued with castings of {@spell magic mouth|MOD}. When any character first approaches it, the creature speaks in a soothing, magnificent voice, saying, \"Ye who seek {@creature Diderius|RoT}'s insight must first furnish tribute, that {@creature Diderius|RoT} might work his mighty magic. Lay such tribute at my feet or depart.\"",
 										"{@creature Diderius|RoT} was not a greedy wizard, and he accepted even meek offerings from the poor in the town. As long as each party member places something more valuable than a clay cup in the treasure pile, the characters are allowed to pass. If the adventurers attempt to steal any of the treasure or to use the door to {@area area 10|109|x} without leaving treasure, the golem attacks.",
 										{
 											"type": "entries",
@@ -5005,7 +5005,7 @@
 											"id": "10e",
 											"entries": [
 												"The pool is currently empty. {@creature Varram|RoT} had only just completed the pool's divination ritual when the yuan-ti attacked and hauled him off. A stone sluice runs from the southern wall to empty into the pool. If the characters can fill the basin in {@area area 5|0ff|x} and release the sluice quickly enough, the water pours into the pool before it has a chance to evaporate. Alternatively, the pool can be activated with a flask of holy water, which is not subject to the mummy lord's lair effects.",
-												"When any water hits the pool, it spreads out and flares with a black light. Any character who received Ilda's warning (or who remembers the statues words in {@area area 3|0f7|x}) will hopefully declare that he or she looks away from the pool. Otherwise, a character must make a {@dc 20} Wisdom saving throw against a {@spell suggestion} spell. On a failed save, the character is compelled to gaze into the divination pool. unless another character immediately pulls the curious victim away from the pool (and avoids gazing into it as he or she does so). If not pulled away, a gazing character is driven temporarily insane for 1 minute (see area 3). A character pulled away from the pool does not suffer insanity but is {@condition stunned} for 1 minute."
+												"When any water hits the pool, it spreads out and flares with a black light. Any character who received Ilda's warning (or who remembers the statues words in {@area area 3|0f7|x}) will hopefully declare that he or she looks away from the pool. Otherwise, a character must make a {@dc 20} Wisdom saving throw against a {@spell suggestion|MOD} spell. On a failed save, the character is compelled to gaze into the divination pool. unless another character immediately pulls the curious victim away from the pool (and avoids gazing into it as he or she does so). If not pulled away, a gazing character is driven temporarily insane for 1 minute (see area 3). A character pulled away from the pool does not suffer insanity but is {@condition stunned} for 1 minute."
 											]
 										},
 										{
@@ -5035,7 +5035,7 @@
 											"width": 796,
 											"height": 1000
 										},
-										"{@creature Diderius|RoT}'s final resting place is a 20-foot-high chamber lit by braziers imbued with {@spell continual flame}. A massive stone sarcophagus sits atop a stepped stone dais at center. The walls are decorated with life-sized frescoes showing the lost gods of Netheril and Anauria. If the party benefits from the boon granted in {@area area 1|0f1|x}, all the characters sense it would be disrespectful to disturb anything here\u2014everything should remain as it is.",
+										"{@creature Diderius|RoT}'s final resting place is a 20-foot-high chamber lit by braziers imbued with {@spell continual flame|MOD}. A massive stone sarcophagus sits atop a stepped stone dais at center. The walls are decorated with life-sized frescoes showing the lost gods of Netheril and Anauria. If the party benefits from the boon granted in {@area area 1|0f1|x}, all the characters sense it would be disrespectful to disturb anything here\u2014everything should remain as it is.",
 										{
 											"type": "entries",
 											"id": "111",
@@ -5067,9 +5067,9 @@
 													"style": "list-hang-notitle",
 													"items": [
 														"Cantrips (at will): {@spell minor illusion}, {@spell ray of frost}",
-														"1st level (4 slots): {@spell charm person}, {@spell detect magic}, {@spell shield}, {@spell thunderwave}",
+														"1st level (4 slots): {@spell charm person|MOD}, {@spell detect magic|MOD}, {@spell shield}, {@spell thunderwave|MOD}",
 														"2nd level (3 slots): {@spell cloud of daggers}, {@spell hold person}, {@spell see invisibility}",
-														"3rd level (3 slots): {@spell animate dead}, {@spell dispel magic}",
+														"3rd level (3 slots): {@spell animate dead}, {@spell dispel magic|MOD}",
 														"4th level (3 slots): {@spell fire shield}, {@spell greater invisibility}",
 														"5th level (2 slots): {@spell cloudkill}, {@spell wall of stone}"
 													]
@@ -5083,7 +5083,7 @@
 											"page": 131,
 											"id": "115",
 											"entries": [
-												"In the northern wall is a secret door that requires a successful {@dc 20} Wisdom ({@skill Perception}) check to find. Knocking on the stone wall reveals a hollow echo beyond, but the mechanism for opening the door is on the other side. A {@spell knock} or {@spell stone shape} spell can open it, or the door can be forced with a successful {@dc 20} Strength check."
+												"In the northern wall is a secret door that requires a successful {@dc 20} Wisdom ({@skill Perception}) check to find. Knocking on the stone wall reveals a hollow echo beyond, but the mechanism for opening the door is on the other side. A {@spell knock|MOD} or {@spell stone shape} spell can open it, or the door can be forced with a successful {@dc 20} Strength check."
 											]
 										}
 									]
@@ -5168,7 +5168,7 @@
 										"The steep stairs from area 14 lead to a 40-foot-long stone bridge extending over a dark pit. The west end of the bridge is 10 feet higher than the eastern edge.",
 										"Moisture drips down from the high ceiling, covering the bridge in slick moss that hangs over the edge in green curtains. Any creature moving along of the bridge must succeed on a {@dc 14} Dexterity saving throw or fall. On a failed saving throw, a creature can attempt a {@dc 10} Dexterity ({@skill Acrobatics}) check to cling to the bridge rather than fall off into the darkness.",
 										"The pit over which the bridge extends is 60 feet deep at the top of the bridge (to the west) and 50 feet deep at the foot of the bridge (to the east). The area below the bridge is a feeding chamber for the snakelike yuan-ti young (see {@area area 19|125|x}), which crawl between the two areas through holes in the wall. Any characters or lizardfolk that fall off the bridge take appropriate falling damage, then are attacked by the yuan-ti young. Climbing back up to where the bridge meets either set of stairs requires three successful {@dc 15} Strength ({@skill Athletics}) checks.",
-										"Any lizardfolk that retreated from area 14 attempt to hold the party off here. In addition, 6 more {@creature lizardfolk} crouch on the bridge to reinforce the area, hoping that characters trying to fight their way past fall off into the darkness below. They are supported by 2 {@creature Yuan-ti Malison (Type 1)||yuan-ti malisons (type 1)} armed with bows, which attack from the eastern stairs. The malisons also use {@spell suggestion} spells to tell characters that a fellow party member has been replaced by a yuan-ti spy and should be attacked."
+										"Any lizardfolk that retreated from area 14 attempt to hold the party off here. In addition, 6 more {@creature lizardfolk} crouch on the bridge to reinforce the area, hoping that characters trying to fight their way past fall off into the darkness below. They are supported by 2 {@creature Yuan-ti Malison (Type 1)||yuan-ti malisons (type 1)} armed with bows, which attack from the eastern stairs. The malisons also use {@spell suggestion|MOD} spells to tell characters that a fellow party member has been replaced by a yuan-ti spy and should be attacked."
 									]
 								},
 								{
@@ -5235,7 +5235,7 @@
 									"id": "125",
 									"entries": [
 										"The floor of this room is 20 feet below the floor of the adjoining hallways, which are reached by tall ladders. The walls of this yuan-ti hatchery drip with slime, and the floor literally writhes with the room's occupants. Yuan-ti produce copious young, which are consumed by their siblings so that only the strongest survive. A swarm of these young (use the {@creature swarm of poisonous snakes}) crawl through piles of eggs and crushed egg shells littering the floor, and are watched over by 1 {@creature yuan-ti abomination} and 3 {@creature Yuan-ti Pureblood||yuan-ti purebloods}.",
-										"At the first sign of the party, the yuan-ti use {@spell suggestion} as they apologize for any previous strife, stating that their kin meant no harm to the characters. As a show of good faith, the abomination invites the characters to descend the ladders and join the yuan-ti for a feast.",
+										"At the first sign of the party, the yuan-ti use {@spell suggestion|MOD} as they apologize for any previous strife, stating that their kin meant no harm to the characters. As a show of good faith, the abomination invites the characters to descend the ladders and join the yuan-ti for a feast.",
 										"If the characters are completely swayed, the yuan-ti wait until they descend, then they and the swarms attack. If the characters flee, the yuan-ti pursue. If they are attacked from above, the yuan-ti ascend the ladders to fight. The abomination flees any fight if reduced to half its hit points or fewer."
 									]
 								},
@@ -5283,7 +5283,7 @@
 												"If the characters have made any mention of their search for {@creature Varram|RoT} during their previous battles with the yuan-ti or lizardfolk, the yuan-ti abomination priestess holds {@creature Varram|RoT}'s {@item dragontooth dagger|RoT} to the dwarf's neck. The priestess has heard of the characters' mission, though she does not know or care why they seek the dwarf.",
 												"If the yuan-ti have no idea why the characters have attacked, the priestess knows only that {@creature Varram|RoT} has been begging for his life by promising the yuan-ti great wealth if he is freed. The priestess plans to bargain with the characters by offering them the hypothetical wealth the dwarf has promised her.",
 												"Either way, if the characters want {@creature Varram|RoT} alive, the priestess demands that the party leave the complex without killing any more yuan-ti. She is willing to turn over the dwarf, but explains that his soul has been temporarily drawn from his body by powerful yuan-ti magic. When the characters have left the enclave, it will be returned. (The priestess is lying\u2014{@creature Varram|RoT} is in his present semiconscious state because of the brutal treatment he's received at the hands of the yuan-ti.)",
-												"If the characters refuse her offer, the priestess attempts to use {@spell suggestion} to sway whomever she perceives as the party's leader. If that fails and combat breaks out, she slays {@creature Varram|RoT} (he has only 3 hit points remaining), then attacks with her followers."
+												"If the characters refuse her offer, the priestess attempts to use {@spell suggestion|MOD} to sway whomever she perceives as the party's leader. If that fails and combat breaks out, she slays {@creature Varram|RoT} (he has only 3 hit points remaining), then attacks with her followers."
 											]
 										},
 										{
@@ -5292,7 +5292,7 @@
 											"page": 133,
 											"id": "12b",
 											"entries": [
-												"A successful {@dc 15} Intelligence ({@skill Investigation}) check reveals a secret space and a passage beneath one of the serpent statues in the temple. Within the space is the enclave's treasure hoard, comprising 800 gold pieces, 100 pp, 2 cloudy emeralds worth 500 gp each, a necklace of 22 crysoprase beads worth 20 gp each, and 2 {@item Spell Scroll||spell scrolls}, one of {@spell levitate} and the other of {@spell call lightning}. The passage leads to the exit the yuan-ti use to leave the complex without passing through the crypt. The exit is carefully hidden behind a screen of rocks and scrub trees a hundred yards away from the plaza entrance to the ruins."
+												"A successful {@dc 15} Intelligence ({@skill Investigation}) check reveals a secret space and a passage beneath one of the serpent statues in the temple. Within the space is the enclave's treasure hoard, comprising 800 gold pieces, 100 pp, 2 cloudy emeralds worth 500 gp each, a necklace of 22 crysoprase beads worth 20 gp each, and 2 {@item Spell Scroll||spell scrolls}, one of {@spell levitate|MOD} and the other of {@spell call lightning}. The passage leads to the exit the yuan-ti use to leave the complex without passing through the crypt. The exit is carefully hidden behind a screen of rocks and scrub trees a hundred yards away from the plaza entrance to the ruins."
 											]
 										}
 									]
@@ -5415,7 +5415,7 @@
 							"page": 135,
 							"id": "135",
 							"entries": [
-								"If confronted with evidence against him, Galin accuses the adventurers (publicly if necessary) of being in league with the cult and attempting to break the resolve of Altand's survivors. If the characters have access to {@spell zone of truth} or similar magic, he flatly refuses to take part in any further questioning.",
+								"If confronted with evidence against him, Galin accuses the adventurers (publicly if necessary) of being in league with the cult and attempting to break the resolve of Altand's survivors. If the characters have access to {@spell zone of truth|MOD} or similar magic, he flatly refuses to take part in any further questioning.",
 								"Galin will not respond to intimidation. However, effective roleplaying can be used to tap into his guilt. If he is offered commiseration for his wife's death\u2014as opposed to accusations\u2014the warden eventually breaks down. He confesses that after seeing his wife killed, he found himself face to face with {@creature Neronvain|RoT} in the thick of battle and begged for his life, offering anything in return. {@creature Neronvain|RoT} took the warden up on his offer, agreeing to spare Galin and leave Altand intact in exchange for information on other settlements that would become the targets of the cult's next round of raids.",
 								"Galin does not know the identity of the green wyrmspeaker, or the location of {@creature Neronvain|RoT} and Chuth's lair. However, from the meeting place, he has watched",
 								"the dragon flying off on a course due southeast and he has noticed that the wyrmspeaker's clothes and hair are often wet."
@@ -6561,7 +6561,7 @@
 									"id": "14d",
 									"entries": [
 										"{@creature Neronvain|RoT} has created a lush living space in this rough-walled cavern, decorating it with select art and craftworks from his raids. Rich carpets and tapestries cover the floor and walls of the cavern, which features a hewn-log bed, a large mirror, and a trunk.",
-										"The entrance tunnel to this chamber is protected by a {@spell glyph of warding} attuned to {@creature Neronvain|RoT}. A {@dc 14} Intelligence ({@skill Investigation}) check notices the glyph. If anyone but {@creature Neronvain|RoT} steps within 5 feet of the glyph, it erupts.All creatures within 20 feet of the glyph must make a {@dc 14} Dexterity saving throw, taking 22 ({@dice 5d8}) acid damage on a failed save, or half as much damage on a successful save.",
+										"The entrance tunnel to this chamber is protected by a {@spell glyph of warding|MOD} attuned to {@creature Neronvain|RoT}. A {@dc 14} Intelligence ({@skill Investigation}) check notices the glyph. If anyone but {@creature Neronvain|RoT} steps within 5 feet of the glyph, it erupts.All creatures within 20 feet of the glyph must make a {@dc 14} Dexterity saving throw, taking 22 ({@dice 5d8}) acid damage on a failed save, or half as much damage on a successful save.",
 										"If {@creature Neronvain|RoT} is in the stronghold, he is found in this area only if the characters have managed to come this far without engaging in any combat or causing any alert to be sounded. He is otherwise encountered when he enters the fight against the characters.",
 										{
 											"type": "entries",
@@ -6647,7 +6647,7 @@
 					"page": 140,
 					"id": "154",
 					"entries": [
-						"Character death should always be handled carefully, but don't be afraid to kill party members in this adventure. The characters should be high enough level to cast {@spell raise dead}, or to seek out such magic from their allies. Especially if they played through {@adventure Hoard of the Dragon Queen|HotDQ}, the characters have had ample opportunity to prove their worth to the Harpers, the Order of the Gauntlet, and the other factions."
+						"Character death should always be handled carefully, but don't be afraid to kill party members in this adventure. The characters should be high enough level to cast {@spell raise dead|MOD}, or to seek out such magic from their allies. Especially if they played through {@adventure Hoard of the Dragon Queen|HotDQ}, the characters have had ample opportunity to prove their worth to the Harpers, the Order of the Gauntlet, and the other factions."
 					]
 				},
 				{
@@ -7000,7 +7000,7 @@
 							"page": 143,
 							"id": "16d",
 							"entries": [
-								"Great heroes rebound from losses to fight even harder for the cause they believe in. Thanks to {@spell raise dead}, a lost battle is a setback, not a defeat. It's a wake-up call to any players who assumed that the characters' victory was assured. The Cult of the Dragon is committed to its goal and will stop at nothing to achieve it. The characters must be even more committed to theirs.",
+								"Great heroes rebound from losses to fight even harder for the cause they believe in. Thanks to {@spell raise dead|MOD}, a lost battle is a setback, not a defeat. It's a wake-up call to any players who assumed that the characters' victory was assured. The Cult of the Dragon is committed to its goal and will stop at nothing to achieve it. The characters must be even more committed to theirs.",
 								"The characters gain a level at the end of this event."
 							]
 						}
@@ -7299,7 +7299,7 @@
 											"page": 147,
 											"id": "18c",
 											"entries": [
-												"Pick one magic item owned by a member of the party, and which was found during a previous adventure. That item turns out to have once belonged to Tazmikella, and was part of a hoard she took from an ancient black dragon she defeated. ({@spell Legend lore} or similar magic used on the item confirms this story.) The item holds sentimental value to her\u2014or it did until a thief stole it from her hoard. Returning the item to her with an apology improves Tazmikella's attitude.",
+												"Pick one magic item owned by a member of the party, and which was found during a previous adventure. That item turns out to have once belonged to Tazmikella, and was part of a hoard she took from an ancient black dragon she defeated. ({@spell Legend lore|MOD} or similar magic used on the item confirms this story.) The item holds sentimental value to her\u2014or it did until a thief stole it from her hoard. Returning the item to her with an apology improves Tazmikella's attitude.",
 												{
 													"type": "inset",
 													"name": "A Relic for Just Such an Occasion",
@@ -7431,7 +7431,7 @@
 								"The locals are friendly enough, but they're wary of strangers who ask too many questions about the tower. Things were quiet there for a long time, but for almost a year now, the villagers have seen lights through the windows at night and heard unearthly sounds. A few claim to have seen a blue dragon lingering in the sky high above. Some villagers scoff at that idea, but everyone agrees that the tower has been reoccupied.",
 								"Once the villagers are satisfied that the adventurers haven't come to lay waste to the tower (fearing that an all-out battle would likely destroy the village too), they're interested in talking of little else besides who could be inside. The most popular theories are that Xonthal has returned or has awakened as a lich, or that one of the genies and elementals he once imprisoned finally broke free of its restraints but remains trapped inside the tower.",
 								"The villagers warn the characters sternly about the danger of entering the maze. Few who enter it ever come back out, and those who do come out are much worse for wear. Even animals and birds avoid the maze.",
-								"The tower and the maze are protected by brilliantly crafted {@spell Wish||wishes} cast by Xonthal. The tower is impervious to all scrying and divination, and invulnerable against all forms of attack and alteration. Approaching through the maze and overcoming the puzzles designed by Xonthal is the only way to get inside."
+								"The tower and the maze are protected by brilliantly crafted {@spell Wish|MOD|wishes} cast by Xonthal. The tower is impervious to all scrying and divination, and invulnerable against all forms of attack and alteration. Approaching through the maze and overcoming the puzzles designed by Xonthal is the only way to get inside."
 							]
 						}
 					]
@@ -8451,7 +8451,7 @@
 								"When the cyclopes are within 20 feet of the characters, the one that lost the game scoops up a small boulder from the ground and gestures toward the party. He then looks downfield and heaves the boulder 100 feet, where it bounces and rolls another 20 feet. Both cyclopes then turn and look at the characters expectantly.",
 								"The boulders at this end of the field are all at least 2 feet in diameter and weigh 500 pounds or more.",
 								"The cyclopes speak only Giant. If any character addresses them in that language, they ignore any questions but explain the rules of their game: the characters' boulder must fly farther than the cyclops's. How the characters accomplish this is unimportant to the cyclopes, but the boulder can't be dragged or carried\u2014it must fly at least part of the distance.",
-								"The characters can beat this challenge in several ways. The most straightforward solution is to reduce the boulder with an {@spell enlarge/reduce} spell, then use the same spell to enlarge a strong character to throw it. Other solutions might involve casting {@spell levitate} on the rock and giving it a push, digging a trench for the rock to roll down the length of the field, or propelling it with magic in some other way. The cyclopes will accept any solution the characters attempt, as long as it propels the stone farther than the cyclops did.",
+								"The characters can beat this challenge in several ways. The most straightforward solution is to reduce the boulder with an {@spell enlarge/reduce} spell, then use the same spell to enlarge a strong character to throw it. Other solutions might involve casting {@spell levitate|MOD} on the rock and giving it a push, digging a trench for the rock to roll down the length of the field, or propelling it with magic in some other way. The cyclopes will accept any solution the characters attempt, as long as it propels the stone farther than the cyclops did.",
 								"Each {@creature cyclops} defends itself if attacked, and killing them changes nothing. The characters still need to propel a stone farther than the cyclops did to get back to the sundial.",
 								"When the characters beat the challenge, the stone that the cyclops threw splits in half, revealing a topaz gemstone inside. If the topaz is carried out of this area, either path leads the characters back to the sundial.",
 								"If the characters attempt to leave the area without winning the contest, both paths curve away and bring them back here after a short walk. If the characters leave any marks, items, or companions behind in this area, all the same conditions apply here as in {@area area 1|19c|x}."
@@ -8490,9 +8490,9 @@
 								},
 								"When the characters arrive, the robed figure bows to them, and sits down on the boulder where it protrudes through the floor of the pagoda. He waits patiently for the party to join him. Around the boulder, the floor of the pagoda is not wood, but rather is a rock garden of decorative stones and brushed sand. A charcoal pit smolders beside the boulder where the man sits.",
 								"The master of the pagoda does not speak, and he waits as long as long as it takes for the adventurers to join him. When they enter the pagoda, he gives a brief smile and proffers silk cushions. He then waves his hand and an iron tea kettle rises up from beneath the embers. The kettle resembles a scowling face with thick features, and a character who studies it may recognize it as a dao with a successful {@dc 12} Wisdom ({@skill Perception}) or Intelligence ({@skill Arcana}) check. The man pours clear water from a clay jug into the kettle and adds tea leaves. He bows to the kettle and shows great reverence to the vessel, then lowers his head in meditation. Soon steam rises from the kettle.",
-								"The tea brewer is a {@creature dao} magically disguised as a human, and the pot brews not tea but a deadly gaseous poison. The tea kettle is also the dao's {@spell magic jar} (described below).",
+								"The tea brewer is a {@creature dao} magically disguised as a human, and the pot brews not tea but a deadly gaseous poison. The tea kettle is also the dao's {@spell magic jar|MOD} (described below).",
 								"With a successful {@dc 15} Intelligence ({@skill Arcana}) check, a character realizes that an innate ability lifted the teapot from the coals ({@spell move earth} acting on a small clay column). Characters who watch the leaves going into the kettle can attempt a {@dc 13} Intelligence ({@skill Nature}) or Wisdom ({@skill Medicine}) check. Success indicates the character recognizes drakeswort, a potentially lethal herb.",
-								"If characters do nothing, the steeping drakeswort fills the pagoda with poisonous vapor, and the dao encloses the pagoda in a {@spell wall of stone} (including the roof), trapping the poison and the characters inside. He uses Earth Glide to sink into the boulder. With his body safe beneath the ground, his soul jumps into the tea kettle, and he monitors the characters' escape attempts and enjoys watching their suffering. For the next 3 minutes (30 rounds), creatures inside the pagoda (except the dao in his {@spell magic jar}) must make a {@dc 13} Constitution saving throw against poison at the start of each of their turns. On a failed save, a creature takes 14 ({@dice 4d6}) poison damage, or half damage on a successful save. Three successful saving throws in a row confer immunity to the poison.",
+								"If characters do nothing, the steeping drakeswort fills the pagoda with poisonous vapor, and the dao encloses the pagoda in a {@spell wall of stone} (including the roof), trapping the poison and the characters inside. He uses Earth Glide to sink into the boulder. With his body safe beneath the ground, his soul jumps into the tea kettle, and he monitors the characters' escape attempts and enjoys watching their suffering. For the next 3 minutes (30 rounds), creatures inside the pagoda (except the dao in his {@spell magic jar|MOD}) must make a {@dc 13} Constitution saving throw against poison at the start of each of their turns. On a failed save, a creature takes 14 ({@dice 4d6}) poison damage, or half damage on a successful save. Three successful saving throws in a row confer immunity to the poison.",
 								"Trapped characters have several options for escape:",
 								{
 									"type": "list",
@@ -8590,7 +8590,7 @@
 											"page": 155,
 											"id": "1b3",
 											"entries": [
-												"The structure of the tower muffles sound between levels. Only the loudest shouting or noise can be heard on an adjacent level, and nothing short of an explosion or a {@spell thunderwave} spell can be heard more than one level away."
+												"The structure of the tower muffles sound between levels. Only the loudest shouting or noise can be heard on an adjacent level, and nothing short of an explosion or a {@spell thunderwave|MOD} spell can be heard more than one level away."
 											]
 										},
 										{
@@ -8714,7 +8714,7 @@
 										"Painted renditions of dracoliches line the walls of this chamber, and a stone altar in the center of the area features the skeletal limbs and claws of a dragon. A half-dozen cultists look up in surprise at your appearance."
 									]
 								},
-								"The skeletal forelimbs of a black dragon have been mounted to the altar and enchanted with a permanent {@spell animate objects} spell. When the characters enter, it won't be apparent that the limbs are connected to the altar or that they can be animated. Each limb has AC 10 and 50 hit points and can make one melee attack per round at a creature within 5 feet of it: +4 to hit; 6 ({@dice 1d10 + 1}) piercing damage.",
+								"The skeletal forelimbs of a black dragon have been mounted to the altar and enchanted with a permanent {@spell animate objects|MOD} spell. When the characters enter, it won't be apparent that the limbs are connected to the altar or that they can be animated. Each limb has AC 10 and 50 hit points and can make one melee attack per round at a creature within 5 feet of it: +4 to hit; 6 ({@dice 1d10 + 1}) piercing damage.",
 								"The room is occupied by two {@creature Mage||mages} and five {@creature cult fanatic} who attack at the first sign of intruders. As an action, one of the mages screams the command word to activate the skeletal dragon limbs. If the cultist who activated the limbs is killed, the limbs stop attacking, but both mages know the command word. The cultists all fight to the death.",
 								"This room contains many notes and scrolls about dracoliches but nothing of value."
 							]
@@ -8851,7 +8851,7 @@
 									"height": 1000
 								},
 								"The creatures are 2 {@creature Earth Elemental||earth elementals} and a {@creature fire elemental} Xonthal called forth to guard his workshops. In the absence of new orders, the elementals eternally follow Xonthal's last command to slay intruders. When any character enters the room, the elementals attack. They fight until destroyed, or until the party flees back to area 14 or moves further into the dungeon. The elementals do not pursue outside this area unless attacked from a distance.",
-								"A large, round table with four chairs sits in one corner of the room, with shelves and workbenches arranged along the walls. Books and papers are scattered on the table, along with a locked wooden chest about the size of a shoebox. Opening the lock requires {@item thieves' tools|PHB} and a successful {@dc 15} Dexterity check. A failed check sets off a magic {@spell glyph of warding} trap that triggers a {@spell slow} spell affecting all creatures in the area except elementals. Creatures affected by the spell can attempt the saving throw again at the end of each of their turns. Otherwise, the effect ends after 1 minute.",
+								"A large, round table with four chairs sits in one corner of the room, with shelves and workbenches arranged along the walls. Books and papers are scattered on the table, along with a locked wooden chest about the size of a shoebox. Opening the lock requires {@item thieves' tools|PHB} and a successful {@dc 15} Dexterity check. A failed check sets off a magic {@spell glyph of warding|MOD} trap that triggers a {@spell slow|MOD} spell affecting all creatures in the area except elementals. Creatures affected by the spell can attempt the saving throw again at the end of each of their turns. Otherwise, the effect ends after 1 minute.",
 								"The writing on the papers and books in the room has become illegible, and the paper is so brittle from the fire elementals' heat that it crumbles at a touch.",
 								{
 									"type": "entries",
@@ -9019,7 +9019,7 @@
 									]
 								},
 								"In addition to his mastery of spatial magic, Xonthal dabbled in the manipulation of time. These hourglasses were part of his attempt to control the flow of time, though he abandoned that research. The hourglasses can be rotated by pulling on their chains, but the only effect is a hideous, ear-grating groan. The sand runs, but the hourglasses' magic has long since dissipated.",
-								"Casting a {@spell detect magic} spell reveals faint auras of transmutation magic within the sand of each hourglass. An hourglass has AC 5, 25 hit points, and vulnerability to bludgeoning and thunder damage. An hourglass that drops to 0 hit points shatters, spilling its sand onto the floor. Sifting through the pile reveals {@dice 1d4 + 2} tiny diamonds amid the grains of sand. Each diamond has an apparent value of 100 gp, and a character in possession of a diamond can use a bonus action to teleport to a space it can see up to 30 feet away, whereupon the diamond disappears.",
+								"Casting a {@spell detect magic|MOD} spell reveals faint auras of transmutation magic within the sand of each hourglass. An hourglass has AC 5, 25 hit points, and vulnerability to bludgeoning and thunder damage. An hourglass that drops to 0 hit points shatters, spilling its sand onto the floor. Sifting through the pile reveals {@dice 1d4 + 2} tiny diamonds amid the grains of sand. Each diamond has an apparent value of 100 gp, and a character in possession of a diamond can use a bonus action to teleport to a space it can see up to 30 feet away, whereupon the diamond disappears.",
 								"{@creature Iskander|RoT} has been dead since shortly after he arrived here, slain by the wounds inflicted by the elementals. The (false) {@item Blue Dragon Mask|RoTOS} is bloody but undamaged."
 							]
 						}
@@ -9032,7 +9032,7 @@
 					"id": "1da",
 					"entries": [
 						"The teleport circle in {@area area 14|1c6|x} can take the characters back to any level of the tower (areas {@area 8|1b6|x} to {@area 13|1bf|x}). The teleport circles in those areas can take them back to the sundial, from which they can exit the maze. The characters are not yet in the clear, though.",
-						"However much Jorgen Pawl opposed {@creature Severin|RoT}, he remained loyal to the Cult of the Dragon. As soon as he understood that the traitorous {@creature Iskander|RoT} was somehow in league with the adventurers, he used {@spell sending} to call an {@creature adult blue dragon} from its nearby lair, telling it of {@creature Iskander|RoT}'s theft of the dragon mask.",
+						"However much Jorgen Pawl opposed {@creature Severin|RoT}, he remained loyal to the Cult of the Dragon. As soon as he understood that the traitorous {@creature Iskander|RoT} was somehow in league with the adventurers, he used {@spell sending|MOD} to call an {@creature adult blue dragon} from its nearby lair, telling it of {@creature Iskander|RoT}'s theft of the dragon mask.",
 						"When the characters teleport to the sundial, they are greeted by the terrible sound of villagers screaming, a dragon roaring, and lightning bolts tearing houses to splinters. When they reach the edge of the garden, they see the dragon swooping over the village and terrified villagers fleeing in every direction. A character with passive {@skill Perception} of 14 or higher recognizes this dragon as Lennithon, the adult blue dragon the party faced in the {@i Hoard of the Dragon Queen}.",
 						"Like any smart foe, Lennithon tries to fight on its terms, not the enemy's. It stays in the air and uses its breath weapon to maximum effect. If the characters refuse to face it, Lennithon is happy to wreck the village and murder innocents in an effort to bring the heroes into the open.",
 						"When the characters face the dragon, read or paraphrase the following.",
@@ -9084,7 +9084,7 @@
 					"id": "1de",
 					"entries": [
 						"At the start of this chapter, the characters are summoned to a secret meeting by someone they trust on the Council of Waterdeep. At the meeting, they learn that the council has been approached by a {@creature Red Wizard|RoT} of Thay named Nyh Ilmichh. Ilmichh has extended an invitation to the council to send an envoy to Thay, to discuss ways in which Thay and the Sword Coast might aid each other during the current crisis. The adventurers have been specifically requested to represent the Sword Coast at this meeting, after which the characters will be returned to Waterdeep unharmed.",
-						"The visit to the embassy will last only a few days, but the location of the meeting is not negotiable. The duties of the tharchion (a Thayan governor) the characters will meet precludes her leaving her post. The characters' council contact tells them that Ilmichh has been carefully questioned and subjected to a {@spell zone of truth}, and that all she said has been confirmed.",
+						"The visit to the embassy will last only a few days, but the location of the meeting is not negotiable. The duties of the tharchion (a Thayan governor) the characters will meet precludes her leaving her post. The characters' council contact tells them that Ilmichh has been carefully questioned and subjected to a {@spell zone of truth|MOD}, and that all she said has been confirmed.",
 						"The characters should understand that without the Red Wizards, {@creature Severin|RoT}'s plans are severely compromised. Moreover, it is common knowledge that Szass Tam wants all exiled Red Wizards dead in the worst possible way. Despite reservations from some on the council, most believe that since the factions and Szass Tam have a common goal, the invitation is worth accepting.",
 						"The final decision is up to the characters, of course. No one will compel them to go to Thay. But in the council's estimation, the potential to delay or even undo {@creature Severin|RoT}'s plan at a single blow is too much to pass up.",
 						{
@@ -9347,7 +9347,7 @@
 											"page": 167,
 											"id": "1f6",
 											"entries": [
-												"The sound of the {@item Draakhorn|RoT} constantly moans throughout the Well of Dragons, originating from {@area area 8|201|x}. Combined with the cult's activity in and above the caverns, it creates a constant thrum of background noise transmitted through the stone. Sounds of combat go unnoticed if a fight is over in 3 rounds or fewer, or if the combat is more than 200 feet away from creatures that might hear it. Especially loud noises, such as a {@spell thunderwave} spell, are easily heard."
+												"The sound of the {@item Draakhorn|RoT} constantly moans throughout the Well of Dragons, originating from {@area area 8|201|x}. Combined with the cult's activity in and above the caverns, it creates a constant thrum of background noise transmitted through the stone. Sounds of combat go unnoticed if a fight is over in 3 rounds or fewer, or if the combat is more than 200 feet away from creatures that might hear it. Especially loud noises, such as a {@spell thunderwave|MOD} spell, are easily heard."
 											]
 										}
 									]
@@ -11113,7 +11113,7 @@
 									"page": 168,
 									"id": "1ff",
 									"entries": [
-										"This cavern holds treasure beyond counting. If the characters seek a particular item and have hours to spend searching, they can probably find it here. A {@spell detect magic} spell is blocked by the metal of the coins, so only items on the surface can be easily found. Place whatever common or uncommon magic items you wish on the surface, but finding something rare should take a long and noisy search."
+										"This cavern holds treasure beyond counting. If the characters seek a particular item and have hours to spend searching, they can probably find it here. A {@spell detect magic|MOD} spell is blocked by the metal of the coins, so only items on the surface can be easily found. Place whatever common or uncommon magic items you wish on the surface, but finding something rare should take a long and noisy search."
 									]
 								}
 							]
@@ -11469,7 +11469,7 @@
 							"entries": [
 								"To successfully bring {@creature Tiamat|RoT} from the Nine Hells into the world, the Red Wizards must successfully focus the summoning ritual for 10 rounds after the adventurers enter the Temple of {@creature Tiamat|RoT}. Each round, at least five Red Wizards must use an action to perform the ritual in order for it to be successfully focused for that round, helping guide {@creature Tiamat|RoT} across the planes.",
 								"At the end of the Red Wizards' turn, if fewer than five Red Wizards used an action to perform the ritual, the portal floating in the great apse (area 7) wavers and no progress in the ritual is made. If fewer than five Red Wizards perform the ritual for 2 rounds in succession, the portal collapses and the count of successfully focused rounds is reset to 0.",
-								"The {@item Mask of the Dragon Queen|RoT} is essential to the ritual, and {@creature Severin|RoT} cannot leave the sanctuary. His {@spell levitate} spell will last the duration of the ritual, and it keeps him floating in the sanctuary even if he is {@condition incapacitated} or killed. {@creature Severin|RoT} can attack and defend himself while he wears the {@item Mask of the Dragon Queen|RoT}. He need not even be alive for the ritual to continue, as long as his body wears the mask and remains in the sanctuary."
+								"The {@item Mask of the Dragon Queen|RoT} is essential to the ritual, and {@creature Severin|RoT} cannot leave the sanctuary. His {@spell levitate|MOD} spell will last the duration of the ritual, and it keeps him floating in the sanctuary even if he is {@condition incapacitated} or killed. {@creature Severin|RoT} can attack and defend himself while he wears the {@item Mask of the Dragon Queen|RoT}. He need not even be alive for the ritual to continue, as long as his body wears the mask and remains in the sanctuary."
 							]
 						}
 					]

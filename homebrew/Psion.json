@@ -1838,7 +1838,7 @@
 				}
 			],
 			"entries": [
-				"You gain the ability to cast {@spell awaken|phb} without expending a spell slot. Once you cast this spell in this way, you cannot cast it again until you complete a long rest."
+				"You gain the ability to cast {@spell awaken|MOD} without expending a spell slot. Once you cast this spell in this way, you cannot cast it again until you complete a long rest."
 			],
 			"source": "PSN",
 			"page": 11,
@@ -2499,11 +2499,11 @@
 											"rows": [
 												[
 													"1",
-													"{@spell heroism|phb}, {@spell longstrider|phb}, {@spell unlocked potential|PSN}"
+													"{@spell heroism|phb}, {@spell longstrider|MOD}, {@spell unlocked potential|PSN}"
 												],
 												[
 													"2",
-													"{@spell alter self|phb}, {@spell darkvision|phb}, {@spell enlarge/reduce|phb}, {@spell lesser restoration|phb}"
+													"{@spell alter self|phb}, {@spell darkvision|MOD}, {@spell enlarge/reduce|phb}, {@spell lesser restoration|phb}"
 												],
 												[
 													"3",
@@ -2511,11 +2511,11 @@
 												],
 												[
 													"4",
-													"{@spell freedom of movement|phb}, {@spell stoneskin|phb}"
+													"{@spell freedom of movement|phb}, {@spell stoneskin|MOD}"
 												],
 												[
 													"5",
-													"{@spell greater restoration|phb}, {@spell invested competency|PSN}"
+													"{@spell greater restoration|MOD}, {@spell invested competency|PSN}"
 												]
 											]
 										},
@@ -2973,7 +2973,7 @@
 				}
 			],
 			"entries": [
-				"The {@spell mutate|PSN} and {@spell polymorph|phb} spells are added to your Enhancement Alternate Effects list. You can only target yourself when casting {@spell polymorph|phb} this way."
+				"The {@spell mutate|PSN} and {@spell polymorph|MOD} spells are added to your Enhancement Alternate Effects list. You can only target yourself when casting {@spell polymorph|MOD} this way."
 			],
 			"source": "PSN",
 			"page": 13,
@@ -3099,7 +3099,7 @@
 											"rows": [
 												[
 													"1",
-													"{@spell protection from evil and good|phb}"
+													"{@spell protection from extraplanar beings|MOD}"
 												],
 												[
 													"2",
@@ -3107,7 +3107,7 @@
 												],
 												[
 													"3",
-													"{@spell counterspell|phb}, {@spell dispel magic|phb}, {@spell remove curse|phb}"
+													"{@spell counterspell|MOD}, {@spell dispel magic|MOD}, {@spell remove curse|phb}"
 												],
 												[
 													"4",
@@ -3524,28 +3524,28 @@
 											"rows": [
 												[
 													"1",
-													"{@spell detect evil and good|phb}, {@spell future insight|PSN}"
+													"{@spell detect extraplanar beings|MOD}, {@spell future insight|PSN}"
 												],
 												[
 													"2",
-													"{@spell augury|phb}, {@spell glimpse the future|PSN}"
+													"{@spell augury|MOD}, {@spell glimpse the future|PSN}"
 												],
 												[
 													"3",
-													"{@spell clairvoyance|phb}"
+													"{@spell clairvoyance|MOD}"
 												],
 												[
 													"4",
-													"{@spell death ward|phb}, {@spell divination|phb}"
+													"{@spell death ward|MOD}, {@spell divination|MOD}"
 												],
 												[
 													"5",
-													"{@spell scrying|phb}"
+													"{@spell scrying|MOD}"
 												]
 											]
 										},
-										"{@spell Augury|phb} has the same effect, but doesn't consult a specific entity when cast in this way.",
-										"{@spell Death ward|phb} has the same effect, but gives a forewarning to a creature allowing them to avoid death when cast in this way.",
+										"{@spell Augury|MOD} has the same effect, but doesn't consult a specific entity when cast in this way.",
+										"{@spell Death ward|MOD} has the same effect, but gives a forewarning to a creature allowing them to avoid death when cast in this way.",
 										"If a spell can be cast at a higher level, you can spend additional psi points to cast it at a level equal to the psi points spent."
 									]
 								},
@@ -3767,7 +3767,7 @@
 											"rows": [
 												[
 													"1",
-													"{@spell floating disk|phb}, {@spell unseen servant|phb}"
+													"{@spell floating disk|MOD}, {@spell unseen servant|phb}"
 												],
 												[
 													"2",
@@ -3775,7 +3775,7 @@
 												],
 												[
 													"3",
-													"{@spell phantom steed|phb}"
+													"{@spell phantom steed|MOD}"
 												],
 												[
 													"4",
@@ -3783,7 +3783,7 @@
 												],
 												[
 													"5",
-													"{@spell creation|xge}"
+													"{@spell creation|PHB}"
 												]
 											]
 										},
@@ -3858,7 +3858,7 @@
 		{
 			"name": "Psi Crystal",
 			"entries": [
-				"You gain the ability to impart part of your mind into crystal. You can expend 2 psi points to cast the {@spell find familiar|phb} spell, but your familiar takes on the statistics of a {@creature psi crystal|PSN} and the material component required is a crystal worth 10 gp instead of the normal material components. The {@creature psi crystal|PSN} gains your Intelligence, Wisdom, and Charisma scores. You can use Psionic Disciplines with a range greater than self through your Psi Crystal is if you were standing in its location. If your {@creature psi crystal|PSN} is destroyed, you gain its memories as your own. While you have a {@creature psi crystal|PSN} active, as a bonus action, you can deactivate it to regain 2 expended psi points.",
+				"You gain the ability to impart part of your mind into crystal. You can expend 2 psi points to cast the {@spell find familiar|MOD} spell, but your familiar takes on the statistics of a {@creature psi crystal|PSN} and the material component required is a crystal worth 10 gp instead of the normal material components. The {@creature psi crystal|PSN} gains your Intelligence, Wisdom, and Charisma scores. You can use Psionic Disciplines with a range greater than self through your Psi Crystal is if you were standing in its location. If your {@creature psi crystal|PSN} is destroyed, you gain its memories as your own. While you have a {@creature psi crystal|PSN} active, as a bonus action, you can deactivate it to regain 2 expended psi points.",
 				"When you summon a {@creature psi crystal|PSN}, you can store a fragment of your personality, that you can then release by shattering the crystal. Select one of the following when summoning a psi crystal:",
 				{
 					"type": "list",
@@ -3959,7 +3959,7 @@
 												],
 												[
 													"3",
-													"{@spell aether lance|KibblesTasty:cc}, {@spell fireball|phb}"
+													"{@spell aether lance|KibblesTasty:cc}, {@spell fireball|MOD}"
 												],
 												[
 													"4",
@@ -4011,7 +4011,7 @@
 																],
 																[
 																	"3",
-																	"{@spell flash freeze|KibblesTasty:CC}, {@spell sleet storm|phb}"
+																	"{@spell flash freeze|KibblesTasty:CC}, {@spell sleet storm|MOD}"
 																],
 																[
 																	"4",
@@ -4093,7 +4093,7 @@
 																],
 																[
 																	"3",
-																	"{@spell fireball|phb}, {@spell fire cyclone|KibblesTasty:CC}"
+																	"{@spell fireball|MOD}, {@spell fire cyclone|KibblesTasty:CC}"
 																],
 																[
 																	"4",
@@ -4270,7 +4270,7 @@
 						"You can spend psi points up to your per use limit to add the following modifiers to Seeing (you can add multiple modifiers)."
 					]
 				},
-				"{@bold Omniscient} {@italic (1 psi point)}: The beneficiary of your Seeing is under the effect of {@spell bless|phb} and {@spell guidance|phb} until the start of your next turn.",
+				"{@bold Omniscient} {@italic (1 psi point)}: The beneficiary of your Seeing is under the effect of {@spell bless|phb} and {@spell guidance|MOD} until the start of your next turn.",
 				"{@bold Piercing} {@italic (1+ psi points)}: You see through the target's defenses when granting advantage, increasing the damage of the attack benefiting from advantage by {@damage 1d8} per psi point spent if it hits.",
 				"{@bold Positioning} {@italic (1+ psi points)}: The beneficiary of your Seeing can immediately move 5 feet per psi point spent (up to their speed) without provoking opportunity attacks.",
 				"{@bold Thwarting} {@italic (2 psi points)}: The beneficiary of your Seeing has advantage on the next saving throw they make before the start of your next turn.",
@@ -4402,11 +4402,11 @@
 											"rows": [
 												[
 													"1",
-													"{@spell jump|phb}, {@spell launch object|PSN}, {@spell thunderwave|phb}"
+													"{@spell jump|phb}, {@spell launch object|PSN}, {@spell thunderwave|MOD}"
 												],
 												[
 													"2",
-													"{@spell fling|KibblesTasty:CC}, {@spell levitate|phb}, {@spell shatter|phb}"
+													"{@spell fling|KibblesTasty:CC}, {@spell levitate|MOD}, {@spell shatter|phb}"
 												],
 												[
 													"3",
@@ -4414,7 +4414,7 @@
 												],
 												[
 													"4",
-													"{@spell orbital stones|KibblesTasty:CC} {@spell Otiluke's Resilient Sphere|phb|resilient sphere}"
+													"{@spell orbital stones|KibblesTasty:CC} {@spell Resilient Sphere|MOD|resilient sphere}"
 												],
 												[
 													"5",
@@ -4558,7 +4558,7 @@
 				}
 			],
 			"entries": [
-				"You can expend a psi point to gain 10 additional feet of movement and the effect of {@spell spider climb|phb}, {@spell feather fall|phb}, or {@spell levitate|phb} until the start of your next turn (no action required). At the start of your next turn, you can expend 1 psi point to maintain the effect before it would end."
+				"You can expend a psi point to gain 10 additional feet of movement and the effect of {@spell spider climb|MOD}, {@spell feather fall|phb}, or {@spell levitate|MOD} until the start of your next turn (no action required). At the start of your next turn, you can expend 1 psi point to maintain the effect before it would end."
 			],
 			"source": "PSN",
 			"page": 13,
@@ -4744,7 +4744,7 @@
 												],
 												[
 													"2",
-													"{@spell detect thoughts|phb}, {@spell suggestion|phb}"
+													"{@spell detect thoughts|phb}, {@spell suggestion|MOD}"
 												],
 												[
 													"3",
@@ -4752,11 +4752,11 @@
 												],
 												[
 													"4",
-													"{@spell dominate beast|phb}, {@spell compulsion|phb}, {@spell confusion|phb}"
+													"{@spell dominate beast|phb}, {@spell compulsion|MOD}, {@spell confusion|phb}"
 												],
 												[
 													"5",
-													"{@spell dominate person|phb}, {@spell modify memory}, {@spell rary's telepathic bond|phb|telepathic bond}"
+													"{@spell dominate person|MOD}, {@spell modify memory}, {@spell telepathic bond|MOD|telepathic bond}"
 												]
 											]
 										},
@@ -4828,7 +4828,7 @@
 			],
 			"entries": [
 				"You devour all supernatural effects near you. Whenever a creature (including yourself) within 5 feet of you takes damage from a magical source, you can expend 1 or more psi points to use your reaction to reduce the damage taken by {@damage 1d8} per psi point spent. You can divide this amount between multiple creatures within range if they take damage at the same time.",
-				"Additionally, whenever you successfully cast {@spell counterspell|phb}, {@spell dispel magic|phb}, or {@spell remove curse|phb}, you regain hit points equal to the level of spell stopped or ended."
+				"Additionally, whenever you successfully cast {@spell counterspell|MOD}, {@spell dispel magic|MOD}, or {@spell remove curse|phb}, you regain hit points equal to the level of spell stopped or ended."
 			],
 			"source": "PSN",
 			"page": 26,
@@ -4866,7 +4866,7 @@
 				}
 			],
 			"entries": [
-				"The {@spell mass cure wounds|phb} and {@spell reincarnate|phb} spells are added to your Enhancement Alternate Effects list. Reincarnate requires its normal material components when cast this way."
+				"The {@spell mass cure wounds|phb} and {@spell reincarnate|MOD} spells are added to your Enhancement Alternate Effects list. Reincarnate requires its normal material components when cast this way."
 			],
 			"source": "PSN",
 			"page": 13,
@@ -4930,11 +4930,11 @@
 												],
 												[
 													"2",
-													"{@spell misty step|phb}, {@spell blur|phb}, {@spell pass without trace|phb}"
+													"{@spell misty step|phb}, {@spell blur|phb}, {@spell pass without trace|MOD}"
 												],
 												[
 													"3",
-													"{@spell blink|phb}, {@spell nondetection|phb}, {@spell turbulent warp|PSN}"
+													"{@spell blink|phb}, {@spell nondetection|MOD}, {@spell turbulent warp|PSN}"
 												],
 												[
 													"4",
@@ -5211,7 +5211,7 @@
 					"name": "Psionic Disciplines",
 					"entries": [
 						"You are granted access to a {@filter psionic discipline|optionalfeatures|feature type=PSI:D} (such as {@optfeature Telepathy Discipline|PSN|telepathy} or {@optfeature Telekinesis Discipline|PSN|telekinesis}) by your chosen archetype. A psionic discipline comes with a passive feature that expands your character's capabilities and an active psionic power that can be modified and empowered with psi points. Additionally you can use your discipline in more detailed applications to recreate the effect of certain spells, listed at the end of the discipline description. At 3rd level you can select a second discipline, and 18th level you can select a 3rd discipline.",
-						"Psionic powers are suppressed by {@spell antimagic field|phb|antimagic fields} and can be dispelled with {@spell dispel magic|phb}, but are only affected by {@spell counterspell|phb} if recreating the effect of a spell. Any check required to {@spell dispel magic|phb}, {@spell counterspell|phb} or to identify a spell being cast with psionics is made with disadvantage unless the caster also has the Psionics feature. The detect magic spell will detect the usage of psionics, but not their nature: it will show up as a mysterious untyped power, even if being used to generate the effect of a spell.",
+						"Psionic powers are suppressed by {@spell antimagic field|phb|antimagic fields} and can be dispelled with {@spell dispel magic|MOD}, but are only affected by {@spell counterspell|MOD} if recreating the effect of a spell. Any check required to {@spell dispel magic|MOD}, {@spell counterspell|MOD} or to identify a spell being cast with psionics is made with disadvantage unless the caster also has the Psionics feature. The detect magic spell will detect the usage of psionics, but not their nature: it will show up as a mysterious untyped power, even if being used to generate the effect of a spell.",
 						"When recreating a spell through a psionic effect (using a psionic discipline to cast the spell) the spell has no material or verbal components, but using any psionic ability requires somatic components and causes the psion to vibrantly glow with the otherworldly psionic energies they are controlling."
 					]
 				},
@@ -6052,7 +6052,7 @@
 			"level": 14,
 			"header": 2,
 			"entries": [
-				"Starting at 14th level, your understanding of how to traverse space expands to a previously incomprehensible scale. You gain the ability to cast {@spell plane shift|phb} and {@spell teleport|phb}. You can cast one of these spells per day once without expending a spell slot or use of Innate Psionics. Once you do this, you must finish a long rest before you can use them again, or use your 7th level or higher use of Innate Psionics instead of the spell selected for that level to cast these spells again before finishing a long rest. If you already have one of these spells selected for your 7th level Innate psionic power, you can select a new 7th-level spell from the psion list for that slot. Material components are still required for casting plane shift this way."
+				"Starting at 14th level, your understanding of how to traverse space expands to a previously incomprehensible scale. You gain the ability to cast {@spell plane shift|MOD} and {@spell teleport|phb}. You can cast one of these spells per day once without expending a spell slot or use of Innate Psionics. Once you do this, you must finish a long rest before you can use them again, or use your 7th level or higher use of Innate Psionics instead of the spell selected for that level to cast these spells again before finishing a long rest. If you already have one of these spells selected for your 7th level Innate psionic power, you can select a new 7th-level spell from the psion list for that slot. Material components are still required for casting plane shift this way."
 			]
 		},
 		{

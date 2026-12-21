@@ -3165,7 +3165,7 @@
 									"id": "04f",
 									"entries": [
 										"Services at this long-standing sea god's temple are well attended. The congregation is led by a one-legged former whaler: Wellgar Brinehanded (CG male human {@creature priest}), an older human man with a sharp memory for every storm, lost ship, and enormous catch ever brought into Saltmarsh harbor. He knows many fanciful stories of shipwrecks, lucky escapes, and famous captains. Matters ashore rarely interest him, but the temple and its bell tower are also served by a half-dozen novitiates and laypeople who keep things running smoothly.",
-										"Wellgar uses the blessings of Procan to seek out shipwrecks in order to recover the remains of sailors for a proper burial. He is willing to trade cleric spells of up to 5th level, including {@spell raise dead}, in return for recovery of the remains he seeks.",
+										"Wellgar uses the blessings of Procan to seek out shipwrecks in order to recover the remains of sailors for a proper burial. He is willing to trade cleric spells of up to 5th level, including {@spell raise dead|MOD}, in return for recovery of the remains he seeks.",
 										{
 											"type": "inset",
 											"name": "Procan, Sailor of Sea and Sky",
@@ -3246,7 +3246,7 @@
 									"height": 1000,
 									"credit": "Leesha Hannigan"
 								},
-								"{@creature Captain Xendros|GoS} of the Faithful Quartermasters of Iuz has magic items for sale and can also broker the sale of magic items. Any such item comes with a mild curse, however. Anyone attuned to the item can be targeted by a {@spell detect thoughts} spell cast by Xendros, with no limit on range; any saving throws triggered by the spell automatically fail; and the target has no knowledge of the casting. This curse can be detected by casting an {@spell identify} spell on the item and succeeding on a {@dc 25} Intelligence ({@skill Arcana}) check. The check can be attempted once per casting.",
+								"{@creature Captain Xendros|GoS} of the Faithful Quartermasters of Iuz has magic items for sale and can also broker the sale of magic items. Any such item comes with a mild curse, however. Anyone attuned to the item can be targeted by a {@spell detect thoughts} spell cast by Xendros, with no limit on range; any saving throws triggered by the spell automatically fail; and the target has no knowledge of the casting. This curse can be detected by casting an {@spell identify|MOD} spell on the item and succeeding on a {@dc 25} Intelligence ({@skill Arcana}) check. The check can be attempted once per casting.",
 								{
 									"type": "entries",
 									"name": "Buying Items",
@@ -5293,7 +5293,7 @@
 							"page": 37,
 							"id": "0b7",
 							"entries": [
-								"The secret of the haunted house is that it is not, in fact, haunted. It is the shore base for a band of smugglers led by a wizard named {@creature Sanbalet|GoS}. The eerie lights seen at night by onlookers are the smugglers' signals to a ship out at sea. The unearthly shrieks and other sounds are caused by {@spell magic mouth} spells strategically placed in the building. The smugglers, during their three years of successful operation, have through these tactics frightened away all local attempts at investigating their hideout.",
+								"The secret of the haunted house is that it is not, in fact, haunted. It is the shore base for a band of smugglers led by a wizard named {@creature Sanbalet|GoS}. The eerie lights seen at night by onlookers are the smugglers' signals to a ship out at sea. The unearthly shrieks and other sounds are caused by {@spell magic mouth|MOD} spells strategically placed in the building. The smugglers, during their three years of successful operation, have through these tactics frightened away all local attempts at investigating their hideout.",
 								"It is paramount that the characters are given no obvious clues that would lead them to believe the house is not haunted; they must deduce the truth for themselves or simply stumble upon it.",
 								{
 									"type": "entries",
@@ -5318,7 +5318,7 @@
 											"page": 37,
 											"id": "0ba",
 											"entries": [
-												"In the likely event that the characters betray their presence (likely by triggering one of the {@spell magic mouth} spells in {@area areas 4|0d9|x} and {@area 10|0e9}), the smugglers become aware of the party before encountering them. {@creature Sanbalet|GoS} and three of his gang (a {@creature hobgoblin}, a {@creature bandit}, and a {@creature scout}) immediately retreat to {@area areas 27|128|x} and {@area 28|12e} to protect the smuggled goods.",
+												"In the likely event that the characters betray their presence (likely by triggering one of the {@spell magic mouth|MOD} spells in {@area areas 4|0d9|x} and {@area 10|0e9}), the smugglers become aware of the party before encountering them. {@creature Sanbalet|GoS} and three of his gang (a {@creature hobgoblin}, a {@creature bandit}, and a {@creature scout}) immediately retreat to {@area areas 27|128|x} and {@area 28|12e} to protect the smuggled goods.",
 												"The others break into two groups. Two {@creature Bandit||bandits} and a {@creature scout} wait in {@area area 21|10e|x} to ambush intruders. The second hobgoblin keeps watch at area 30, but runs to reinforce {@creature Sanbalet|GoS} in {@area area 27|128|x} if a fight breaks out there. The remaining members of the gang, two scouts and a bandit, try to ambush intruders. They make Dexterity ({@skill Stealth}) checks to close in on the party. If two of them are slain, the survivor tries to flee back to {@area area 21|10e|x}."
 											]
 										}
@@ -6158,7 +6158,7 @@
 											"page": 42,
 											"id": "0db",
 											"entries": [
-												"{@creature Sanbalet|GoS} has cast a {@spell magic mouth} spell on the trapdoor. When a creature comes within 5 feet of it, the spell is triggered, causing the following message to be spoken in a loud and malevolent voice: \"Welcome, fools\u2014welcome to your deaths!\" Booming, fiendish laughter follows the spoken message.",
+												"{@creature Sanbalet|GoS} has cast a {@spell magic mouth|MOD} spell on the trapdoor. When a creature comes within 5 feet of it, the spell is triggered, causing the following message to be spoken in a loud and malevolent voice: \"Welcome, fools\u2014welcome to your deaths!\" Booming, fiendish laughter follows the spoken message.",
 												"Each creature that hears the message must make a {@dc 12} Wisdom saving throw. On a failed save, a creature has disadvantage on all ability checks for 1 hour unless it is immune to the {@condition frightened} condition. The creature can repeat the saving throw every 15 minutes."
 											]
 										},
@@ -6168,7 +6168,7 @@
 											"page": 42,
 											"id": "0dc",
 											"entries": [
-												"At your discretion, the smuggler in the cellar below the trapdoor might notice the {@spell magic mouth} being triggered. In this case, the smugglers become aware of the characters and investigate or prepare themselves for the intruders; see \"{@area The Smugglers|0b9|x}\" above."
+												"At your discretion, the smuggler in the cellar below the trapdoor might notice the {@spell magic mouth|MOD} being triggered. In this case, the smugglers become aware of the characters and investigate or prepare themselves for the intruders; see \"{@area The Smugglers|0b9|x}\" above."
 											]
 										}
 									]
@@ -6297,7 +6297,7 @@
 											"page": 43,
 											"id": "0eb",
 											"entries": [
-												"{@creature Sanbalet|GoS} has cast a {@spell magic mouth} spell on the stairs, which is triggered when anyone treads on the top step. If the spell is set off, hideous screams\u2014as if of a soul in torment\u2014rise from the cellar below.",
+												"{@creature Sanbalet|GoS} has cast a {@spell magic mouth|MOD} spell on the stairs, which is triggered when anyone treads on the top step. If the spell is set off, hideous screams\u2014as if of a soul in torment\u2014rise from the cellar below.",
 												"Each creature that hears the screams must make a {@dc 12} Wisdom saving throw. On a failed save, a creature has disadvantage on all ability checks for 1 hour unless it is immune to the {@condition frightened} condition. The creature can repeat the saving throw every 15 minutes."
 											]
 										}
@@ -7801,7 +7801,7 @@
 											"page": 48,
 											"id": "122",
 											"entries": [
-												"The table holds small stacks of gold coins totaling 47 gp. Examining the table closely reveals a concealed drawer that contains the spellbook the alchemist used when he was alive. The book's contents include {@spell dancing lights}, {@spell comprehend languages}, {@spell Tenser's floating disk}, and {@spell shatter}. The chemical apparatus on the bench is worth 20 gp."
+												"The table holds small stacks of gold coins totaling 47 gp. Examining the table closely reveals a concealed drawer that contains the spellbook the alchemist used when he was alive. The book's contents include {@spell dancing lights}, {@spell comprehend languages|MOD}, {@spell Floating Disk|MOD}, and {@spell shatter}. The chemical apparatus on the bench is worth 20 gp."
 											]
 										}
 									]
@@ -7947,7 +7947,7 @@
 											]
 										},
 										"A lone {@creature bandit} is here if the smugglers aren't on alert.",
-										"If either of the {@spell magic mouth} spells has been triggered, a lone {@creature hobgoblin} keeps watch here (guarding against an approach by sea) and joins the fray in {@area area 27|128|x} if it hears sounds of combat.",
+										"If either of the {@spell magic mouth|MOD} spells has been triggered, a lone {@creature hobgoblin} keeps watch here (guarding against an approach by sea) and joins the fray in {@area area 27|128|x} if it hears sounds of combat.",
 										"The bolts and casks have the same value and conditions as those found in {@area area 27|128|x}."
 									]
 								},
@@ -7964,7 +7964,7 @@
 												"The passage leads into a cave that opens directly to the sea. The tide is out at present, and there is little water in the cave, but there is an obvious high-water mark three feet above the floor. Pulled up onto the sloping cave floor is a small boat, perhaps large enough for eight people, with oars, a step-down mast, and a neatly furled sail. A rope tied to the bow is being held down by a large boulder that serves as an anchor."
 											]
 										},
-										"If the characters have avoided triggering either of the {@spell magic mouth} spells, the two {@creature hobgoblin} smugglers are standing guard here.",
+										"If the characters have avoided triggering either of the {@spell magic mouth|MOD} spells, the two {@creature hobgoblin} smugglers are standing guard here.",
 										"There are no items of value in this area except the jolly boat, which might fetch as much as 100 gp. Since bolts of silk and casks of brandy are cumbersome, the characters can use this boat to transport the contraband to Saltmarsh."
 									]
 								}
@@ -16802,7 +16802,7 @@
 												"He has the {@spell flaming sphere} spell prepared rather than {@spell animal messenger}."
 											]
 										},
-										"In addition to Krell, this cabin also contains two {@creature Giant Spider||giant spiders} lurking in a far corner, and Krell's pet {@creature phase spider} (named Roil). Unless the characters were unusually quiet while making their way through the ship, Krell has heard them moving and fighting monsters in other areas. Before the fight begins, he has time to cast {@spell shillelagh} on the quarterstaff he wields, {@spell barkskin} for defense, and {@spell produce flame} in preparation for a confrontation.",
+										"In addition to Krell, this cabin also contains two {@creature Giant Spider||giant spiders} lurking in a far corner, and Krell's pet {@creature phase spider} (named Roil). Unless the characters were unusually quiet while making their way through the ship, Krell has heard them moving and fighting monsters in other areas. Before the fight begins, he has time to cast {@spell shillelagh} on the quarterstaff he wields, {@spell barkskin|MOD} for defense, and {@spell produce flame} in preparation for a confrontation.",
 										"The phase spider spends its time in the Border Ethereal. It attempts to ambush Krell's foes, moving through walls unnoticed before entering the Material Plane to attack a wizard, sorcerer, or similarly vulnerable character. The two giant spiders try to protect Krell. One fights from the ground, while the other clings to the ceiling and attacks downward, enabling both Large creatures to remain in the fray.",
 										{
 											"type": "entries",
@@ -17137,7 +17137,7 @@
 					"id": "290",
 					"entries": [
 						"If the characters return Aubreck's box to him, the merchant is overjoyed. By redeeming the deeds and notes, he can reestablish himself in his city. He pays the characters the promised fee and gladly replaces any mundane items they lost in the adventure.",
-						"In point of fact, the box is not impenetrable, but it is sealed with extremely powerful magic, requiring a successful {@dc 30} check to overcome with {@spell dispel magic}. It can also be opened by speaking the password \"Tildivarias,\" the name of Aubreck's dog from his childhood. (Aubreck does not share this information with anyone.)",
+						"In point of fact, the box is not impenetrable, but it is sealed with extremely powerful magic, requiring a successful {@dc 30} check to overcome with {@spell dispel magic|MOD}. It can also be opened by speaking the password \"Tildivarias,\" the name of Aubreck's dog from his childhood. (Aubreck does not share this information with anyone.)",
 						"Aubreck could become a well-connected ally, and a continuing source of adventure for the party, if his fortune is restored\u2014that is, if he doesn't become too greedy and eventually betray the characters."
 					]
 				}
@@ -17619,7 +17619,7 @@
 								"The survivors have no boat and no means of building one. The island's few stunted trees and gnarled bushes are incapable of supplying the wood for even a crude canoe or raft. The survivors have no control over the undead of the Skull Dunes and would have to fight their way through the skeletons to launch a boat (they are unaware of the path made by the pirates).",
 								"The survivors keep a low profile. They stay close to the ruins of the abbey and keep out of sight of passing boats. They do not hail ships or light signal fires. Trapped on the island since the pirate attack, they are unaware that the pirates have been destroyed. They are therefore hesitant to make their presence known for fear the pirates will return and finish them off.",
 								"Even though the survivors desperately want to leave the island, their superiors would not approve of their abandoning the island to the mariners. The clerics and the surviving guards would be severely punished (perhaps by death) if they left. Therefore, they have resolved to capture or kill anyone coming to the island. If any of the characters are captured, they are kept alive only if they can be used in negotiations to extract a ransom. Ransom demands are likely to include a boat or at least transportation to the mainland.",
-								"The survivors' main goal is to get word to their superiors while still retaining possession of the island. They have sent missives by means of {@spell sending} and {@spell animal messenger} spells (using seagulls), but they have received no response. Nonetheless, they still hope to be sent reinforcements, laborers, and material for rebuilding the abbey.",
+								"The survivors' main goal is to get word to their superiors while still retaining possession of the island. They have sent missives by means of {@spell sending|MOD} and {@spell animal messenger} spells (using seagulls), but they have received no response. Nonetheless, they still hope to be sent reinforcements, laborers, and material for rebuilding the abbey.",
 								"They typically keep watch on the Skull Dunes during the day, but have grown lax in that duty as boredom and hunger overtake them. Therefore, there is a {@chance 50} chance that the characters will land unseen at the Skull Dunes during the day. The survivors do not keep watch at night, meaning that the party has a {@chance 100} chance of landing unnoticed when it's dark.",
 								"During the day, the survivors might be above ground getting water, fishing, or gardening, or they might be in {@area area 2|2bf|x} of the ruins. At night they stay in their rooms.",
 								"The major personalities among the survivors are detailed below.",
@@ -20930,7 +20930,7 @@
 												"This room contains neat piles of hammers, chisels, mining picks, sledgehammers, crowbars, spades, wicker baskets, sacks, and coils of rope. There is also a pile of light blue tiles. Otherwise, the place is empty."
 											]
 										},
-										"A character who makes a successful {@dc 16} Wisdom ({@skill Perception}) check finds the secret door to room 18. The door is protected by a {@spell glyph of warding} spell.",
+										"A character who makes a successful {@dc 16} Wisdom ({@skill Perception}) check finds the secret door to room 18. The door is protected by a {@spell glyph of warding|MOD} spell.",
 										"The glyph can be spotted by a character who makes a successful {@dc 15} Intelligence ({@skill Investigation}) check while studying the door. The glyph triggers if the door is opened before the glyph is dispelled. If that happens, all creatures within 20 feet of the door must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) cold damage on a failed save, or half as much on a successful one."
 									]
 								},
@@ -23924,7 +23924,7 @@
 												"The secret door opens into a short passage that leads south into a larger area. At the far end of that open area, perhaps fifty feet away, stands a closed coffer with canvas sacks propped against it."
 											]
 										},
-										"The threshold of the chamber at the south end of the passage is trapped with a {@spell glyph of warding} spell.",
+										"The threshold of the chamber at the south end of the passage is trapped with a {@spell glyph of warding|MOD} spell.",
 										"The glyph can be spotted by a character who makes a successful {@dc 15} Intelligence ({@skill Investigation}) check while examining the floor in this area. The glyph is triggered if any creature passes from the corridor into the chamber. If that occurs, each creature within 20 feet of the glyph must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) cold damage on a failed save, or half as much on a successful one.",
 										{
 											"type": "entries",
@@ -24405,7 +24405,7 @@
 											"items": [
 												"When noted in an encounter area.",
 												"A sahuagin flees battle and reaches Blademaster Makaht in area 10 or Baron Kepmak via area 19.",
-												"The party makes any sort of noise greater than angry shouting and clashing arms\u2014particularly noisy magical effects like {@spell fireball} or {@spell thunderous smite}."
+												"The party makes any sort of noise greater than angry shouting and clashing arms\u2014particularly noisy magical effects like {@spell fireball|MOD} or {@spell thunderous smite}."
 											]
 										},
 										"{@b Reinforcements}. As soon as the fortress goes on alert, sahuagin reinforcements begin roaming the halls. These reinforcements only appear once the characters have already engaged with an area's defenders. Every {@dice 2d4} rounds after combat begins in an area, {@dice 3d6} {@creature sahuagin} and 1 {@creature sahuagin champion|GoS} (see {@adventure appendix C|GoS|10}) arrive. If the PCs manage to defeat all the sahuagin in a room (plus reinforcements) no further defenders appear.",
@@ -27602,7 +27602,7 @@
 											"page": 154,
 											"id": "460",
 											"entries": [
-												"One of Archais's hobbies was the underwater exploration of sunken ships, and this compartment contains some of the items he used in that pursuit: a {@item ring of free action}, three ounces of {@item oil of slipperiness}, three ounces of {@item sovereign glue}, three {@item Potion of Water Breathing||potions of water breathing}, an {@item immovable rod}, a {@item folding boat}, a {@item bag of holding} containing several fishing nets and 500 feet of weighted hempen rope, a small metal baton the size of a torch with {@spell continual flame} cast on it, and a small metal container holding six {@item Pressure Capsule|GoS|pressure capsules} (see {@adventure appendix B|GoS|9}).",
+												"One of Archais's hobbies was the underwater exploration of sunken ships, and this compartment contains some of the items he used in that pursuit: a {@item ring of free action}, three ounces of {@item oil of slipperiness}, three ounces of {@item sovereign glue}, three {@item Potion of Water Breathing||potions of water breathing}, an {@item immovable rod}, a {@item folding boat}, a {@item bag of holding} containing several fishing nets and 500 feet of weighted hempen rope, a small metal baton the size of a torch with {@spell continual flame|MOD} cast on it, and a small metal container holding six {@item Pressure Capsule|GoS|pressure capsules} (see {@adventure appendix B|GoS|9}).",
 												"The compartment also contains a leather backpack where Archais kept his spellbook and his journal. His spellbook is long lost, but the journal remains inside.",
 												"Archais's journal relates his numerous assignments and duty stations while a member of the military. It also includes notes about the different sunken ships he has explored in the surrounding bay and its tributary rivers. The final entry on this list gives the location of the sunken {@i Tammeraut}.",
 												"Most of the journal is moldy and illegible. The last few pages are intact, and they relate the events surrounding the coming of {@i Tammeraut}:",
@@ -28000,7 +28000,7 @@
 									"page": 158,
 									"id": "484",
 									"entries": [
-										"Any character who can cast {@spell find familiar} can attempt to restore Virgil to its former role, taking the gull as their own familiar. To accomplish this, the character must earn Virgil's trust, contemplate the nature of conjuration magic, and finally cast {@spell find familiar}.",
+										"Any character who can cast {@spell find familiar|MOD} can attempt to restore Virgil to its former role, taking the gull as their own familiar. To accomplish this, the character must earn Virgil's trust, contemplate the nature of conjuration magic, and finally cast {@spell find familiar|MOD}.",
 										{
 											"type": "entries",
 											"name": "Virgil's Trust",
@@ -28025,7 +28025,7 @@
 											"page": 158,
 											"id": "487",
 											"entries": [
-												"The character must have Virgil present for the casting of {@spell find familiar}. They must burn twice the normal amount of material components to complete the restoration of the gull."
+												"The character must have Virgil present for the casting of {@spell find familiar|MOD}. They must burn twice the normal amount of material components to complete the restoration of the gull."
 											]
 										},
 										{
@@ -28118,7 +28118,7 @@
 									"page": 159,
 									"id": "48c",
 									"entries": [
-										"The evil energy seeping from the rift has suffused a 300-foot-radius hemisphere with magic similar to that of a {@spell hallow} spell. The effect acts as a spell cast at 9th level, and it requires a successful {@dc 19} check to be neutralized using {@spell dispel magic}. If the effect is dispelled, it returns in 24 hours.",
+										"The evil energy seeping from the rift has suffused a 300-foot-radius hemisphere with magic similar to that of a {@spell hallow|MOD} spell. The effect acts as a spell cast at 9th level, and it requires a successful {@dc 19} check to be neutralized using {@spell dispel magic|MOD}. If the effect is dispelled, it returns in 24 hours.",
 										"While the effect is active, celestials cannot enter the area. Each time another sort of non-undead creature enters the area, it must make a {@dc 16} Constitution saving throw, taking 18 ({@dice 4d8}) cold damage on a failed save, or half as much damage on a successful one. The creature must also make a {@dc 16} Charisma saving throw when it enters the area, gaining vulnerability to necrotic damage on a failed save. This vulnerability ends when the creature leaves the area."
 									]
 								},
@@ -28187,8 +28187,8 @@
 							"page": 160,
 							"id": "493",
 							"entries": [
-								"The funnel-shaped hollow to the north of the hull is 3 feet in diameter and descends 2 feet to a 1-inch-wide vent at the bottom. In addition to being the source of the pulsating light, the vent is the center and source of the area's dark {@spell hallow} effect. This narrow opening continues down for hundreds of feet beneath the ocean bottom, never widening.",
-								"Sealing this vent is the only way to lay Syrgaul's spirit to rest. Doing so also prevents the evil from further corrupting those who drown in the area. One easy method of sealing it is to use the flask of {@item sovereign glue} from the hermitage to affix a plug over the opening (the substance hardens even underwater). Spells such as {@spell stone shape} can also seal off the vent. When the vent is sealed, the {@spell hallow} effect surrounding the rift immediately ends."
+								"The funnel-shaped hollow to the north of the hull is 3 feet in diameter and descends 2 feet to a 1-inch-wide vent at the bottom. In addition to being the source of the pulsating light, the vent is the center and source of the area's dark {@spell hallow|MOD} effect. This narrow opening continues down for hundreds of feet beneath the ocean bottom, never widening.",
+								"Sealing this vent is the only way to lay Syrgaul's spirit to rest. Doing so also prevents the evil from further corrupting those who drown in the area. One easy method of sealing it is to use the flask of {@item sovereign glue} from the hermitage to affix a plug over the opening (the substance hardens even underwater). Spells such as {@spell stone shape} can also seal off the vent. When the vent is sealed, the {@spell hallow|MOD} effect surrounding the rift immediately ends."
 							]
 						}
 					]
@@ -29339,7 +29339,7 @@
 					"page": 172,
 					"id": "4cc",
 					"entries": [
-						"Although Jarme's murderous actions were controlled by the Whisperer, no clues yet point toward the aboleth. If the characters don't learn about {@creature Mr. Dory|GoS}'s seemingly suspicious activities from Constable Jute or from the physician Emil Trantor, and if they missed the trail leading from the latest murder, they might need to resort to {@spell divination} or {@spell commune} spells or similar magic. Use the cryptic results from such magic to steer the characters toward an investigation of {@creature Mr. Dory|GoS}, his warehouse, and his residence.",
+						"Although Jarme's murderous actions were controlled by the Whisperer, no clues yet point toward the aboleth. If the characters don't learn about {@creature Mr. Dory|GoS}'s seemingly suspicious activities from Constable Jute or from the physician Emil Trantor, and if they missed the trail leading from the latest murder, they might need to resort to {@spell divination|MOD} or {@spell commune} spells or similar magic. Use the cryptic results from such magic to steer the characters toward an investigation of {@creature Mr. Dory|GoS}, his warehouse, and his residence.",
 						"Dory's unique home is in the center of the Alchemists' Quarter, perched at the edge of a large swath of mud known as Hemlock Pit. His ruthless business practices are well known, inspiring in the townsfolk a mix of respect, fear, and mockery. People know that his warehouse is well guarded, and protected at night by \"vicious guard dogs\" (a trio of {@creature Manticore||manticores} whose snarling can be heard from the street). Getting that information out of any local requires a bribe of at least 10 gp.",
 						"Bribes and questions on the streets around Hemlock Pit also inform the characters that two figures in the Styes have strong dealings with {@creature Mr. Dory|GoS} and are good potential sources of information: Master Loquid, a local perfumer, and Grotten Longflint, a gnome burglar.",
 						{
@@ -30024,7 +30024,7 @@
 											"id": "4e9",
 											"entries": [
 												"Any intrusion into this area draws an immediate attack from {@creature Mr. Dory|GoS} (see {@adventure appendix C|GoS|10}), who has likely been alerted by fighting elsewhere. The aberration does not fight alone. Sgothgah recently bestowed another gift on the councillor\u2014a unique {@creature flesh golem} made from fish, monstrous lobsters, sharks, and octopi, and with the head of a humanoid female. Dory keeps the golem in this chamber as a guardian, concealed under the water.",
-												"If Dory is aware of the characters' approach, he casts {@spell invisibility} on himself before they arrive here. While the golem holds intruders at bay, Dory retreats to the far corner of the room and uses Eye of Corruption to weaken the most threatening character. He then follows up with {@spell cloudkill}, catching the victim of Eye of Corruption. He uses {@spell fear} to drive the characters away from him and, with luck, into the lingering {@spell cloudkill} spell. Finally, he mixes {@spell fireball} and his melee attacks to finish off the party. If the situation becomes dire, he casts {@spell etherealness} in an attempt to escape."
+												"If Dory is aware of the characters' approach, he casts {@spell invisibility} on himself before they arrive here. While the golem holds intruders at bay, Dory retreats to the far corner of the room and uses Eye of Corruption to weaken the most threatening character. He then follows up with {@spell cloudkill}, catching the victim of Eye of Corruption. He uses {@spell fear} to drive the characters away from him and, with luck, into the lingering {@spell cloudkill} spell. Finally, he mixes {@spell fireball|MOD} and his melee attacks to finish off the party. If the situation becomes dire, he casts {@spell etherealness} in an attempt to escape."
 											]
 										},
 										{
@@ -31418,9 +31418,9 @@
 											"page": 184,
 											"id": "506",
 											"entries": [
-												"Sgothgah's advanced magical knowledge has allowed it to set up dozens of wards to protect the temple, each treated as a casting of {@spell glyph of warding} using the explosive runes option. All but one of the wards have been dismantled or triggered by the aboleths that attacked the site. The sole remaining glyph is at the bottom level of the tower, in the doorway into area L2.",
+												"Sgothgah's advanced magical knowledge has allowed it to set up dozens of wards to protect the temple, each treated as a casting of {@spell glyph of warding|MOD} using the explosive runes option. All but one of the wards have been dismantled or triggered by the aboleths that attacked the site. The sole remaining glyph is at the bottom level of the tower, in the doorway into area L2.",
 												"The glyph is triggered when anyone who isn't a worshiper of Tharizdun moves or swims through the doorway from area L1 to area L2. When the glyph is triggered, each creature in area L1 takes 22 ({@dice 5d8}) lightning damage. Because the lightning diffuses evenly through the water, no saving throw is allowed against this effect.",
-												"The glyph can be found by any creature that inspects the doorway and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check. The glyph can be dispelled by {@spell dispel magic}, but there is no nonmagical way to disarm it. It can be avoided only by entering the temple through another entrance."
+												"The glyph can be found by any creature that inspects the doorway and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check. The glyph can be dispelled by {@spell dispel magic|MOD}, but there is no nonmagical way to disarm it. It can be avoided only by entering the temple through another entrance."
 											]
 										}
 									]
@@ -31496,7 +31496,7 @@
 											"entries": [
 												"The glowing marks that writhe around the pit are a unique magical channeling device concocted by Sgothgah. The two aboleths from the Endless Nadir didn't recognize it or understand its purpose, which led to their hesitation about attacking the kraken. If the characters heard {@creature Mr. Dory|GoS}'s explanation of how the cultists are incubating their spawn in the fear and misery of the Styes, the players might figure out the function of this magical conduit. Otherwise, a character who has proficiency in {@skill Arcana} who studies the glyph for a few minutes and succeeds on a {@dc 18} Intelligence ({@skill Arcana}) check determines its purpose.",
 												"The pit's magic acts as a beacon for negative emotional energy generated within five miles of it, drawing wisps of all such energy from the dismal environment of the Styes. Channeled through the unholy symbol of Tharizdun that the kraken bears, that energy accelerates the kraken's growth and fuels its hostility. Normally such a beast would take decades to reach maturity, but Sgothgah's magic has reduced that time to mere months\u2014and now the kraken will reach maturity in only a few weeks unless it is destroyed.",
-												"The magic of the pit can be destroyed with a successful casting of {@spell dispel magic} ({@dc 19}), or by physically destroying the sigils on the floor of area L3 and the similar marks on the top 20 feet of the pit wall. The floor and the pit each have AC 17; 75 hit points; immunity to necrotic, poison, and psychic damage; and resistance to all other damage while the magic endures."
+												"The magic of the pit can be destroyed with a successful casting of {@spell dispel magic|MOD} ({@dc 19}), or by physically destroying the sigils on the floor of area L3 and the similar marks on the top 20 feet of the pit wall. The floor and the pit each have AC 17; 75 hit points; immunity to necrotic, poison, and psychic damage; and resistance to all other damage while the magic endures."
 											]
 										}
 									]
@@ -31835,7 +31835,7 @@
 											"name": "Glowing Mosaic",
 											"page": 215,
 											"entries": [
-												"Pink, purple, and blue crystals cover the walls in a mosaic that depicts merfolk raising their hands toward an aboleth. These crystals give off dim light that fills the cave. A {@spell detect magic} spell or similar effect reveals an aura of divination magic radiating from the mosaic.",
+												"Pink, purple, and blue crystals cover the walls in a mosaic that depicts merfolk raising their hands toward an aboleth. These crystals give off dim light that fills the cave. A {@spell detect magic|MOD} spell or similar effect reveals an aura of divination magic radiating from the mosaic.",
 												"A creature that takes a short or long rest in the cave receives at the end of the rest a vague vision of a danger it might face within the next 10 days. If the creature isn't an aberration, it must succeed on a {@dc 14} Wisdom saving throw or gain a random form of short-term madness (see \"{@book Madness|DMG|8|Madness}\" in chapter 8 of the {@book Dungeon Master's Guide|DMG}).",
 												"Removing a crystal from the wall causes that crystal to stop glowing and become worthless. Removing all of the crystals from the wall by hand takes 24 hours of work divided by the number of creatures performing the task (rounded down). As long as at least one crystal remains embedded in the wall, the mosaic's magic functions."
 											],
@@ -31857,7 +31857,7 @@
 											"page": 215,
 											"entries": [
 												"A pedestal-like rock near the middle of the reef rises 5 feet above the coral. The rock holds an algae-covered stone statue of an enormous clam. A character who makes a successful {@dc 20} Intelligence ({@skill History}) check knows that the clam is the symbol of the aboleth Ogrorlo.",
-												"A {@spell detect magic} spell or similar effect reveals an aura of enchantment magic emanating from the statue. Every night at midnight the statue sheds bright green light in a 20-foot radius and dim light for another 20 feet for 4 hours.",
+												"A {@spell detect magic|MOD} spell or similar effect reveals an aura of enchantment magic emanating from the statue. Every night at midnight the statue sheds bright green light in a 20-foot radius and dim light for another 20 feet for 4 hours.",
 												"A creature that touches the statue feels bolstered and happy, gaining 10 temporary hit points. This feeling also makes the creature more likely to trust others, giving it disadvantage on Wisdom ({@skill Insight}) checks and saving throws against being {@condition charmed} for the next 24 hours.",
 												"The statue can affect a creature only once every 24 hours. Aberrations and creatures that can't be {@condition charmed} are unaffected if they touch the statue."
 											],
@@ -32164,7 +32164,7 @@
 											"entries": [
 												"When the characters first arrive at the cove, Elkahraal, a {@creature marid}, casts {@spell invisibility} and {@spell tongues}. Elkahraal has a {@creature water elemental} servant that forms the shape of an aboleth above the surface of the water, and the genie speaks to the characters as if he is the ghost of Ogrorlo, saying, \"Find my remains and my pearls in one hour or I will destroy Saltmarsh!\"",
 												"If the characters don't find Ogrorlo's remains (see {@area area C4|559|x}) and his pearls (see {@area area C7|55f|x}), Elkahraal sends the water elemental to terrorize Saltmarsh. The elemental attacks until it is destroyed, while Elkahraal hopes to draw smarter, stronger heroes out to the cove.",
-												"If the characters find Ogrorlo's remains and the pearls, Elkahraal and his water elemental attack. His plan is to knock as many adventurers as possible {@condition unconscious} and then use {@spell plane shift} to bring them back to the Plane of Water. Elkahraal fights until reduced to 80 hit points and then flees, while the elemental fights until it is destroyed."
+												"If the characters find Ogrorlo's remains and the pearls, Elkahraal and his water elemental attack. His plan is to knock as many adventurers as possible {@condition unconscious} and then use {@spell plane shift|MOD} to bring them back to the Plane of Water. Elkahraal fights until reduced to 80 hit points and then flees, while the elemental fights until it is destroyed."
 											],
 											"id": "571"
 										}
@@ -32189,7 +32189,7 @@
 							"page": 219,
 							"entries": [
 								"The {@i Marshal} has the following features:",
-								"{@b Barnacles}. The outside of the {@i Marshal} is covered in all manner of sharp barnacles. A creature that is pushed against the outside of the ship by magic like the {@spell thunderwave} spell, or by a shove attack, or that falls {@condition prone} onto a barnacle-covered surface takes 3 ({@dice 1d6}) slashing damage.",
+								"{@b Barnacles}. The outside of the {@i Marshal} is covered in all manner of sharp barnacles. A creature that is pushed against the outside of the ship by magic like the {@spell thunderwave|MOD} spell, or by a shove attack, or that falls {@condition prone} onto a barnacle-covered surface takes 3 ({@dice 1d6}) slashing damage.",
 								"{@b Ceilings}. The ceilings of the {@i Marshal}'s lower deck are 8 feet high, with 6-foot-high doorways connecting the chambers.",
 								"{@b Depth}. The sea floor is 40 feet below the surface of the water. The {@i Marshal}'s highest point is 5 feet below the surface of the water. The depth of the rocks and various decks of the ship are noted on map A.6.",
 								"{@b Light}. The exposed decks of the {@i Marshal} and areas outside the ship are brightly lit by the sun during the day and dimly lit by the moon at night. The interior of the ship and the sea cave are concealed in darkness.",
@@ -32601,7 +32601,7 @@
 											"name": "Cudgel Ram",
 											"page": 219,
 											"entries": [
-												"A {@spell detect magic} spell or similar effect reveals an aura of evocation magic around the 1,000-pound naval ram. A ship with the naval ram attached has advantage on all saving throws relating to crashing when it crashes into a creature or object. The ship and the ram suffer no damage in the crash. These benefits don't apply if another vessel crashes into the ship with the naval ram attached."
+												"A {@spell detect magic|MOD} spell or similar effect reveals an aura of evocation magic around the 1,000-pound naval ram. A ship with the naval ram attached has advantage on all saving throws relating to crashing when it crashes into a creature or object. The ship and the ram suffer no damage in the crash. These benefits don't apply if another vessel crashes into the ship with the naval ram attached."
 											],
 											"id": "578"
 										}
@@ -32631,7 +32631,7 @@
 											"page": 219,
 											"entries": [
 												"The missionaries of St. Cuthbert planned to stay for months or years in most ports, so they brought along a statue of their sacred deity to display at each stop. The statue weighs 1,500 pounds.",
-												"A {@spell detect magic} spell or similar effect reveals auras of enchantment and necromancy magic radiating from the statue. A creature of any non-chaotic alignment that prays to St. Cuthbert for 1 minute while within 10 feet of the statue is affected as if it just drank a {@item potion of heroism}. The statue grants this benefit to no more than one creature every 24 hours.",
+												"A {@spell detect magic|MOD} spell or similar effect reveals auras of enchantment and necromancy magic radiating from the statue. A creature of any non-chaotic alignment that prays to St. Cuthbert for 1 minute while within 10 feet of the statue is affected as if it just drank a {@item potion of heroism}. The statue grants this benefit to no more than one creature every 24 hours.",
 												"A creature of any chaotic alignment that prays to St. Cuthbert for 1 minute while within 10 feet of the statue must succeed on a {@dc 15} Constitution saving throw or become {@condition blinded} for 1 hour."
 											],
 											"id": "57b"
@@ -32652,8 +32652,8 @@
 											"name": "Altar",
 											"page": 219,
 											"entries": [
-												"A {@spell detect magic} spell or similar effect reveals an aura of divination magic radiating from the altar. A character who examines the altar and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check finds a hidden lid that allows the altar to open. The inside of the lid is mirrored. The altar's inner compartment holds a carved indentation of a holy symbol of St. Cuthbert and a coiled {@creature iron cobra|MTF} that attacks any creature not wearing a symbol of St. Cuthbert.",
-												"When a creature places the {@i symbol of St. Cuthbert's knowledge} (see {@area area M8|583|x}) in the indentation, that creature can touch the mirrored lid and cast a {@spell scrying} spell ({@dc 17}) with the altar. The altar can be used to cast this spell only once every 24 hours."
+												"A {@spell detect magic|MOD} spell or similar effect reveals an aura of divination magic radiating from the altar. A character who examines the altar and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check finds a hidden lid that allows the altar to open. The inside of the lid is mirrored. The altar's inner compartment holds a carved indentation of a holy symbol of St. Cuthbert and a coiled {@creature iron cobra|MTF} that attacks any creature not wearing a symbol of St. Cuthbert.",
+												"When a creature places the {@i symbol of St. Cuthbert's knowledge} (see {@area area M8|583|x}) in the indentation, that creature can touch the mirrored lid and cast a {@spell scrying|MOD} spell ({@dc 17}) with the altar. The altar can be used to cast this spell only once every 24 hours."
 											],
 											"id": "57d"
 										}
@@ -32689,7 +32689,7 @@
 											"name": "Crab of Cuthbert",
 											"page": 220,
 											"entries": [
-												"The day before the {@i Marshal} sank, Clergol of the Viola, a bard and a follower of St. Cuthbert, cast the {@spell awaken} spell on a crab he named Barnacle Bess. Bess has the statistics of a {@creature giant crab}, with the following changes:",
+												"The day before the {@i Marshal} sank, Clergol of the Viola, a bard and a follower of St. Cuthbert, cast the {@spell awaken|MOD} spell on a crab he named Barnacle Bess. Bess has the statistics of a {@creature giant crab}, with the following changes:",
 												{
 													"type": "list",
 													"page": 220,
@@ -32735,7 +32735,7 @@
 											"name": "Symbol of St. Cuthbert's Knowledge",
 											"page": 220,
 											"entries": [
-												"One of the skeletons is that of Uzol Telmock, a high priest of St. Cuthbert. It still carries the {@i symbol of St. Cuthbert's magic} inside its robes. A {@spell detect magic} spell or similar effect reveals an aura of divination magic emanating from this jade symbol of St. Cuthbert. The symbol can activate the altar in area M4."
+												"One of the skeletons is that of Uzol Telmock, a high priest of St. Cuthbert. It still carries the {@i symbol of St. Cuthbert's magic} inside its robes. A {@spell detect magic|MOD} spell or similar effect reveals an aura of divination magic emanating from this jade symbol of St. Cuthbert. The symbol can activate the altar in area M4."
 											],
 											"id": "585"
 										}
@@ -32830,9 +32830,9 @@
 											"name": "Cursed Dagger",
 											"page": 220,
 											"entries": [
-												"The cursed dagger, decorated with the hand and eye symbol of Vecna, is hidden beneath the statue of St. Cuthbert in {@area area M3|583|x}. A character can spot it with a successful {@dc 17} Wisdom ({@skill Perception}) check. A {@spell detect magic} spell or similar effect reveals an aura of necromancy magic radiating from the dagger.",
+												"The cursed dagger, decorated with the hand and eye symbol of Vecna, is hidden beneath the statue of St. Cuthbert in {@area area M3|583|x}. A character can spot it with a successful {@dc 17} Wisdom ({@skill Perception}) check. A {@spell detect magic|MOD} spell or similar effect reveals an aura of necromancy magic radiating from the dagger.",
 												"Whenever an undead creature is destroyed within 500 feet of the dagger, the creature's essence is trapped in the blade, and {@dice 1d10} days later the creature re-forms with all its hit points in a space within 10 feet of the dagger. When a creature that is not undead and does not worship Vecna touches the dagger, that creature must succeed on a {@dc 12} Constitution saving throw or become {@condition paralyzed} for 1 hour. If the creature is still touching the dagger when the condition ends, that creature must repeat the saving throw, becoming subject to the effect again on a failure.",
-												"A character who examines the dagger and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check discerns that casting {@spell dispel magic} on the dagger or striking the dagger with a magic or adamantine weapon will cause the dagger to break. The ghosts in area M9 know how to destroy the dagger. If the dagger is destroyed, the undead it created are destroyed, and their souls return to the afterlife."
+												"A character who examines the dagger and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check discerns that casting {@spell dispel magic|MOD} on the dagger or striking the dagger with a magic or adamantine weapon will cause the dagger to break. The ghosts in area M9 know how to destroy the dagger. If the dagger is destroyed, the undead it created are destroyed, and their souls return to the afterlife."
 											],
 											"id": "58b"
 										},
@@ -34086,7 +34086,7 @@
 											"name": "W5b. Vault",
 											"page": 224,
 											"entries": [
-												"The door to the vault is locked with an {@spell arcane lock} spell. A character can pick the lock with a successful {@dc 25} Dexterity check using thieves' tool or force the door open with a successful {@dc 30} Strength check. Touching the door with a bone from the high priest's skeleton (in {@area area W7d|5b0|x}) unlocks the door.",
+												"The door to the vault is locked with an {@spell arcane lock|MOD} spell. A character can pick the lock with a successful {@dc 25} Dexterity check using thieves' tool or force the door open with a successful {@dc 30} Strength check. Touching the door with a bone from the high priest's skeleton (in {@area area W7d|5b0|x}) unlocks the door.",
 												"If a creature touches or attacks the door while it is locked, the door produces a spectral tendril that makes an attack against the creature with a +7 bonus. If the tendril hits, it deals 11 ({@dice 2d6 + 4}) psychic damage.",
 												"Most of the vault's treasures were removed from the vault when Warthalkeel's citizens converted to the worship of Procan, but a stone chest in the vault contains 1,232 gp and 213 pp."
 											],
@@ -34359,7 +34359,7 @@
 											"name": "Green Conch Shell",
 											"page": 227,
 											"entries": [
-												"The green conch shell was dropped into {@area area W7f|5b2|x} of the Temple of Vaalastroth. A {@spell detect magic} spell or similar effect reveals an aura of conjuration magic around the shell. If the shell is destroyed, the portal closes."
+												"The green conch shell was dropped into {@area area W7f|5b2|x} of the Temple of Vaalastroth. A {@spell detect magic|MOD} spell or similar effect reveals an aura of conjuration magic around the shell. If the shell is destroyed, the portal closes."
 											],
 											"id": "5bc"
 										},

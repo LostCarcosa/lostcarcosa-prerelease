@@ -176,8 +176,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
-								"{@spell magic missile}"
+								"{@spell charm person|MOD}",
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -471,7 +471,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -479,7 +479,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell invisibility}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						}
 					},

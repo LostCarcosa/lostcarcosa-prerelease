@@ -148,7 +148,7 @@
 								{
 									"type": "itemSub",
 									"name": "1. Psyche-Reconstruction Ray",
-									"entry": "The target must make a {@dc 22} Wisdom saving throw, taking 49 ({@damage 9d10}) psychic damage on a failed save, or half as much damage on a successful one. If this damage reduces a creature to 0 hit points, it dies and transforms into a spectator under Belashyrra's control and acts immediately after Belashyrra in the initiative order. The target can't be returned to its original form by any means short of a {@spell wish} spell."
+									"entry": "The target must make a {@dc 22} Wisdom saving throw, taking 49 ({@damage 9d10}) psychic damage on a failed save, or half as much damage on a successful one. If this damage reduces a creature to 0 hit points, it dies and transforms into a spectator under Belashyrra's control and acts immediately after Belashyrra in the initiative order. The target can't be returned to its original form by any means short of a {@spell wish|MOD} spell."
 								},
 								{
 									"type": "itemSub",
@@ -316,7 +316,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell compelled duel}",
+								"{@spell compelled duel|MOD}",
 								"{@spell hellish rebuke}",
 								"{@spell wrathful smite}"
 							]
@@ -952,7 +952,7 @@
 						"The hag's spellcasting ability is Charisma (spell save {@dc 15}). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}"
 					],
 					"daily": {
@@ -962,8 +962,8 @@
 							"{@spell sleep} ({@dice 9d8})"
 						],
 						"1e": [
-							"{@spell legend lore}",
-							"{@spell scrying}"
+							"{@spell legend lore|MOD}",
+							"{@spell scrying|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -1486,17 +1486,17 @@
 						"The quori's spellcasting ability is Intelligence (spell save {@dc 16}). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell charm person}"
+						"{@spell charm person|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell dream}"
 						],
 						"3e": [
 							"{@spell detect thoughts}",
 							"{@spell disguise self}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int"
@@ -1645,11 +1645,11 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell vicious mockery} (see \"Actions\" below)"
+						"{@spell vicious mockery|MOD} (see \"Actions\" below)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell dissonant whispers}",
 							"{@spell hex}",
 							"{@spell hold person}",
@@ -1701,7 +1701,7 @@
 									"type": "entries",
 									"name": "Suggestion (3/Day)",
 									"entries": [
-										"The Inspired can cast the {@spell suggestion} spell (spell save {@dc 13}), requiring no material components."
+										"The Inspired can cast the {@spell suggestion|MOD} spell (spell save {@dc 13}), requiring no material components."
 									]
 								}
 							]
@@ -1783,7 +1783,7 @@
 							"mode": "addSpells",
 							"daily": {
 								"3e": [
-									"{@spell suggestion}"
+									"{@spell suggestion|MOD}"
 								]
 							}
 						}
@@ -2033,7 +2033,7 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell confusion}",
 							"{@spell dream}",
 							"{@spell eyebite}"
@@ -2078,14 +2078,14 @@
 				{
 					"name": "Soul Binding",
 					"entries": [
-						"{@atk ms} {@hit 13} to hit, reach 5 ft., one target. {@h}29 ({@damage 4d10 + 7}) necrotic damage. A creature reduced to 0 hit points from this attack dies and has its soul imprisoned in one of the quori's eyes. The target can't be revived by any means short of a {@spell wish} spell until the quori is destroyed."
+						"{@atk ms} {@hit 13} to hit, reach 5 ft., one target. {@h}29 ({@damage 4d10 + 7}) necrotic damage. A creature reduced to 0 hit points from this attack dies and has its soul imprisoned in one of the quori's eyes. The target can't be revived by any means short of a {@spell wish|MOD} spell until the quori is destroyed."
 					]
 				},
 				{
 					"name": "Mind Seed (1/Day)",
 					"entries": [
-						"The quori touches one humanoid, which must succeed on a {@dc 21} Intelligence saving throw or be cursed. The curse lasts until it's removed by a remove curse or {@spell greater restoration} spell.",
-						"The cursed target suffers 1 level of {@condition exhaustion} every 24 hours, and finishing a long rest doesn't reduce its {@condition exhaustion}. If the cursed target reaches {@condition exhaustion} level 6, it doesn't die; it instead becomes a thrall under the quori's control, and all its {@condition exhaustion} is removed. Only the {@spell wish} spell can free the thrall from this control."
+						"The quori touches one humanoid, which must succeed on a {@dc 21} Intelligence saving throw or be cursed. The curse lasts until it's removed by a remove curse or {@spell greater restoration|MOD} spell.",
+						"The cursed target suffers 1 level of {@condition exhaustion} every 24 hours, and finishing a long rest doesn't reduce its {@condition exhaustion}. If the cursed target reaches {@condition exhaustion} level 6, it doesn't die; it instead becomes a thrall under the quori's control, and all its {@condition exhaustion} is removed. Only the {@spell wish|MOD} spell can free the thrall from this control."
 					]
 				},
 				{
@@ -2476,8 +2476,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch} (see \"Actions\" below)",
-								"{@spell fire bolt}",
+								"{@spell grave assault|MOD} (see \"Actions\" below)",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}"
@@ -2486,7 +2486,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
 								"{@spell sleep}"
 							]
@@ -2503,8 +2503,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -2514,7 +2514,7 @@
 							"spells": [
 								"{@spell blight}",
 								"{@spell confusion}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
@@ -2523,15 +2523,15 @@
 								"{@spell cloudkill}",
 								"{@spell cone of cold}",
 								"{@spell hold monster}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
 							"slots": 2,
 							"spells": [
 								"{@spell chain lightning}",
-								"{@spell circle of death}",
-								"{@spell create undead}"
+								"{@spell circle of death|MOD}",
+								"{@spell create undead|MOD}"
 							]
 						},
 						"7": {
@@ -2546,14 +2546,14 @@
 							"slots": 1,
 							"spells": [
 								"{@spell incendiary cloud}",
-								"{@spell maze}"
+								"{@spell maze|MOD}"
 							]
 						},
 						"9": {
 							"slots": 1,
 							"spells": [
 								"{@spell power word kill}",
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -3092,7 +3092,7 @@
 						"{@spell prestidigitation}"
 					],
 					"ritual": [
-						"{@spell knock}"
+						"{@spell knock|MOD}"
 					],
 					"ability": "int"
 				}
@@ -3211,7 +3211,7 @@
 						"Mordakhesh's spellcasting ability is Charisma (spell save {@dc 18}, {@hit 10} to hit with spell attacks). Mordakhesh can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell chromatic orb} (see \"Actions\" below)",
+						"{@spell chromatic orb|MOD} (see \"Actions\" below)",
 						"{@spell detect thoughts}",
 						"{@spell disguise self}"
 					],
@@ -3220,10 +3220,10 @@
 							"{@spell banishing smite}",
 							"{@spell destructive wave}",
 							"{@spell fly}",
-							"{@spell mass suggestion}",
+							"{@spell mass suggestion|MOD}",
 							"{@spell staggering smite}",
-							"{@spell suggestion}",
-							"{@spell true seeing}"
+							"{@spell suggestion|MOD}",
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -3261,7 +3261,7 @@
 				{
 					"name": "Attack",
 					"entries": [
-						"Mordakhesh makes one weapon attack or casts {@spell chromatic orb}."
+						"Mordakhesh makes one weapon attack or casts {@spell chromatic orb|MOD}."
 					]
 				},
 				{
@@ -3398,7 +3398,7 @@
 						"The radiant idol's spellcasting ability is Charisma (spell save {@dc 17}). The radiant idol can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell cure wounds}",
 						"{@spell disguise self}",
 						"{@spell thaumaturgy}"
@@ -3406,10 +3406,10 @@
 					"daily": {
 						"1e": [
 							"{@spell commune}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell insect plague}",
-							"{@spell mass suggestion}",
-							"{@spell raise dead}"
+							"{@spell mass suggestion|MOD}",
+							"{@spell raise dead|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -3599,7 +3599,7 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell spirit guardians}"
 					],
 					"daily": {
@@ -3675,7 +3675,7 @@
 				{
 					"name": "End Magic (Costs 2 Actions)",
 					"entries": [
-						"Rak Tulkhesh casts {@spell dispel magic}."
+						"Rak Tulkhesh casts {@spell dispel magic|MOD}."
 					]
 				},
 				{
@@ -3932,27 +3932,27 @@
 						"Sul Khatesh's spellcasting ability is Intelligence (spell save {@dc 26}, {@hit 18} to hit with spell attacks). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell counterspell}",
-						"{@spell detect magic}",
+						"{@spell counterspell|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell eyebite}",
-						"{@spell fireball}",
+						"{@spell fireball|MOD}",
 						"{@spell lightning bolt}",
 						"{@spell shield}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell chain lightning}",
-							"{@spell create undead}",
+							"{@spell create undead|MOD}",
 							"{@spell dream}",
 							"{@spell hold monster}",
-							"{@spell mass suggestion}",
-							"{@spell scrying}"
+							"{@spell mass suggestion|MOD}",
+							"{@spell scrying|MOD}"
 						],
 						"1e": [
 							"{@spell foresight}",
-							"{@spell gate}",
+							"{@spell gate|MOD}",
 							"{@spell power word kill}",
 							"{@spell teleport}"
 						]
@@ -4152,11 +4152,11 @@
 						"The assassin's spellcasting ability is Constitution ({@hit 4} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell fire bolt}"
+						"{@spell fire bolt|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell chromatic orb}"
+							"{@spell chromatic orb|MOD}"
 						]
 					},
 					"ability": "con"
@@ -4318,7 +4318,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt} (see \"Actions\" below)",
+								"{@spell fire bolt|MOD} (see \"Actions\" below)",
 								"{@spell mage hand}",
 								"{@spell mending}",
 								"{@spell prestidigitation}"
@@ -4329,7 +4329,7 @@
 							"spells": [
 								"{@spell expeditious retreat}",
 								"{@spell sanctuary}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -4344,7 +4344,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell fly}",
 								"{@spell haste}"
 							]
@@ -4359,7 +4359,7 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell animate objects}",
+								"{@spell animate objects|MOD}",
 								"{@spell wall of force}"
 							]
 						}
@@ -4559,7 +4559,7 @@
 						"The quori's spellcasting ability is Charisma (spell save {@dc 14}). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell charm person}"
+						"{@spell charm person|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -4723,10 +4723,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -4741,7 +4741,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell augury}",
+								"{@spell augury|MOD}",
 								"{@spell calm emotions}",
 								"{@spell hold person}"
 							]
@@ -4750,7 +4750,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell illuminate|MOD}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell spirit guardians}"
 							]
 						},
@@ -4758,7 +4758,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell banishment}",
-								"{@spell divination}",
+								"{@spell divination|MOD}",
 								"{@spell guardian of faith}"
 							]
 						},
@@ -4767,20 +4767,20 @@
 							"spells": [
 								"{@spell dispel evil and good}",
 								"{@spell flame strike} (see \"Actions\" below)",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell forbiddance}",
+								"{@spell forbiddance|MOD}",
 								"{@spell planar ally}"
 							]
 						},
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						}
 					},

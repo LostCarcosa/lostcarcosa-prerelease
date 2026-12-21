@@ -528,7 +528,7 @@
 									"page": 11,
 									"id": "025",
 									"entries": [
-										"Only a {@spell wish} spell or divine intervention can cure a creature's ruidium corruption; simply removing all levels of {@condition exhaustion} from the creature cannot.",
+										"Only a {@spell wish|MOD} spell or divine intervention can cure a creature's ruidium corruption; simply removing all levels of {@condition exhaustion} from the creature cannot.",
 										"Ruidium and the effects of its corruption vanish from the world if the Apotheon is redeemed at the end of this adventure (see \"{@area Best Ending: A World that Remembered|3dd|x}\" in {@adventure chapter 7|CRCotN|7}).",
 										"When ruidium corruption ends on a creature, all physical and emotional signs of it disappear from the creature instantly."
 									]
@@ -774,7 +774,7 @@
 									"page": 15,
 									"id": "032",
 									"entries": [
-										"As long as the characters haven't slain any of them, the rivals do their best to avoid killing the characters. If a battle erupts between the two groups, the rivals try to knock the characters {@condition unconscious} (see the {@book rules|PHB|9|Knocking a Creature Out} for doing so in the {@book Player's Handbook|PHB}). In situations where that's not possible, Dermot Wurder uses his {@spell spare the dying} spell to stabilize a dying character.",
+										"As long as the characters haven't slain any of them, the rivals do their best to avoid killing the characters. If a battle erupts between the two groups, the rivals try to knock the characters {@condition unconscious} (see the {@book rules|PHB|9|Knocking a Creature Out} for doing so in the {@book Player's Handbook|PHB}). In situations where that's not possible, Dermot Wurder uses his {@spell spare the dying|MOD} spell to stabilize a dying character.",
 										"If the heroes surrender, Ayo is usually happy to accept that outcome. She would prefer to let her foes go free, though she demands they stay out of her group's way.",
 										"You determine if the situation is dire enough for the rivals to kill the characters or take them prisoner, or if they would even refuse to accept a surrender.",
 										{
@@ -1968,7 +1968,7 @@
 										},
 										"The game is refereed by an impassive, lawful neutral {@creature goblin} named Omo.",
 										"The blue-skinned individual is a water genasi named {@creature Ayo Jabe (tier 1)|CRCotN}, whose stat block appears in {@adventure appendix A|CRCotN|8}. After breaking up the argument on the docks, she returns to her companion, an elegant drow in wizard's robes. This is {@creature Galsariad Ardyth (tier 1)|CRCotN}, whose stat block also appears in {@adventure appendix A|CRCotN|8}.",
-										"Ayo and Galsariad exchange a few terse words before Ayo motions toward the pier. A character who eavesdrops on them can make a {@dc 14} Wisdom ({@skill Perception}) check. On a success, the character learns that the drow offered to cast a {@spell longstrider} spell on the genasi, but she declined; she wants to win on her own.",
+										"Ayo and Galsariad exchange a few terse words before Ayo motions toward the pier. A character who eavesdrops on them can make a {@dc 14} Wisdom ({@skill Perception}) check. On a success, the character learns that the drow offered to cast a {@spell longstrider|MOD} spell on the genasi, but she declined; she wants to win on her own.",
 										{
 											"type": "entries",
 											"name": "Participating in the Challenge",
@@ -2353,7 +2353,7 @@
 													]
 												},
 												"Characters can make multiple Intelligence checks to gain multiple hints, but a character who fails a check can't make another until they drink from a bottle.",
-												"A {@spell detect magic} spell or similar effect also reveals the fifth bottle to be the only one containing magical liquid."
+												"A {@spell detect magic|MOD} spell or similar effect also reveals the fifth bottle to be the only one containing magical liquid."
 											]
 										},
 										{
@@ -4003,7 +4003,7 @@
 											"page": 31,
 											"id": "092",
 											"entries": [
-												"A character who explores this cave discovers a vial containing a {@item potion of healing} and a soggy but usable {@item spell scroll} of {@spell thunderwave}."
+												"A character who explores this cave discovers a vial containing a {@item potion of healing} and a soggy but usable {@item spell scroll} of {@spell thunderwave|MOD}."
 											]
 										},
 										{
@@ -4107,7 +4107,7 @@
 											"page": 32,
 											"id": "09d",
 											"entries": [
-												"A {@spell detect magic} spell reveals that the tablet radiates an aura of evocation magic. The tablet has AC 15, 10 hit points, and immunity to poison and psychic damage. Destroying the tablet causes the current to subside, allowing creatures to travel through the tunnel without resistance."
+												"A {@spell detect magic|MOD} spell reveals that the tablet radiates an aura of evocation magic. The tablet has AC 15, 10 hit points, and immunity to poison and psychic damage. Destroying the tablet causes the current to subside, allowing creatures to travel through the tunnel without resistance."
 											]
 										},
 										{
@@ -6204,7 +6204,7 @@
 											"page": 55,
 											"id": "0f8",
 											"entries": [
-												"The vrock's gullet contains a pair of gold-trimmed {@item eyes of the eagle}, three gaudy rings worth 2 gp each, and a cube-shaped puzzle box made of onyx and measuring 3 inches on a side. A {@spell detect magic} spell reveals an aura of abjuration magic around the box, which is locked. Prolix grabs it before anyone else can do so, leaving the other items for the characters. As soon as the puzzle box is removed from the dead vrock's gullet, the enchantment on the vrock fades, and it begins to dissolve into a puddle of reeking ichor.",
+												"The vrock's gullet contains a pair of gold-trimmed {@item eyes of the eagle}, three gaudy rings worth 2 gp each, and a cube-shaped puzzle box made of onyx and measuring 3 inches on a side. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around the box, which is locked. Prolix grabs it before anyone else can do so, leaving the other items for the characters. As soon as the puzzle box is removed from the dead vrock's gullet, the enchantment on the vrock fades, and it begins to dissolve into a puddle of reeking ichor.",
 												"Anyone who tinkers with the puzzle box's locking mechanism for 1 minute can make a {@dc 20} Intelligence check, opening the box on a success. The box contains a folded-up {@item spell scroll} of {@spell bestow curse}.",
 												{
 													"type": "image",
@@ -6285,7 +6285,7 @@
 										},
 										"Inside, the characters find a lawful neutral, drow {@creature priest} chatting with a young female drow, whose Aurora Watch armor and satchel are stacked nearby. Other wounded patients\u2014most of them asleep\u2014fill the infirmary beds.",
 										"When she sees the characters, the priest leaves her patient's side to greet them, introducing herself as Bautha Dyrr. She then asks them about their health. A character who succeeds on a {@dc 15} Intelligence ({@skill Religion}) check identifies a pin in the shape of a black wing attached to Bautha's cloak as the holy symbol of Xalicas, a legendary solar who served as the right hand of Corellon the Arch Heart before falling in the Calamity. As a follower of Xalicas, Bautha disapproves of the reclamation efforts in Bazzoxan; though she supports the effort to hold back the forces of the Abyss, she believes the Kryn Dynasty's military presence here is creating needless casualties with little to show for it. Nevertheless, Bautha strives to heal and protect those in Bazzoxan, and she casts {@spell cure wounds} or {@spell lesser restoration} on victims for free, as long as she has spell slots to spare.",
-										"Bautha also has a {@item spell scroll} of {@spell greater restoration}. She must succeed on a {@dc 15} Wisdom check to cast the spell from the scroll; otherwise, the scroll is destroyed with no effect. She will sell it to the characters for 500 gp.",
+										"Bautha also has a {@item spell scroll} of {@spell greater restoration|MOD}. She must succeed on a {@dc 15} Wisdom check to cast the spell from the scroll; otherwise, the scroll is destroyed with no effect. She will sell it to the characters for 500 gp.",
 										"Bautha is familiar with {@creature Prolix Yusaf|CRCotN} and {@creature Aloysia Telfan|CRCotN}, since both individuals have visited the infirmary for care in the past week. She sees them as reckless and naive, and she thinks that their obsession with researching the Betrayers' Rise can lead to no good end. A character who succeeds on a {@dc 13} Charisma ({@skill Persuasion}) check gets her to reveal that Aloysia was injured when she tried to delve into the Betrayers' Rise alone\u2014and now she's looking for mercenaries to explore it on her behalf.",
 										{
 											"type": "entries",
@@ -8018,7 +8018,7 @@
 												"A triangle, each side forty feet long, is carved into the floor around the statue, surrounding it. At each of the triangle's points, a stone arm juts up from the floor with its hand outstretched."
 											]
 										},
-										"A {@spell detect magic} spell reveals an aura of abjuration magic emanating from the iron doors in the statue's chest. Similar auras are apparent in the palms of the stone arms that are within the spell's range.",
+										"A {@spell detect magic|MOD} spell reveals an aura of abjuration magic emanating from the iron doors in the statue's chest. Similar auras are apparent in the palms of the stone arms that are within the spell's range.",
 										{
 											"type": "entries",
 											"name": "Wailing Statue",
@@ -8072,7 +8072,7 @@
 											"page": 70,
 											"id": "157",
 											"entries": [
-												"When one or more characters enter the hallway to the south, they hear a loud grinding noise. This is the sound of a stone slab rising from the floor to block the entrance to area R14. This slab has no handle or keyhole. Defeating the fiendish orcs in area R14 or using a {@spell knock} spell or similar magic causes the slab to sink back into the floor; it can't be moved or breached otherwise."
+												"When one or more characters enter the hallway to the south, they hear a loud grinding noise. This is the sound of a stone slab rising from the floor to block the entrance to area R14. This slab has no handle or keyhole. Defeating the fiendish orcs in area R14 or using a {@spell knock|MOD} spell or similar magic causes the slab to sink back into the floor; it can't be moved or breached otherwise."
 											]
 										}
 									]
@@ -8099,7 +8099,7 @@
 											"page": 70,
 											"id": "15a",
 											"entries": [
-												"When the characters enter the labyrinth, they're faced with a choice of three paths: one lit by violet {@spell continual flame} spells, one by red {@spell continual flame} spells, and one shrouded in impenetrable magical darkness. Following any of the paths leads them to another three-way fork with the same choices available, and then another. The way to get through the labyrinth most quickly is always to take the fork shrouded in darkness.",
+												"When the characters enter the labyrinth, they're faced with a choice of three paths: one lit by violet {@spell continual flame|MOD} spells, one by red {@spell continual flame|MOD} spells, and one shrouded in impenetrable magical darkness. Following any of the paths leads them to another three-way fork with the same choices available, and then another. The way to get through the labyrinth most quickly is always to take the fork shrouded in darkness.",
 												"After choosing three paths, the characters emerge at one of the entrances. If they chose the darkened path all three times, they emerge at the opposite side from where they entered. If they chose any of the illuminated paths, they emerge at the same place where they entered, and each character must succeed on a {@dc 15} Constitution saving throw or gain 1 level of {@condition exhaustion} as the endlessly zigzagging pathways drain their resolve."
 											]
 										},
@@ -8147,7 +8147,7 @@
 												{
 													"type": "list",
 													"items": [
-														"Stone slabs rise from the floor to block the north and south exits (unless both slabs were already closed). A {@spell knock} spell or similar magic can force a slab to sink back into the floor.",
+														"Stone slabs rise from the floor to block the north and south exits (unless both slabs were already closed). A {@spell knock|MOD} spell or similar magic can force a slab to sink back into the floor.",
 														"When both exits are sealed after the orcs pray to Gruumsh, the pool of blood begins to boil and overflow. The boiling blood starts to flood the room, rising at a rate of 5 feet per minute to a maximum depth of 45 feet.",
 														"A creature that ends its turn in the boiling blood takes 7 ({@dice 2d6}) fire damage."
 													]
@@ -8172,7 +8172,7 @@
 									"page": 72,
 									"id": "160",
 									"entries": [
-										"A short hallway connects area R14 with the chasm south of it. The archway at the south end of the corridor is carved to resemble the open-mouthed, fanged visage of Gruumsh the Ruiner when seen from inside the chasm. Fire fills one of the visage's eye sockets, courtesy of a {@spell continual flame} spell.",
+										"A short hallway connects area R14 with the chasm south of it. The archway at the south end of the corridor is carved to resemble the open-mouthed, fanged visage of Gruumsh the Ruiner when seen from inside the chasm. Fire fills one of the visage's eye sockets, courtesy of a {@spell continual flame|MOD} spell.",
 										"Describe the stone-carved face as follows when one or more characters can see it:",
 										{
 											"type": "insetReadaloud",
@@ -8399,7 +8399,7 @@
 								{
 									"type": "item",
 									"name": "Taskhand Verin Thelyss.",
-									"entry": "If the characters report to Verin, he is eager to hear about their experiences in the Betrayers' Rise. If they show him one of Aloysia's {@item Teleportation Tablet|CRCotN|teleportation tablets}, Verin has a mage of the Aurora Watch cast {@spell identify} on the item. The mage says that the tablet is linked to a teleportation circle on the continent of Marquet. Verin encourages the characters to travel there, telling them that he believes their fates are somehow intertwined with \"divine forces that can't be ignored.\" He bids them farewell and looks forward to seeing them again, after their adventure has concluded."
+									"entry": "If the characters report to Verin, he is eager to hear about their experiences in the Betrayers' Rise. If they show him one of Aloysia's {@item Teleportation Tablet|CRCotN|teleportation tablets}, Verin has a mage of the Aurora Watch cast {@spell identify|MOD} on the item. The mage says that the tablet is linked to a teleportation circle on the continent of Marquet. Verin encourages the characters to travel there, telling them that he believes their fates are somehow intertwined with \"divine forces that can't be ignored.\" He bids them farewell and looks forward to seeing them again, after their adventure has concluded."
 								}
 							]
 						}
@@ -8517,7 +8517,7 @@
 								{
 									"type": "item",
 									"name": "Friendly Rivals.",
-									"entry": "If the rivals are predominantly friendly toward the characters, they cordially part ways after the \"{@area Arrival in Ank'Harel|183|x}\" scenario. The rivals find an inn that they make their semi-permanent residence, and a few days later Galsariad shares the address with the characters using a {@item spell scroll} of {@spell sending}."
+									"entry": "If the rivals are predominantly friendly toward the characters, they cordially part ways after the \"{@area Arrival in Ank'Harel|183|x}\" scenario. The rivals find an inn that they make their semi-permanent residence, and a few days later Galsariad shares the address with the characters using a {@item spell scroll} of {@spell sending|MOD}."
 								},
 								{
 									"type": "item",
@@ -9412,7 +9412,7 @@
 									"entries": [
 										"{@i Temple to Ioun and Headquarters of the Cobalt Soul}",
 										"A ceramic mosaic of three open eyes framed in cobalt blue crowns the entrance to the Temple of the Mentor. Dedicated to Ioun, the temple is more a library than a hall of worship, and it doubles as the base of operations for the Marquesian branch of the Library of the Cobalt Soul. Shelves line the walls of the temple's sanctuary, all filled near to capacity with meticulously catalogued tomes, scrolls, and periodicals that are available for public inspection.",
-										"Staircases lead up from the sanctuary to the residents' apartments and the scriptorium, and up farther to the quarters of the Cobalt Soul's higher-ranking members. Stairs lead down from the sanctuary to a locked door opened with a key held only by select individuals and the Cobalt Soul's high curator. Behind this door is the Cobalt Soul's vast subterranean archive, containing all sorts of esoteric knowledge that is purposely kept away from the public. The entire expanse is lit by {@spell continual flame} spells.",
+										"Staircases lead up from the sanctuary to the residents' apartments and the scriptorium, and up farther to the quarters of the Cobalt Soul's higher-ranking members. Stairs lead down from the sanctuary to a locked door opened with a key held only by select individuals and the Cobalt Soul's high curator. Behind this door is the Cobalt Soul's vast subterranean archive, containing all sorts of esoteric knowledge that is purposely kept away from the public. The entire expanse is lit by {@spell continual flame|MOD} spells.",
 										"At the high curator's behest, a sardonic monk named Iwo Zalarre, a chaotic good, half-orc {@creature monastic operative|CRCotN} (see {@adventure appendix A|CRCotN|8}), oversees all visitors to the public archives and registers all requests for access to the private archive. Though just as dedicated to Ioun's service as any other member of the Cobalt Soul, Iwo is eager to get out of the temple and take part in a challenging mission."
 									]
 								},
@@ -10719,7 +10719,7 @@
 									"page": 104,
 									"id": "20c",
 									"entries": [
-										"Finding the shrine is simple, since there is only one shrine to the Wild Mother in the Sigil District (area S7 on the Streets of the {@adventure Sigil District map|CRCotN|4|Streets of the Sigil District}). If the characters investigate this area at night, one of them is targeted by a {@spell chill touch} spell as a lonely wail fills the air. If they enter the shrine, they see movement inside.",
+										"Finding the shrine is simple, since there is only one shrine to the Wild Mother in the Sigil District (area S7 on the Streets of the {@adventure Sigil District map|CRCotN|4|Streets of the Sigil District}). If the characters investigate this area at night, one of them is targeted by a {@spell grave assault|MOD} spell as a lonely wail fills the air. If they enter the shrine, they see movement inside.",
 										"The \"ghost\" is {@creature Shira|CRCotN}, a shy, anxious 15-year-old human with innate spellcasting ability. Fearing for the safety of those around her as she learns to control her powers, {@creature Shira|CRCotN} has taken to using the shrine as a nighttime hiding place. She mimics the behavior of a spirit to frighten away others.",
 										"{@creature Shira|CRCotN} is a chaotic good, human {@creature commoner}, with the following additional action option:",
 										{
@@ -10733,7 +10733,7 @@
 													"id": "20e",
 													"entries": [
 														"{@creature Shira|CRCotN} casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 10}, +2 to hit with spell attacks):",
-														"At will: {@spell chill touch}",
+														"At will: {@spell grave assault|MOD}",
 														"1/day each: {@spell blindness/deafness}, {@spell ray of sickness}"
 													]
 												}
@@ -10822,7 +10822,7 @@
 											"id": "216",
 											"entries": [
 												"If the vault is opened by any means other than using the master key, the vault's magical trap is triggered. Each creature within 5 feet of the vault must make a {@dc 16} Wisdom saving throw. On a failed saving throw, a creature takes 36 ({@dice 8d8}) psychic damage and is {@condition stunned} for 1 minute. On a successful save, a creature takes half as much damage and isn't {@condition stunned}.",
-												"The trap can't be disarmed, but successfully casting {@spell dispel magic} ({@dc 15}) on the lock before an attempt is made to open it suppresses the trap for 1 minute, allowing the lock to be manipulated without negative consequences."
+												"The trap can't be disarmed, but successfully casting {@spell dispel magic|MOD} ({@dc 15}) on the lock before an attempt is made to open it suppresses the trap for 1 minute, allowing the lock to be manipulated without negative consequences."
 											]
 										}
 									]
@@ -11825,7 +11825,7 @@
 											"items": [
 												"Each new member receives a monastic robe like those worn by other members of the Cobalt Soul. If the robe is lost or damaged, a replacement can be purchased at the Temple of the Mentor for 1 gp.",
 												"Each new member receives free lodging in Ank'Harel for as long as their membership lasts. The lodging is of comfortable quality (see \"{@area Lodging|191|x}\" earlier in the chapter).",
-												"New members can buy the following magic items at the Temple of the Mentor: a {@item spell scroll} of {@spell detect magic} (10 gp), a {@item spell scroll} of {@spell divination} (125 gp), a {@item spell scroll} of {@spell commune} (250 gp), and a pair of {@item sending stones} (250 gp)."
+												"New members can buy the following magic items at the Temple of the Mentor: a {@item spell scroll} of {@spell detect magic|MOD} (10 gp), a {@item spell scroll} of {@spell divination|MOD} (125 gp), a {@item spell scroll} of {@spell commune} (250 gp), and a pair of {@item sending stones} (250 gp)."
 											]
 										},
 										"The characters can't receive any more missions from the Cobalt Soul unless they become members of the faction."
@@ -12288,7 +12288,7 @@
 									"page": 122,
 									"id": "27e",
 									"entries": [
-										"Unless otherwise noted, all keyed locations on the map are lit by {@spell continual flame} spells. The only areas not illuminated in this way are places where the Allegiance of Allsight hasn't yet erected protective wards (described below)."
+										"Unless otherwise noted, all keyed locations on the map are lit by {@spell continual flame|MOD} spells. The only areas not illuminated in this way are places where the Allegiance of Allsight hasn't yet erected protective wards (described below)."
 									]
 								},
 								{
@@ -12301,7 +12301,7 @@
 										"The barriers are soundproof, and their edges overlap with walls, doors, ceilings, and floors without harming those features. In places where a barrier overlaps with a stone wall, door, ceiling, or floor, it is {@condition invisible} and untouchable.",
 										"Any ward that encloses an area also creates a barrier across the doorways leading to and from that area. These barriers function as airlocks.",
 										"A barrier is immune to all damage, is impermeable to liquids, and can't be dispelled. A creature can pass through a barrier, in either direction, by spending 5 feet of movement, but no creature can be pushed or pulled through by another one. As a creature passes through a barrier, it experiences a harmless tingling sensation.",
-										"Each warded area has a keystone located somewhere in it. For example, a keystone might be inserted into the top of a door frame or set into the floor. A keystone is a cube of solid gray stone measuring 6 inches on a side, each side inscribed with arcane runes that emit the same blue light as the barriers. A keystone has AC 17, 50 hit points, and immunity to poison and psychic damage. Destroying an area's keystone, removing a keystone from the area it affects, or targeting a keystone with a {@spell dispel magic} spell causes the barrier around that area to dissipate. If that happens, each creature in the area must make a {@dc 20} Dexterity saving throw, taking 21 ({@dice 6d6}) bludgeoning damage on a failed saving throw, or half as much damage on a successful one, as the area fills with water."
+										"Each warded area has a keystone located somewhere in it. For example, a keystone might be inserted into the top of a door frame or set into the floor. A keystone is a cube of solid gray stone measuring 6 inches on a side, each side inscribed with arcane runes that emit the same blue light as the barriers. A keystone has AC 17, 50 hit points, and immunity to poison and psychic damage. Destroying an area's keystone, removing a keystone from the area it affects, or targeting a keystone with a {@spell dispel magic|MOD} spell causes the barrier around that area to dissipate. If that happens, each creature in the area must make a {@dc 20} Dexterity saving throw, taking 21 ({@dice 6d6}) bludgeoning damage on a failed saving throw, or half as much damage on a successful one, as the area fills with water."
 									]
 								}
 							]
@@ -14079,7 +14079,7 @@
 												"Cracked stone tiles and fields of kelp surround a submerged building with light emanating from its interior. Through a hole in one wall, you see a blue-skinned elf with long, white hair. It's hard to see exactly what she's doing from this viewpoint, but she appears to be tending bar."
 											]
 										},
-										"{@spell Continual flame} spells illuminate the interior of this underwater tavern, which is strewn with detritus. A neutral good sea elf named {@creature Olara|CRCotN} floats behind a granite countertop. If approached, the barkeep cheerfully introduces herself and welcomes the characters to what she calls the Last Willow Tavern. {@creature Olara|CRCotN} uses the {@creature scout} stat block, with these changes:",
+										"{@spell Continual flame|MOD} spells illuminate the interior of this underwater tavern, which is strewn with detritus. A neutral good sea elf named {@creature Olara|CRCotN} floats behind a granite countertop. If approached, the barkeep cheerfully introduces herself and welcomes the characters to what she calls the Last Willow Tavern. {@creature Olara|CRCotN} uses the {@creature scout} stat block, with these changes:",
 										{
 											"type": "list",
 											"items": [
@@ -14138,7 +14138,7 @@
 									"page": 130,
 									"id": "2a0",
 									"entries": [
-										"A dry, air-filled hallway enclosed by magical barriers and illuminated by {@spell continual flame} spells runs along the south side of a crumbling stone building. The keystone that maintains the hallway's barriers is set above the western door. See the \"Features of Cael Morrow\" section for more information on the magical barriers and keystones.",
+										"A dry, air-filled hallway enclosed by magical barriers and illuminated by {@spell continual flame|MOD} spells runs along the south side of a crumbling stone building. The keystone that maintains the hallway's barriers is set above the western door. See the \"Features of Cael Morrow\" section for more information on the magical barriers and keystones.",
 										"A door in the north wall of the corridor leads to a dry, air-filled library (area M7a). A door in the south wall has a flooded chamber ({@area area M8|2a7|x}) beyond it, with a protective barrier across the doorway that holds back the water. A door at the east end of the hallway has a similar barrier, through which characters can see the Temple of the Arch Heart ({@area area M9|2ad|x})."
 									]
 								},
@@ -14219,7 +14219,7 @@
 									"entries": [
 										"This flooded chamber has been stripped bare by water and time.",
 										"The first time the characters enter this area, one among them (determined randomly) receives a telepathic message from the Alyxian Aboleth (see \"{@area Poisoned Emotions|282|x}\" earlier in the chapter).",
-										"A character who spends at least 1 minute searching the area can make a {@dc 14} Intelligence ({@skill Investigation}) check, uncovering a permanent teleportation circle on a success. A character who knows this circle's sigil sequence (which can be learned by studying the circle for 1 minute) can teleport to it using the {@spell teleportation circle} spell."
+										"A character who spends at least 1 minute searching the area can make a {@dc 14} Intelligence ({@skill Investigation}) check, uncovering a permanent teleportation circle on a success. A character who knows this circle's sigil sequence (which can be learned by studying the circle for 1 minute) can teleport to it using the {@spell teleportation circle|MOD} spell."
 									]
 								},
 								{
@@ -14552,7 +14552,7 @@
 											"page": 136,
 											"id": "2c8",
 											"entries": [
-												"A character who searches the tower ruins and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check discovers a large symbol of Corellon inscribed on the floor, mostly hidden under sand and debris. Closer examination discloses a 5-foot-diameter, circular stone trapdoor disguised as part of the symbol. The trapdoor is closed and stuck. A character can use an action to try to pry it up by using a crowbar or similar tool, doing so with a successful {@dc 17} Strength ({@skill Athletics}) check. A {@spell knock} spell or similar magic can also open it. If all else fails, the trapdoor (which has AC 17, 60 hit points, and immunity to poison and psychic damage) can be destroyed."
+												"A character who searches the tower ruins and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check discovers a large symbol of Corellon inscribed on the floor, mostly hidden under sand and debris. Closer examination discloses a 5-foot-diameter, circular stone trapdoor disguised as part of the symbol. The trapdoor is closed and stuck. A character can use an action to try to pry it up by using a crowbar or similar tool, doing so with a successful {@dc 17} Strength ({@skill Athletics}) check. A {@spell knock|MOD} spell or similar magic can also open it. If all else fails, the trapdoor (which has AC 17, 60 hit points, and immunity to poison and psychic damage) can be destroyed."
 											]
 										},
 										{
@@ -14562,7 +14562,7 @@
 											"id": "2c9",
 											"entries": [
 												"Below the trapdoor is a 10-foot-high, 20-foot-diameter circular armory. A corroded iron ladder descends into the chamber.",
-												"A character who searches the opening for traps and succeeds on a {@dc 17} Intelligence ({@skill Investigation}) check spots a tiny glyph inscribed along the edge of the opening, in a location that's not visible while the trapdoor is closed. If this glyph is dispelled with a successful casting of {@spell dispel magic} ({@dc 17}) or defaced using {@item mason's tools|PHB} or similar equipment, the following trap ceases to function."
+												"A character who searches the opening for traps and succeeds on a {@dc 17} Intelligence ({@skill Investigation}) check spots a tiny glyph inscribed along the edge of the opening, in a location that's not visible while the trapdoor is closed. If this glyph is dispelled with a successful casting of {@spell dispel magic|MOD} ({@dc 17}) or defaced using {@item mason's tools|PHB} or similar equipment, the following trap ceases to function."
 											]
 										},
 										{
@@ -14581,7 +14581,7 @@
 											"page": 137,
 											"id": "2cb",
 											"entries": [
-												"The walls of the armory are festooned with longswords, shortswords, spears, longbows, shortbows, arrows in leather quivers, and steel shields\u2014all corroded or rotted beyond usefulness. Among these objects are two magic items, both of which can be located quickly by using a {@spell detect magic} spell: a {@item sentinel shield} and a {@item frost brand longsword}. A character must otherwise spend at least 1 minute searching the armory to find these magic items."
+												"The walls of the armory are festooned with longswords, shortswords, spears, longbows, shortbows, arrows in leather quivers, and steel shields\u2014all corroded or rotted beyond usefulness. Among these objects are two magic items, both of which can be located quickly by using a {@spell detect magic|MOD} spell: a {@item sentinel shield} and a {@item frost brand longsword}. A character must otherwise spend at least 1 minute searching the armory to find these magic items."
 											]
 										}
 									]
@@ -18689,7 +18689,7 @@
 											"type": "list",
 											"items": [
 												"After the characters overcome a challenge to acquire a Fragment of Suffering, they find that the rivals have already claimed the fragment and left behind some kind of calling card.",
-												"When the characters arrive at a new location, they find the rivals exiting it, being chased by several creatures snapping hungrily at them. Ayo spots the characters, winks maliciously at them, and casts {@spell pass without trace} on her party, causing the monsters to lose sight of their quarry and turn their attention to the newcomers.",
+												"When the characters arrive at a new location, they find the rivals exiting it, being chased by several creatures snapping hungrily at them. Ayo spots the characters, winks maliciously at them, and casts {@spell pass without trace|MOD} on her party, causing the monsters to lose sight of their quarry and turn their attention to the newcomers.",
 												"Galsariad uses his {@spell telekinesis} spell to trigger the partial collapse of a tunnel, blocking the characters' path until they spend 10 minutes clearing the rubble."
 											]
 										}
@@ -19421,8 +19421,8 @@
 											"page": 152,
 											"id": "322",
 											"entries": [
-												"This magical barrier is impervious to damage but can be negated with a successful {@spell dispel magic} ({@dc 19}). Any creature that touches the door must make a {@dc 15} Constitution saving throw. On a failed saving throw, the creature takes 35 ({@dice 10d6}) force damage and is pushed 10 feet away from the door. On a successful save, the creature takes half as much damage and isn't pushed.",
-												"If the characters can't dispel the door, they can place a sentimental item from Alyxian's childhood on the altar (\"Leave your childhood yearnings behind\"), which causes the item to disappear and dispels the door for 8 hours. Items that qualify include a toy taken from Alyxian's childhood bedroom ({@area area N2|2ec|x}) and the moorbounder doll found in {@area area N4a|306|x}. A character can substitute a trinket or toy from their own childhood, with the same effect. Any item that disappears from the altar can't be retrieved by any means short of a {@spell wish} spell.",
+												"This magical barrier is impervious to damage but can be negated with a successful {@spell dispel magic|MOD} ({@dc 19}). Any creature that touches the door must make a {@dc 15} Constitution saving throw. On a failed saving throw, the creature takes 35 ({@dice 10d6}) force damage and is pushed 10 feet away from the door. On a successful save, the creature takes half as much damage and isn't pushed.",
+												"If the characters can't dispel the door, they can place a sentimental item from Alyxian's childhood on the altar (\"Leave your childhood yearnings behind\"), which causes the item to disappear and dispels the door for 8 hours. Items that qualify include a toy taken from Alyxian's childhood bedroom ({@area area N2|2ec|x}) and the moorbounder doll found in {@area area N4a|306|x}. A character can substitute a trinket or toy from their own childhood, with the same effect. Any item that disappears from the altar can't be retrieved by any means short of a {@spell wish|MOD} spell.",
 												"In addition, a character who dons a suit of armor in this chamber or in area N7 can pass through the doorway (\"It is time to don your armor and go to war\"). A character who entered either chamber already wearing armor must first take off the armor and then put it on again before they can pass safely through the doorway.",
 												{
 													"type": "image",
@@ -20521,7 +20521,7 @@
 												"The locked box is decorated with wedding bells and inscribed with the words \"For those whose love never wavered.\" The box contains a black pearl (500 gp), a violet garnet (100 gp), and a pair of delicate platinum rings (250 gp each).",
 												"The key is made of tarnished silver and unlocks the box. (Without this key, a character can use {@item thieves' tools|PHB} to try to pick the box's lock, doing so with a successful {@dc 14} Dexterity check.)",
 												"The flask contains a {@item Potion of Superior Healing||potion of healing (superior)}.",
-												"The rolled-up scroll is a {@item spell scroll} of {@spell Otiluke's resilient sphere} tied with a green ribbon."
+												"The rolled-up scroll is a {@item spell scroll} of {@spell Resilient Sphere|MOD} tied with a green ribbon."
 											]
 										},
 										{
@@ -20564,7 +20564,7 @@
 											"page": 166,
 											"id": "384",
 											"entries": [
-												"A {@spell detect magic} spell reveals an aura of divination magic around each mirror. The five mirrors show particular moments in Alyxian's past, each one playing a short, silent scene that repeats every 30 seconds. If the characters haven't yet seen all the visions in the {@area Apotheon Lore table|2de|x} presented earlier in the chapter, you can replace any or all of the scenes in the mirrors with entries from that table. Otherwise, the scenes are as follows:",
+												"A {@spell detect magic|MOD} spell reveals an aura of divination magic around each mirror. The five mirrors show particular moments in Alyxian's past, each one playing a short, silent scene that repeats every 30 seconds. If the characters haven't yet seen all the visions in the {@area Apotheon Lore table|2de|x} presented earlier in the chapter, you can replace any or all of the scenes in the mirrors with entries from that table. Otherwise, the scenes are as follows:",
 												{
 													"type": "list",
 													"style": "list-hang-notitle",
@@ -20669,7 +20669,7 @@
 												"Jutting out of the sandy floor of this grotto are a dozen seaweed-choked gravestones. Most of the stones are engraved with the names of people you know or knew, but one of them has your name on it. Below your name on the stone is a shallow indentation with an unusual yet familiar shape."
 											]
 										},
-										"A {@spell detect magic} spell reveals an aura of illusion magic around each gravestone, and this magic is the reason why each character sees different inscriptions on the stones. The gravestone that bears a character's name is the same one for each character. It doesn't take an ability check to recognize that the shallow indentation beneath the name perfectly matches the size and shape of the {@item Jewel of Three Prayers (Exalted)|CRCotN|Jewel of Three Prayers} in its Exalted State. If the jewel is pressed into the indentation, the secret door to area N22a swings open.",
+										"A {@spell detect magic|MOD} spell reveals an aura of illusion magic around each gravestone, and this magic is the reason why each character sees different inscriptions on the stones. The gravestone that bears a character's name is the same one for each character. It doesn't take an ability check to recognize that the shallow indentation beneath the name perfectly matches the size and shape of the {@item Jewel of Three Prayers (Exalted)|CRCotN|Jewel of Three Prayers} in its Exalted State. If the jewel is pressed into the indentation, the secret door to area N22a swings open.",
 										{
 											"type": "entries",
 											"name": "Gravedigging",
@@ -20685,7 +20685,7 @@
 											"page": 167,
 											"id": "38d",
 											"entries": [
-												"A secret door is hidden in the southwest wall (see \"{@area Secret Doors|32e|x}\" earlier in the chapter). Unlike most of the secret doors in the Netherdeep, this one is locked. It can be opened only by pressing the {@item Jewel of Three Prayers (Exalted)|CRCotN|Jewel of Three Prayers} into the indentation (as described above) or by the use of a {@spell knock} spell or similar magic."
+												"A secret door is hidden in the southwest wall (see \"{@area Secret Doors|32e|x}\" earlier in the chapter). Unlike most of the secret doors in the Netherdeep, this one is locked. It can be opened only by pressing the {@item Jewel of Three Prayers (Exalted)|CRCotN|Jewel of Three Prayers} into the indentation (as described above) or by the use of a {@spell knock|MOD} spell or similar magic."
 											]
 										}
 									]
@@ -20773,7 +20773,7 @@
 											"id": "394",
 											"entries": [
 												"The door in the east wall resembles a sturdy cellar door with a built-in lock. The first time the door is touched, it gives off a flash of crimson light. Any creature within 10 feet of the door when this happens must succeed on a {@dc 18} Strength saving throw or be pushed 20 feet away from the door\u2014and into the death embrace's tentacles, if that creature is still alive and present.",
-												"The key to the door can be found in {@area area N16a|368|x}. A character can use an action to try to pick the lock with {@item thieves' tools|PHB}, doing so with a successful {@dc 22} Dexterity check. A {@spell knock} spell or similar magic also opens the door.",
+												"The key to the door can be found in {@area area N16a|368|x}. A character can use an action to try to pick the lock with {@item thieves' tools|PHB}, doing so with a successful {@dc 22} Dexterity check. A {@spell knock|MOD} spell or similar magic also opens the door.",
 												"After the door is opened, the characters can see that the water doesn't pass beyond its threshold. On the other side of the door is a flight of dry steps leading down to a red-lit cavern (area N24)."
 											]
 										}

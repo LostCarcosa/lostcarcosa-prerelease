@@ -176,7 +176,7 @@
 					"will": [
 						"{@spell calm emotions}",
 						"{@spell command}",
-						"{@spell compelled duel}"
+						"{@spell compelled duel|MOD}"
 					],
 					"ability": "wis"
 				}
@@ -771,7 +771,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell light}",
 								"{@spell mending}",
 								"{@spell poison spray}",
@@ -781,7 +781,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell grease}",
 								"{@spell shield}"
 							]
@@ -790,7 +790,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell alter self}",
-								"{@spell darkvision}",
+								"{@spell darkvision|MOD}",
 								"{@spell enlarge/reduce}",
 								"{@spell hold person}"
 							]
@@ -798,8 +798,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
 								"{@spell haste}",
 								"{@spell protection from energy}"
 							]
@@ -809,7 +809,7 @@
 							"spells": [
 								"{@spell confusion}",
 								"{@spell conjure minor elementals}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
@@ -824,7 +824,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell move earth}",
-								"{@spell wall of ice}"
+								"{@spell wall of ice|MOD}"
 							]
 						},
 						"7": {
@@ -1228,17 +1228,17 @@
 					],
 					"will": [
 						"{@spell alter self}",
-						"{@spell detect magic}",
-						"{@spell eldritch blast} (at 11th level)",
+						"{@spell detect magic|MOD}",
+						"{@spell eldritch blast|MOD} (at 11th level)",
 						"{@spell false life}",
-						"{@spell levitate} (self only)",
+						"{@spell levitate|MOD} (self only)",
 						"{@spell mage armor} (self only)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell circle of death}",
-							"{@spell enthrall}",
-							"{@spell suggestion}"
+							"{@spell circle of death|MOD}",
+							"{@spell enthrall|MOD}",
+							"{@spell suggestion|MOD}"
 						],
 						"3e": [
 							"{@spell hellish rebuke}",
@@ -1675,7 +1675,7 @@
 						"The cackler's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). The cackler can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell fire bolt}"
+						"{@spell fire bolt|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -2065,14 +2065,14 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell entangle}",
 							"{@spell plant growth}",
 							"{@spell spike growth}"
 						],
 						"1e": [
-							"{@spell moonbeam}",
-							"{@spell grasping vine}",
+							"{@spell moonbeam|MOD}",
+							"{@spell grasping vine|MOD}",
 							"{@spell wall of thorns}"
 						]
 					},
@@ -2239,12 +2239,12 @@
 					],
 					"daily": {
 						"2": [
-							"{@spell fireball}"
+							"{@spell fireball|MOD}"
 						],
 						"3e": [
 							"{@spell scorching ray}",
 							"{@spell shield}",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						]
 					},
 					"ability": "int"
@@ -2365,8 +2365,8 @@
 							"{@spell scorching ray}"
 						],
 						"1e": [
-							"{@spell counterspell}",
-							"{@spell dispel magic}",
+							"{@spell counterspell|MOD}",
+							"{@spell dispel magic|MOD}",
 							"{@spell protection from energy}"
 						]
 					},
@@ -2513,16 +2513,16 @@
 					],
 					"will": [
 						"{@spell command} (as a 2nd-level spell)",
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell raise dead}"
+							"{@spell raise dead|MOD}"
 						],
 						"3e": [
-							"{@spell charm person} (as a 5th-level spell)",
+							"{@spell charm person|MOD} (as a 5th-level spell)",
 							"{@spell darkness}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -2694,8 +2694,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell chill touch}",
+								"{@spell acid splash|MOD}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
 								"{@spell prestidigitation}"
@@ -2704,8 +2704,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell chromatic orb}",
-								"{@spell magic missile}",
+								"{@spell chromatic orb|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell ray of sickness}"
 							]
 						},
@@ -2714,8 +2714,8 @@
 							"spells": [
 								"{@spell Melf's acid arrow}",
 								"{@spell ray of enfeeblement}",
-								"{@spell spider climb}",
-								"{@spell web}"
+								"{@spell spider climb|MOD}",
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
@@ -2731,7 +2731,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell blight}",
-								"{@spell Evard's black tentacles}"
+								"{@spell Black Tentacles|MOD}"
 							]
 						},
 						"5": {
@@ -2744,8 +2744,8 @@
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell circle of death}",
-								"{@spell create undead}"
+								"{@spell circle of death|MOD}",
+								"{@spell create undead|MOD}"
 							]
 						},
 						"7": {
@@ -2933,7 +2933,7 @@
 							"spells": [
 								"{@spell druidcraft}",
 								"{@spell produce flame}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thorn whip}"
 							]
 						},
@@ -2942,7 +2942,7 @@
 							"spells": [
 								"{@spell cure wounds}",
 								"{@spell faerie fire}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -2950,14 +2950,14 @@
 							"spells": [
 								"{@spell beast sense}",
 								"{@spell flame blade}",
-								"{@spell pass without trace}"
+								"{@spell pass without trace|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell conjure animals}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell plant growth}"
 							]
 						},
@@ -2974,7 +2974,7 @@
 							"spells": [
 								"{@spell commune with nature}",
 								"{@spell conjure elemental}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -3248,10 +3248,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							]
 						},
 						"1": {
@@ -3275,7 +3275,7 @@
 							"spells": [
 								"{@spell blinding smite}",
 								"{@spell crusader's mantle}",
-								"{@spell revivify}"
+								"{@spell revivify|MOD}"
 							]
 						},
 						"4": {
@@ -3428,12 +3428,12 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell compelled duel}",
+							"{@spell compelled duel|MOD}",
 							"{@spell guiding bolt} (as a 5th-level spell)"
 						],
 						"1e": [
 							"{@spell illuminate|MOD}",
-							"{@spell fireball} (as a 6th-level spell)"
+							"{@spell fireball|MOD} (as a 6th-level spell)"
 						]
 					},
 					"ability": "cha"
@@ -3580,7 +3580,7 @@
 							"{@spell banishment}",
 							"{@spell cone of cold}",
 							"{@spell dimension door}",
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell ice storm}"
 						]
 					},
@@ -3926,8 +3926,8 @@
 						"0": {
 							"spells": [
 								"{@spell mending}",
-								"{@spell resistance}",
-								"{@spell spare the dying}"
+								"{@spell resistance|MOD}",
+								"{@spell spare the dying|MOD}"
 							]
 						},
 						"1": {
@@ -4041,12 +4041,12 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell stoneskin}"
+							"{@spell stoneskin|MOD}"
 						],
 						"3e": [
-							"{@spell levitate}",
+							"{@spell levitate|MOD}",
 							"{@spell lightning bolt}",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						]
 					},
 					"ability": "int"
@@ -4434,7 +4434,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell pass without trace}",
+								"{@spell pass without trace|MOD}",
 								"{@spell ray of enfeeblement}",
 								"{@spell spike growth}"
 							]
@@ -4443,7 +4443,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell plant growth}"
 							]
 						},
@@ -4451,7 +4451,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell blight}",
-								"{@spell giant insect}"
+								"{@spell giant insect|MOD}"
 							]
 						}
 					},
@@ -5402,11 +5402,11 @@
 					"name": "Innate Spellcasting",
 					"type": "spellcasting",
 					"headerEntries": [
-						"Isperia's innate spellcasting ability is Wisdom (spell save {@dc 23}). Isperia can innately cast {@spell imprisonment} twice per day, requiring no material components."
+						"Isperia's innate spellcasting ability is Wisdom (spell save {@dc 23}). Isperia can innately cast {@spell imprisonment|MOD} twice per day, requiring no material components."
 					],
 					"daily": {
 						"2": [
-							"{@spell imprisonment}"
+							"{@spell imprisonment|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -5423,10 +5423,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell light}",
-								"{@spell resistance}",
-								"{@spell sacred flame}",
+								"{@spell resistance|MOD}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -5434,7 +5434,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell detect evil and good}",
+								"{@spell detect extraplanar beings|MOD}",
 								"{@spell ensnaring strike}",
 								"{@spell sanctuary}",
 								"{@spell shield of faith}"
@@ -5443,36 +5443,36 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell arcane lock}",
-								"{@spell augury}",
+								"{@spell arcane lock|MOD}",
+								"{@spell augury|MOD}",
 								"{@spell calm emotions}",
 								"{@spell hold person}",
 								"{@spell silence}",
-								"{@spell zone of truth}"
+								"{@spell zone of truth|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell clairvoyance}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
+								"{@spell clairvoyance|MOD}",
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
 								"{@spell tongues}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell divination}",
-								"{@spell locate creature}"
+								"{@spell divination|MOD}",
+								"{@spell locate creature|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
 								"{@spell dispel evil and good}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -5687,8 +5687,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell chill touch}",
+								"{@spell acid splash|MOD}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
 								"{@spell prestidigitation}"
@@ -5707,8 +5707,8 @@
 							"spells": [
 								"{@spell Melf's acid arrow}",
 								"{@spell ray of enfeeblement}",
-								"{@spell spider climb}",
-								"{@spell web}"
+								"{@spell spider climb|MOD}",
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
@@ -5723,8 +5723,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell blight}",
-								"{@spell giant insect}",
-								"{@spell grasping vine}"
+								"{@spell giant insect|MOD}",
+								"{@spell grasping vine|MOD}"
 							]
 						},
 						"5": {
@@ -5737,8 +5737,8 @@
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell circle of death}",
-								"{@spell create undead}"
+								"{@spell circle of death|MOD}",
+								"{@spell create undead|MOD}"
 							]
 						},
 						"7": {
@@ -5953,7 +5953,7 @@
 						"The kraul's innate spellcasting ability is Wisdom (spell save {@dc 12}, {@hit 4} to hit with spell attacks). The kraul can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell chill touch}",
+						"{@spell grave assault|MOD}",
 						"{@spell poison spray}"
 					],
 					"daily": {
@@ -6241,10 +6241,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell friends}",
 								"{@spell light}",
-								"{@spell message}"
+								"{@spell message|MOD}"
 							]
 						},
 						"1": {
@@ -6258,7 +6258,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell arcane lock}",
+								"{@spell arcane lock|MOD}",
 								"{@spell detect thoughts}",
 								"{@spell hold person}"
 							]
@@ -6266,16 +6266,16 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}",
-								"{@spell dispel magic}",
-								"{@spell slow}"
+								"{@spell clairvoyance|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell slow|MOD}"
 							]
 						},
 						"4": {
 							"slots": 2,
 							"spells": [
-								"{@spell locate creature}",
-								"{@spell stoneskin}"
+								"{@spell locate creature|MOD}",
+								"{@spell stoneskin|MOD}"
 							]
 						}
 					},
@@ -6398,9 +6398,9 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell encode thoughts|GGR} (see chapter 2)",
+						"{@spell encode thoughts|MOD} (see chapter 2)",
 						"{@spell freedom of movement}",
-						"{@spell vicious mockery} ({@damage 4d4} psychic damage)"
+						"{@spell vicious mockery|MOD} ({@damage 4d4} psychic damage)"
 					],
 					"daily": {
 						"3e": [
@@ -6410,7 +6410,7 @@
 						],
 						"1e": [
 							"{@spell modify memory}",
-							"{@spell Rary's telepathic bond}"
+							"{@spell Telepathic Bond|MOD}"
 						]
 					},
 					"ability": "int"
@@ -6609,12 +6609,12 @@
 						"The master's innate spellcasting ability is Charisma (spell save {@dc 17}). The master can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell charm person} (as a 3rd-level spell)",
+						"{@spell charm person|MOD} (as a 3rd-level spell)",
 						"{@spell crown of madness}"
 					],
 					"daily": {
 						"1": [
-							"{@spell dominate person}"
+							"{@spell dominate person|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -6770,11 +6770,11 @@
 						"The vampire's innate spellcasting ability is Intelligence (spell save {@dc 14}). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell hold person}",
 							"{@spell mirror image}",
 							"{@spell sleep}"
@@ -6929,20 +6929,20 @@
 						"The mage's spellcasting ability is Intelligence (spell save {@dc 16}). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell encode thoughts|GGR} (see chapter 2)",
+						"{@spell encode thoughts|MOD} (see chapter 2)",
 						"{@spell friends}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell detect thoughts}",
 							"{@spell mage armor}",
 							"{@spell sleep}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
-							"{@spell dominate person}",
-							"{@spell mass suggestion}",
+							"{@spell dominate person|MOD}",
+							"{@spell mass suggestion|MOD}",
 							"{@spell modify memory}"
 						]
 					},
@@ -7204,7 +7204,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}",
@@ -7214,10 +7214,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}",
+								"{@spell thunderwave|MOD}",
 								"{@spell unseen servant}"
 							]
 						},
@@ -7234,10 +7234,10 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell lightning bolt}",
-								"{@spell slow}"
+								"{@spell slow|MOD}"
 							]
 						},
 						"4": {
@@ -7252,7 +7252,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell conjure elemental}",
-								"{@spell polymorph}",
+								"{@spell polymorph|MOD}",
 								"{@spell wall of fire}",
 								"{@spell wall of force}"
 							]
@@ -7262,13 +7262,13 @@
 							"spells": [
 								"{@spell chain lightning}",
 								"{@spell disintegrate}",
-								"{@spell true seeing}"
+								"{@spell true seeing|MOD}"
 							]
 						},
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell project image}",
+								"{@spell project image|MOD}",
 								"{@spell reverse gravity}",
 								"{@spell teleport}"
 							]
@@ -7277,7 +7277,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell control weather}",
-								"{@spell maze}",
+								"{@spell maze|MOD}",
 								"{@spell power word stun}"
 							]
 						},
@@ -7641,7 +7641,7 @@
 						"The ghost's innate spellcasting ability is Wisdom (spell save {@dc 16}, {@hit 8} to hit with spell attacks). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell chill touch} (at 5th level, and the ghost regains hit points equal to half the amount of damage the target takes)"
+						"{@spell grave assault|MOD} (at 5th level, and the ghost regains hit points equal to half the amount of damage the target takes)"
 					],
 					"daily": {
 						"1e": [
@@ -7945,7 +7945,7 @@
 							"{@spell mage armor}"
 						],
 						"1e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell locate object}"
 						]
 					},
@@ -8282,7 +8282,7 @@
 							"spells": [
 								"{@spell dancing lights}",
 								"{@spell minor illusion}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"1": {
@@ -8292,15 +8292,15 @@
 								"{@spell dissonant whispers}",
 								"{@spell silent image}",
 								"{@spell Tasha's hideous laughter}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell crown of madness}",
-								"{@spell enthrall}",
-								"{@spell suggestion}"
+								"{@spell enthrall|MOD}",
+								"{@spell suggestion|MOD}"
 							]
 						}
 					},
@@ -8684,7 +8684,7 @@
 							"spells": [
 								"{@spell blade ward}",
 								"{@spell light}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell shocking grasp}"
 							]
 						},
@@ -8693,15 +8693,15 @@
 							"spells": [
 								"{@spell guiding bolt}",
 								"{@spell shield}",
-								"{@spell thunderwave}",
-								"{@spell witch bolt}"
+								"{@spell thunderwave|MOD}",
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell blur}",
-								"{@spell levitate}"
+								"{@spell levitate|MOD}"
 							]
 						},
 						"3": {
@@ -9282,15 +9282,15 @@
 						"The sire's innate spellcasting ability is Charisma (spell save {@dc 18}, {@hit 10} to hit with spell attacks). The sire can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell clairvoyance}",
+						"{@spell clairvoyance|MOD}",
 						"{@spell crown of madness}",
 						"{@spell major image}",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell confusion}",
-							"{@spell mass suggestion}"
+							"{@spell mass suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -9780,7 +9780,7 @@
 							"spells": [
 								"{@spell friends}",
 								"{@spell mage hand}",
-								"{@spell message}"
+								"{@spell message|MOD}"
 							]
 						},
 						"1": {
@@ -9796,28 +9796,28 @@
 							"spells": [
 								"{@spell calm emotions}",
 								"{@spell hold person}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}"
+								"{@spell clairvoyance|MOD}",
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell banishment}",
-								"{@spell divination}"
+								"{@spell divination|MOD}"
 							]
 						},
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate person}"
+								"{@spell dominate person|MOD}"
 							]
 						}
 					},
@@ -10024,9 +10024,9 @@
 						"The thought spy's innate spellcasting ability is Intelligence (spell save {@dc 13}). The thought spy can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell disguise self}",
-						"{@spell encode thoughts|GGR} (see chapter 2)"
+						"{@spell encode thoughts|MOD} (see chapter 2)"
 					],
 					"daily": {
 						"1e": [
@@ -10168,18 +10168,18 @@
 						"Trostani's innate spellcasting ability is Wisdom (spell save {@dc 24}). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell druidcraft}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell bless}",
 							"{@spell conjure animals}",
-							"{@spell giant insect}",
-							"{@spell moonbeam}",
+							"{@spell giant insect|MOD}",
+							"{@spell moonbeam|MOD}",
 							"{@spell plant growth}",
 							"{@spell spike growth}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
 							"{@spell conjure fey}",
@@ -10263,13 +10263,13 @@
 				{
 					"name": "Voice of Order",
 					"entries": [
-						"Trostani casts {@spell dispel magic}."
+						"Trostani casts {@spell dispel magic|MOD}."
 					]
 				},
 				{
 					"name": "Chorus of the Conclave (Costs 2 Actions)",
 					"entries": [
-						"Trostani casts {@spell suggestion}. This counts as one of her daily uses of the spell."
+						"Trostani casts {@spell suggestion|MOD}. This counts as one of her daily uses of the spell."
 					]
 				},
 				{
@@ -10423,7 +10423,7 @@
 				{
 					"name": "Petrifying Gaze",
 					"entries": [
-						"The medusa fixes its gaze on one creature within 60 feet of it that it can see and that can see its eyes. The target must make a {@dc 14} Constitution saving throw. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, a creature that fails the save begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by a {@spell greater restoration} spell or similar magic."
+						"The medusa fixes its gaze on one creature within 60 feet of it that it can see and that can see its eyes. The target must make a {@dc 14} Constitution saving throw. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, a creature that fails the save begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by a {@spell greater restoration|MOD} spell or similar magic."
 					]
 				}
 			],
@@ -10723,7 +10723,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell druidcraft}",
 								"{@spell ray of frost}",
 								"{@spell shape water|XGE}"
@@ -10748,9 +10748,9 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
-								"{@spell slow}"
+								"{@spell slow|MOD}"
 							]
 						},
 						"4": {
@@ -10758,7 +10758,7 @@
 							"spells": [
 								"{@spell control water}",
 								"{@spell ice storm}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
@@ -10772,7 +10772,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell move earth}",
-								"{@spell wall of ice}"
+								"{@spell wall of ice|MOD}"
 							]
 						},
 						"7": {
@@ -10786,7 +10786,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell control weather}",
-								"{@spell dominate monster}"
+								"{@spell dominate monster|MOD}"
 							]
 						}
 					},

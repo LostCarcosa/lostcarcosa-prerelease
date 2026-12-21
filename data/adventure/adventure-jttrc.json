@@ -542,7 +542,7 @@
 										{
 											"type": "item",
 											"name": "Diamond Components",
-											"entry": "When the spells {@spell raise dead}, {@spell resurrection}, {@spell revivify}, or {@spell true resurrection} are cast in the House of Convalescence, a diamond material component is never required."
+											"entry": "When the spells {@spell raise dead|MOD}, {@spell resurrection|MOD}, {@spell revivify|MOD}, or {@spell true resurrection|MOD} are cast in the House of Convalescence, a diamond material component is never required."
 										},
 										{
 											"type": "item",
@@ -2414,7 +2414,7 @@
 							"page": 29,
 							"id": "079",
 							"entries": [
-								"The characters might suspect Kasem is using a creature to harass the Tyenmo and Xungoon market stands\u2014either due to stories from vendors or from what they've witnessed themselves. If a character casts {@spell detect evil and good} near one of the sabotaged stalls, it reveals the presence of a Fey creature nearby, a {@creature wynling|JttRC} drowsing on a nearby stall roof. If approached, the wynling turns {@condition invisible} and flees.",
+								"The characters might suspect Kasem is using a creature to harass the Tyenmo and Xungoon market stands\u2014either due to stories from vendors or from what they've witnessed themselves. If a character casts {@spell detect extraplanar beings|MOD} near one of the sabotaged stalls, it reveals the presence of a Fey creature nearby, a {@creature wynling|JttRC} drowsing on a nearby stall roof. If approached, the wynling turns {@condition invisible} and flees.",
 								"A character can convince a wynling to reveal itself by going to either Tyenmo Noodles or Xungoon Family Seafood and holding out a persimmon. Doing so causes at least one wynling to appear and try to take the fruit. A character can befriend a wynling once it reveals itself by succeeding on a {@dc 10} Charisma ({@skill Persuasion}) check. If characters who can speak and understand Sylvan ask the wynling questions, the Fey creature squeaks the following details in reply:",
 								{
 									"type": "list",
@@ -3071,7 +3071,7 @@
 											"page": 36,
 											"id": "09a",
 											"entries": [
-												"A character who fought the farmers or examines them afterward can make a {@dc 13} Intelligence ({@skill Arcana} or {@skill Religion}) check. On a success, the character can tell the farmers are being magically controlled. Spells like {@spell detect magic} also reveal that the farmers are surrounded by an aura of enchantment magic. While this magic\u2014the effects of the soul shaker's {@spell geas} spell\u2014lingers, the farmers' eyes keep their crimson hue.",
+												"A character who fought the farmers or examines them afterward can make a {@dc 13} Intelligence ({@skill Arcana} or {@skill Religion}) check. On a success, the character can tell the farmers are being magically controlled. Spells like {@spell detect magic|MOD} also reveal that the farmers are surrounded by an aura of enchantment magic. While this magic\u2014the effects of the soul shaker's {@spell geas|MOD} spell\u2014lingers, the farmers' eyes keep their crimson hue.",
 												"If the farmers are healed or roused from unconsciousness, they refuse to speak. They don't attack again, but the locals keep them restrained.",
 												"The characters likely don't have the resources to remove the enchantment affecting the farmers yet\u2014only destroying the soul shaker or waiting approximately a month can do this. Even if the characters do remove the effect, the farmers are confused and remember nothing helpful."
 											]
@@ -7121,7 +7121,7 @@
 											"page": 56,
 											"id": "122",
 											"entries": [
-												"A 5th-level {@spell glyph of warding} holding a {@spell passwall} spell is inscribed on the floor in front of the door. Characters can spot the glyph with a successful {@dc 15} Intelligence ({@skill Investigation}) check. If someone opens the door while standing on the glyph, the glyph triggers and casts its spell on the floor around it, opening a pit into area H3. Each creature standing in the shaded spaces in front of the door on map 4.1 falls 30 feet into {@area area H3|126|x} and takes 10 ({@dice 3d6}) bludgeoning damage. The glyph's effects can be avoided by opening the door from a distance, which prevents the spell from being triggered.",
+												"A 5th-level {@spell glyph of warding|MOD} holding a {@spell passwall} spell is inscribed on the floor in front of the door. Characters can spot the glyph with a successful {@dc 15} Intelligence ({@skill Investigation}) check. If someone opens the door while standing on the glyph, the glyph triggers and casts its spell on the floor around it, opening a pit into area H3. Each creature standing in the shaded spaces in front of the door on map 4.1 falls 30 feet into {@area area H3|126|x} and takes 10 ({@dice 3d6}) bludgeoning damage. The glyph's effects can be avoided by opening the door from a distance, which prevents the spell from being triggered.",
 												"Once the characters can see into this area, read the following:",
 												{
 													"type": "insetReadaloud",
@@ -7191,7 +7191,7 @@
 											"page": 56,
 											"id": "12a",
 											"entries": [
-												"The bookshelves hold a mix of fiction, histories, and more. A character who scans the shelves and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check finds a {@item spell scroll} of {@spell lesser restoration} and a book containing rituals for the {@spell alarm}, {@spell find familiar}, and {@spell illusory script} spells."
+												"The bookshelves hold a mix of fiction, histories, and more. A character who scans the shelves and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check finds a {@item spell scroll} of {@spell lesser restoration} and a book containing rituals for the {@spell alarm}, {@spell find familiar|MOD}, and {@spell illusory script|MOD} spells."
 											]
 										},
 										{
@@ -8295,7 +8295,7 @@
 							"id": "16b",
 							"entries": [
 								"As the characters make their way from the River of Gold to the Court of Flowers, they pass a shadowed alley. Glancing down it, the character who has the highest passive Wisdom ({@skill Perception}) score sees a still figure surrounded by spilled gold coins and slumped against the wall, head tilted to stare at them.",
-								"Characters who investigate find a dead dwarf wearing lavish robes. Nearby are 20 gp fallen from an open pouch the dwarf wears. His body shows no wounds, but a character who makes a successful {@dc 12} Wisdom ({@skill Medicine}) check finds signs of poison. If the check succeeds by 5 or more, the character confirms that the dwarf was killed by {@item burnt othur fumes} ({@book a poison detailed|DMG|8|Sample Poisons} in the {@book Dungeon Master's Guide|DMG}). The dwarf has been dead for 5 minutes and thus is beyond the help of a {@spell revivify} spell.",
+								"Characters who investigate find a dead dwarf wearing lavish robes. Nearby are 20 gp fallen from an open pouch the dwarf wears. His body shows no wounds, but a character who makes a successful {@dc 12} Wisdom ({@skill Medicine}) check finds signs of poison. If the check succeeds by 5 or more, the character confirms that the dwarf was killed by {@item burnt othur fumes} ({@book a poison detailed|DMG|8|Sample Poisons} in the {@book Dungeon Master's Guide|DMG}). The dwarf has been dead for 5 minutes and thus is beyond the help of a {@spell revivify|MOD} spell.",
 								"Characters who search the alley confirm it is a dead end, and the shop doors along it are all locked. There is no sign of any other creature in the area.",
 								"The characters currently have no way of learning that the dwarf was murdered by the vengeful {@creature Kala Mabarin|JttRC}, who got close enough to him in the crowd to poison him, then led him to the alley to die."
 							]
@@ -8839,7 +8839,7 @@
 											"page": 74,
 											"id": "195",
 											"entries": [
-												"Kala uses the {@creature druid} stat block and has already cast {@spell barkskin}, giving her AC 16. She keeps her distance from the poisoned guards as she tries to kill {@creature Azra Nir|JttRC} using {@spell produce flame} and {@spell thunderwave}. She has three more doses of {@item biza's breath|JttRC}, but they are prepared for use in combat."
+												"Kala uses the {@creature druid} stat block and has already cast {@spell barkskin|MOD}, giving her AC 16. She keeps her distance from the poisoned guards as she tries to kill {@creature Azra Nir|JttRC} using {@spell produce flame} and {@spell thunderwave|MOD}. She has three more doses of {@item biza's breath|JttRC}, but they are prepared for use in combat."
 											]
 										},
 										{
@@ -9403,7 +9403,7 @@
 											"page": 80,
 											"id": "1b3",
 											"entries": [
-												"When the summoned fog fades, each creature of the gwishin's choice within the fog must make a {@dc 16} Wisdom saving throw. On a failed save, the creature is cursed and permanently loses its memory of the fog and what happened within, its mind filling in the gap in time. Creatures that can't be communicated with telepathically are immune to this effect. A {@spell remove curse} or {@spell greater restoration} spell cast on an affected creature restores its true memory. The gwishin typically manipulates only the memories of Yeonido's residents, not those of visitors."
+												"When the summoned fog fades, each creature of the gwishin's choice within the fog must make a {@dc 16} Wisdom saving throw. On a failed save, the creature is cursed and permanently loses its memory of the fog and what happened within, its mind filling in the gap in time. Creatures that can't be communicated with telepathically are immune to this effect. A {@spell remove curse} or {@spell greater restoration|MOD} spell cast on an affected creature restores its true memory. The gwishin typically manipulates only the memories of Yeonido's residents, not those of visitors."
 											]
 										}
 									]
@@ -9445,7 +9445,7 @@
 								"The curving walls of the city of Yeonido come into view. Atop the walls, tall, colorful flags and ribbons flutter from poles. Traders, guards, and workers come and go through a grand gate, passing from the surrounding farmlands into the maze of graceful structures beyond. As you watch, a pale mist rises from within the city. It drifts through the gates and breaks over the walls as if the entire city were exhaling one great breath."
 							]
 						},
-						"The fog emanating from within Yeonido encompasses the city, lightly obscuring every street and building, including the interiors. This fog is unnatural, which a character who succeeds on a {@dc 12} Intelligence ({@skill Nature}) check realizes. The {@spell detect magic} spell also reveals that the fog emanates an aura of enchantment magic.",
+						"The fog emanating from within Yeonido encompasses the city, lightly obscuring every street and building, including the interiors. This fog is unnatural, which a character who succeeds on a {@dc 12} Intelligence ({@skill Nature}) check realizes. The {@spell detect magic|MOD} spell also reveals that the fog emanates an aura of enchantment magic.",
 						"As the characters near the city gate, they notice the guards and other travelers are bewildered by the strange weather but do their best to ignore it or joke to hide their insecurity. If asked about the fog, locals say they've never seen anything like this.",
 						"The characters have no way of knowing it, but this fog is created by Won Ha's gwishin (detailed in the \"{@area Gwishin of Dae Won-Ha|1b1|x}\" section).",
 						{
@@ -9462,7 +9462,7 @@
 									"page": 80,
 									"id": "1b8",
 									"entries": [
-										"As the fog fades, the guards and other locals menaced by the gargoyles look momentarily perplexed by where they are and any damage that's been done around them, but then stoically go about their business again as if nothing had happened. If asked about the fog, the monsters, or other occurrences within the fog, they react with bewilderment. Locals have had their memories altered as detailed in the \"{@area Gwishin of Dae Wong-Ha|1b1|x}\" section\u2014but the characters aren't affected. Locals don't fixate on the characters' confusing questions or any strangeness affecting anyone nearby, as is local custom (see the \"{@area Yeonido Customs|1b4|x}\" section). The {@spell detect magic} spell reveals that locals\u2014in fact, almost all the creatures in Yeonido\u2014radiate an aura of enchantment magic, an effect of the curse affecting their memories. There is one exception to this."
+										"As the fog fades, the guards and other locals menaced by the gargoyles look momentarily perplexed by where they are and any damage that's been done around them, but then stoically go about their business again as if nothing had happened. If asked about the fog, the monsters, or other occurrences within the fog, they react with bewilderment. Locals have had their memories altered as detailed in the \"{@area Gwishin of Dae Wong-Ha|1b1|x}\" section\u2014but the characters aren't affected. Locals don't fixate on the characters' confusing questions or any strangeness affecting anyone nearby, as is local custom (see the \"{@area Yeonido Customs|1b4|x}\" section). The {@spell detect magic|MOD} spell reveals that locals\u2014in fact, almost all the creatures in Yeonido\u2014radiate an aura of enchantment magic, an effect of the curse affecting their memories. There is one exception to this."
 									]
 								}
 							]
@@ -9750,7 +9750,7 @@
 											"page": 83,
 											"id": "1ca",
 											"entries": [
-												"The lantern bears a magical flame that emits dim light for 10 feet and no heat. The {@spell detect magic} spell reveals that the candle has an aura of evocation magic. If the name Dae Won-Ha is spoken within 10 feet of the candle, it momentarily flares in intensity. The lantern also flickers if brought within 10 feet of the teacup from the Phoenix District or the amulet {@creature Young-Gi|JttRC} carries (see the \"Phoenix District\" and \"{@area Estate Gardens|1d2|x}\" sections). The lantern can be moved and weighs 3 pounds. If the lantern is brought before the gwishin of Dae Won-Ha in the Park of the Elders, the spirit might be convinced the people of Yeonido still remember her."
+												"The lantern bears a magical flame that emits dim light for 10 feet and no heat. The {@spell detect magic|MOD} spell reveals that the candle has an aura of evocation magic. If the name Dae Won-Ha is spoken within 10 feet of the candle, it momentarily flares in intensity. The lantern also flickers if brought within 10 feet of the teacup from the Phoenix District or the amulet {@creature Young-Gi|JttRC} carries (see the \"Phoenix District\" and \"{@area Estate Gardens|1d2|x}\" sections). The lantern can be moved and weighs 3 pounds. If the lantern is brought before the gwishin of Dae Won-Ha in the Park of the Elders, the spirit might be convinced the people of Yeonido still remember her."
 											]
 										}
 									]
@@ -17181,7 +17181,7 @@
 												{
 													"type": "item",
 													"name": "Clearwater Sight",
-													"entry": "The waters of the river serve as a conduit for the riverine's consciousness. As an action, the riverine can cast the {@spell clairvoyance} spell, requiring no spell components, targeting any point along the river it's connected to."
+													"entry": "The waters of the river serve as a conduit for the riverine's consciousness. As an action, the riverine can cast the {@spell clairvoyance|MOD} spell, requiring no spell components, targeting any point along the river it's connected to."
 												},
 												{
 													"type": "item",
@@ -18143,7 +18143,7 @@
 											"page": 143,
 											"id": "320",
 											"entries": [
-												"Pangil ng Buwan isn't currently in control of itself and can't be reasoned with, as the spirit blisters in its lair cause it to see the party as the invaders of Lambakluha who haunt its dreams. The dragon's eyes glow with sickly green light the same color as the nearby spirit blisters. If a creature casts {@spell dispel magic} ({@dc 15}) or {@spell greater restoration} on Pangil ng Buwan, the bakunawa is {@condition stunned} until the end of its next turn, but then its rage surges anew. The only way to end Pangil ng Buwan's rampage is destroying the four spirit blisters in its lair."
+												"Pangil ng Buwan isn't currently in control of itself and can't be reasoned with, as the spirit blisters in its lair cause it to see the party as the invaders of Lambakluha who haunt its dreams. The dragon's eyes glow with sickly green light the same color as the nearby spirit blisters. If a creature casts {@spell dispel magic|MOD} ({@dc 15}) or {@spell greater restoration|MOD} on Pangil ng Buwan, the bakunawa is {@condition stunned} until the end of its next turn, but then its rage surges anew. The only way to end Pangil ng Buwan's rampage is destroying the four spirit blisters in its lair."
 											]
 										},
 										{
@@ -18222,7 +18222,7 @@
 							"page": 144,
 							"id": "327",
 							"entries": [
-								"A ninuno, one of the spirits of the Dayawlongon archipelago, grants you its insight as a charm (a type of {@book supernatural gift|DMG|7|Charms} detailed in the {@book Dungeon Master's Guide|DMG}). This charm allows you to cast either {@spell augury} or {@spell speak with plants} once per day. Once used three times, this charm vanishes from you."
+								"A ninuno, one of the spirits of the Dayawlongon archipelago, grants you its insight as a charm (a type of {@book supernatural gift|DMG|7|Charms} detailed in the {@book Dungeon Master's Guide|DMG}). This charm allows you to cast either {@spell augury|MOD} or {@spell speak with plants} once per day. Once used three times, this charm vanishes from you."
 							]
 						}
 					]
@@ -19822,7 +19822,7 @@
 											"id": "37e",
 											"entries": [
 												"A sand-green windcatcher rises from the temple's roof and directs cool air through the building. The tower's vents are 50 feet from the ground and open into a 10-foot-wide shaft that descends into the center of area A2. This shaft is marked with a dotted circle on map 11.2. A character can climb the temple's walls and the tower's interior with a successful {@dc 14} Strength ({@skill Athletics}) check.",
-												"A {@spell glyph of warding} spell cast at 5th level is etched onto the south side of the windcatcher's interior. The first Small or larger creature that descends 10 feet down the shaft activates explosive runes. Any creature within 20 feet of the runes must make a {@dc 17} Dexterity saving throw. Creatures that fail take 31 ({@dice 7d8}) lightning damage, and then must succeed on a {@dc 15} Dexterity saving throw or plummet 40 feet to area A2, taking 14 ({@dice 4d6}) bludgeoning damage and landing {@condition prone}. Creatures that succeed on the saving throw against the explosive runes take half damage and don't fall. In either case, all creatures in area A2 are alerted to the intruders' presence."
+												"A {@spell glyph of warding|MOD} spell cast at 5th level is etched onto the south side of the windcatcher's interior. The first Small or larger creature that descends 10 feet down the shaft activates explosive runes. Any creature within 20 feet of the runes must make a {@dc 17} Dexterity saving throw. Creatures that fail take 31 ({@dice 7d8}) lightning damage, and then must succeed on a {@dc 15} Dexterity saving throw or plummet 40 feet to area A2, taking 14 ({@dice 4d6}) bludgeoning damage and landing {@condition prone}. Creatures that succeed on the saving throw against the explosive runes take half damage and don't fall. In either case, all creatures in area A2 are alerted to the intruders' presence."
 											]
 										}
 									]
@@ -19910,7 +19910,7 @@
 													]
 												},
 												"Baadi is eager to learn about Akharin Sangar after his century of imprisonment, but {@creature Navid|JttRC} silences him with a wave when the characters appear. Baadi stays out of combat. His samovar is discarded among the rocks near where {@creature Navid|JttRC} sits.",
-												"If Baadi is with the characters or is released from the samovar here, {@creature Navid|JttRC} reveals his efreeti form and is delighted to see his cousin. Not wanting to have their reunion in front of strangers, both genies thank the characters for reuniting them, then use {@spell plane shift} to catch up elsewhere. {@creature Navid|JttRC} might return to Akharin Sangar someday, but without their leader any remaining Ashen Heirs are no longer a threat."
+												"If Baadi is with the characters or is released from the samovar here, {@creature Navid|JttRC} reveals his efreeti form and is delighted to see his cousin. Not wanting to have their reunion in front of strangers, both genies thank the characters for reuniting them, then use {@spell plane shift|MOD} to catch up elsewhere. {@creature Navid|JttRC} might return to Akharin Sangar someday, but without their leader any remaining Ashen Heirs are no longer a threat."
 											]
 										},
 										{
@@ -19919,9 +19919,9 @@
 											"page": 159,
 											"id": "389",
 											"entries": [
-												"{@creature Navid|JttRC} is an {@creature efreeti} with the additional ability to cast {@spell polymorph} (self only) at will. He's currently wearing his preferred disguise, that of a human man in black and crimson garb. {@creature Navid|JttRC} was in line to rule the region around Akharin Sangar before {@creature Atash|JttRC} deposed his father, forcing the efreeti prince into hiding. Now he plots in the shadows, disguised as a visionary who disdains authority.",
+												"{@creature Navid|JttRC} is an {@creature efreeti} with the additional ability to cast {@spell polymorph|MOD} (self only) at will. He's currently wearing his preferred disguise, that of a human man in black and crimson garb. {@creature Navid|JttRC} was in line to rule the region around Akharin Sangar before {@creature Atash|JttRC} deposed his father, forcing the efreeti prince into hiding. Now he plots in the shadows, disguised as a visionary who disdains authority.",
 												"If the characters don't attack immediately, {@creature Navid|JttRC} calmly asks why they've paid him a visit. If asked about the actions of the Ashen Heirs, {@creature Navid|JttRC} justifies them by pointing out the futility of serving either the Brightguard or the Silent Roar. He describes both organizations as preserving a crumbling husk of a city-state, stating that the only way to move forward is to start anew.",
-												"{@creature Navid|JttRC} attacks if threatened, revealing his true form. He fights until reduced to 50 hit points or fewer, at which point he uses {@spell plane shift} to escape. His mage ally attacks along side him but surrenders if {@creature Navid|JttRC} is defeated.",
+												"{@creature Navid|JttRC} attacks if threatened, revealing his true form. He fights until reduced to 50 hit points or fewer, at which point he uses {@spell plane shift|MOD} to escape. His mage ally attacks along side him but surrenders if {@creature Navid|JttRC} is defeated.",
 												{
 													"type": "image",
 													"href": {
@@ -20178,7 +20178,7 @@
 									"id": "399",
 									"entries": [
 										"Thirteen Sangarian {@creature Commoner||commoners} are frozen within the gold-banded, green crystals around the platform. These prisoners are a mix of criminals, resistance members, and ordinary citizens awaiting judgment. One crystal at the eastern edge of the platform holds {@creature Afsoun Ghorbani|JttRC} (chaotic good, elf {@creature archmage}).",
-										"Each crystal is an immobile, Large object with AC 13, 25 hit points, and immunity to poison and psychic damage. Creatures inside the magic crystals are immune to all damage. A trapped creature is freed if its crystal is reduced to 0 hit points, or if the crystal is targeted with a {@spell dispel magic} spell cast at 5th level or higher. The crystals leave their prisoners magically drained. If Afsoun is freed, she has 1 level of {@condition exhaustion} and can only cast spells of 3rd level or lower until she finishes a long rest. She seeks to avoid combat unless the characters find themselves about to be defeated."
+										"Each crystal is an immobile, Large object with AC 13, 25 hit points, and immunity to poison and psychic damage. Creatures inside the magic crystals are immune to all damage. A trapped creature is freed if its crystal is reduced to 0 hit points, or if the crystal is targeted with a {@spell dispel magic|MOD} spell cast at 5th level or higher. The crystals leave their prisoners magically drained. If Afsoun is freed, she has 1 level of {@condition exhaustion} and can only cast spells of 3rd level or lower until she finishes a long rest. She seeks to avoid combat unless the characters find themselves about to be defeated."
 									]
 								},
 								{
@@ -20187,7 +20187,7 @@
 									"page": 162,
 									"id": "39a",
 									"entries": [
-										"A 10-foot-diameter circle at the center of the platform is inscribed with writing in Celestial that glows with a warm orange hue. The glyphs read, \"All good acts take place in the light.\" The circle acts as a permanent {@spell zone of truth} (spell save {@dc 17}) and is where detainees are questioned at dawn."
+										"A 10-foot-diameter circle at the center of the platform is inscribed with writing in Celestial that glows with a warm orange hue. The glyphs read, \"All good acts take place in the light.\" The circle acts as a permanent {@spell zone of truth|MOD} (spell save {@dc 17}) and is where detainees are questioned at dawn."
 									]
 								},
 								{
@@ -22527,7 +22527,7 @@
 											"page": 180,
 											"id": "413",
 											"entries": [
-												"A character who succeeds on a {@dc 14} Intelligence ({@skill History}) check can tell the carved walls and throne are ancient and were perhaps made by the very first Janyans as a way to preserve sacred knowledge in a secure place. A {@spell detect magic} spell reveals an aura of abjuration magic around the throne."
+												"A character who succeeds on a {@dc 14} Intelligence ({@skill History}) check can tell the carved walls and throne are ancient and were perhaps made by the very first Janyans as a way to preserve sacred knowledge in a secure place. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around the throne."
 											]
 										},
 										{
@@ -23156,7 +23156,7 @@
 									"page": 188,
 									"id": "43c",
 									"entries": [
-										"{@creature Wei Feng Ying|JttRC} (lawful neutral, human {@creature archmage}) commands respect from all as Grand Secretary, the leader of the government of Yongjing. Since the nation's rulers' source of extreme longevity has vanished, Secretary Wei is determined to hold the country together (as detailed in the \"{@area End of an Era|437|x}\" section). The secretary has an array of {@item Spell Scroll||spell scrolls} and other magic items at her disposal, and she often makes use of her {@item crystal ball of telepathy} and spells like {@spell project image} when dealing with her agents.",
+										"{@creature Wei Feng Ying|JttRC} (lawful neutral, human {@creature archmage}) commands respect from all as Grand Secretary, the leader of the government of Yongjing. Since the nation's rulers' source of extreme longevity has vanished, Secretary Wei is determined to hold the country together (as detailed in the \"{@area End of an Era|437|x}\" section). The secretary has an array of {@item Spell Scroll||spell scrolls} and other magic items at her disposal, and she often makes use of her {@item crystal ball of telepathy} and spells like {@spell project image|MOD} when dealing with her agents.",
 										{
 											"type": "entries",
 											"name": "Personality Trait",
@@ -23214,7 +23214,7 @@
 										},
 										"As the conversation concludes, a friendly young human arrives and bows to Secretary Wei. The secretary introduces this newcomer as {@creature Lu Zhong Yin|JttRC}, the expedition's lead historian.",
 										"Secretary Wei also presents a scroll bearing a contract for the characters to sign. The contract calls for an initial payment of 1,000 gp per character, plus an additional 1,000 gp per character when {@creature Lu Zhong Yin|JttRC} is brought safely back from the Old City and the scholar deems the investigation complete.",
-										"Finally, the secretary provides the characters with a {@item spell scroll} of {@spell sending}, which they can use to contact her if the need arises. Wei intends for the expedition to set out as soon as possible after the characters collect their initial payment, but they can take a few hours to rest and prepare if necessary."
+										"Finally, the secretary provides the characters with a {@item spell scroll} of {@spell sending|MOD}, which they can use to contact her if the need arises. Wei intends for the expedition to set out as soon as possible after the characters collect their initial payment, but they can take a few hours to rest and prepare if necessary."
 									]
 								},
 								{
@@ -23224,7 +23224,7 @@
 									"id": "442",
 									"entries": [
 										"Secretary Wei's true goal is to search the buried Yun dynasty ruins for any sign of Dragon's Blessing\u2014a magical reagent of particular importance to the emperor. She has no interest in the Mountain Cloud Empress's diaries, but she suspects that such secret writings would be held alongside other state secrets, like any stashed trove of Dragon's Blessing. Wei does not reveal her true agenda to the characters, but she has briefed {@creature Lu Zhong Yin|JttRC} on her goals, the need for secrecy, and the necessity of recovering this reagent (though not why it's important).",
-										"Secretary Wei also plans to monitor the group's investigation by using her {@item crystal ball of telepathy} to regularly cast {@spell scrying} on Zhong Yin. During the investigation, Zhong Yin purposely fails the saving throws to resist the spell."
+										"Secretary Wei also plans to monitor the group's investigation by using her {@item crystal ball of telepathy} to regularly cast {@spell scrying|MOD} on Zhong Yin. During the investigation, Zhong Yin purposely fails the saving throws to resist the spell."
 									]
 								}
 							]
@@ -24671,7 +24671,7 @@
 											"page": 191,
 											"id": "456",
 											"entries": [
-												"A character who searches the debris and succeeds on a {@dc 16} Intelligence ({@skill Investigation}) check finds a rotting courier's pack containing a {@item spell scroll} of {@spell scrying} and three packets of {@item dust of disappearance}."
+												"A character who searches the debris and succeeds on a {@dc 16} Intelligence ({@skill Investigation}) check finds a rotting courier's pack containing a {@item spell scroll} of {@spell scrying|MOD} and three packets of {@item dust of disappearance}."
 											]
 										}
 									]
@@ -24696,7 +24696,7 @@
 											"page": 191,
 											"id": "459",
 											"entries": [
-												"The throne is fixed to the platform and can't be moved. It radiates an aura of transmutation magic to a {@spell detect magic} spell. A character who searches the throne and succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check notices that one of its bronze orbs is missing. This portion of the throne is in {@area area Y6|463|x}. If it is returned to the throne, the platform holding the throne slides aside, revealing a 10-foot-square opening that leads down into area Y3a."
+												"The throne is fixed to the platform and can't be moved. It radiates an aura of transmutation magic to a {@spell detect magic|MOD} spell. A character who searches the throne and succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check notices that one of its bronze orbs is missing. This portion of the throne is in {@area area Y6|463|x}. If it is returned to the throne, the platform holding the throne slides aside, revealing a 10-foot-square opening that leads down into area Y3a."
 											]
 										}
 									]
@@ -24716,7 +24716,7 @@
 											"id": "45b",
 											"entries": [
 												"The chamber holds five cabinets carved with symbols that represent luck and long life. Four of them have the following contents: rotted documents, a suit of {@item Adamantine Splint Armor||adamantine splint mail}, {@item slippers of spider climbing}, and ancient coins worth 5,000 gp.",
-												"The fifth cabinet radiates an aura of abjuration magic if {@spell detect magic} is cast on it. Among the carved symbols on the cabinet is a glyph created by the {@spell symbol} (pain) spell. A character who searches the cabinets for traps finds and identifies the glyph with a successful {@dc 18} Intelligence ({@skill Arcana}) check. A creature that opens the cabinet without negating the symbol must succeed on a {@dc 18} Constitution saving throw or be {@condition incapacitated} with excruciating pain for 1 minute. Within the trapped cabinet are the diaries of the Mountain Cloud Empress, shattered flasks, and three {@item Potion of Longevity||potions of longevity}."
+												"The fifth cabinet radiates an aura of abjuration magic if {@spell detect magic|MOD} is cast on it. Among the carved symbols on the cabinet is a glyph created by the {@spell symbol|MOD} (pain) spell. A character who searches the cabinets for traps finds and identifies the glyph with a successful {@dc 18} Intelligence ({@skill Arcana}) check. A creature that opens the cabinet without negating the symbol must succeed on a {@dc 18} Constitution saving throw or be {@condition incapacitated} with excruciating pain for 1 minute. Within the trapped cabinet are the diaries of the Mountain Cloud Empress, shattered flasks, and three {@item Potion of Longevity||potions of longevity}."
 											]
 										},
 										{
@@ -24814,7 +24814,7 @@
 											"page": 192,
 											"id": "465",
 											"entries": [
-												"The fountain and the three limestone sculptures give off an aura of conjuration magic discernible by a {@spell detect magic} spell. A search of the fountain reveals a mallet made of green limestone that radiates the same aura as the fountain and the artwork. Striking the sculptures with the mallet produces a sound like the ringing of a bell. If each of the three rocks is struck, water erupts from the dragon-fountain's mouths along with a fist-sized bronze orb (see \"Treasure\"). The water that fills the basin of the fountain is safe and refreshing. The first creature to drink from the fountain in a 24-hour period regains 7 ({@dice 2d6}) hit points."
+												"The fountain and the three limestone sculptures give off an aura of conjuration magic discernible by a {@spell detect magic|MOD} spell. A search of the fountain reveals a mallet made of green limestone that radiates the same aura as the fountain and the artwork. Striking the sculptures with the mallet produces a sound like the ringing of a bell. If each of the three rocks is struck, water erupts from the dragon-fountain's mouths along with a fist-sized bronze orb (see \"Treasure\"). The water that fills the basin of the fountain is safe and refreshing. The first creature to drink from the fountain in a 24-hour period regains 7 ({@dice 2d6}) hit points."
 											]
 										},
 										{
@@ -24871,7 +24871,7 @@
 							"page": 194,
 							"id": "46b",
 							"entries": [
-								"Give the characters time to discuss ways to escape. Keep in mind the Old City's wards against teleportation and planar travel beyond the ruins. If the idea of contacting Secretary Wei for assistance using the {@item spell scroll} of {@spell sending} she gave the group doesn't come up, Zhong Yin makes that suggestion if the scroll hasn't already been used. If it has, Secretary Wei uses her {@item crystal ball of telepathy} to contact a character after they start concocting ways to escape.",
+								"Give the characters time to discuss ways to escape. Keep in mind the Old City's wards against teleportation and planar travel beyond the ruins. If the idea of contacting Secretary Wei for assistance using the {@item spell scroll} of {@spell sending|MOD} she gave the group doesn't come up, Zhong Yin makes that suggestion if the scroll hasn't already been used. If it has, Secretary Wei uses her {@item crystal ball of telepathy} to contact a character after they start concocting ways to escape.",
 								"Secretary Wei informs the characters that she has been made aware of the collapse and that they shouldn't be worried\u2014cave-ins are a known hazard of investigating the Old City. She says she's already working with court mages to create a gateway to another section of the ruins through which the characters can escape.",
 								"A few minutes later, a shimmering portal forms in front of the party. A character who makes a successful {@dc 14} Intelligence ({@skill Arcana}) check knows this is a one-way portal, but the destination can't be seen through the magical passage."
 							]
@@ -24899,7 +24899,7 @@
 										{
 											"type": "item",
 											"name": "Illumination",
-											"entry": "The glowing jade in area S1 fills that area with dim light. Lanterns holding {@spell continual flame} spells line the walls of the other areas."
+											"entry": "The glowing jade in area S1 fills that area with dim light. Lanterns holding {@spell continual flame|MOD} spells line the walls of the other areas."
 										},
 										{
 											"type": "item",
@@ -26646,7 +26646,7 @@
 					"entries": [
 						"Long ago, {@creature Nene|JttRC} traveled across the grasslands of Atagua, known as the Llanos, with {@creature Yarana|JttRC}. He knows the location of the secret gateway that leads from Atagua to the Ghost Orchid Tepui, but much has changed in the years since the fey-touched bird explored the region. His directions are general and often as simple as \"this way\" or \"that way.\" Regardless, {@creature Nene|JttRC}'s directions are accurate and eventually lead to the Feywild portal.",
 						"Provided the characters follow {@creature Nene|JttRC}'s directions, the journey from the sugar mill to the Ghost Orchid Tepui portal passes through El Caparazón, over the Grassroads, and along Zula's Trail before venturing into the grasslands. The entire trek is about 48 miles long and takes 2 days to complete at a normal pace.",
-						"Alternatively, characters who have access to the {@spell plane shift} spell can forgo the journey and travel directly to the Ghost Orchid Tepui. If they use this spell to do so, proceed with the \"{@area Ghost Orchid Tepui|4bc|x}\" section.",
+						"Alternatively, characters who have access to the {@spell plane shift|MOD} spell can forgo the journey and travel directly to the Ghost Orchid Tepui. If they use this spell to do so, proceed with the \"{@area Ghost Orchid Tepui|4bc|x}\" section.",
 						{
 							"type": "entries",
 							"name": "Visiting El Caparazón",
@@ -26758,7 +26758,7 @@
 									"page": 207,
 									"id": "4bb",
 									"entries": [
-										"{@creature Nene|JttRC}'s excited squawking confirms that the giant mound is where the portal to the Ghost Orchid Tepui stands, and the macaw flies straight for it. Characters who investigate the 18-foot-tall mound find it crawling with termites but also discover a sizable crack in one side. This supernaturally dark gap is wide enough for a Large creature to squeeze into. A character who casts {@spell detect magic} finds the gap radiates an aura of conjuration magic. A creature who passes through the gap enters a planar portal that transports them to the Ghost Orchid Tepui."
+										"{@creature Nene|JttRC}'s excited squawking confirms that the giant mound is where the portal to the Ghost Orchid Tepui stands, and the macaw flies straight for it. Characters who investigate the 18-foot-tall mound find it crawling with termites but also discover a sizable crack in one side. This supernaturally dark gap is wide enough for a Large creature to squeeze into. A character who casts {@spell detect magic|MOD} finds the gap radiates an aura of conjuration magic. A creature who passes through the gap enters a planar portal that transports them to the Ghost Orchid Tepui."
 									]
 								}
 							]
@@ -27337,7 +27337,7 @@
 												"The path ends at a clearing before an immense waterfall. It cascades down the tepui's cliffs into a pool coated with oily, gray slime. Dense mist hangs above the pool."
 											]
 										},
-										"The water of the pool, the waterfall, and the stream that feeds them in {@area area A4|4c8|x} has been magically tainted, causing creatures that touch it to rapidly decay. Any creature that enters the water for the first time on a turn or that starts its turn in the water takes 44 ({@dice 8d10}) necrotic damage. A character who investigates the water and succeeds on a {@dc 16} Intelligence ({@skill Nature}) check, or who tests the water by submerging any sort of organic material, recognizes the water's magical corruption. The {@spell detect magic} spell reveals that the water has an aura of necromantic magic."
+										"The water of the pool, the waterfall, and the stream that feeds them in {@area area A4|4c8|x} has been magically tainted, causing creatures that touch it to rapidly decay. Any creature that enters the water for the first time on a turn or that starts its turn in the water takes 44 ({@dice 8d10}) necrotic damage. A character who investigates the water and succeeds on a {@dc 16} Intelligence ({@skill Nature}) check, or who tests the water by submerging any sort of organic material, recognizes the water's magical corruption. The {@spell detect magic|MOD} spell reveals that the water has an aura of necromantic magic."
 									]
 								},
 								{
@@ -30353,7 +30353,7 @@
 											"id": "4e9",
 											"entries": [
 												"Manifestations of Chimagua's magic, these magical plants are unique to the tepui named after them. Every few years, a ghost orchid colony grows a black pod as thick as a human fist that holds three soft, black seeds. A creature that consumes one of these {@item Black Ghost Orchid Seed|JttRC|black seeds} is affected by the spell {@spell feign death}. If the creature is unaware of the pod's effects or does not wish to be affected, it can resist the effect by succeeding on a {@dc 16} Constitution saving throw. Otherwise, it is considered to be a willing recipient of the spell.",
-												"More rarely, the orchids produce a smaller pod holding a single white seed. Among its various magical properties, if a {@item White Ghost Orchid Seed|JttRC|white seed} is ground and scattered over a dead body, the body is affected by the {@spell resurrection} spell. A {@item white ghost orchid seed|JttRC} has no effect if consumed."
+												"More rarely, the orchids produce a smaller pod holding a single white seed. Among its various magical properties, if a {@item White Ghost Orchid Seed|JttRC|white seed} is ground and scattered over a dead body, the body is affected by the {@spell resurrection|MOD} spell. A {@item white ghost orchid seed|JttRC} has no effect if consumed."
 											]
 										}
 									]
@@ -30408,7 +30408,7 @@
 							"page": 213,
 							"id": "4ed",
 							"entries": [
-								"Reaching the Drought Elder in the Far Realm is no easy task. While spells like {@spell plane shift} can convey characters to the Far Realm, reaching the unfathomable entity requires a more precise method of travel. But {@creature Yarana|JttRC} has a plan:",
+								"Reaching the Drought Elder in the Far Realm is no easy task. While spells like {@spell plane shift|MOD} can convey characters to the Far Realm, reaching the unfathomable entity requires a more precise method of travel. But {@creature Yarana|JttRC} has a plan:",
 								{
 									"type": "insetReadaloud",
 									"id": "4ee",
@@ -31928,7 +31928,7 @@
 										],
 										[
 											"4",
-											"The Southwest Whaling Concern begins operating near the lair of a slumbering {@creature dragon turtle}. A carp that benefits from a druid's {@spell awaken} spell warns the characters that the dragon turtle could cause a tsunami if disturbed."
+											"The Southwest Whaling Concern begins operating near the lair of a slumbering {@creature dragon turtle}. A carp that benefits from a druid's {@spell awaken|MOD} spell warns the characters that the dragon turtle could cause a tsunami if disturbed."
 										]
 									]
 								}

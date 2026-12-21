@@ -155,8 +155,8 @@
 						"Auril's innate spellcasting ability is Charisma (spell save {@dc 21}, {@hit 13} to hit with spell attacks). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell chromatic orb} (cold orb only; see \"Actions\" below)",
-						"{@spell detect magic}",
+						"{@spell chromatic orb|MOD} (cold orb only; see \"Actions\" below)",
+						"{@spell detect magic|MOD}",
 						"{@spell misty step}"
 					],
 					"daily": {
@@ -743,9 +743,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt} (see \"Actions\" below)",
+								"{@spell fire bolt|MOD} (see \"Actions\" below)",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}"
 							]
@@ -753,24 +753,24 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell flaming sphere}",
-								"{@spell knock}",
+								"{@spell knock|MOD}",
 								"{@spell scorching ray}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -784,8 +784,8 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell Bigby's hand}",
-								"{@spell Rary's telepathic bond}"
+								"{@spell Arcane Hand|MOD}",
+								"{@spell Telepathic Bond|MOD}"
 							]
 						}
 					},
@@ -816,7 +816,7 @@
 				{
 					"name": "Staff of Frost",
 					"entries": [
-						"While holding this staff, Avarice can expend 1 or more of its charges to cast one of the following spells from it (spell save {@dc 14}): {@spell cone of cold} (5 charges), {@spell fog cloud} (1 charge), {@spell ice storm} (4 charges), or {@spell wall of ice} (4 charges). The staff regains {@dice 1d6 + 4} charges daily at dawn. If its last charge is expended, roll a {@dice d20}; on a 1, the staff turns to water and is destroyed."
+						"While holding this staff, Avarice can expend 1 or more of its charges to cast one of the following spells from it (spell save {@dc 14}): {@spell cone of cold} (5 charges), {@spell fog cloud} (1 charge), {@spell ice storm} (4 charges), or {@spell wall of ice|MOD} (4 charges). The staff regains {@dice 1d6 + 4} charges daily at dawn. If its last charge is expended, roll a {@dice d20}; on a 1, the staff turns to water and is destroyed."
 					]
 				}
 			],
@@ -1832,14 +1832,14 @@
 							"hidden": true
 						},
 						{
-							"entry": "{@spell Acid Splash}",
+							"entry": "{@spell Acid Splash|MOD}",
 							"hidden": true
 						}
 					],
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash} *",
+								"{@spell acid splash|MOD} *",
 								"{@spell light}",
 								"{@spell minor illusion}",
 								"{@spell shocking grasp} *"
@@ -1848,25 +1848,25 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell disguise self}",
-								"{@spell magic missile} *"
+								"{@spell magic missile|MOD} *"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell invisibility}",
-								"{@spell levitate}",
+								"{@spell levitate|MOD}",
 								"{@spell phantasmal force}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
-								"{@spell sending}",
-								"{@spell slow}"
+								"{@spell fireball|MOD}",
+								"{@spell sending|MOD}",
+								"{@spell slow|MOD}"
 							]
 						},
 						"4": {
@@ -1879,7 +1879,7 @@
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell animate objects}"
+								"{@spell animate objects|MOD}"
 							]
 						}
 					},
@@ -1956,7 +1956,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}*",
+								"{@spell acid splash|MOD}*",
 								"{@spell light}",
 								"{@spell minor illusion}",
 								"{@spell shocking grasp}*"
@@ -1965,16 +1965,16 @@
 						"1": {
 							"slots": 2,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell disguise self}",
-								"{@spell magic missile}*"
+								"{@spell magic missile|MOD}*"
 							]
 						},
 						"2": {
 							"slots": 2,
 							"spells": [
 								"{@spell invisibility}",
-								"{@spell levitate}",
+								"{@spell levitate|MOD}",
 								"{@spell phantasmal force}"
 							]
 						}
@@ -2230,8 +2230,8 @@
 						"0": {
 							"spells": [
 								"{@spell druidcraft}",
-								"{@spell guidance}",
-								"{@spell resistance}"
+								"{@spell guidance|MOD}",
+								"{@spell resistance|MOD}"
 							]
 						},
 						"1": {
@@ -2246,15 +2246,15 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animal messenger}",
-								"{@spell moonbeam}",
-								"{@spell pass without trace}"
+								"{@spell moonbeam|MOD}",
+								"{@spell pass without trace|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell conjure animals}",
-								"{@spell sleet storm}",
+								"{@spell sleet storm|MOD}",
 								"{@spell wind wall}"
 							]
 						},
@@ -2268,7 +2268,7 @@
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell awaken}"
+								"{@spell awaken|MOD}"
 							]
 						}
 					},
@@ -2919,12 +2919,12 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -3056,10 +3056,10 @@
 					"name": "Innate Spellcasting (Psionics)",
 					"type": "spellcasting",
 					"headerEntries": [
-						"The squidling's innate spellcasting ability is Intelligence (spell save {@dc 7}). It can innately cast {@spell levitate} at will, requiring no components."
+						"The squidling's innate spellcasting ability is Intelligence (spell save {@dc 7}). It can innately cast {@spell levitate|MOD} at will, requiring no components."
 					],
 					"will": [
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"ability": "int",
 					"hidden": [
@@ -3482,12 +3482,12 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell enlarge/reduce} (self only)",
 							"{@spell faerie fire}",
 							"{@spell invisibility} (self only)",
-							"{@spell polymorph}",
-							"{@spell stoneskin} (self only)"
+							"{@spell polymorph|MOD}",
+							"{@spell stoneskin|MOD} (self only)"
 						]
 					},
 					"ability": "wis"
@@ -3867,7 +3867,7 @@
 				{
 					"name": "Suggestion",
 					"entries": [
-						"The magen casts the {@spell suggestion} spell (save {@dc 12}), requiring no material components. The target must be a creature that the magen can communicate with telepathically. If it succeeds on its saving throw, the target is immune to this magen's {@spell suggestion} spell for the next 24 hours. The magen's spellcasting ability is Intelligence."
+						"The magen casts the {@spell suggestion|MOD} spell (save {@dc 12}), requiring no material components. The target must be a creature that the magen can communicate with telepathically. If it succeeds on its saving throw, the target is immune to this magen's {@spell suggestion|MOD} spell for the next 24 hours. The magen's spellcasting ability is Intelligence."
 					]
 				}
 			],
@@ -5402,7 +5402,7 @@
 						"0": {
 							"spells": [
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}"
 							]
@@ -5410,8 +5410,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell thunderwave}"
+								"{@spell detect magic|MOD}",
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -5421,7 +5421,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}"
+								"{@spell counterspell|MOD}"
 							]
 						}
 					},
@@ -5458,7 +5458,7 @@
 				{
 					"name": "Horrifying Visage",
 					"entries": [
-						"Each non-undead creature within 60 feet of the ghost that can see it must succeed on a {@dc 14} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If the target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed by a {@spell greater restoration} spell, but only if it is cast within 24 hours."
+						"Each non-undead creature within 60 feet of the ghost that can see it must succeed on a {@dc 14} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If the target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed by a {@spell greater restoration|MOD} spell, but only if it is cast within 24 hours."
 					]
 				},
 				{
@@ -5571,7 +5571,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}*",
-								"{@spell message}*",
+								"{@spell message|MOD}*",
 								"{@spell prestidigitation}",
 								"{@spell shocking grasp} (see \"Actions\" below)"
 							]
@@ -5587,15 +5587,15 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell arcane lock}*",
+								"{@spell arcane lock|MOD}*",
 								"{@spell detect thoughts}*",
-								"{@spell suggestion}*"
+								"{@spell suggestion|MOD}*"
 							]
 						},
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell lightning bolt}*"
 							]
 						}
@@ -6190,7 +6190,7 @@
 						"Spellix's spellcasting ability is Charisma (spell save {@dc 13}, {@hit 5} to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell fire bolt}*",
+						"{@spell fire bolt|MOD}*",
 						"{@spell mage hand}",
 						"{@spell shocking grasp}*"
 					],
@@ -6199,7 +6199,7 @@
 							"{@spell silent image}"
 						],
 						"1e": [
-							"{@spell chromatic orb}",
+							"{@spell chromatic orb|MOD}",
 							"{@spell crown of madness}",
 							"{@spell shield}"
 						]
@@ -6788,18 +6788,18 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch} (see \"Actions\" below)",
+								"{@spell grave assault|MOD} (see \"Actions\" below)",
 								"{@spell light}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell prestidigitation}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell comprehend languages}",
-								"{@spell detect magic}",
+								"{@spell comprehend languages|MOD}",
+								"{@spell detect magic|MOD}",
 								"{@spell ray of sickness}",
 								"{@spell Tasha's hideous laughter}"
 							]
@@ -6807,7 +6807,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell darkvision}",
+								"{@spell darkvision|MOD}",
 								"{@spell hold person}",
 								"{@spell ray of enfeeblement}"
 							]
@@ -6855,7 +6855,7 @@
 				{
 					"name": "Wand of Magic Missiles",
 					"entries": [
-						"While holding this wand, Vellynne can expend 1 or more of its 7 charges to cast the {@spell magic missile} spell from it. She can expend 1 charge to cast the 1st-level version of the spell. She can increase the spell slot level by one for each additional charge she expends. The wand regains {@dice 1d6 + 1} expended charges daily at dawn. If the wand's last charge is expended, roll a {@dice d20}; on a 1, the wand crumbles into ashes and is destroyed."
+						"While holding this wand, Vellynne can expend 1 or more of its 7 charges to cast the {@spell magic missile|MOD} spell from it. She can expend 1 charge to cast the 1st-level version of the spell. She can increase the spell slot level by one for each additional charge she expends. The wand regains {@dice 1d6 + 1} expended charges daily at dawn. If the wand's last charge is expended, roll a {@dice d20}; on a 1, the wand crumbles into ashes and is destroyed."
 					]
 				}
 			],
@@ -6951,7 +6951,7 @@
 							"{@spell animal messenger}",
 							"{@spell fog cloud}",
 							"{@spell freedom of movement}",
-							"{@spell pass without trace}",
+							"{@spell pass without trace|MOD}",
 							"{@spell silence}",
 							"{@spell water walk}"
 						]
@@ -7246,13 +7246,13 @@
 						"Xardorok's innate spellcasting ability is Charisma (spell save {@dc 15}, {@hit 7} to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell eldritch blast} (see \"Actions\" below)",
+						"{@spell eldritch blast|MOD} (see \"Actions\" below)",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell hold person}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -7276,7 +7276,7 @@
 				{
 					"name": "Multiattack",
 					"entries": [
-						"Xardorok attacks twice with a weapon or casts {@spell eldritch blast} twice."
+						"Xardorok attacks twice with a weapon or casts {@spell eldritch blast|MOD} twice."
 					]
 				},
 				{

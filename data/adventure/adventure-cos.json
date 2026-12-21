@@ -1213,8 +1213,8 @@
 														"I see a dead man of noble birth, guarded by his widow. Return life to the dead man's corpse, and he will be your staunch ally."
 													]
 												},
-												"This card refers to {@creature Nikolai Wachter|CoS} the elder, who is dead (see {@adventure chapter 5|CoS|6}, {@area area N4o|3bb|x}). If the characters cast a {@spell raise dead} spell or a {@spell resurrection} spell on his preserved corpse, Nikolai (LN male human {@creature noble}) agrees to help the characters once he feels well enough, despite his wife's protests. Although his family has long supported Strahd, Nikolai came to realize toward the end of his life that Strahd must be destroyed to save Barovia.",
-												"If the characters don't have the means to raise Nikolai from the dead, {@creature Rictavio|CoS} (see {@area appendix D|7b8|x}) gives them a {@item spell scroll} of {@spell raise dead} if he learns of their need. If they're staying at the Blue Water Inn, he leaves the scroll in one of their rooms.",
+												"This card refers to {@creature Nikolai Wachter|CoS} the elder, who is dead (see {@adventure chapter 5|CoS|6}, {@area area N4o|3bb|x}). If the characters cast a {@spell raise dead|MOD} spell or a {@spell resurrection|MOD} spell on his preserved corpse, Nikolai (LN male human {@creature noble}) agrees to help the characters once he feels well enough, despite his wife's protests. Although his family has long supported Strahd, Nikolai came to realize toward the end of his life that Strahd must be destroyed to save Barovia.",
+												"If the characters don't have the means to raise Nikolai from the dead, {@creature Rictavio|CoS} (see {@area appendix D|7b8|x}) gives them a {@item spell scroll} of {@spell raise dead|MOD} if he learns of their need. If they're staying at the Blue Water Inn, he leaves the scroll in one of their rooms.",
 												{
 													"type": "insetReadaloud",
 													"id": "068",
@@ -1533,11 +1533,11 @@
 											"style": "list-hang-notitle",
 											"items": [
 												"Cantrips (at will): {@spell friends}, {@spell light}, {@spell mage hand}, {@spell prestidigitation}",
-												"1st level (4 slots): {@spell charm person}, {@spell mage armor}, {@spell shield}, {@spell sleep}",
-												"2nd level (3 slots): {@spell misty step}, {@spell suggestion}",
-												"3rd level (3 slots): {@spell bestow curse}, {@spell phantom steed}, {@spell vampiric touch}",
-												"4th level (3 slots): {@spell greater invisibility}, {@spell stoneskin}",
-												"5th level (1 slot): {@spell dominate person}"
+												"1st level (4 slots): {@spell charm person|MOD}, {@spell mage armor}, {@spell shield}, {@spell sleep}",
+												"2nd level (3 slots): {@spell misty step}, {@spell suggestion|MOD}",
+												"3rd level (3 slots): {@spell bestow curse}, {@spell phantom steed|MOD}, {@spell vampiric touch}",
+												"4th level (3 slots): {@spell greater invisibility}, {@spell stoneskin|MOD}",
+												"5th level (1 slot): {@spell dominate person|MOD}"
 											]
 										}
 									]
@@ -1849,8 +1849,8 @@
 					"page": 24,
 					"id": "0a5",
 					"entries": [
-						"The land of Barovia resides in its own demiplane, isolated from all other planes, including the Material Plane. No spell\u2014not even {@spell wish}\u2014allows one to escape from Strahd's domain. {@spell Astral projection}, {@spell teleport}, {@spell plane shift}, and similar spells cast for the purpose of leaving Barovia simply fail, as do effects that banish a creature to another plane of existence. These restrictions apply to magic items and artifacts that have properties that transport or banish creatures to other planes. Magic that allows transit to the Border Ethereal, such as the {@spell etherealness} spell and the Etherealness feature of incorporeal undead, is the exception to this rule. A creature that enters the Border Ethereal from Strahd's domain is pulled back into Barovia upon leaving that plane.",
-						"For the purpose of spells whose effects change across or are blocked by planar boundaries (such as {@spell sending}), Strahd's domain is considered its own plane. Magic that summons creatures or objects from other planes functions normally in Barovia, as does magic that involves an extradimensional space. Any spells cast within such an extradimensional space (such as that created by {@spell Mordenkainen's magnificent mansion}) are subject to the same restrictions as magic cast in Barovia.",
+						"The land of Barovia resides in its own demiplane, isolated from all other planes, including the Material Plane. No spell\u2014not even {@spell wish|MOD}\u2014allows one to escape from Strahd's domain. {@spell Astral projection}, {@spell teleport}, {@spell plane shift|MOD}, and similar spells cast for the purpose of leaving Barovia simply fail, as do effects that banish a creature to another plane of existence. These restrictions apply to magic items and artifacts that have properties that transport or banish creatures to other planes. Magic that allows transit to the Border Ethereal, such as the {@spell etherealness} spell and the Etherealness feature of incorporeal undead, is the exception to this rule. A creature that enters the Border Ethereal from Strahd's domain is pulled back into Barovia upon leaving that plane.",
+						"For the purpose of spells whose effects change across or are blocked by planar boundaries (such as {@spell sending|MOD}), Strahd's domain is considered its own plane. Magic that summons creatures or objects from other planes functions normally in Barovia, as does magic that involves an extradimensional space. Any spells cast within such an extradimensional space (such as that created by {@spell Mordenkainen's magnificent mansion}) are subject to the same restrictions as magic cast in Barovia.",
 						"While in Barovia, characters who receive spells from deities or otherworldly patrons continue to do so. In addition, spells that allow contact with beings from other planes function normally\u2014with one proviso: Strahd can sense when someone in his domain is casting such a spell and can choose to make himself the spell's recipient, so that he becomes the one who is contacted.",
 						{
 							"type": "entries",
@@ -1864,17 +1864,17 @@
 									"id": "0a7",
 									"entries": [
 										"{@spell Alarm}: Instead of hearing a mental ping when the alarm is triggered, the caster hears a scream.",
-										"{@spell Bigby's hand}: The conjured hand is skeletal.",
-										"{@spell Find familiar}: The familiar is undead\u2014not a celestial, fey, or fiend\u2014and is immune to features that turn undead.",
+										"{@spell Arcane Hand|MOD}: The conjured hand is skeletal.",
+										"{@spell Find familiar|MOD}: The familiar is undead\u2014not a celestial, fey, or fiend\u2014and is immune to features that turn undead.",
 										"{@spell Find steed}: The summoned steed is undead\u2014not a celestial, fey, or fiend\u2014and is immune to features that turn undead.",
-										"{@spell Find the path}: A child's spirit appears and guides the caster to the desired location. The spirit can't be harmed and doesn't speak.",
+										"{@spell Find the path|MOD}: A child's spirit appears and guides the caster to the desired location. The spirit can't be harmed and doesn't speak.",
 										"{@spell Fog cloud}: Misty, harmless claws form in the fog.",
 										"{@spell Gust of wind}: A ghastly moan accompanies the summoned wind.",
 										"{@spell Mage hand}: The summoned hand is skeletal.",
-										"{@spell Maze}: The surfaces of the demiplane's maze are made of mortared skulls and bones.",
-										"{@spell Phantom steed}: The steed resembles a skeletal horse.",
-										"{@spell Rary's telepathic bond}: Characters linked together by the spell can't shake the feeling that something vile is telepathically eavesdropping on them.",
-										"{@spell Revivify}: A creature restored to life by a {@spell revivify} spell screams upon regaining consciousness, as though waking from some horrible nightmare.",
+										"{@spell Maze|MOD}: The surfaces of the demiplane's maze are made of mortared skulls and bones.",
+										"{@spell Phantom steed|MOD}: The steed resembles a skeletal horse.",
+										"{@spell Telepathic Bond|MOD}: Characters linked together by the spell can't shake the feeling that something vile is telepathically eavesdropping on them.",
+										"{@spell Revivify|MOD}: A creature restored to life by a {@spell revivify|MOD} spell screams upon regaining consciousness, as though waking from some horrible nightmare.",
 										"{@spell Spirit guardians}: The spirits appear as ghostly, skeletal warriors.",
 										"{@spell Wall of stone}: A wall created by the spell has ghastly faces sculpted into it, as though tortured spirits were somehow trapped within the stone."
 									]
@@ -2153,7 +2153,7 @@
 							"id": "0b8",
 							"entries": [
 								"A Vistana, regardless of age, can use an action to utter a curse. The curse targets another creature within 30 feet that the Vistana can see. The Vistana can't utter another such curse before finishing a long rest.",
-								"The curse is a repayment for an injustice or a slight. The target must succeed on a Wisdom saving throw to avoid the curse. The saving throw DC is 8 + the Vistana's proficiency bonus + the Vistana's Charisma modifier. The curse lasts until ended with a {@spell remove curse} spell, a {@spell greater restoration} spell, or similar magic. It doesn't end when the target dies. If a cursed target is returned to life, the curse remains in effect.",
+								"The curse is a repayment for an injustice or a slight. The target must succeed on a Wisdom saving throw to avoid the curse. The saving throw DC is 8 + the Vistana's proficiency bonus + the Vistana's Charisma modifier. The curse lasts until ended with a {@spell remove curse} spell, a {@spell greater restoration|MOD} spell, or similar magic. It doesn't end when the target dies. If a cursed target is returned to life, the curse remains in effect.",
 								"When the curse ends, the Vistana suffers a harmful psychic backlash. The amount of this psychic damage depends on the severity of the curse that was invoked.",
 								"The Vistana chooses the curse's effect from the options that follow; other Vistani curses are possible. All such effects deal psychic damage to the Vistani who uttered them when they end:",
 								{
@@ -2176,7 +2176,7 @@
 							"page": 28,
 							"id": "0b9",
 							"entries": [
-								"As an action, a Vistana can target a creature within 10 feet that the Vistana can see. This magical ability, which the Vistani call the Evil Eye, duplicates the duration and effect of the {@spell animal friendship}, {@spell charm person}, or {@spell hold person} spell (Vistana's choice), but requires neither somatic nor material components. The spell save DC is 8 + the caster's proficiency bonus + the caster's Charisma modifier. If the target succeeds on the save, the Vistana is {@condition blinded} until the end of the Vistana's next turn.",
+								"As an action, a Vistana can target a creature within 10 feet that the Vistana can see. This magical ability, which the Vistani call the Evil Eye, duplicates the duration and effect of the {@spell animal friendship}, {@spell charm person|MOD}, or {@spell hold person} spell (Vistana's choice), but requires neither somatic nor material components. The spell save DC is 8 + the caster's proficiency bonus + the caster's Charisma modifier. If the target succeeds on the save, the Vistana is {@condition blinded} until the end of the Vistana's next turn.",
 								"A Vistana who uses Evil Eye can't use it again before finishing a short or long rest. Once a target succeeds on a saving throw against a Vistana's Evil Eye, it is immune to the Evil Eye of all Vistani for 24 hours."
 							]
 						}
@@ -2650,7 +2650,7 @@
 											"id": "0c2",
 											"entries": [
 												"As the undisputed master of Barovia, Strahd has many spies, from swarms of bats to wandering Vistani, who report to him at dawn and dusk each day. These agents constantly patrol the land of Barovia and report everything they see to him.",
-												"Every day and night that the characters remain in Barovia, one or more of the vampire's spies check on them and attempt to return to Strahd with a report. When a spy appears, characters who have a passive Wisdom ({@skill Perception}) score equal to or greater than the spy's Dexterity ({@skill Stealth}) check notice it. A spy does not constitute an encounter if the characters are unaware of its presence. If they do notice it, the spy's goal is usually escape, not combat. A secondary goal for a spy might be to acquire some physical object\u2014a possession, an article of clothing, or even some part of a character's body such as a lock of hair\u2014that Strahd can use to improve the efficacy of his {@spell scrying} spell. If one of Strahd's spies is confronted by the party, the spy attempts to grab some accessible item from a character before fleeing. If Strahd acquires such an item, he uses his {@spell scrying} spell to learn as much as he can about the party before planning his next attack, and to verify what his spies have already told him."
+												"Every day and night that the characters remain in Barovia, one or more of the vampire's spies check on them and attempt to return to Strahd with a report. When a spy appears, characters who have a passive Wisdom ({@skill Perception}) score equal to or greater than the spy's Dexterity ({@skill Stealth}) check notice it. A spy does not constitute an encounter if the characters are unaware of its presence. If they do notice it, the spy's goal is usually escape, not combat. A secondary goal for a spy might be to acquire some physical object\u2014a possession, an article of clothing, or even some part of a character's body such as a lock of hair\u2014that Strahd can use to improve the efficacy of his {@spell scrying|MOD} spell. If one of Strahd's spies is confronted by the party, the spy attempts to grab some accessible item from a character before fleeing. If Strahd acquires such an item, he uses his {@spell scrying|MOD} spell to learn as much as he can about the party before planning his next attack, and to verify what his spies have already told him."
 											]
 										}
 									]
@@ -4282,22 +4282,22 @@
 								"{@creature The Mad Mage of Mount Baratok|CoS} (CN male human {@creature archmage}) came to Barovia more than a year ago to free its people from Strahd's tyranny, but he underestimated Strahd's hold over the land and the creatures in it. After a battle between the two in Castle Ravenloft, Strahd drove the Mad Mage to the mountains and sent the wizard hurling over Tser Falls ({@area area H|116|x}). The wizard, his staff and spellbook lost, survived the fall and retreated into the mountains, hoping to regain his power, only to be driven mad by the realization that he no longer has any hope of defeating Strahd or freeing the people of the vampire's damned realm.",
 								"The Mad Mage has forgotten his name and the world whence he came. In fact, he doesn't remember anything that happened before the madness. He suffers from the paranoia that powerful enemies are hunting him, and that their evil agents are everywhere and watching him.",
 								"Believing that the characters aim to kill him, the Mad Mage unleashes his destructive magic. As he tears into them, he shouts, \"You think my magic has grown weak? Think again!\" If he is reduced to 50 hit points or fewer, he shouts, \"Tell your dark masters they can break my body, but never my spirit!\" He then tries to escape.",
-								"Under normal circumstances, a {@spell greater restoration} spell cast on the Mad Mage would restore his wits and ends the madness, allowing him to remember that he is none other than Mordenkainen, an {@creature archmage} of Oerth and the leader of a powerful group of adventurers called the Circle of Eight. But in this case, the Mad Mage has cast a {@spell mind blank} spell on himself. As long as that spell remains in effect, his sanity can't be restored by any spell. If the characters surmise that powerful magic is preventing them from restoring the Mad Mage's wits, they can, with a successful {@dc 15} Charisma ({@skill Persuasion}) check, convince the Mad Mage to divulge the reason why their spell failed. A character can also ascertain the cause of the spell's failure with a successful {@dc 18} Intelligence ({@skill Arcana}) check. The Mad Mage's {@spell mind blank} spell has a remaining duration of {@dice 3d6} hours, after which his madness can be cured normally.",
-								"The Mad Mage has a different spell list from that of the {@creature archmage} in the {@book Monster Manual|MM}, and he has already used one 1st-level spell slot to cast {@spell mage armor} on himself, one 4th-level spell slot to cast {@spell polymorph} on himself, one 7th-level spell slot to cast {@spell Mordenkainen's magnificent mansion} (see \"{@area The Mad Mage's Mansion|129|x}\"), and one 8th-level spell slot to cast {@spell mind blank} on himself.",
+								"Under normal circumstances, a {@spell greater restoration|MOD} spell cast on the Mad Mage would restore his wits and ends the madness, allowing him to remember that he is none other than Mordenkainen, an {@creature archmage} of Oerth and the leader of a powerful group of adventurers called the Circle of Eight. But in this case, the Mad Mage has cast a {@spell mind blank} spell on himself. As long as that spell remains in effect, his sanity can't be restored by any spell. If the characters surmise that powerful magic is preventing them from restoring the Mad Mage's wits, they can, with a successful {@dc 15} Charisma ({@skill Persuasion}) check, convince the Mad Mage to divulge the reason why their spell failed. A character can also ascertain the cause of the spell's failure with a successful {@dc 18} Intelligence ({@skill Arcana}) check. The Mad Mage's {@spell mind blank} spell has a remaining duration of {@dice 3d6} hours, after which his madness can be cured normally.",
+								"The Mad Mage has a different spell list from that of the {@creature archmage} in the {@book Monster Manual|MM}, and he has already used one 1st-level spell slot to cast {@spell mage armor} on himself, one 4th-level spell slot to cast {@spell polymorph|MOD} on himself, one 7th-level spell slot to cast {@spell Mordenkainen's magnificent mansion} (see \"{@area The Mad Mage's Mansion|129|x}\"), and one 8th-level spell slot to cast {@spell mind blank} on himself.",
 								{
 									"type": "inset",
 									"id": "128",
 									"entries": [
-										"Cantrips (at will): {@spell fire bolt}, {@spell light}, {@spell mage hand}, {@spell prestidigitation}, {@spell shocking grasp}",
-										"1st level (4 slots): {@spell detect magic}, {@spell mage armor}, {@spell magic missile}, {@spell shield}",
-										"2nd level (3 slots): {@spell mirror image}, {@spell misty step}, {@spell web}",
-										"3rd level (3 slots): {@spell counterspell}, {@spell fly}, {@spell lightning bolt}",
-										"4th level (3 slots): {@spell Mordenkainen's faithful hound}, {@spell polymorph}, {@spell stoneskin}",
-										"5th level (3 slots): {@spell Bigby's hand}, {@spell cone of cold}, {@spell scrying}",
-										"6th level (1 slot): {@spell true seeing}",
+										"Cantrips (at will): {@spell fire bolt|MOD}, {@spell light}, {@spell mage hand}, {@spell prestidigitation}, {@spell shocking grasp}",
+										"1st level (4 slots): {@spell detect magic|MOD}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell shield}",
+										"2nd level (3 slots): {@spell mirror image}, {@spell misty step}, {@spell web|MOD}",
+										"3rd level (3 slots): {@spell counterspell|MOD}, {@spell fly}, {@spell lightning bolt}",
+										"4th level (3 slots): {@spell Mordenkainen's faithful hound}, {@spell polymorph|MOD}, {@spell stoneskin|MOD}",
+										"5th level (3 slots): {@spell Arcane Hand|MOD}, {@spell cone of cold}, {@spell scrying|MOD}",
+										"6th level (1 slot): {@spell true seeing|MOD}",
 										"7th level (1 slot): {@spell Mordenkainen's magnificent mansion}",
 										"8th level (1 slot): {@spell mind blank}",
-										"9th level (1 slot): {@spell time stop}"
+										"9th level (1 slot): {@spell time stop|MOD}"
 									]
 								},
 								{
@@ -6756,7 +6756,7 @@
 									"id": "1a1",
 									"entries": [
 										"Each outer gate tower has an ironbound door with a built-in lock.",
-										"Characters who enter a gate tower find themselves on a flagstone floor with a hollow tower stretching high above them. The mechanisms for raising and lowering the drawbridge and portcullis fill both gate towers. The latch mechanism in each tower is magically activated by a word that only Strahd knows. It can also be activated with a successful casting of {@spell dispel magic} ({@dc 14}). Neither the drawbridge nor the portcullis will move until both latches are activated."
+										"Characters who enter a gate tower find themselves on a flagstone floor with a hollow tower stretching high above them. The mechanisms for raising and lowering the drawbridge and portcullis fill both gate towers. The latch mechanism in each tower is magically activated by a word that only Strahd knows. It can also be activated with a successful casting of {@spell dispel magic|MOD} ({@dc 14}). Neither the drawbridge nor the portcullis will move until both latches are activated."
 									]
 								}
 							]
@@ -9467,7 +9467,7 @@
 										"The awakened tower shakes and pitches on the Heart of Sorrow's initiative count. Any creature on the stairs or hanging on a tower wall at the start of the heart's turn must succeed on a {@dc 10} Dexterity saving throw or fall to the base of the tower. Characters who are crawling on the staircase or who lie {@condition prone} on the stairs succeed automatically.",
 										"The Heart of Sorrow is a 10-foot-diameter red crystal heart that floats near the top of the tower. Characters standing on the nearby stairs can make melee attacks against the heart, provided their weapons have a reach of at least 10 feet. The glass heart has AC 15 and 50 hit points. If the heart is reduced to 0 hit points, it shatters, and its crystal shards transform into blood, which rains down on the tower interior and staircase. The destruction of the Heart of Sorrow causes the tower to stop shuddering, and the interior of the tower becomes dark. Destroying the heart earns the characters 1,500 XP.",
 										"Strahd and the Heart of Sorrow are connected, such that any damage Strahd takes is transferred to the heart. If the heart absorbs damage that drops it to 0 hit points, it is destroyed, and Strahd takes any leftover damage. The Heart of Sorrow regains all its hit points at dawn if it has at least 1 hit point remaining.",
-										"The Heart of Sorrow is held aloft by the will of Strahd. Casting {@spell dispel magic} on it has no effect.",
+										"The Heart of Sorrow is held aloft by the will of Strahd. Casting {@spell dispel magic|MOD} on it has no effect.",
 										{
 											"type": "entries",
 											"name": "Animated Halberds",
@@ -14909,8 +14909,8 @@
 									"id": "20e",
 									"entries": [
 										"This room is concealed behind two secret doors.",
-										"The secret door to the west is set into the back wall of the fireplace ({@area area K37|207|x}) and can be pulled open from within this room by lifting a simple locking mechanism (which is connected to the poker in the study). It's possible that a character might open this secret door inadvertently by lifting the poker in {@area area K37|207|x}. Characters can otherwise locate the secret door normally, but a successful check doesn't reveal the mechanism to open it. That can be found only through trial and error, or the characters can bypass the mechanism with a {@spell knock} spell or similar magic.",
-										"The secret door at the northern end of the east wall is sealed shut. If the torch is taken from the skeleton's hand and placed back in the empty sconce, the secret door swings inward, revealing area K39 beyond. Removing the torch from its sconce at any time causes the secret door to close and lock shut, becoming sealed as before. Characters can locate this secret door normally, but a successful check doesn't reveal the mechanism to open it. That can be found only through trial and error, or the characters can bypass the mechanism with a {@spell knock} spell or similar magic."
+										"The secret door to the west is set into the back wall of the fireplace ({@area area K37|207|x}) and can be pulled open from within this room by lifting a simple locking mechanism (which is connected to the poker in the study). It's possible that a character might open this secret door inadvertently by lifting the poker in {@area area K37|207|x}. Characters can otherwise locate the secret door normally, but a successful check doesn't reveal the mechanism to open it. That can be found only through trial and error, or the characters can bypass the mechanism with a {@spell knock|MOD} spell or similar magic.",
+										"The secret door at the northern end of the east wall is sealed shut. If the torch is taken from the skeleton's hand and placed back in the empty sconce, the secret door swings inward, revealing area K39 beyond. Removing the torch from its sconce at any time causes the secret door to close and lock shut, becoming sealed as before. Characters can locate this secret door normally, but a successful check doesn't reveal the mechanism to open it. That can be found only through trial and error, or the characters can bypass the mechanism with a {@spell knock|MOD} spell or similar magic."
 									]
 								}
 							]
@@ -14937,7 +14937,7 @@
 									"id": "211",
 									"entries": [
 										"At the west end of the hall are two secret doors.",
-										"The secret door on the west wall can't be opened from this side, except by magic (such as a {@spell knock} spell). See {@area area K38|20c|x} for more information on this secret door. If the characters pass through this door coming from {@area area K38|20c|x}, it closes and locks behind them if they don't take measures to prop it open.",
+										"The secret door on the west wall can't be opened from this side, except by magic (such as a {@spell knock|MOD} spell). See {@area area K38|20c|x} for more information on this secret door. If the characters pass through this door coming from {@area area K38|20c|x}, it closes and locks behind them if they don't take measures to prop it open.",
 										"A narrow secret door at the western end of the south wall is hidden behind a mass of webs. If these webs are cleared away, characters can search for the secret door, finding it with a successful {@dc 15} Wisdom ({@skill Perception}) check. The door can be pulled open to reveal {@area area K31b|1f6|x}."
 									]
 								}
@@ -18817,7 +18817,7 @@
 									]
 								},
 								"The cloak is ordinary. The witches in {@area area K56|239|x} placed it here to help them remember which hook opens the secret trapdoor in the ceiling.",
-								"The trapdoor can be found after a search of the room and a successful {@dc 13} Wisdom ({@skill Perception}) check. Locating the trapdoor doesn't enable someone to discover its opening mechanism. The door has a hidden lock and can be opened by pulling down on the hook from which the black cloak hangs. Once it has been found, the trapdoor can be opened by pulling on the hook, or it can be unlocked by someone using thieves' tools, a {@spell knock} spell, or similar magic. It swings down when unlocked."
+								"The trapdoor can be found after a search of the room and a successful {@dc 13} Wisdom ({@skill Perception}) check. Locating the trapdoor doesn't enable someone to discover its opening mechanism. The door has a hidden lock and can be opened by pulling down on the hook from which the black cloak hangs. Once it has been found, the trapdoor can be opened by pulling on the hook, or it can be unlocked by someone using thieves' tools, a {@spell knock|MOD} spell, or similar magic. It swings down when unlocked."
 							]
 						},
 						{
@@ -18892,7 +18892,7 @@
 								"The labeled glass containers hold various elements that the witches use in their fell concoctions and rituals. The labels identify such items as \"Eye of Newt,\" \"Hair of Bat,\" \"Snail Hearts,\" and \"Frog's Breath.\" There are no magic potions among the bottles and jars.",
 								"The leaded windows are fitted with iron hinges and can be opened. They are currently locked from the inside. If a character opens a window and leaves it open, there's a {@chance 50} chance that a {@creature vampire spawn} crawling around the outside wall of the tower notices the open window and investigates.",
 								"Characters who search the room spot numerous boot prints in the dust, as well as a short trail in the dust on the floor, leading from the northeast corner of the room to the easternmost door. It looks like something heavy was dragged across the floor toward the doorway.",
-								"There is a secret trapdoor in the northeast corner of the floor. Because of the trail through the dust, the trapdoor can be found without an ability check. Tapping or knocking on the trapdoor three times releases a hidden latch, causing the trapdoor to swing down. {@area Area K51|22e|x} lies below. (There's no ability check that will let the characters figure out the trick to opening the door. They can get that information from the witches, or perhaps by using a {@spell divination} spell or similar magic.)"
+								"There is a secret trapdoor in the northeast corner of the floor. Because of the trail through the dust, the trapdoor can be found without an ability check. Tapping or knocking on the trapdoor three times releases a hidden latch, causing the trapdoor to swing down. {@area Area K51|22e|x} lies below. (There's no ability check that will let the characters figure out the trick to opening the door. They can get that information from the witches, or perhaps by using a {@spell divination|MOD} spell or similar magic.)"
 							]
 						},
 						{
@@ -19725,8 +19725,8 @@
 											"type": "inset",
 											"id": "23d",
 											"entries": [
-												"1st level: {@spell burning hands}, {@spell charm person}, {@spell detect magic}, {@spell find familiar}, {@spell fog cloud}, {@spell mage armor}, {@spell protection from evil and good}, {@spell ray of sickness}, {@spell sleep}, {@spell Tasha's hideous laughter}, {@spell unseen servant}, {@spell witch bolt}",
-												"2nd level: {@spell alter self}, {@spell arcane lock}, {@spell cloud of daggers}, {@spell darkness}, {@spell enlarge/reduce}, {@spell invisibility}, {@spell knock}, {@spell misty step}"
+												"1st level: {@spell burning hands}, {@spell charm person|MOD}, {@spell detect magic|MOD}, {@spell find familiar|MOD}, {@spell fog cloud}, {@spell mage armor}, {@spell protection from extraplanar beings|MOD}, {@spell ray of sickness}, {@spell sleep}, {@spell Tasha's hideous laughter}, {@spell unseen servant}, {@spell witch bolt|MOD}",
+												"2nd level: {@spell alter self}, {@spell arcane lock|MOD}, {@spell cloud of daggers}, {@spell darkness}, {@spell enlarge/reduce}, {@spell invisibility}, {@spell knock|MOD}, {@spell misty step}"
 											]
 										}
 									]
@@ -25942,7 +25942,7 @@
 											"page": 80,
 											"id": "27e",
 											"entries": [
-												"A secret door is 5 feet up from the floor on the north wall of this cell. The secret door can't be opened from this side without the use of a {@spell knock} spell or similar magic. Behind the secret door is a chute of polished black marble that slants upward ({@area area K82|2a4|x})."
+												"A secret door is 5 feet up from the floor on the north wall of this cell. The secret door can't be opened from this side without the use of a {@spell knock|MOD} spell or similar magic. Behind the secret door is a chute of polished black marble that slants upward ({@area area K82|2a4|x})."
 											]
 										}
 									]
@@ -26212,7 +26212,7 @@
 										"{@i Yellow to the master's tomb}"
 									]
 								},
-								"The brazier's flame is magical and sheds no warmth. A successful casting of {@spell dispel magic} ({@dc 16}) extinguishes the flame for 1 hour. The fire is permanently extinguished if the brazier is destroyed. The brazier has AC 17, 25 hit points, immunity to poison and psychic damage, and resistance to all other damage.",
+								"The brazier's flame is magical and sheds no warmth. A successful casting of {@spell dispel magic|MOD} ({@dc 16}) extinguishes the flame for 1 hour. The fire is permanently extinguished if the brazier is destroyed. The brazier has AC 17, 25 hit points, immunity to poison and psychic damage, and resistance to all other damage.",
 								"The stones set into the brazier's rim are colored red, orange, yellow, green, blue, indigo, and violet, respectively. Tossing one into the brazier causes its flame to change from white to the color of the stone, and the sand begins falling through the hourglass. Any creature that touches the colored flame is teleported to a location within Strahd's domain, as determined by the color:",
 								{
 									"type": "table",
@@ -26287,7 +26287,7 @@
 									"page": 84,
 									"id": "29d",
 									"entries": [
-										"Inscribed on the landing, hidden under years of dust, is a {@spell glyph of warding}. If the characters brush away the dust, someone can spot the glyph with a successful {@dc 15} Intelligence ({@skill Investigation}) check.",
+										"Inscribed on the landing, hidden under years of dust, is a {@spell glyph of warding|MOD}. If the characters brush away the dust, someone can spot the glyph with a successful {@dc 15} Intelligence ({@skill Investigation}) check.",
 										"The glyph triggers the first time a living creature passes over it. Triggering it activates a {@spell major image} spell, conjuring an illusion of {@creature Strahd von Zarovich|CoS} that appears either halfway up the stairs leading to {@area area K72|26d|x} or halfway down the stairs leading to {@area area K78|297|x}, so that the vampire appears in front of the triggering character. When \"Strahd\" appears, read:",
 										{
 											"type": "insetReadaloud",
@@ -26436,7 +26436,7 @@
 									"page": 85,
 									"id": "2ad",
 									"entries": [
-										"Invisible teleport traps are located between {@area crypts 37|30b|x} and {@area 38|30f|x}, between {@area crypt 37|30b|x} and the wall south of it, and between {@area crypt 38|30f|x} and the wall south of it. The traps can't be perceived except with a {@spell detect magic} spell, which reveals an aura of conjuration magic in the trapped areas. Although the traps can't be disarmed, a successful casting of {@spell dispel magic} ({@dc 16}) on a trap suppresses its magic for 1 minute, allowing characters to move safely through its area. A trap is also suppressed while wholly or partly in the area of an {@spell antimagic field}.",
+										"Invisible teleport traps are located between {@area crypts 37|30b|x} and {@area 38|30f|x}, between {@area crypt 37|30b|x} and the wall south of it, and between {@area crypt 38|30f|x} and the wall south of it. The traps can't be perceived except with a {@spell detect magic|MOD} spell, which reveals an aura of conjuration magic in the trapped areas. Although the traps can't be disarmed, a successful casting of {@spell dispel magic|MOD} ({@dc 16}) on a trap suppresses its magic for 1 minute, allowing characters to move safely through its area. A trap is also suppressed while wholly or partly in the area of an {@spell antimagic field}.",
 										"These teleport traps form a protective ring around the entrance to Strahd's tomb ({@area area K86|31b|x}). Any creature that enters one of these 10-foot-square spaces is instantly teleported away, switching places with one of the {@creature Wight||wights} in {@area crypt 14|2d0|x}. The wight materializes in the creature's previous location and attacks any living creature it sees."
 									]
 								},
@@ -26558,7 +26558,7 @@
 											"page": 86,
 											"id": "2bb",
 											"entries": [
-												"A {@spell detect magic} spell reveals that the thighbone radiates an aura of evocation magic. See {@adventure appendix C|CoS|20} for more information on {@item Saint Markovia's thighbone|CoS}."
+												"A {@spell detect magic|MOD} spell reveals that the thighbone radiates an aura of evocation magic. See {@adventure appendix C|CoS|20} for more information on {@item Saint Markovia's thighbone|CoS}."
 											]
 										}
 									]
@@ -26909,7 +26909,7 @@
 										},
 										"The spectral elf is a {@creature banshee} that attacks the characters on sight, using her wail immediately. Once awakened, the banshee is free to roam Castle Ravenloft, but she can't travel more than 5 miles from this crypt.",
 										"In life, {@creature Patrina Velikovna|CoS} was a dusk elf who, having learned a great deal about the black arts, was nearly a match for Strahd's powers. She felt a great bond with him and asked to solemnize that bond in a dark marriage. Drawn to her knowledge and power, Strahd consented, but before he could drain all life from Patrina, her own people stoned her to death in an act of mercy to thwart Strahd's plans. Strahd demanded, and got, Patrina's body. She then became the banshee trapped here.",
-										"Reducing the banshee to 0 hit points causes it to discorporate. Patrina's spirit can't rest, however, until she is formally wed to Strahd; the banshee re-forms in her crypt 24 hours later. Casting a {@spell hallow} spell on the crypt prevents the banshee from returning for as long as the spell lasts.",
+										"Reducing the banshee to 0 hit points causes it to discorporate. Patrina's spirit can't rest, however, until she is formally wed to Strahd; the banshee re-forms in her crypt 24 hours later. Casting a {@spell hallow|MOD} spell on the crypt prevents the banshee from returning for as long as the spell lasts.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -27004,7 +27004,7 @@
 												"A skeleton draped in rags lies atop a marble slab in the center of the crypt. Most of the bones appear dusty and neglected, but the skull is well polished."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals that Stefan's skull radiates a faint aura of necromancy magic. As long as the skull remains in the crypt, it will answer up to five questions put to it, as though a {@spell speak with dead} spell had been cast on it. This property recharges each day at dawn. In life, Stefan was neither observant nor well informed. If the skull is questioned about Strahd or Castle Ravenloft, all the information it provides is untrue."
+										"A {@spell detect magic|MOD} spell cast here reveals that Stefan's skull radiates a faint aura of necromancy magic. As long as the skull remains in the crypt, it will answer up to five questions put to it, as though a {@spell speak with dead} spell had been cast on it. This property recharges each day at dawn. In life, Stefan was neither observant nor well informed. If the skull is questioned about Strahd or Castle Ravenloft, all the information it provides is untrue."
 									]
 								},
 								{
@@ -27021,7 +27021,7 @@
 												"A skeleton draped in rags lies atop a marble slab in the center of the crypt. Most of the bones appear dusty and neglected, but the skull is well polished."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals that Intree's skull radiates a faint aura of necromancy magic. As long as the skull remains in the crypt, it will answer up to five questions put to it, as though a {@spell speak with dead} spell had been cast on it. This property recharges each day at dawn. Unlike Stefan Gregorovich in {@area crypt 25|2ec|x}, Intree was well educated and astute. If the skull is questioned about Strahd or the castle, the information it provides is true."
+										"A {@spell detect magic|MOD} spell cast here reveals that Intree's skull radiates a faint aura of necromancy magic. As long as the skull remains in the crypt, it will answer up to five questions put to it, as though a {@spell speak with dead} spell had been cast on it. This property recharges each day at dawn. Unlike Stefan Gregorovich in {@area crypt 25|2ec|x}, Intree was well educated and astute. If the skull is questioned about Strahd or the castle, the information it provides is true."
 									]
 								},
 								{
@@ -27140,7 +27140,7 @@
 											"page": 91,
 											"id": "2fd",
 											"entries": [
-												"A human skeleton (the remains of a dead adventurer) wrapped in bits of studded leather armor lies amid the spikes at the bottom of the pit. A shattered lantern and a rusty {@item crowbar|PHB} lie nearby. Tied to the corpse's leather belt is a {@item Hempen Rope (50 feet)|PHB|50-foot coil of hempen rope}, a {@item dagger|PHB} in a worn scabbard, a pouch containing 25 pp, and a stoppered wooden tube containing a {@item spell scroll} of {@spell magic circle}."
+												"A human skeleton (the remains of a dead adventurer) wrapped in bits of studded leather armor lies amid the spikes at the bottom of the pit. A shattered lantern and a rusty {@item crowbar|PHB} lie nearby. Tied to the corpse's leather belt is a {@item Hempen Rope (50 feet)|PHB|50-foot coil of hempen rope}, a {@item dagger|PHB} in a worn scabbard, a pouch containing 25 pp, and a stoppered wooden tube containing a {@item spell scroll} of {@spell magic circle|MOD}."
 											]
 										}
 									]
@@ -27168,7 +27168,7 @@
 												"This crypt is empty except for two alcoves in the back wall. Above the alcoves are carved the following words: Pass Not These Portals Ye Foolish Mortals"
 											]
 										},
-										"A {@spell detect magic} spell reveals that both alcoves radiate strong auras of conjuration magic.",
+										"A {@spell detect magic|MOD} spell reveals that both alcoves radiate strong auras of conjuration magic.",
 										"Creatures that enter the eastern alcove of this crypt are teleported to the eastern alcove of Strahd's tomb ({@area area K86|31b|x}). Stepping into the western alcove of this crypt has no effect, but any creature that teleports from the western alcove of {@area area K86|31b|x} appears here."
 									]
 								},
@@ -27282,7 +27282,7 @@
 											"page": 92,
 											"id": "30d",
 											"entries": [
-												"The compartment under the slab holds a small, black leather case containing three {@item Spell Scroll||spell scrolls} ({@spell cone of cold}, {@spell fireball}, and {@spell lightning bolt})."
+												"The compartment under the slab holds a small, black leather case containing three {@item Spell Scroll||spell scrolls} ({@spell cone of cold}, {@spell fireball|MOD}, and {@spell lightning bolt})."
 											]
 										}
 									]
@@ -27422,7 +27422,7 @@
 								},
 								"Raising the lever lifts the portcullis at the top of the stairs. Pulling it down lowers the portcullis.",
 								"Lying under the earth near the east wall of the tomb are three {@creature vampire spawn} brides dressed in soiled gowns and wearing dirt-encrusted jewelry (see \"Treasure\" below). They rise to attack anyone who approaches Strahd's coffin.",
-								"A {@spell detect magic} spell reveals that the western and eastern alcoves radiate strong auras of conjuration magic. The central alcove is nonmagical.",
+								"A {@spell detect magic|MOD} spell reveals that the western and eastern alcoves radiate strong auras of conjuration magic. The central alcove is nonmagical.",
 								"Creatures that enter the western alcove are instantly teleported to the western alcove of {@area crypt 32|2ff|x} in {@area area K84|2ab|x}. Stepping into the eastern alcove has no effect, but any creature that teleports from the eastern alcove of crypt 32 appears here.",
 								{
 									"type": "entries",
@@ -27961,7 +27961,7 @@
 										"Until recently, the church was protected from Strahd's depredations by the bones of St. Andral, which were sealed in a crypt beneath the church's main altar. But now the church is at risk because someone broke into the crypt a few nights ago and stole the bones. Until recently, Father Lucian was the only person in Vallaki who knew about the bones, but he recalls mentioning them to Yeska over a month ago to put the fearful boy at ease. After the bones were stolen, Father Lucian asked Yeska if he told anyone else about the bones. The boy nodded but wouldn't divulge a name.",
 										"The culprit is {@creature Milivoj|CoS}, whom Father Lucian correctly suspects. But the priest has been reluctant to confront {@creature Milivoj|CoS} because the lad is so temperamental. Father Lucian has not reported the theft for fear of the distress that the news might cause, and he doesn't want to ruin the burgomaster's festival. If the party includes a good-aligned cleric or paladin, Father Lucian mentions the theft in the hope that the characters can provide assistance.",
 										"St. Andral's crypt is a 10-foot-square, 5-foot high chamber beneath the chapel. To reach the crypt, {@creature Milivoj|CoS} used his shovel to pry up the chapel floorboards. (The boards have since been replaced.) If one of the characters confronts {@creature Milivoj|CoS} and succeeds on a {@dc 10} Charisma ({@skill Intimidation}) check, he admits that Yeska told him about the bones. He also admits to passing along the information to {@creature Henrik van der Voort|CoS}, the local coffin maker ({@area area N6|3cf|x}), and to stealing the bones for Henrik in return for money to help feed his younger sisters and brothers.",
-										"The theft of the bones has left the church vulnerable to attack by Strahd's minions (see \"{@area St. Andral's Feast|40e|x}\" in the \"{@area Special Events|406|x}\" section at the end of this chapter). If the bones are returned to their resting place, St. Andral's church once again becomes hallowed ground, as though the building was protected by a {@spell hallow} spell."
+										"The theft of the bones has left the church vulnerable to attack by Strahd's minions (see \"{@area St. Andral's Feast|40e|x}\" in the \"{@area Special Events|406|x}\" section at the end of this chapter). If the bones are returned to their resting place, St. Andral's church once again becomes hallowed ground, as though the building was protected by a {@spell hallow|MOD} spell."
 									]
 								}
 							]
@@ -29500,7 +29500,7 @@
 											"page": 105,
 											"id": "363",
 											"entries": [
-												"The baron's miserable son, {@creature Victor Vallakovich|CoS} (NE male human {@creature mage}), has confined himself to the attic ({@area area N3t|394|x}), where he is content to avoid the unwanted attention of his mother and the disapproving glares of his father. Years ago, Victor found an old spellbook in the mansion's library and used it to teach himself magic. He has been busy constructing a {@spell teleportation circle} in the hope of escaping Barovia and leaving his parents to their doom."
+												"The baron's miserable son, {@creature Victor Vallakovich|CoS} (NE male human {@creature mage}), has confined himself to the attic ({@area area N3t|394|x}), where he is content to avoid the unwanted attention of his mother and the disapproving glares of his father. Years ago, Victor found an old spellbook in the mansion's library and used it to teach himself magic. He has been busy constructing a {@spell teleportation circle|MOD} in the hope of escaping Barovia and leaving his parents to their doom."
 											]
 										}
 									]
@@ -29833,7 +29833,7 @@
 											"page": 108,
 											"id": "38a",
 											"entries": [
-												"A {@spell detect magic} spell reveals that the gilded mirror on the wall radiates an aura of conjuration magic. None of the mansion's current occupants are aware of this fact, because the mirror's magic hasn't been used in generations. Casting an {@spell identify} spell on the mirror reveals that an assassin's ghost is magically bound to it. The spell also reveals the forgotten rhyme needed to summon the ghost:",
+												"A {@spell detect magic|MOD} spell reveals that the gilded mirror on the wall radiates an aura of conjuration magic. None of the mansion's current occupants are aware of this fact, because the mirror's magic hasn't been used in generations. Casting an {@spell identify|MOD} spell on the mirror reveals that an assassin's ghost is magically bound to it. The spell also reveals the forgotten rhyme needed to summon the ghost:",
 												{
 													"type": "inset",
 													"id": "38b",
@@ -29944,7 +29944,7 @@
 												"Someone has carved a large skull into this door. Hanging from the doorknob is a wooden sign that reads \"ALL IS NOT WELL!\" You hear a young man's voice beyond."
 											]
 										},
-										"Anyone who inspects the carving and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check notices a small, nearly invisible glyph etched into the skull's forehead. This is a {@spell glyph of warding} ({@dice 5d8} lightning damage) that triggers if anyone other than Victor opens the door.",
+										"Anyone who inspects the carving and succeeds on a {@dc 14} Intelligence ({@skill Investigation}) check notices a small, nearly invisible glyph etched into the skull's forehead. This is a {@spell glyph of warding|MOD} ({@dice 5d8} lightning damage) that triggers if anyone other than Victor opens the door.",
 										"The voice belongs to Victor. He is reading aloud from his spellbook. Anyone who listens at the door and succeeds on a {@dc 14} Intelligence ({@skill Arcana}) check can tell he's badly pronouncing some kind of teleportation spell.",
 										"If the characters open the door, read:",
 										{
@@ -29954,7 +29954,7 @@
 												"Someone has taken old, mismatched furniture and created a study is this dusty, lamplit chamber. Tables are strewn with pieces of parchment, on which strange diagrams are drawn, and a freestanding bookshelf holds a collection of bones. A dusty rug covers the floor in front of a pine box, on which lounges a skeletal cat. Several more skeletal cats skulk about. Most unnerving of all is the sight of three small children standing with their backs to you in the northeast corner of the room."
 											]
 										},
-										"If the characters trigger the {@spell glyph of warding} or otherwise announce their arrival, Victor casts a {@spell greater invisibility} spell on himself and hides in a corner. Otherwise, he's visible. If the characters can see Victor, read:",
+										"If the characters trigger the {@spell glyph of warding|MOD} or otherwise announce their arrival, Victor casts a {@spell greater invisibility} spell on himself and hides in a corner. Otherwise, he's visible. If the characters can see Victor, read:",
 										{
 											"type": "insetReadaloud",
 											"id": "397",
@@ -29965,7 +29965,7 @@
 										"Victor found a spellbook in his father's library and is using it to teach himself the art of spellcasting. Only recently has he been able to decipher some of its high-level spells. He's a weird, awkward, and off-putting fellow who is dangerous only if threatened.",
 										"For practice and for fun, Victor dug up some old cat bones behind the Wachter estate (see {@area area N4|39a|x}) and animated them, creating six cat skeletons (use the {@creature cat} stat block, but give them {@sense darkvision} out to a range of 60 feet and immunity to poison damage, {@condition exhaustion}, and the {@condition poisoned} condition). The skeletons attack only when Victor commands them to.",
 										"The \"children\" standing in the corner are painted wooden dolls dressed in clothing that Victor wore as a child. He pretends they are his disobedient pupils.",
-										"The sheets of parchment are covered with elaborate diagrams of teleportation circles. Victor drew them in an effort to learn the {@spell teleportation circle} spell, which he's still trying to master (see \"Teleportation Circle\" below).",
+										"The sheets of parchment are covered with elaborate diagrams of teleportation circles. Victor drew them in an effort to learn the {@spell teleportation circle|MOD} spell, which he's still trying to master (see \"Teleportation Circle\" below).",
 										"The trunk contains several bolts of silk cloth, needles and thread, and a half-finished wizard's robe. Victor started to make the robe for himself but found the work tedious and stopped.",
 										{
 											"type": "entries",
@@ -29973,9 +29973,9 @@
 											"page": 109,
 											"id": "398",
 											"entries": [
-												"Victor's spellbook contains incomplete text for a {@spell teleportation circle} spell, along with the sigil sequences of three permanent teleportation circles, the locations of which aren't described. There's not enough text to prepare the spell properly, but that hasn't stopped Victor from trying to learn to cast it.",
-												"Victor recently inscribed his own version of a teleportation circle on the floor. It's hidden under the rug so that his parents don't find it. In the past couple of weeks, Victor has managed to imbue the circle with magic, but he failed to account for several factors. His circle doesn't fade after use, nor does it function like the {@spell teleportation circle} spell. If the circle is used in the casting of a {@spell teleportation circle} spell, whether the actual spell or Victor's version of it, any creature standing on the circle when the spell is cast takes {@dice 3d10} force damage and isn't teleported anywhere. If this damage reduces the creature to 0 hit points, the creature is disintegrated. Any character who studies the circle and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check realizes that Victor's circle is horribly flawed and potentially deadly when used.",
-												"Victor has tested his circle on two reluctant servants (compelled by his {@spell suggestion} spell), in both cases linking his circle to one of the other circles whose sigils are in his spellbook. Each servant was torn apart before Victor's eyes before vanishing in a flash of purple light. Victor doesn't know how to fix the circle but plans to make more modifications to it before testing it again."
+												"Victor's spellbook contains incomplete text for a {@spell teleportation circle|MOD} spell, along with the sigil sequences of three permanent teleportation circles, the locations of which aren't described. There's not enough text to prepare the spell properly, but that hasn't stopped Victor from trying to learn to cast it.",
+												"Victor recently inscribed his own version of a teleportation circle on the floor. It's hidden under the rug so that his parents don't find it. In the past couple of weeks, Victor has managed to imbue the circle with magic, but he failed to account for several factors. His circle doesn't fade after use, nor does it function like the {@spell teleportation circle|MOD} spell. If the circle is used in the casting of a {@spell teleportation circle|MOD} spell, whether the actual spell or Victor's version of it, any creature standing on the circle when the spell is cast takes {@dice 3d10} force damage and isn't teleported anywhere. If this damage reduces the creature to 0 hit points, the creature is disintegrated. Any character who studies the circle and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check realizes that Victor's circle is horribly flawed and potentially deadly when used.",
+												"Victor has tested his circle on two reluctant servants (compelled by his {@spell suggestion|MOD} spell), in both cases linking his circle to one of the other circles whose sigils are in his spellbook. Each servant was torn apart before Victor's eyes before vanishing in a flash of purple light. Victor doesn't know how to fix the circle but plans to make more modifications to it before testing it again."
 											]
 										},
 										{
@@ -29984,7 +29984,7 @@
 											"page": 110,
 											"id": "399",
 											"entries": [
-												"Victor's spellbook contains all the spells Victor has prepared (see the {@creature mage} stat block in the {@book Monster Manual|MM}) as well as the following spells: {@spell animate dead}, {@spell blight}, {@spell cloudkill}, {@spell darkvision}, {@spell glyph of warding}, {@spell levitate}, {@spell remove curse}, and {@spell thunderwave}."
+												"Victor's spellbook contains all the spells Victor has prepared (see the {@creature mage} stat block in the {@book Monster Manual|MM}) as well as the following spells: {@spell animate dead}, {@spell blight}, {@spell cloudkill}, {@spell darkvision|MOD}, {@spell glyph of warding|MOD}, {@spell levitate|MOD}, {@spell remove curse}, and {@spell thunderwave|MOD}."
 											]
 										}
 									]
@@ -30651,7 +30651,7 @@
 													"width": 1000,
 													"height": 819
 												},
-												"Another secret of Fiona's is that she sleeps with the corpse of her dead husband, Nikolai, who died of sickness nearly three years ago and whom Fiona cherished. Lady Wachter casts {@spell gentle repose} spells on the corpse to keep it from deteriorating.",
+												"Another secret of Fiona's is that she sleeps with the corpse of her dead husband, Nikolai, who died of sickness nearly three years ago and whom Fiona cherished. Lady Wachter casts {@spell gentle repose|MOD} spells on the corpse to keep it from deteriorating.",
 												"If the characters come to Wachterhaus looking for help to overthrow the burgomaster, Lady Wachter is all ears and suggests they start by killing the baron's evil henchman, {@creature Izek Strazni|CoS}. She's happy to take care of the rest. If they come looking for a way to defeat Strahd, Lady Wachter turns them away, stating in no uncertain terms that she is not, nor ever will be, Strahd's enemy.",
 												"Lady Wachter has a different list of prepared spells from that of the {@creature priest} in the {@book Monster Manual|MM}:",
 												{
@@ -30664,7 +30664,7 @@
 															"items": [
 																"Cantrips (at will): {@spell light}, {@spell mending}, {@spell thaumaturgy}",
 																"1st level (4 slots): {@spell command}, {@spell purify food and drink}, {@spell sanctuary}",
-																"2nd level (3 slots): {@spell augury}, {@spell gentle repose}, {@spell hold person}",
+																"2nd level (3 slots): {@spell augury|MOD}, {@spell gentle repose|MOD}, {@spell hold person}",
 																"3rd level (2 slots): {@spell animate dead}, {@spell create food and water}"
 															]
 														}
@@ -30908,7 +30908,7 @@
 												"Scurrying away from you on all fours is a young woman in a soiled nightgown. She leaps onto the bed and hisses like a cat. \"Little kitty doesn't know you!\" she shouts. \"Little kitty doesn't like the smell of you!\""
 											]
 										},
-										"The young woman is {@creature Stella Wachter|CoS} (CG female human {@creature commoner}), Lady Wachter's insane daughter. A {@spell greater restoration} spell rids her of the madness that makes her think she's a cat. If she is cured of her madness, she blames her mother for treating her horribly and using her as a pawn to seize control of the town. Stella knows none of her mother's secrets, apart from her mother's desire to overthrow the burgomaster. Stella has nothing kind to say about the burgomaster or his son, Victor, whose very name makes her cringe. With her wits restored, Stella feels she has no one in Vallaki she can count on. She latches onto any character who is kind to her. If the party takes her to St. Andral's church ({@area area N1|330|x}), Father Lucian offers to look after her, and she agrees to stay with him."
+										"The young woman is {@creature Stella Wachter|CoS} (CG female human {@creature commoner}), Lady Wachter's insane daughter. A {@spell greater restoration|MOD} spell rids her of the madness that makes her think she's a cat. If she is cured of her madness, she blames her mother for treating her horribly and using her as a pawn to seize control of the town. Stella knows none of her mother's secrets, apart from her mother's desire to overthrow the burgomaster. Stella has nothing kind to say about the burgomaster or his son, Victor, whose very name makes her cringe. With her wits restored, Stella feels she has no one in Vallaki she can count on. She latches onto any character who is kind to her. If the party takes her to St. Andral's church ({@area area N1|330|x}), Father Lucian offers to look after her, and she agrees to stay with him."
 									]
 								},
 								{
@@ -30926,7 +30926,7 @@
 												"Wood paneling covers the walls of the room. A closet and a framed mirror flank a curtained window to the south. To the north, a wide, canopied bed lies pinned between matching end tables with oil lamps. Stretched out on one side of the bed is a man dressed in black, his eyes each covered with a copper piece. He bears a striking resemblance to the father in the painting."
 											]
 										},
-										"Lady Wachter's husband, Nikolai, lies in his bed, impeccably dressed, quite deceased, and under the effect of the {@spell gentle repose} spell. Nothing of value is on him.",
+										"Lady Wachter's husband, Nikolai, lies in his bed, impeccably dressed, quite deceased, and under the effect of the {@spell gentle repose|MOD} spell. Nothing of value is on him.",
 										"The closet contains shelves of fancy footwear and many fine garments, including a black ceremonial robe with a hood (similar to the ones worn by the cult fanatics in {@area area N4t|3c7|x}). On a high shelf rests a locked iron chest. Lady Wachter hides the key to the chest on a tiny hook in the fireplace, under the mantel. A character who takes a minute to search the fireplace finds the key with a successful {@dc 10} Wisdom ({@skill Perception}) check. Use of the key disables a poison needle trap hidden in the lock (see \"{@book Sample Traps|DMG|5|Sample Traps}\" in chapter 5, \"Adventure Environments,\" of the {@book Dungeon Master's Guide|DMG}). A creature that triggers the trap and fails the saving throw against the needle's poison falls {@condition unconscious} for 1 hour instead of being {@condition poisoned} for 1 hour.",
 										"The iron chest is lined with thin sheets of lead and contains the bones of Leo Dilisnya, an enemy of the Wachter family. Leo was one of the soldiers who betrayed and murdered Strahd on the day of Sergei and Tatyana's wedding. He escaped from Castle Ravenloft, only to be hunted down and killed by the vampire Strahd. The Wachters keep his bones under lock and key so that Leo can't be raised from the dead."
 									]
@@ -32259,7 +32259,7 @@
 											"page": 121,
 											"id": "3ef",
 											"entries": [
-												"Kasimir wears a {@item ring of warmth} and has a leather-bound spellbook containing all the spells he has prepared (see {@area appendix D|786|x}) plus the following spells: {@spell arcane lock}, {@spell comprehend languages}, {@spell hold person}, {@spell identify}, {@spell locate object}, {@spell nondetection}, {@spell polymorph}, {@spell protection from evil and good}, and {@spell wall of stone}."
+												"Kasimir wears a {@item ring of warmth} and has a leather-bound spellbook containing all the spells he has prepared (see {@area appendix D|786|x}) plus the following spells: {@spell arcane lock|MOD}, {@spell comprehend languages|MOD}, {@spell hold person}, {@spell identify|MOD}, {@spell locate object}, {@spell nondetection|MOD}, {@spell polymorph|MOD}, {@spell protection from extraplanar beings|MOD}, and {@spell wall of stone}."
 											]
 										}
 									]
@@ -32687,7 +32687,7 @@
 									]
 								},
 								"Baking in the oven are a dozen dream pastries. {@creature Morgantha|CoS} checks on them every 10 minutes. The staircase curls up to area O2.",
-								"The barrel holds glistening, greenish-black demon ichor. {@creature Morgantha|CoS} can use the barrel as a font for a {@spell scrying} spell. She can also knock on the barrel three times as an action to summon a {@creature dretch}. The demon crawls out of the barrel at the end of {@creature Morgantha|CoS}'s turn and obeys the night hag's commands for 1 hour, after which it dissolves into a pool of ichor. {@creature Morgantha|CoS} can summon up to nine dretches in this manner before the ichor is gone.",
+								"The barrel holds glistening, greenish-black demon ichor. {@creature Morgantha|CoS} can use the barrel as a font for a {@spell scrying|MOD} spell. She can also knock on the barrel three times as an action to summon a {@creature dretch}. The demon crawls out of the barrel at the end of {@creature Morgantha|CoS}'s turn and obeys the night hag's commands for 1 hour, after which it dissolves into a pool of ichor. {@creature Morgantha|CoS} can summon up to nine dretches in this manner before the ichor is gone.",
 								"{@creature Morgantha|CoS}'s cabinet contains wooden bowls full of herbs and baking ingredients, including flour, sugar, and several gourds of powdered bone. Hanging on the inside of the cabinet doors are a dozen locks of hair. Amid various concoctions are three small, labeled containers that hold elixirs. The first elixir, labeled \"Youth,\" is a golden syrup that magically makes the imbiber appear younger and more attractive for 24 hours. The second elixir, labeled \"Laughter,\" is a nonmagical red tea that infects the imbiber with cackle fever (see \"{@book Diseases|DMG|8|Diseases}\" in chapter 8, \"Running the Game,\" of the {@book Dungeon Master's Guide|DMG}). The third elixir, a greenish milky liquid labeled \"Mother's Milk,\" is actually a dose of {@item pale tincture} (see \"{@book Poisons|DMG|8|Poisons}\" in chapter 8 of the {@book Dungeon Master's Guide|DMG}).",
 								"The chicken coop contains three chickens, a rooster, and a few laid eggs.",
 								"The wooden trunk has tiny holes bored into its lid and contains a hundred croaking {@creature Frog||toads}. Several toads escape if the lid is lifted, but they are harmless.",
@@ -33979,7 +33979,7 @@
 									]
 								},
 								"The fog makes it hard to see the dragon's features from a distance, but close inspection reveals that it's a silver dragon of noble bearing, its spiny frill cracked and broken in many places. The statue is 10 feet tall but looks much more imposing perched on the granite block.",
-								"If scrutinized with a {@spell detect magic} spell, the statue radiates an aura of evocation magic. The dragon statue used to breathe a cone of cold as part of a magic trap, but the trap no longer works (see area Q2)."
+								"If scrutinized with a {@spell detect magic|MOD} spell, the statue radiates an aura of evocation magic. The dragon statue used to breathe a cone of cold as part of a magic trap, but the trap no longer works (see area Q2)."
 							]
 						},
 						{
@@ -34209,7 +34209,7 @@
 										"Five sets of wooden doors lead to this hall. The doors in the northeast corner hang open. A pair of leaded glass doors, their panes cracked and broken, stand open between panels of stained glass set into the east wall. These panels depict silver dragons in flight. Beyond the glass doors lies a dark, misty room that appears to be a chapel."
 									]
 								},
-								"A {@spell continual flame} spell was cast on the crystal chandelier long ago and has never been dispelled. The knight statues are lifelike but inanimate."
+								"A {@spell continual flame|MOD} spell was cast on the crystal chandelier long ago and has never been dispelled. The knight statues are lifelike but inanimate."
 							]
 						},
 						{
@@ -34477,7 +34477,7 @@
 									]
 								},
 								"The ceiling in the hall is 20 feet high. The wooden doors to {@area areas Q27|46c|x} and {@area Q28|46f|x} are locked, requiring a successful {@dc 20} Strength check to break down. The 10-foot squares in front of the doors (marked T on the {@area map|42a|x}) are trapped. When a character enters one of these squares, a floor-to-ceiling {@spell wall of stone} (created by the spell of the same name) magically appears across the opening on the south wall. At the same time, the {@creature Phantom Warrior|CoS|phantom warriors} in areas Q27 and Q28 rush through the doors (which can be freely opened from their side) and attack.",
-								"The wall of stone vanishes after 10 minutes, at which time the trap resets. Characters who cast a {@spell detect magic} spell in the hall can perceive hazy auras of evocation magic in front of the doors."
+								"The wall of stone vanishes after 10 minutes, at which time the trap resets. Characters who cast a {@spell detect magic|MOD} spell in the hall can perceive hazy auras of evocation magic in front of the doors."
 							]
 						},
 						{
@@ -35595,7 +35595,7 @@
 												"Sir Godfrey is a 16th-level spellcaster. His spellcasting ability is Wisdom (spell save {@dc 14}). Sir Godfrey has the following paladin spells prepared:",
 												"1st level (4 slots): {@spell command}, {@spell divine favor}, {@spell thunderous smite}",
 												"2nd level (3 slots): {@spell branding smite}, {@spell magic weapon}",
-												"3rd level (3 slots): {@spell blinding smite}, {@spell dispel magic}",
+												"3rd level (3 slots): {@spell blinding smite}, {@spell dispel magic|MOD}",
 												"4th level (2 slots): {@spell staggering smite}"
 											]
 										}
@@ -35711,7 +35711,7 @@
 												"The picture shows the mansion in better days, under clear winter skies with snow-capped mountains in the background. The top of the chapel tower glows like a silver beacon."
 											]
 										},
-										"The picture radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic} spell, but the aura is weak. If the characters repair the picture using a {@spell mending} cantrip, read:",
+										"The picture radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic|MOD} spell, but the aura is weak. If the characters repair the picture using a {@spell mending} cantrip, read:",
 										{
 											"type": "insetReadaloud",
 											"id": "495",
@@ -35779,7 +35779,7 @@
 										"Perched on the rooftop overlooking the parapet is a silver-plated gargoyle shaped like a dragon wyrmling."
 									]
 								},
-								"The silver dragon wyrmling statue is 10 feet above the parapet and has a {@spell magic mouth} spell cast on it. When a character passes in front of it, the spell is activated, and the wyrmling whispers the following short verse in the Common tongue:",
+								"The silver dragon wyrmling statue is 10 feet above the parapet and has a {@spell magic mouth|MOD} spell cast on it. When a character passes in front of it, the spell is activated, and the wyrmling whispers the following short verse in the Common tongue:",
 								"{@i When the dragon dreams its dream}",
 								"{@i Within its rightful tomb,}",
 								"{@i The light of Argynvost will beam}",
@@ -37741,7 +37741,7 @@
 								"{@creature The Abbot|CoS} is a {@creature deva} in disguise (see {@area appendix D|745|x}, as well as \"{@area Something Old|525|x}\" in the \"Special Events\" section at the end of this chapter). He wears a holy symbol of the Morninglord around his neck. The woman in the tattered red gown is {@creature Vasilka|CoS}, a {@creature flesh golem} that has been exquisitely put together to serve as Strahd's bride. Characters within 5 feet of {@creature Vasilka|CoS} can see the seams in her powdered skin where disparate body parts stolen from Krezkite graves have been carefully stitched together.",
 								"{@creature The Abbot|CoS} is teaching {@creature Vasilka|CoS} the finer points of etiquette. He also intends to teach her how to dance. {@creature Vasilka|CoS} obeys his every command. She can't speak but lets loose an unholy scream if harmed. If driven berserk, she fights until {@creature the Abbot|CoS} reasserts control or until she is destroyed. She has the supernatural strength of a typical flesh golem despite her smaller size.",
 								"{@creature The Abbot|CoS} has no desire to harm the characters. He knows that Strahd has brought them to Barovia for a reason and doesn't want to thwart Strahd's plans for them. His calm, pleasant demeanor changes if they become hostile or if they threaten {@creature Vasilka|CoS}. He sheds his disguise and assumes his true angelic form, hoping that sight is enough to make them back down.",
-								"{@creature The Abbot|CoS} would like to find a proper bridal gown for {@creature Vasilka|CoS}. If the characters seem friendly, he asks them for help in locating one. In exchange, he offers his magic, agreeing to cast {@spell raise dead} up to three times on their behalf, or give them each the benefit of his healing touch. If they decline to help or behave rudely, he orders them to leave the abbey at once, attacking them if they refuse and doing his utmost to keep {@creature Vasilka|CoS} safe.",
+								"{@creature The Abbot|CoS} would like to find a proper bridal gown for {@creature Vasilka|CoS}. If the characters seem friendly, he asks them for help in locating one. In exchange, he offers his magic, agreeing to cast {@spell raise dead|MOD} up to three times on their behalf, or give them each the benefit of his healing touch. If they decline to help or behave rudely, he orders them to leave the abbey at once, attacking them if they refuse and doing his utmost to keep {@creature Vasilka|CoS} safe.",
 								"The music comes from upstairs ({@area area S17|50b|x}). The stone staircase leads down to the wine cellar ({@area area S16|508|x}). The wooden stairs climb to the loft and belfry (area S17).",
 								"The stew pot in the fireplace contains several gallons of hot turnip and rabbit soup, intended for the mongrelfolk imprisoned in {@area areas S12c|4e6|x} and {@area S15|4f4|x}.",
 								{
@@ -37981,7 +37981,7 @@
 									"page": 152,
 									"id": "50a",
 									"entries": [
-										"Among the wine bottles on the rack is one with no stopper and a label that reads \"Champagne du le Stomp.\" It contains a rolled-up {@item spell scroll} of {@spell heroes' feast}."
+										"Among the wine bottles on the rack is one with no stopper and a label that reads \"Champagne du le Stomp.\" It contains a rolled-up {@item spell scroll} of {@spell heroes' feast|MOD}."
 									]
 								}
 							]
@@ -38203,7 +38203,7 @@
 									]
 								},
 								"If the characters approach the {@creature raven}, it flies to the shoulder of the nearest scarecrow in the garden ({@area area S9|4da|x}).",
-								"A character who kills the raven is cursed. While cursed, the character has disadvantage on all attack rolls and ability checks. A {@spell greater restoration} spell, a {@spell remove curse} spell, or a similar effect ends the curse."
+								"A character who kills the raven is cursed. While cursed, the character has disadvantage on all attack rolls and ability checks. A {@spell greater restoration|MOD} spell, a {@spell remove curse} spell, or a similar effect ends the curse."
 							]
 						}
 					]
@@ -38223,7 +38223,7 @@
 							"entries": [
 								"This event can occur if the characters don't or can't raise the burgomaster's son, Ilya, from the dead.",
 								"If alive, {@creature the Abbot|CoS} learns that Ilya died recently and, in his human guise, visits the burgomaster's cottage. If one or more characters are staying there, they hear a knock at the door. Without bothering to introduce himself, {@creature the Abbot|CoS} tells the burgomaster and his wife that he wants to raise their son from the dead. He claims that the \"gods of light\" want the Krezkov bloodline restored.",
-								"The characters can try to interfere in the raising of Ilya Krezkov. Otherwise, the burgomaster digs up his son's corpse. Without needing the requisite material components, {@creature the Abbot|CoS} casts a {@spell raise dead}, returning Ilya to life with 1 hit point. Anna Krezkova praises {@creature the Abbot|CoS} and Saint Markovia for this generous act before tending to her son. The burgomaster, his grief dispelled, fears that he has misjudged {@creature the Abbot|CoS} and has no way to repay him for this supreme act of kindness.",
+								"The characters can try to interfere in the raising of Ilya Krezkov. Otherwise, the burgomaster digs up his son's corpse. Without needing the requisite material components, {@creature the Abbot|CoS} casts a {@spell raise dead|MOD}, returning Ilya to life with 1 hit point. Anna Krezkova praises {@creature the Abbot|CoS} and Saint Markovia for this generous act before tending to her son. The burgomaster, his grief dispelled, fears that he has misjudged {@creature the Abbot|CoS} and has no way to repay him for this supreme act of kindness.",
 								{
 									"type": "entries",
 									"name": "Development",
@@ -38684,7 +38684,7 @@
 							"id": "535",
 							"entries": [
 								"A curtain of green flame fills the eastern archway of the gatehouse. Any creature that enters the curtain for the first time on a turn or starts its turn in the green flame takes 33 ({@dice 6d10}) fire damage.",
-								"A successful casting of {@spell dispel magic} ({@dc 16}) suppresses the curtain for 1 minute. The curtain is also suppressed within an {@spell antimagic field}."
+								"A successful casting of {@spell dispel magic|MOD} ({@dc 16}) suppresses the curtain for 1 minute. The curtain is also suppressed within an {@spell antimagic field}."
 							]
 						},
 						{
@@ -39371,7 +39371,7 @@
 									]
 								},
 								"{@creature Baba Lysaga|CoS} (see {@area appendix D|75d|x}) is inside her hut unless she has been drawn forth by activity elsewhere. The squawks of the birds are music to her ears, but the noise makes it impossible for her to hear anyone approaching. Only the howling of the skulls in {@area area U2|554|x} or sounds of combat nearby are loud enough to be heard over the squawking.",
-								"Inside each cage is a {@creature swarm of ravens} that fiercely attacks {@creature Baba Lysaga|CoS} and her {@creature Scarecrow||scarecrows} if released. Each cage is held shut by one of {@creature Baba Lysaga|CoS}'s {@spell arcane lock} spells, and opening it requires a {@spell knock} spell or a successful {@dc 20} Strength check. A character can also pick the lock with thieves' tools and a successful {@dc 20} Dexterity check.",
+								"Inside each cage is a {@creature swarm of ravens} that fiercely attacks {@creature Baba Lysaga|CoS} and her {@creature Scarecrow||scarecrows} if released. Each cage is held shut by one of {@creature Baba Lysaga|CoS}'s {@spell arcane lock|MOD} spells, and opening it requires a {@spell knock|MOD} spell or a successful {@dc 20} Strength check. A character can also pick the lock with thieves' tools and a successful {@dc 20} Dexterity check.",
 								{
 									"type": "entries",
 									"name": "Giant Skull",
@@ -39394,7 +39394,7 @@
 												"The hut is fifteen feet on a side and packed with old furniture, including a wooden cot, a wicker cabinet, a slender wardrobe, a wooden table, a stool, a barrel-topped wooden chest reinforced with brass bands, and an iron tub stained with blood. In the middle of the room is a ghastly wooden crib with a small, angelic child sitting in it. All the furnishings except for the crib are bolted to the floor. Beneath the crib, green light seeps up through cracks between the rotting floorboards."
 											]
 										},
-										"The child and the crib are illusions created by {@creature Baba Lysaga|CoS} using a {@spell programmed illusion} spell. {@creature Baba Lysaga|CoS} refers to the child as \"Strahd\" and created the illusion out of madness, because she considers herself a protective mother.",
+										"The child and the crib are illusions created by {@creature Baba Lysaga|CoS} using a {@spell programmed illusion|MOD} spell. {@creature Baba Lysaga|CoS} refers to the child as \"Strahd\" and created the illusion out of madness, because she considers herself a protective mother.",
 										"Beneath the hut's rotting floorboards is a 3-foot-deep cavity containing the magic, green-glowing gem that {@creature Baba Lysaga|CoS} took from the Wizard of the Wines winery. This gem animates the hut (see \"{@area The Creeping Hut|56d|x}\" in the \"Special Events\" section below). The floorboards can be ripped up or smashed with a successful {@dc 14} Strength check. Characters can also break through the floor by dealing 10 damage to it. The hut doesn't give up the gemstone easily, however (see \"{@area Baba Lysaga's Creeping Hut|753|x}\" in appendix D). If the gem is destroyed or removed from the cavity, the hut becomes {@condition incapacitated}.",
 										"{@creature Baba Lysaga|CoS} keeps soiled robes in the wardrobe and assorted spell components in the wicker cabinet. The tub is where she ritually bathes in blood to prevent aging (see \"{@area Gifts of Mother Night|75d|x}\" in the \"{@creature Baba Lysaga|CoS}\" section in {@area appendix D|75d|x}). If the characters approach the hut at an appropriate time without being noticed, they can see {@creature Baba Lysaga|CoS} bathing."
 									]
@@ -39405,14 +39405,14 @@
 									"page": 163,
 									"id": "561",
 									"entries": [
-										"The wooden chest in the hut is protected by a {@spell glyph of warding} that requires a successful {@dc 17} Intelligence ({@skill Investigation}) check to find. The glyph deals {@dice 5d8} thunder damage when triggered. Opening the lid releases four {@creature Crawling Claw||crawling claws} that fight until destroyed. Also contained in the chest are various items that {@creature Baba Lysaga|CoS} has taken from dead adventurers over the years:",
+										"The wooden chest in the hut is protected by a {@spell glyph of warding|MOD} that requires a successful {@dc 17} Intelligence ({@skill Investigation}) check to find. The glyph deals {@dice 5d8} thunder damage when triggered. Opening the lid releases four {@creature Crawling Claw||crawling claws} that fight until destroyed. Also contained in the chest are various items that {@creature Baba Lysaga|CoS} has taken from dead adventurers over the years:",
 										{
 											"type": "list",
 											"items": [
 												"1,300 gp",
 												"Five 500 gp gemstones",
 												"A vial containing {@item oil of sharpness}",
-												"Two {@item Spell Scroll||spell scrolls} ({@spell mass cure wounds} and {@spell revivify})",
+												"Two {@item Spell Scroll||spell scrolls} ({@spell mass cure wounds} and {@spell revivify|MOD})",
 												"A pouch containing ten {@item +1 Sling Bullet||+1 sling bullets}",
 												"A set of {@item pipes of haunting}",
 												"A {@item Stone of Good Luck||stone of good luck (luckstone)}"
@@ -39664,7 +39664,7 @@
 										"Under layers of mud, this wagon sports a fresh coat of purple paint, and its wheels have fancy gold trim. A brass lantern hangs from each corner, and red drapes cover a tombstone-shaped window on each side. A steel padlock secures the back door, hanging from which is a cheap wooden sign that reads, \"Keep out!\""
 									]
 								},
-								"The wagon radiates an aura of conjuration magic if it is scrutinized with a {@spell detect magic} spell. A character who casts an {@spell identify} spell on the wagon learns the command words needed to operate it.",
+								"The wagon radiates an aura of conjuration magic if it is scrutinized with a {@spell detect magic|MOD} spell. A character who casts an {@spell identify|MOD} spell on the wagon learns the command words needed to operate it.",
 								{
 									"type": "gallery",
 									"images": [
@@ -41353,7 +41353,7 @@
 										"Something moves behind the eastern wine rack. Through the holes, you glimpse a half dozen humanoid figures, one with a full rack of antlers. You hear a gravelly voice mutter the words of a spell."
 									]
 								},
-								"On his first turn, from behind the wine rack, the druid casts a {@spell thunderwave} spell, which shatters {@dice 1d20 + 10} of the wine bottles as it resounds throughout the cellar. The druid then orders the needle blights to attack.",
+								"On his first turn, from behind the wine rack, the druid casts a {@spell thunderwave|MOD} spell, which shatters {@dice 1d20 + 10} of the wine bottles as it resounds throughout the cellar. The druid then orders the needle blights to attack.",
 								"The cellar gets markedly colder the closer one gets to the north wall. Against that wall in the eastern portion of the cellar rest three frosty barrels containing {@recipe Purple Grapemash No. 3|HFFotM}, a fact that is emblazoned on each barrel's side. A single bottle of {@recipe Purple Grapemash No. 3|HFFotM} lies on the flagstone floor in the western half of the cellar.",
 								"The wine rack in the eastern half of the cellar holds forty bottles, the labels of which show that the wine is the winery's Red Dragon Crush.",
 								"A secret door between the two halves of the wine cellar can be pushed open to reveal a freezing cold passageway (area W15)."
@@ -42749,7 +42749,7 @@
 									]
 								},
 								"An {@creature arcanaloth} named Neferon guards this temple from within the hollow head of the great statue (area X5a) and attacks characters on sight with its longer-ranged spells. Thanks to its {@sense truesight}, the arcanaloth can see the {@condition invisible} and can see through magical darkness. Characters can't see Neferon unless they can penetrate the magical darkness that envelops the statue's face and head.",
-								"Once the arcanaloth begins casting spells, the three {@creature Flameskull||flameskulls} in {@area area X17|604|x} take up positions behind the arrow slits that overlook the temple and cast {@spell magic missile} and {@spell fireball} spells at characters they can see.",
+								"Once the arcanaloth begins casting spells, the three {@creature Flameskull||flameskulls} in {@area area X17|604|x} take up positions behind the arrow slits that overlook the temple and cast {@spell magic missile|MOD} and {@spell fireball|MOD} spells at characters they can see.",
 								"The temple ceiling is 60 feet high. Wide, black marble staircases ascend 30 feet to the southern balcony ({@area area X4|5dd|x}). The balconies that flank the statue ({@area areas X11|5f5|x} and {@area X23|613|x}) are 30 feet high as well.",
 								"Arrow slits cut into the walls of the upper galleries ({@area areas X8|5ee|x} and {@area X17|604|x}) and archer posts ({@area areas X13|5f9|x} and {@area X25|617|x}) look down on the temple. The amber glaze that covers the temple walls makes these arrow slits difficult to spot. Characters who have a passive Wisdom ({@skill Perception}) score of 12 or higher notice them. Creatures behind the arrow slits gain {@quickref Cover||3||three-quarters cover}.",
 								"The marble wizard statues stand 8 feet tall. Their 9-foot-tall golden staffs are made of wrought iron coated in peeling gold paint. The northeast statue fell over when an earth tremor collapsed the wall of its alcove."
@@ -42789,7 +42789,7 @@
 												"{@item Riding horse|PHB}",
 												"Pit",
 												"{@item Rowboat}",
-												"{@item Spell scroll} ({@spell moonbeam})",
+												"{@item Spell scroll} ({@spell moonbeam|MOD})",
 												"{@item Mastiff|PHB|Mastiffs}"
 											]
 										},
@@ -42813,7 +42813,7 @@
 							"page": 184,
 							"id": "5e5",
 							"entries": [
-								"Set into the middle of the temple's north wall is a secret door. A character who searches the wall for secret doors and succeeds on a {@dc 20} Wisdom ({@skill Perception}) check detects seams in the amber glaze that covers the wall, hinting at the presence of the door. It is warded by an {@spell arcane lock} spell that prevents it from being opened, but knocking on the door three times causes it to swing open for 1 minute, revealing a dusty stone staircase. The stairs climb 30 feet to another secret door that swings open automatically when a creature moves within 5 feet of it. The stairs lead to area X30."
+								"Set into the middle of the temple's north wall is a secret door. A character who searches the wall for secret doors and succeeds on a {@dc 20} Wisdom ({@skill Perception}) check detects seams in the amber glaze that covers the wall, hinting at the presence of the door. It is warded by an {@spell arcane lock|MOD} spell that prevents it from being opened, but knocking on the door three times causes it to swing open for 1 minute, revealing a dusty stone staircase. The stairs climb 30 feet to another secret door that swings open automatically when a creature moves within 5 feet of it. The stairs lead to area X30."
 							]
 						},
 						{
@@ -42822,7 +42822,7 @@
 							"page": 184,
 							"id": "5e6",
 							"entries": [
-								"These amber doors are sealed with an {@spell arcane lock} spell. The password to suppress it is \"Etherna.\" A character can push open the doors with a successful {@dc 25} Strength check. The doors (AC 15, 60 hit points) can also be smashed. If they are reduced to 0 hit points, necrotic energy fills the 30-foot cube directly north of the them. A creature in that area takes 22 ({@dice 4d10}) necrotic damage, turning to dust if reduced to 0 hit points. Beyond the doors lie the temple catacombs ({@area area X31|626|x})."
+								"These amber doors are sealed with an {@spell arcane lock|MOD} spell. The password to suppress it is \"Etherna.\" A character can push open the doors with a successful {@dc 25} Strength check. The doors (AC 15, 60 hit points) can also be smashed. If they are reduced to 0 hit points, necrotic energy fills the 30-foot cube directly north of the them. A creature in that area takes 22 ({@dice 4d10}) necrotic damage, turning to dust if reduced to 0 hit points. Beyond the doors lie the temple catacombs ({@area area X31|626|x})."
 							]
 						},
 						{
@@ -42905,7 +42905,7 @@
 										"This chamber is brightly lit by red copper lanthorns that hang from the ceiling. The walls are sheathed in amber that has been shaped into bas-reliefs of wizards with spellbooks. Stairs to the north and south descend twenty feet to an obsidian lectern, behind which a slab of black slate hangs from chains. Between the stairs are descending rows of red marble benches. "
 									]
 								},
-								"The hanging lanthorns have {@spell continual flame} spells cast on them. The black slate slab once served as a chalkboard and has a few chalk marks on it.",
+								"The hanging lanthorns have {@spell continual flame|MOD} spells cast on them. The black slate slab once served as a chalkboard and has a few chalk marks on it.",
 								{
 									"type": "image",
 									"href": {
@@ -43197,8 +43197,8 @@
 									]
 								},
 								"The ceiling here is 20 feet high. Amber doors lead south to a hallway ({@area area X18|607|x}) and east to a shattered balcony (area X23).",
-								"The table is real, but the torches, the feast, and the chairs are illusions created by a {@spell programmed illusion} spell that triggers when a door to the room is opened. The illusion can be dispelled ({@dc 17}).",
-								"Hidden in plain sight amid the feast on the table is a green copper ewer embossed with images of dancing bears, elks, and wolves. The ewer, like the table, isn't illusory. A {@spell detect magic} spell reveals an aura of transmutation magic around the ewer. If a character picks up the ewer, the illusions fade away (including the torches and their light), and seven {@creature Specter||specters} materialize and attack whoever has the ewer.",
+								"The table is real, but the torches, the feast, and the chairs are illusions created by a {@spell programmed illusion|MOD} spell that triggers when a door to the room is opened. The illusion can be dispelled ({@dc 17}).",
+								"Hidden in plain sight amid the feast on the table is a green copper ewer embossed with images of dancing bears, elks, and wolves. The ewer, like the table, isn't illusory. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the ewer. If a character picks up the ewer, the illusions fade away (including the torches and their light), and seven {@creature Specter||specters} materialize and attack whoever has the ewer.",
 								{
 									"type": "entries",
 									"name": "Treasure",
@@ -43283,7 +43283,7 @@
 										"Attached to the thirty-foot-high ceiling of this dark sepulcher is an upside-down iron chest with a barrel-shaped lid."
 									]
 								},
-								"The iron chest on the ceiling is held in place with {@item sovereign glue}, and its lid is sealed with an {@spell arcane lock} spell. The chest is impervious to weapon damage. Prying it open requires a successful {@dc 25} Strength check, assuming the characters can reach it. The inside of the chest is lined with lead.",
+								"The iron chest on the ceiling is held in place with {@item sovereign glue}, and its lid is sealed with an {@spell arcane lock|MOD} spell. The chest is impervious to weapon damage. Prying it open requires a successful {@dc 25} Strength check, assuming the characters can reach it. The inside of the chest is lined with lead.",
 								"If the chest's lid is opened, the floor of this room disappears (as if affected by a {@spell disintegrate} spell), creating a 10-foot-square hole above {@area area X39|65e|x}. Creatures standing on the floor when it disappears fall 30 feet, landing in the northwest corner of area X39.",
 								"The iron chest is empty."
 							]
@@ -43302,13 +43302,13 @@
 										"Red pinpoints of light burn in the skeleton's eye sockets. \"Do I know you?\" it asks."
 									]
 								},
-								"The {@creature lich} has fewer hit points than normal (99 hit points), doesn't remember its name ({@creature Exethanter|CoS}), and has forgotten all of its prepared spells. It does know its cantrips. In its current condition, the lich has a challenge rating of 10 (5,900 XP). A {@spell greater restoration} spell restores the lich's memory and all of its spells. Another casting of the spell restores its normal hit point maximum (135).",
+								"The {@creature lich} has fewer hit points than normal (99 hit points), doesn't remember its name ({@creature Exethanter|CoS}), and has forgotten all of its prepared spells. It does know its cantrips. In its current condition, the lich has a challenge rating of 10 (5,900 XP). A {@spell greater restoration|MOD} spell restores the lich's memory and all of its spells. Another casting of the spell restores its normal hit point maximum (135).",
 								"If the characters restore its memory, the lich gives them the passwords to all the locked doors in the Amber Temple (with the exception of the door into {@area area X28|620|x}, where its phylactery is hidden). It also provides all the information pertaining to Strahd and the temple presented at the start of this chapter. If the characters think to ask, it provides them with the command words for any of the books in the library ({@area area K30|624|x}).",
 								"If the characters restore its body, it offers to escort them while they explore the temple. The other creatures that inhabit the temple don't threaten the characters as long as the lich is with them.",
 								"The lich defends itself if attacked and turns to dust if it is reduced to 0 hit points.",
 								"The lich assumes that the characters have come seeking knowledge and power. If it is inclined to help them, it tells them how the amber sarcophagi work (as explained in the \"{@area Amber Sarcophagi|669|x}\" sidebar). The lich has no alliance with or animosity toward Strahd, and no interest in challenging Strahd for control of Barovia.",
 								"The furnishings here are in poor condition and fall apart easily.",
-								"There are three secret doors in this room. The secret door to area X28 has an {@spell arcane lock} spell cast on it. The password to suppress the spell is \"{@creature Exethanter|CoS}.\"",
+								"There are three secret doors in this room. The secret door to area X28 has an {@spell arcane lock|MOD} spell cast on it. The password to suppress the spell is \"{@creature Exethanter|CoS}.\"",
 								{
 									"type": "entries",
 									"name": "Treasure",
@@ -43326,7 +43326,7 @@
 							"page": 189,
 							"id": "620",
 							"entries": [
-								"The secret door to this room has an {@spell arcane lock} spell cast on it (see area X27 for details).",
+								"The secret door to this room has an {@spell arcane lock|MOD} spell cast on it (see area X27 for details).",
 								{
 									"type": "insetReadaloud",
 									"id": "621",
@@ -43367,7 +43367,7 @@
 									]
 								},
 								"The spiral staircase descends 30 feet to {@area area X42|666|x}. Peering over the railing reveals crates in that area.",
-								"There are no ladders here to reach the high bookshelves. (The wizards who built this place used {@spell mage hand} spells.) All the books appear to have blank covers and empty pages. Holding a book while speaking its secret command word causes the book's text to magically appear. Only the lich in {@area area X27|61d|x} knows the command word for each book, and only if its memory is restored. A {@spell true seeing} spell also allows one to see the magically obfuscated text. The tomes mostly contain vile, forbidden lore. Many spellbooks are hidden here, collectively holding every wizard spell in the {@book Player's Handbook|PHB}.",
+								"There are no ladders here to reach the high bookshelves. (The wizards who built this place used {@spell mage hand} spells.) All the books appear to have blank covers and empty pages. Holding a book while speaking its secret command word causes the book's text to magically appear. Only the lich in {@area area X27|61d|x} knows the command word for each book, and only if its memory is restored. A {@spell true seeing|MOD} spell also allows one to see the magically obfuscated text. The tomes mostly contain vile, forbidden lore. Many spellbooks are hidden here, collectively holding every wizard spell in the {@book Player's Handbook|PHB}.",
 								"A book that is taken from the library disintegrates as the magic that preserves it is dispelled. The room's furnishings, which are also magically preserved, deteriorate and become brittle if taken from the room.",
 								"The secret door in the center of the west wall can be pulled open to reveal an empty room (area X29). The one in the center of the south wall can be pulled open to reveal a staircase that descends 30 feet to another secret door leading to {@area area X5|5df|x}.",
 								{
@@ -44569,9 +44569,9 @@
 											"entries": [
 												"An amber sarcophagus looks like a rough block of solid amber 8 feet tall, 5 feet wide, and 5 feet thick. Trapped inside the block is a sliver or wisp of utter darkness no more than a few inches long. The darkness is the vestige of a dead and hateful god\u2014a shard of pure evil with shreds of sentience and awareness. The vestige can't be harmed or controlled, and it is immune to all conditions.",
 												"An amber sarcophagus has AC 16, 80 hit points, and immunity to poison and psychic damage. Destroying one causes the vestige trapped within it to disappear, leaving no trace. You choose whether it is banished or destroyed.",
-												"A creature that touches the amber sarcophagus forms a telepathic link with the vestige inside. The vestige offers the creature a dark gift. The creature must willingly accept the gift to gain its benefits. A dark gift is described to the creature in general terms; its precise game effect isn't revealed until the creature accepts the gift. For example, a creature that touches Fekre's sarcophagus in area X33a is offered the power to spread disease. That the gift grants the ability to cast the {@spell contagion} spell is not articulated.",
+												"A creature that touches the amber sarcophagus forms a telepathic link with the vestige inside. The vestige offers the creature a dark gift. The creature must willingly accept the gift to gain its benefits. A dark gift is described to the creature in general terms; its precise game effect isn't revealed until the creature accepts the gift. For example, a creature that touches Fekre's sarcophagus in area X33a is offered the power to spread disease. That the gift grants the ability to cast the {@spell contagion|MOD} spell is not articulated.",
 												"A dark gift functions like a charm (see \"{@book Supernatural Gifts|DMG|7|Supernatural Gifts}\" in chapter 7, \"Treasure,\" of the {@book Dungeon Master's Guide|DMG}). A creature doesn't receive a dark gift if it is being manipulated or coerced, or if it declines the gift. Once it receives a dark gift, a creature can never receive that same dark gift again.",
-												"The instant a dark gift is bestowed, the creature receiving it undergoes a transformation, gaining a sinister physical trait or flaw, or one of each. Unless the text states otherwise, a trait or a flaw that accompanies this gift can't be removed by anything short of a {@spell wish} spell or divine intervention.",
+												"The instant a dark gift is bestowed, the creature receiving it undergoes a transformation, gaining a sinister physical trait or flaw, or one of each. Unless the text states otherwise, a trait or a flaw that accompanies this gift can't be removed by anything short of a {@spell wish|MOD} spell or divine intervention.",
 												"Each time a non-evil creature accepts a dark gift, it must make a {@dc 12} Charisma saving throw. If the saving throw fails, the creature's alignment changes to evil. A character who turns evil becomes an NPC under the Dungeon Master's control, although the DM can allow the player to continue playing the evil character."
 											]
 										}
@@ -44592,7 +44592,7 @@
 									"page": 191,
 									"id": "633",
 									"entries": [
-										"The amber door to this room is sealed with an {@spell arcane lock} spell. The password to suppress the spell is \"Shalx.\" A character can push open the doors with a successful {@dc 25} Strength check. The door (AC 15, 30 hit points) can also be smashed. If the door is reduced to 0 hit points, necrotic energy fills the 30-foot cube directly in front of it. A creature in the area takes 22 ({@dice 4d10}) necrotic damage, turning to dust and bones if reduced to 0 hit points.",
+										"The amber door to this room is sealed with an {@spell arcane lock|MOD} spell. The password to suppress the spell is \"Shalx.\" A character can push open the doors with a successful {@dc 25} Strength check. The door (AC 15, 30 hit points) can also be smashed. If the door is reduced to 0 hit points, necrotic energy fills the 30-foot cube directly in front of it. A creature in the area takes 22 ({@dice 4d10}) necrotic damage, turning to dust and bones if reduced to 0 hit points.",
 										"Adjust the following text if the creatures in this room have already been encountered and destroyed.",
 										{
 											"type": "insetReadaloud",
@@ -44610,7 +44610,7 @@
 											"page": 191,
 											"id": "635",
 											"entries": [
-												"The vestige within this sarcophagus offers the dark gift of Fekre, Queen of Poxes. Fekre's gift is the power of spreading disease. This dark gift allows its beneficiary to cast the {@spell contagion} spell as an action. After it has been used three times, the dark gift vanishes.",
+												"The vestige within this sarcophagus offers the dark gift of Fekre, Queen of Poxes. Fekre's gift is the power of spreading disease. This dark gift allows its beneficiary to cast the {@spell contagion|MOD} spell as an action. After it has been used three times, the dark gift vanishes.",
 												"The beneficiary of this dark gift reeks of filth."
 											]
 										},
@@ -44630,7 +44630,7 @@
 											"page": 192,
 											"id": "637",
 											"entries": [
-												"The vestige within this sarcophagus offers the dark gift of Sykane, the Soul Hungerer. Sykane's gift is the power to raise the recently deceased. This dark gift allows its beneficiary to cast the {@spell raise dead} spell as an action. After it has been used three times, the dark gift vanishes.",
+												"The vestige within this sarcophagus offers the dark gift of Sykane, the Soul Hungerer. Sykane's gift is the power to raise the recently deceased. This dark gift allows its beneficiary to cast the {@spell raise dead|MOD} spell as an action. After it has been used three times, the dark gift vanishes.",
 												"As soon as this dark gift is received, the beneficiary's eyes glow a sickly yellow until the dark gift vanishes. The beneficiary also gains the following flaw: \"If I help someone, I expect payment in return.\""
 											]
 										}
@@ -44642,7 +44642,7 @@
 									"page": 192,
 									"id": "638",
 									"entries": [
-										"The amber door to this room is sealed with an {@spell arcane lock} spell. The password to suppress the spell is \"Maverus.\" The door is otherwise identical to the door of {@area area X33a|633|x}.",
+										"The amber door to this room is sealed with an {@spell arcane lock|MOD} spell. The password to suppress the spell is \"Maverus.\" The door is otherwise identical to the door of {@area area X33a|633|x}.",
 										{
 											"type": "insetReadaloud",
 											"id": "639",
@@ -44677,7 +44677,7 @@
 											"page": 192,
 											"id": "63c",
 											"entries": [
-												"The vestige within this sarcophagus offers the dark gift of Shami-Amourae, the Lady of Delights. Shami-Amourae's gift is the power of persuasion. This dark gift allows its beneficiary to cast the {@spell suggestion} spell as an action, and saving throws against the spell have disadvantage. After it has been used three times, the dark gift vanishes.",
+												"The vestige within this sarcophagus offers the dark gift of Shami-Amourae, the Lady of Delights. Shami-Amourae's gift is the power of persuasion. This dark gift allows its beneficiary to cast the {@spell suggestion|MOD} spell as an action, and saving throws against the spell have disadvantage. After it has been used three times, the dark gift vanishes.",
 												"The beneficiary of this dark gift gains an extra finger on each hand, as well as the following flaw: \"I can't get enough pleasure. I desire others to create beauty for me at all times.\""
 											]
 										}
@@ -44724,7 +44724,7 @@
 											"page": 192,
 											"id": "641",
 											"entries": [
-												"The vestige within this sarcophagus offers the dark gift of Dahlver-Nar, He of the Many Teeth. Dahlver-Nar's gift is the power to live many lives. Upon receiving this dark gift, the beneficiary instantly reincarnates when it dies, as though it was the target of a {@spell reincarnate} spell. The new body appears within 10 feet of the old one. After it has been used three times, the dark gift vanishes.",
+												"The vestige within this sarcophagus offers the dark gift of Dahlver-Nar, He of the Many Teeth. Dahlver-Nar's gift is the power to live many lives. Upon receiving this dark gift, the beneficiary instantly reincarnates when it dies, as though it was the target of a {@spell reincarnate|MOD} spell. The new body appears within 10 feet of the old one. After it has been used three times, the dark gift vanishes.",
 												"The beneficiary of this dark gift loses all of its teeth until it reincarnates for the third and final time."
 											]
 										},
@@ -44781,7 +44781,7 @@
 											"page": 193,
 											"id": "647",
 											"entries": [
-												"The vestige within this sarcophagus offers the dark gift of Khirad, the Star of Secrets. Khirad's gift is the power of divination. This gift allows its beneficiary to cast the {@spell scrying} spell as an action. After it has been used three times, the dark gift vanishes.",
+												"The vestige within this sarcophagus offers the dark gift of Khirad, the Star of Secrets. Khirad's gift is the power of divination. This gift allows its beneficiary to cast the {@spell scrying|MOD} spell as an action. After it has been used three times, the dark gift vanishes.",
 												"The beneficiary's voice becomes a low whisper, and its smile becomes cruel and evil."
 											]
 										}
@@ -44793,7 +44793,7 @@
 									"page": 193,
 									"id": "648",
 									"entries": [
-										"The amber door to this room is sealed with an {@spell arcane lock} spell. The password to suppress the spell is \"Harkotha.\" The door is otherwise identical to the door of {@area area X33a|633|x}.",
+										"The amber door to this room is sealed with an {@spell arcane lock|MOD} spell. The password to suppress the spell is \"Harkotha.\" The door is otherwise identical to the door of {@area area X33a|633|x}.",
 										{
 											"type": "insetReadaloud",
 											"id": "649",
@@ -44841,7 +44841,7 @@
 									"page": 193,
 									"id": "64d",
 									"entries": [
-										"The amber door to this room is sealed with an {@spell arcane lock} spell. The password to suppress the spell is \"Thangob.\" The door is otherwise identical to the door of {@area area X33a|633|x}.",
+										"The amber door to this room is sealed with an {@spell arcane lock|MOD} spell. The password to suppress the spell is \"Thangob.\" The door is otherwise identical to the door of {@area area X33a|633|x}.",
 										{
 											"type": "insetReadaloud",
 											"id": "64e",
@@ -45006,7 +45006,7 @@
 							"page": 194,
 							"id": "660",
 							"entries": [
-								"The amber doors to the south are sealed with an {@spell arcane lock} spell. The password to suppress the spell is \"Dhaviton.\" A character can push open the doors with a successful {@dc 25} Strength check. The doors (AC 15, 60 hit points) can also be smashed. If the doors are reduced to 0 hit points, a {@spell greater invisibility} spell is cast on the {@creature amber golem|CoS} in this room. The spell lasts for 1 minute.",
+								"The amber doors to the south are sealed with an {@spell arcane lock|MOD} spell. The password to suppress the spell is \"Dhaviton.\" A character can push open the doors with a successful {@dc 25} Strength check. The doors (AC 15, 60 hit points) can also be smashed. If the doors are reduced to 0 hit points, a {@spell greater invisibility} spell is cast on the {@creature amber golem|CoS} in this room. The spell lasts for 1 minute.",
 								{
 									"type": "insetReadaloud",
 									"id": "661",
@@ -45204,7 +45204,7 @@
 											"page": 196,
 											"id": "66c",
 											"entries": [
-												"The vestige within this sarcophagus offers the dark gift of Zhudun, the Corpse Star. Zhudun's gift is the power to raise the ancient dead. As an action, the beneficiary of this dark gift can touch the remains of a dead creature and restore it to life. The effect is identical to that of the {@spell resurrection} spell, except that it works regardless of how long the creature has been dead. After it has been used once, the dark gift vanishes.",
+												"The vestige within this sarcophagus offers the dark gift of Zhudun, the Corpse Star. Zhudun's gift is the power to raise the ancient dead. As an action, the beneficiary of this dark gift can touch the remains of a dead creature and restore it to life. The effect is identical to that of the {@spell resurrection|MOD} spell, except that it works regardless of how long the creature has been dead. After it has been used once, the dark gift vanishes.",
 												"The beneficiary of this dark gift takes on a corpselike appearance and is easily mistaken for an undead."
 											]
 										}
@@ -45228,7 +45228,7 @@
 							"id": "66e",
 							"entries": [
 								"Strahd's loyal chamberlain, {@creature Rahadin|CoS} (see {@area appendix D|7ae|x}), believes that his master forged a pact with the nameless god of secrets to whom the Amber Temple is dedicated. The dusk elf comes to the temple on occasion to petition the dark god into releasing his master from his torment.",
-								"{@creature Rahadin|CoS} rides a {@spell phantom steed} along Tsolenka Pass to the Amber Temple and kneels before the great statue in {@area area X5|5df|x}. (The arcanaloth that guards the temple knows {@creature Rahadin|CoS} and doesn't harm him. The arcanaloth and the flameskulls don't attack other visitors until {@creature Rahadin|CoS} is killed or leaves.) {@creature Rahadin|CoS} then pulls out a live toad, swallows it whole as a sacrifice, and offers a gesture of supplication to the secret god.",
+								"{@creature Rahadin|CoS} rides a {@spell phantom steed|MOD} along Tsolenka Pass to the Amber Temple and kneels before the great statue in {@area area X5|5df|x}. (The arcanaloth that guards the temple knows {@creature Rahadin|CoS} and doesn't harm him. The arcanaloth and the flameskulls don't attack other visitors until {@creature Rahadin|CoS} is killed or leaves.) {@creature Rahadin|CoS} then pulls out a live toad, swallows it whole as a sacrifice, and offers a gesture of supplication to the secret god.",
 								{
 									"type": "entries",
 									"name": "Development",
@@ -45665,7 +45665,7 @@
 									]
 								},
 								"The tree is a Gulthias tree (see the blights entry in the {@book Monster Manual|MM}), the roots of which extend deep beneath the hill. Lurking among the dead trees and shrubs are three {@creature Vine Blight||vine blights}, six {@creature Needle Blight||needle blights}, and twelve {@creature Twig Blight||twig blights}. The needle blights are plainly visible, but the False Appearance feature of the vine blights and the twig blights allows them to hide in plain sight. The blights attack anyone who harms the Gulthias tree, which has no actions or effective attacks of its own.",
-								"The Gulthias tree has AC 15, 250 hit points, and immunity to bludgeoning, piercing, and psychic damage. If it is reduced to 0 hit points, it seems to be destroyed but isn't truly dead; it regains 1 hit point every month until it is fully healed. With a successful {@dc 15} Intelligence ({@skill Nature}) check, a character can determine that the entire stump must be uprooted for the tree to truly die. The Gulthias tree withers and dies in {@dice 3d10} days if a {@spell hallow} spell is cast in its area.",
+								"The Gulthias tree has AC 15, 250 hit points, and immunity to bludgeoning, piercing, and psychic damage. If it is reduced to 0 hit points, it seems to be destroyed but isn't truly dead; it regains 1 hit point every month until it is fully healed. With a successful {@dc 15} Intelligence ({@skill Nature}) check, a character can determine that the entire stump must be uprooted for the tree to truly die. The Gulthias tree withers and dies in {@dice 3d10} days if a {@spell hallow|MOD} spell is cast in its area.",
 								"The Gulthias tree creates blights from ordinary plants and is the only tree of its kind in Barovia. If the Gulthias tree is killed, no new blights can be created within Strahd's domain. Award the party 1,500 XP for destroying the Gulthias tree.",
 								"The skeleton lying at the base of the Gulthias tree is all that remains of a human adventurer who was killed by blights while trying to cut down the tree.",
 								{
@@ -46836,7 +46836,7 @@
 									"entries": [
 										"Wensencia, a {@creature werewolf} in wolf form, sleeps here with Kellen, a ten-year-old werewolf in wolf form. Kellen is a noncombatant with AC 10, 2 hit points, and a werewolf's damage immunities. He hugs a wooden doll that eerily resembles one of the characters, but is painted and dressed to look like a zombie. A tiny slogan etched into the zombie doll reads, \"Is No Fun, Is No Blinsky!\"",
 										"When an alarm sounds, Wencensia takes Kellen to {@area area Z7|6a2|x}, locks him in one of the empty cages, and tells him to take human form, which he does. She then joins her fellow werewolves in the den's defense.",
-										"Kellen was kidnapped from his home in Liam's Hold, a hamlet near the Misty Forest in the Forgotten Realms setting. He was afflicted with werewolf lycanthropy after winning one of Kiril's despicable contests. Wencensia has been tasked with training this newest member of Kiril's pack. Casting a {@spell greater restoration} spell or a {@spell remove curse} spell on Kellen ends his lycanthropy."
+										"Kellen was kidnapped from his home in Liam's Hold, a hamlet near the Misty Forest in the Forgotten Realms setting. He was afflicted with werewolf lycanthropy after winning one of Kiril's despicable contests. Wencensia has been tasked with training this newest member of Kiril's pack. Casting a {@spell greater restoration|MOD} spell or a {@spell remove curse} spell on Kellen ends his lycanthropy."
 									]
 								}
 							]
@@ -46905,7 +46905,7 @@
 										},
 										"Anyone who steals from Mother Night is cursed. The werewolves know this, and thus don't go out of their way to guard the hoard.",
 										"Any creature that takes treasure from this pile is haunted by horrible dreams every night lasting from dusk until dawn. The curse affects only the creature that did the pilfering and isn't passed on to anyone else who might come into possession of the item. Returning a stolen item to the treasure pile doesn't end the curse.",
-										"A creature cursed in this way gains no benefit from finishing a short or long rest at night (resting during the day works normally, since the curse is dormant from dawn to dusk). A {@spell greater restoration} or a {@spell remove curse} spell cast on the creature ends the curse on it. The curse on the creature also ends if it leaves Barovia."
+										"A creature cursed in this way gains no benefit from finishing a short or long rest at night (resting during the day works normally, since the curse is dormant from dawn to dusk). A {@spell greater restoration|MOD} or a {@spell remove curse} spell cast on the creature ends the curse on it. The curse on the creature also ends if it leaves Barovia."
 									]
 								},
 								{
@@ -49419,8 +49419,8 @@
 									"id": "71e",
 									"entries": [
 										"Characters searching the footlocker find a folded {@item cloak of protection}, a small wooden coffer (unlocked) containing four {@item Potion of Healing||potions of healing}, a {@item chain shirt|PHB}, a {@item mess kit|PHB}, a {@item Alchemist's Fire (flask)|PHB|flask of alchemist's fire}, a {@item bullseye lantern|PHB}, a {@item Thieves' Tools|PHB|set of thieves' tools}, and a {@item spellbook|PHB} with a yellow leather cover containing the following wizard spells:",
-										"1st level: {@spell disguise self}, {@spell identify}, {@spell mage armor}, {@spell magic missile}, {@spell protection from evil and good}",
-										"2nd level: {@spell darkvision}, {@spell hold person}, {@spell invisibility}, {@spell magic weapon}",
+										"1st level: {@spell disguise self}, {@spell identify|MOD}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell protection from extraplanar beings|MOD}",
+										"2nd level: {@spell darkvision|MOD}, {@spell hold person}, {@spell invisibility}, {@spell magic weapon}",
 										"These items were taken from adventurers who were drawn into Barovia, captured, and killed by the cult."
 									]
 								}
@@ -50074,7 +50074,7 @@
 											"id": "76a",
 											"entries": [
 												"Barovian witches are obsessive collectors, each believing that almost anything found\u2014a piece of broken bone, a dead rodent, a handful of dust, or some other worthless item or substance\u2014could be valuable or useful as a spell component, a ritual object, or a potion ingredient.",
-												"Barovian witches use the {@spell find familiar} spell to call forth familiars. They are particularly fond of cats, though snakes and toads are also common. These animals lurk amid the clutter of the witches' lairs, seldom wandering far from their vile masters.",
+												"Barovian witches use the {@spell find familiar|MOD} spell to call forth familiars. They are particularly fond of cats, though snakes and toads are also common. These animals lurk amid the clutter of the witches' lairs, seldom wandering far from their vile masters.",
 												{
 													"type": "image",
 													"href": {
@@ -50564,7 +50564,7 @@
 											"page": 234,
 											"id": "79e",
 											"entries": [
-												"It's possible to restore a mongrelfolk to its original form using a {@spell greater restoration} spell, but the same can't be said for a mongrelfolk's offspring. Only mongrelfolk that are made by magic can be restored to their original forms. Mongrelfolk that are born are true mongrelfolk and not the subjects of a spell or an effect that can be undone.",
+												"It's possible to restore a mongrelfolk to its original form using a {@spell greater restoration|MOD} spell, but the same can't be said for a mongrelfolk's offspring. Only mongrelfolk that are made by magic can be restored to their original forms. Mongrelfolk that are born are true mongrelfolk and not the subjects of a spell or an effect that can be undone.",
 												"Mongrelfolk can breed with other humanoids, but nearly all children born to such parents are mongrelfolk. (About one child in every hundred is born looking like its non-mongrelfolk parent.)",
 												{
 													"type": "image",
@@ -51026,7 +51026,7 @@
 												"Until initiative count 20 of the next round, Strahd can pass through solid walls, doors, ceilings, and floors as if they weren't there.",
 												"Strahd targets any number of doors and windows that he can see, causing each one to either open or close as he wishes. Closed doors can be magically locked (needing a successful {@dc 20} Strength check to force open) until Strahd chooses to end the effect, or until Strahd uses this lair action again.",
 												"Strahd summons the angry spirit of one who has died in the castle. The apparition appears next to a hostile creature that Strahd can see, makes an attack against that creature, and then disappears. The apparition has the statistics of a {@creature specter}.",
-												"Strahd targets one Medium or smaller creature that casts a shadow. The target's shadow must be visible to Strahd and within 30 feet of him. If the target fails a {@dc 17} Charisma saving throw, its shadow detaches from it and becomes a {@creature shadow} that obeys Strahd's commands, acting on initiative count 20. A {@spell greater restoration} spell or a {@spell remove curse} spell cast on the target restores its natural shadow, but only if its undead shadow has been destroyed."
+												"Strahd targets one Medium or smaller creature that casts a shadow. The target's shadow must be visible to Strahd and within 30 feet of him. If the target fails a {@dc 17} Charisma saving throw, its shadow detaches from it and becomes a {@creature shadow} that obeys Strahd's commands, acting on initiative count 20. A {@spell greater restoration|MOD} spell or a {@spell remove curse} spell cast on the target restores its natural shadow, but only if its undead shadow has been destroyed."
 											]
 										},
 										{

@@ -1311,7 +1311,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell dissonant whispers}",
 							"{@spell telekinesis}"
 						]
@@ -1875,9 +1875,9 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell hold person}",
-							"{@spell magic missile}"
+							"{@spell magic missile|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2006,7 +2006,7 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"ability": "int",
 					"displayAs": "action"
@@ -2016,7 +2016,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The elder brain is aware of creatures within 1 mile of itself that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The elder brain is aware of creatures within 1 mile of itself that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -2356,10 +2356,10 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell haste}",
-							"{@spell protection from evil and good}",
-							"{@spell sending}"
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2543,17 +2543,17 @@
 						"The mind flayer casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell mage hand} (the hand is invisible)"
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"3e": [
-							"{@spell clairvoyance} (as an action)",
-							"{@spell dispel magic}"
+							"{@spell clairvoyance|MOD} (as an action)",
+							"{@spell dispel magic|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2742,15 +2742,15 @@
 						"The mind flayer casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)",
-							"{@spell true seeing}"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2956,8 +2956,8 @@
 					"will": [
 						"{@spell dancing lights}",
 						"{@spell mage hand}",
-						"{@spell spider climb} (from spider staff)",
-						"{@spell web} (from spider staff; save {@dc 15})"
+						"{@spell spider climb|MOD} (from spider staff)",
+						"{@spell web|MOD} (from spider staff; save {@dc 15})"
 					],
 					"daily": {
 						"1e": [
@@ -2965,8 +2965,8 @@
 							"{@spell faerie fire}",
 							"{@spell invisibility}",
 							"{@spell mage armor}",
-							"{@spell magic missile}",
-							"{@spell suggestion}"
+							"{@spell magic missile|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int",
@@ -3357,7 +3357,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell disguise self}",
 						"{@spell mage hand}",
@@ -3365,11 +3365,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell globe of invulnerability}",
 							"{@spell invisibility}",
 							"{@spell modify memory}",
-							"{@spell plane shift} (self only)",
+							"{@spell plane shift|MOD} (self only)",
 							"{@spell wall of force}"
 						]
 					},
@@ -3733,7 +3733,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell charm person} (already cast)"
+							"{@spell charm person|MOD} (already cast)"
 						]
 					},
 					"ability": "int",
@@ -3819,9 +3819,9 @@
 						"Qunbraxel casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell mage armor} (self only)",
 						"{@spell mage hand} (the hand is invisible)",
 						"{@spell prestidigitation}"
@@ -3829,12 +3829,12 @@
 					"daily": {
 						"2e": [
 							"{@spell confusion}",
-							"{@spell sending}",
+							"{@spell sending|MOD}",
 							"{@spell telekinesis}"
 						],
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "cha",
@@ -4091,17 +4091,17 @@
 						"The refraction casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell modify memory}"
 						],
 						"1e": [
 							"{@spell feeblemind}",
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int",
@@ -4112,7 +4112,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The refraction is aware of creatures within 100 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The refraction is aware of creatures within 100 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{

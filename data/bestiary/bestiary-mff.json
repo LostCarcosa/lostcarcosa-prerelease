@@ -474,13 +474,13 @@
 						"The eye of fear and flame's innate spellcasting ability is Intelligence (spell save {@dc 16}). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
+						"{@spell detect extraplanar beings|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell etherealness}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "int"
@@ -627,7 +627,7 @@
 						"The giant's innate spellcasting ability is Charisma. It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}"
 					],
@@ -1931,15 +1931,15 @@
 						"{@spell blight}",
 						"{@spell blink}",
 						"{@spell chaos bolt|XGE}*",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fly}",
 						"{@spell shield}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell circle of death}",
+							"{@spell circle of death|MOD}",
 							"{@spell enervation|XGE}*",
-							"{@spell symbol} (discord only)"
+							"{@spell symbol|MOD} (discord only)"
 						],
 						"2e": [
 							"{@spell finger of death}",
@@ -1949,8 +1949,8 @@
 						"1e": [
 							"{@spell power word kill}",
 							"{@spell power word stun}",
-							"{@spell symbol} (death only)",
-							"{@spell weird}"
+							"{@spell symbol|MOD} (death only)",
+							"{@spell weird|MOD}"
 						]
 					},
 					"footerEntries": [
@@ -1989,7 +1989,7 @@
 				{
 					"name": "Scythe",
 					"entries": [
-						"{@atk mw} {@hit 14} to hit, reach 10 ft., one creature. {@h}18 ({@damage 2d10 + 7}) slashing damage plus 19 ({@damage 3d12}) necrotic damage. Any creature reduced to 0 hit points by this attack dies, with its body and everything it is wearing and carrying, except magic items, exploding into a cloud of ash. The creature can be restored to life only by means of a {@spell wish} spell."
+						"{@atk mw} {@hit 14} to hit, reach 10 ft., one creature. {@h}18 ({@damage 2d10 + 7}) slashing damage plus 19 ({@damage 3d12}) necrotic damage. Any creature reduced to 0 hit points by this attack dies, with its body and everything it is wearing and carrying, except magic items, exploding into a cloud of ash. The creature can be restored to life only by means of a {@spell wish|MOD} spell."
 					]
 				},
 				{

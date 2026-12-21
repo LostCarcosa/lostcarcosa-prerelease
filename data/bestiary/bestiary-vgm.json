@@ -76,7 +76,7 @@
 								"{@spell blade ward}",
 								"{@spell dancing lights}",
 								"{@spell mending}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell ray of frost}"
 							]
 						},
@@ -85,30 +85,30 @@
 							"spells": [
 								"{@spell alarm}*",
 								"{@spell mage armor}*",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}*"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell arcane lock}*",
+								"{@spell arcane lock|MOD}*",
 								"{@spell invisibility}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}*",
-								"{@spell dispel magic}*",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}*",
+								"{@spell dispel magic|MOD}*",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell banishment}*",
-								"{@spell stoneskin}*"
+								"{@spell stoneskin|MOD}*"
 							]
 						},
 						"5": {
@@ -128,7 +128,7 @@
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell symbol}*",
+								"{@spell symbol|MOD}*",
 								"{@spell teleport}"
 							]
 						}
@@ -294,12 +294,12 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -313,7 +313,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell dancing lights}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
@@ -323,9 +323,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell disguise self}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -340,7 +340,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -349,7 +349,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell confusion}",
-								"{@spell Evard's black tentacles}",
+								"{@spell Black Tentacles|MOD}",
 								"{@spell phantasmal killer}"
 							]
 						},
@@ -597,7 +597,7 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell identify}",
+										"{@spell identify|MOD}",
 										"{@spell ray of sickness}"
 									]
 								},
@@ -612,7 +612,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell bestow curse}",
-										"{@spell counterspell}",
+										"{@spell counterspell|MOD}",
 										"{@spell lightning bolt}"
 									]
 								},
@@ -620,14 +620,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell phantasmal killer}",
-										"{@spell polymorph}"
+										"{@spell polymorph|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
 										"{@spell contact other plane}",
-										"{@spell scrying}"
+										"{@spell scrying|MOD}"
 									]
 								},
 								"6": {
@@ -672,7 +672,7 @@
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell gentle repose}",
+										"{@spell gentle repose|MOD}",
 										"{@spell ray of enfeeblement}"
 									]
 								},
@@ -680,7 +680,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell animate dead}",
-										"{@spell revivify}",
+										"{@spell revivify|MOD}",
 										"{@spell speak with dead}"
 									]
 								},
@@ -688,20 +688,20 @@
 									"slots": 3,
 									"spells": [
 										"{@spell blight}",
-										"{@spell death ward}"
+										"{@spell death ward|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
-										"{@spell contagion}",
-										"{@spell raise dead}"
+										"{@spell contagion|MOD}",
+										"{@spell raise dead|MOD}"
 									]
 								},
 								"6": {
 									"slots": 1,
 									"spells": [
-										"{@spell circle of death}"
+										"{@spell circle of death|MOD}"
 									]
 								}
 							}
@@ -730,7 +730,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell flaming sphere}",
-										"{@spell moonbeam}",
+										"{@spell moonbeam|MOD}",
 										"{@spell spike growth}"
 									]
 								},
@@ -745,7 +745,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell dominate beast}",
-										"{@spell grasping vine}"
+										"{@spell grasping vine|MOD}"
 									]
 								},
 								"5": {
@@ -786,36 +786,36 @@
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell augury}",
+										"{@spell augury|MOD}",
 										"{@spell detect thoughts}"
 									]
 								},
 								"3": {
 									"slots": 3,
 									"spells": [
-										"{@spell clairvoyance}",
-										"{@spell dispel magic}",
-										"{@spell nondetection}"
+										"{@spell clairvoyance|MOD}",
+										"{@spell dispel magic|MOD}",
+										"{@spell nondetection|MOD}"
 									]
 								},
 								"4": {
 									"slots": 3,
 									"spells": [
 										"{@spell arcane eye}",
-										"{@spell locate creature}"
+										"{@spell locate creature|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
-										"{@spell geas}",
-										"{@spell legend lore}"
+										"{@spell geas|MOD}",
+										"{@spell legend lore|MOD}"
 									]
 								},
 								"6": {
 									"slots": 1,
 									"spells": [
-										"{@spell true seeing}"
+										"{@spell true seeing|MOD}"
 									]
 								}
 							}
@@ -893,7 +893,7 @@
 									"1": {
 										"slots": 4,
 										"spells": [
-											"{@spell identify}",
+											"{@spell identify|MOD}",
 											"{@spell ray of sickness}"
 										]
 									},
@@ -908,7 +908,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell bestow curse}",
-											"{@spell counterspell}",
+											"{@spell counterspell|MOD}",
 											"{@spell lightning bolt}"
 										]
 									},
@@ -916,14 +916,14 @@
 										"slots": 3,
 										"spells": [
 											"{@spell phantasmal killer}",
-											"{@spell polymorph}"
+											"{@spell polymorph|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
 											"{@spell contact other plane}",
-											"{@spell scrying}"
+											"{@spell scrying|MOD}"
 										]
 									},
 									"6": {
@@ -965,7 +965,7 @@
 									"2": {
 										"slots": 3,
 										"spells": [
-											"{@spell gentle repose}",
+											"{@spell gentle repose|MOD}",
 											"{@spell ray of enfeeblement}"
 										]
 									},
@@ -973,7 +973,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell animate dead}",
-											"{@spell revivify}",
+											"{@spell revivify|MOD}",
 											"{@spell speak with dead}"
 										]
 									},
@@ -981,20 +981,20 @@
 										"slots": 3,
 										"spells": [
 											"{@spell blight}",
-											"{@spell death ward}"
+											"{@spell death ward|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
-											"{@spell contagion}",
-											"{@spell raise dead}"
+											"{@spell contagion|MOD}",
+											"{@spell raise dead|MOD}"
 										]
 									},
 									"6": {
 										"slots": 1,
 										"spells": [
-											"{@spell circle of death}"
+											"{@spell circle of death|MOD}"
 										]
 									}
 								},
@@ -1031,7 +1031,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell flaming sphere}",
-											"{@spell moonbeam}",
+											"{@spell moonbeam|MOD}",
 											"{@spell spike growth}"
 										]
 									},
@@ -1046,7 +1046,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell dominate beast}",
-											"{@spell grasping vine}"
+											"{@spell grasping vine|MOD}"
 										]
 									},
 									"5": {
@@ -1095,36 +1095,36 @@
 									"2": {
 										"slots": 3,
 										"spells": [
-											"{@spell augury}",
+											"{@spell augury|MOD}",
 											"{@spell detect thoughts}"
 										]
 									},
 									"3": {
 										"slots": 3,
 										"spells": [
-											"{@spell clairvoyance}",
-											"{@spell dispel magic}",
-											"{@spell nondetection}"
+											"{@spell clairvoyance|MOD}",
+											"{@spell dispel magic|MOD}",
+											"{@spell nondetection|MOD}"
 										]
 									},
 									"4": {
 										"slots": 3,
 										"spells": [
 											"{@spell arcane eye}",
-											"{@spell locate creature}"
+											"{@spell locate creature|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
-											"{@spell geas}",
-											"{@spell legend lore}"
+											"{@spell geas|MOD}",
+											"{@spell legend lore|MOD}"
 										]
 									},
 									"6": {
 										"slots": 1,
 										"spells": [
-											"{@spell true seeing}"
+											"{@spell true seeing|MOD}"
 										]
 									}
 								},
@@ -1217,7 +1217,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mending}",
 								"{@spell prestidigitation}"
 							]
@@ -1389,8 +1389,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell dominate beast}",
-								"{@spell locate creature}",
-								"{@spell stoneskin}",
+								"{@spell locate creature|MOD}",
+								"{@spell stoneskin|MOD}",
 								"{@spell wall of fire}"
 							]
 						},
@@ -1406,14 +1406,14 @@
 							"slots": 1,
 							"spells": [
 								"{@spell heal}",
-								"{@spell heroes' feast}",
+								"{@spell heroes' feast|MOD}",
 								"{@spell sunbeam}"
 							]
 						},
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell fire storm}"
+								"{@spell fire storm|MOD}"
 							]
 						},
 						"8": {
@@ -1782,10 +1782,10 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell fear}",
 						"{@spell heat metal}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"ability": "wis"
 				}
@@ -2069,17 +2069,17 @@
 							"spells": [
 								"{@spell friends}",
 								"{@spell mage hand}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell healing word}",
 								"{@spell heroism}",
 								"{@spell sleep}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -2259,15 +2259,15 @@
 						"The barghest's innate spellcasting ability is Charisma (spell save {@dc 12}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell minor illusion}",
-						"{@spell pass without trace}"
+						"{@spell pass without trace|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell dimension door}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -2283,7 +2283,7 @@
 				{
 					"name": "Fire Banishment",
 					"entries": [
-						"When the barghest starts its turn engulfed in flames that are at least 10 feet high or wide, it must succeed on a {@dc 15} Charisma saving throw or be instantly banished to Gehenna. Instantaneous bursts of flame (such as a red dragon's breath or a {@spell fireball} spell) don't have this effect on the barghest."
+						"When the barghest starts its turn engulfed in flames that are at least 10 feet high or wide, it must succeed on a {@dc 15} Charisma saving throw or be instantly banished to Gehenna. Instantaneous bursts of flame (such as a red dragon's breath or a {@spell fireball|MOD} spell) don't have this effect on the barghest."
 					]
 				},
 				{
@@ -2440,7 +2440,7 @@
 						"3e": [
 							"{@spell cone of cold}*",
 							"{@spell ice storm}*",
-							"{@spell wall of ice}*"
+							"{@spell wall of ice|MOD}*"
 						],
 						"1e": [
 							"{@spell control weather}"
@@ -2498,7 +2498,7 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell identify}",
+										"{@spell identify|MOD}",
 										"{@spell ray of sickness}"
 									]
 								},
@@ -2513,7 +2513,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell bestow curse}",
-										"{@spell counterspell}",
+										"{@spell counterspell|MOD}",
 										"{@spell lightning bolt}"
 									]
 								},
@@ -2521,14 +2521,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell phantasmal killer}",
-										"{@spell polymorph}"
+										"{@spell polymorph|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
 										"{@spell contact other plane}",
-										"{@spell scrying}"
+										"{@spell scrying|MOD}"
 									]
 								},
 								"6": {
@@ -2573,7 +2573,7 @@
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell gentle repose}",
+										"{@spell gentle repose|MOD}",
 										"{@spell ray of enfeeblement}"
 									]
 								},
@@ -2581,7 +2581,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell animate dead}",
-										"{@spell revivify}",
+										"{@spell revivify|MOD}",
 										"{@spell speak with dead}"
 									]
 								},
@@ -2589,20 +2589,20 @@
 									"slots": 3,
 									"spells": [
 										"{@spell blight}",
-										"{@spell death ward}"
+										"{@spell death ward|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
-										"{@spell contagion}",
-										"{@spell raise dead}"
+										"{@spell contagion|MOD}",
+										"{@spell raise dead|MOD}"
 									]
 								},
 								"6": {
 									"slots": 1,
 									"spells": [
-										"{@spell circle of death}"
+										"{@spell circle of death|MOD}"
 									]
 								}
 							}
@@ -2631,7 +2631,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell flaming sphere}",
-										"{@spell moonbeam}",
+										"{@spell moonbeam|MOD}",
 										"{@spell spike growth}"
 									]
 								},
@@ -2646,7 +2646,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell dominate beast}",
-										"{@spell grasping vine}"
+										"{@spell grasping vine|MOD}"
 									]
 								},
 								"5": {
@@ -2687,36 +2687,36 @@
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell augury}",
+										"{@spell augury|MOD}",
 										"{@spell detect thoughts}"
 									]
 								},
 								"3": {
 									"slots": 3,
 									"spells": [
-										"{@spell clairvoyance}",
-										"{@spell dispel magic}",
-										"{@spell nondetection}"
+										"{@spell clairvoyance|MOD}",
+										"{@spell dispel magic|MOD}",
+										"{@spell nondetection|MOD}"
 									]
 								},
 								"4": {
 									"slots": 3,
 									"spells": [
 										"{@spell arcane eye}",
-										"{@spell locate creature}"
+										"{@spell locate creature|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
-										"{@spell geas}",
-										"{@spell legend lore}"
+										"{@spell geas|MOD}",
+										"{@spell legend lore|MOD}"
 									]
 								},
 								"6": {
 									"slots": 1,
 									"spells": [
-										"{@spell true seeing}"
+										"{@spell true seeing|MOD}"
 									]
 								}
 							}
@@ -2799,7 +2799,7 @@
 									"1": {
 										"slots": 4,
 										"spells": [
-											"{@spell identify}",
+											"{@spell identify|MOD}",
 											"{@spell ray of sickness}"
 										]
 									},
@@ -2814,7 +2814,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell bestow curse}",
-											"{@spell counterspell}",
+											"{@spell counterspell|MOD}",
 											"{@spell lightning bolt}"
 										]
 									},
@@ -2822,14 +2822,14 @@
 										"slots": 3,
 										"spells": [
 											"{@spell phantasmal killer}",
-											"{@spell polymorph}"
+											"{@spell polymorph|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
 											"{@spell contact other plane}",
-											"{@spell scrying}"
+											"{@spell scrying|MOD}"
 										]
 									},
 									"6": {
@@ -2871,7 +2871,7 @@
 									"2": {
 										"slots": 3,
 										"spells": [
-											"{@spell gentle repose}",
+											"{@spell gentle repose|MOD}",
 											"{@spell ray of enfeeblement}"
 										]
 									},
@@ -2879,7 +2879,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell animate dead}",
-											"{@spell revivify}",
+											"{@spell revivify|MOD}",
 											"{@spell speak with dead}"
 										]
 									},
@@ -2887,20 +2887,20 @@
 										"slots": 3,
 										"spells": [
 											"{@spell blight}",
-											"{@spell death ward}"
+											"{@spell death ward|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
-											"{@spell contagion}",
-											"{@spell raise dead}"
+											"{@spell contagion|MOD}",
+											"{@spell raise dead|MOD}"
 										]
 									},
 									"6": {
 										"slots": 1,
 										"spells": [
-											"{@spell circle of death}"
+											"{@spell circle of death|MOD}"
 										]
 									}
 								},
@@ -2937,7 +2937,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell flaming sphere}",
-											"{@spell moonbeam}",
+											"{@spell moonbeam|MOD}",
 											"{@spell spike growth}"
 										]
 									},
@@ -2952,7 +2952,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell dominate beast}",
-											"{@spell grasping vine}"
+											"{@spell grasping vine|MOD}"
 										]
 									},
 									"5": {
@@ -3001,36 +3001,36 @@
 									"2": {
 										"slots": 3,
 										"spells": [
-											"{@spell augury}",
+											"{@spell augury|MOD}",
 											"{@spell detect thoughts}"
 										]
 									},
 									"3": {
 										"slots": 3,
 										"spells": [
-											"{@spell clairvoyance}",
-											"{@spell dispel magic}",
-											"{@spell nondetection}"
+											"{@spell clairvoyance|MOD}",
+											"{@spell dispel magic|MOD}",
+											"{@spell nondetection|MOD}"
 										]
 									},
 									"4": {
 										"slots": 3,
 										"spells": [
 											"{@spell arcane eye}",
-											"{@spell locate creature}"
+											"{@spell locate creature|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
-											"{@spell geas}",
-											"{@spell legend lore}"
+											"{@spell geas|MOD}",
+											"{@spell legend lore|MOD}"
 										]
 									},
 									"6": {
 										"slots": 1,
 										"spells": [
-											"{@spell true seeing}"
+											"{@spell true seeing|MOD}"
 										]
 									}
 								},
@@ -3240,7 +3240,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell protection from evil and good}",
+								"{@spell protection from extraplanar beings|MOD}",
 								"{@spell thunderous smite}"
 							]
 						},
@@ -3255,7 +3255,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell blinding smite}",
-								"{@spell dispel magic}"
+								"{@spell dispel magic|MOD}"
 							]
 						}
 					},
@@ -4560,9 +4560,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -4751,7 +4751,7 @@
 						"The giant's innate spellcasting ability is Charisma (spell save {@dc 15}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}"
 					],
@@ -4780,7 +4780,7 @@
 							"spells": [
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"1": {
@@ -4796,7 +4796,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell invisibility}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
@@ -4957,7 +4957,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
 								"{@spell prestidigitation}"
@@ -4967,7 +4967,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell unseen servant}*"
 							]
 						},
@@ -4976,21 +4976,21 @@
 							"spells": [
 								"{@spell cloud of daggers}*",
 								"{@spell misty step}*",
-								"{@spell web}*"
+								"{@spell web|MOD}*"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
+								"{@spell fireball|MOD}",
 								"{@spell stinking cloud}*"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell Evard's black tentacles}*",
-								"{@spell stoneskin}"
+								"{@spell Black Tentacles|MOD}*",
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -6218,17 +6218,17 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell true strike}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}*",
+								"{@spell detect magic|MOD}*",
 								"{@spell feather fall}",
 								"{@spell mage armor}"
 							]
@@ -6244,9 +6244,9 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}*",
+								"{@spell clairvoyance|MOD}*",
 								"{@spell fly}",
-								"{@spell fireball}"
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -6254,21 +6254,21 @@
 							"spells": [
 								"{@spell arcane eye}*",
 								"{@spell ice storm}",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell Rary's telepathic bond}*",
+								"{@spell Telepathic Bond|MOD}*",
 								"{@spell seeming}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell mass suggestion}",
-								"{@spell true seeing}*"
+								"{@spell mass suggestion|MOD}",
+								"{@spell true seeing|MOD}*"
 							]
 						},
 						"7": {
@@ -6281,7 +6281,7 @@
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell maze}"
+								"{@spell maze|MOD}"
 							]
 						}
 					},
@@ -6659,12 +6659,12 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -6674,7 +6674,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The elder brain is aware of the presence of creatures within 5 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The elder brain is aware of the presence of creatures within 5 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -6882,15 +6882,15 @@
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell mending}",
-								"{@spell message}"
+								"{@spell message|MOD}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}*",
+								"{@spell charm person|MOD}*",
 								"{@spell mage armor}",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -6898,13 +6898,13 @@
 							"spells": [
 								"{@spell hold person}*",
 								"{@spell invisibility}",
-								"{@spell suggestion}*"
+								"{@spell suggestion|MOD}*"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
+								"{@spell fireball|MOD}",
 								"{@spell haste}",
 								"{@spell tongues}"
 							]
@@ -6913,7 +6913,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell dominate beast}*",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -7063,7 +7063,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}*",
+								"{@spell fire bolt|MOD}*",
 								"{@spell light}*",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}*"
@@ -7074,7 +7074,7 @@
 							"spells": [
 								"{@spell burning hands}*",
 								"{@spell mage armor}",
-								"{@spell magic missile}*"
+								"{@spell magic missile|MOD}*"
 							]
 						},
 						"2": {
@@ -7088,8 +7088,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}*",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}*",
 								"{@spell lightning bolt}*"
 							]
 						},
@@ -7097,13 +7097,13 @@
 							"slots": 3,
 							"spells": [
 								"{@spell ice storm}*",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell Bigby's hand}*",
+								"{@spell Arcane Hand|MOD}*",
 								"{@spell cone of cold}*"
 							]
 						},
@@ -7111,7 +7111,7 @@
 							"slots": 1,
 							"spells": [
 								"{@spell chain lightning}*",
-								"{@spell wall of ice}*"
+								"{@spell wall of ice|MOD}*"
 							]
 						}
 					},
@@ -7383,8 +7383,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
-								"{@spell guidance}",
+								"{@spell fire bolt|MOD}",
+								"{@spell guidance|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -9814,7 +9814,7 @@
 				13,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -9870,7 +9870,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell barkskin}",
+								"{@spell barkskin|MOD}",
 								"{@spell spike growth}"
 							]
 						},
@@ -10259,8 +10259,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell fire bolt}",
+								"{@spell acid splash|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell ray of frost}",
 								"{@spell shocking grasp}"
 							]
@@ -10269,8 +10269,8 @@
 							"slots": 4,
 							"spells": [
 								"{@spell fog cloud}",
-								"{@spell magic missile}",
-								"{@spell thunderwave}"
+								"{@spell magic missile|MOD}",
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -10284,7 +10284,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -10436,7 +10436,7 @@
 						"1": {
 							"slots": 3,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell disguise self}",
 								"{@spell expeditious retreat}",
 								"{@spell silent image}"
@@ -10613,12 +10613,12 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -10640,10 +10640,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -10659,9 +10659,9 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -10675,7 +10675,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -10689,13 +10689,13 @@
 							"slots": 1,
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate monster}",
+								"{@spell dominate monster|MOD}",
 								"{@spell power word stun}"
 							]
 						},
@@ -10948,7 +10948,7 @@
 								"{@spell color spray}*",
 								"{@spell disguise self}*",
 								"{@spell mage armor}",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -10963,7 +10963,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell major image}*",
-								"{@spell phantom steed}*"
+								"{@spell phantom steed|MOD}*"
 							]
 						},
 						"4": {
@@ -11129,8 +11129,8 @@
 							"spells": [
 								"{@spell light}",
 								"{@spell mending}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -11139,8 +11139,8 @@
 							"spells": [
 								"{@spell command}",
 								"{@spell cure wounds}",
-								"{@spell detect evil and good}",
-								"{@spell protection from evil and good}",
+								"{@spell detect extraplanar beings|MOD}",
+								"{@spell protection from extraplanar beings|MOD}",
 								"{@spell sanctuary}"
 							]
 						},
@@ -11155,9 +11155,9 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell remove curse}",
-								"{@spell sending}"
+								"{@spell sending|MOD}"
 							]
 						},
 						"4": {
@@ -11171,23 +11171,23 @@
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell greater restoration}",
+								"{@spell greater restoration|MOD}",
 								"{@spell mass cure wounds}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell heroes' feast}",
-								"{@spell true seeing}"
+								"{@spell heroes' feast|MOD}",
+								"{@spell true seeing|MOD}"
 							]
 						},
 						"7": {
 							"slots": 1,
 							"spells": [
 								"{@spell etherealness}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
@@ -11199,7 +11199,7 @@
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell true resurrection}"
+								"{@spell true resurrection|MOD}"
 							]
 						}
 					},
@@ -11256,7 +11256,7 @@
 				{
 					"name": "Smite",
 					"entries": [
-						"The ki-rin makes a hoof attack or casts {@spell sacred flame}."
+						"The ki-rin makes a hoof attack or casts {@spell sacred flame|MOD}."
 					]
 				},
 				{
@@ -11715,7 +11715,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell mending}",
 								"{@spell poison spray}"
@@ -11724,8 +11724,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
-								"{@spell chromatic orb}",
+								"{@spell charm person|MOD}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell expeditious retreat}"
 							]
 						},
@@ -11911,7 +11911,7 @@
 					"daily": {
 						"1e": [
 							"{@spell conjure elemental} (as 6th-level spell; {@creature galeb duhr}, {@creature gargoyle}, {@creature earth elemental}, or {@creature xorn} only)",
-							"{@spell Otto's irresistible dance}"
+							"{@spell Irresistible Dance|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -12108,7 +12108,7 @@
 						],
 						"1e": [
 							"{@spell call lightning}",
-							"{@spell Evard's black tentacles}"
+							"{@spell Black Tentacles|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -12915,26 +12915,26 @@
 						"The mind flayer is a 10th-level spellcaster. Its innate spellcasting ability is Intelligence (spell save {@dc 15}; {@hit 7} to hit with spell attacks). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell mage hand}",
-						"{@spell vicious mockery}",
+						"{@spell vicious mockery|MOD}",
 						"{@spell true strike}",
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"spells": {
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell command}",
-								"{@spell comprehend languages}",
+								"{@spell comprehend languages|MOD}",
 								"{@spell sanctuary}"
 							]
 						},
@@ -12949,7 +12949,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}",
+								"{@spell clairvoyance|MOD}",
 								"{@spell fear}",
 								"{@spell meld into stone}"
 							]
@@ -12964,7 +12964,7 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell telekinesis}"
 							]
 						}
@@ -13315,7 +13315,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell mage hand}",
 								"{@spell mending}",
 								"{@spell ray of frost}",
@@ -13325,10 +13325,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell identify}",
+								"{@spell detect magic|MOD}",
+								"{@spell identify|MOD}",
 								"{@spell shield}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -13342,23 +13342,23 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell lightning bolt}",
-								"{@spell sending}"
+								"{@spell sending|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell dimension door}",
-								"{@spell Evard's black tentacles}"
+								"{@spell Black Tentacles|MOD}"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell geas}",
-								"{@spell scrying}"
+								"{@spell geas|MOD}",
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -13663,7 +13663,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell dancing lights}",
 								"{@spell mage hand}",
 								"{@spell mending}"
@@ -13682,7 +13682,7 @@
 							"spells": [
 								"{@spell blindness/deafness}*",
 								"{@spell ray of enfeeblement}*",
-								"{@spell web}"
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
@@ -13698,20 +13698,20 @@
 							"spells": [
 								"{@spell blight}*",
 								"{@spell dimension door}",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell Bigby's hand}",
+								"{@spell Arcane Hand|MOD}",
 								"{@spell cloudkill}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell circle of death}*"
+								"{@spell circle of death|MOD}*"
 							]
 						}
 					},
@@ -14060,20 +14060,20 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast} (range 300 ft., +4 bonus to each damage roll)",
-								"{@spell guidance}",
+								"{@spell eldritch blast|MOD} (range 300 ft., +4 bonus to each damage roll)",
+								"{@spell guidance|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"4": {
 							"lower": 1,
 							"slots": 2,
 							"spells": [
-								"{@spell arms of Hadar}",
-								"{@spell counterspell}",
+								"{@spell arms of Hadar|MOD}",
+								"{@spell counterspell|MOD}",
 								"{@spell dimension door}",
 								"{@spell fear}",
 								"{@spell hold person}",
@@ -14249,7 +14249,7 @@
 						"The neothelid's innate spellcasting ability is Wisdom (spell save {@dc 16}). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -14265,7 +14265,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The neothelid is aware of the presence of creatures within 1 mile of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The neothelid is aware of the presence of creatures within 1 mile of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -14409,7 +14409,7 @@
 					"will": [
 						"{@spell mage hand}",
 						"{@spell Tasha's hideous laughter}",
-						"{@spell vicious mockery}"
+						"{@spell vicious mockery|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -14705,9 +14705,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -14722,8 +14722,8 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell augury}",
-								"{@spell warding bond}"
+								"{@spell augury|MOD}",
+								"{@spell warding bond|MOD}"
 							]
 						},
 						"3": {
@@ -14863,9 +14863,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -14873,9 +14873,9 @@
 							"slots": 4,
 							"spells": [
 								"{@spell bane}",
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell inflict wounds}",
-								"{@spell protection from evil and good}"
+								"{@spell protection from extraplanar beings|MOD}"
 							]
 						},
 						"2": {
@@ -16815,7 +16815,7 @@
 				{
 					"name": "Petrifying Touch",
 					"entries": [
-						"The giant touches one Medium or smaller creature within 10 feet of it that is {@condition charmed} by it. The target must make a {@dc 17} Constitution saving throw. On a failed save, the target becomes {@condition petrified}, and the giant can adhere the target to its stony body. {@spell Greater restoration} spells and other magic that can undo petrification have no effect on a {@condition petrified} creature on the giant unless the giant is dead, in which case the magic works normally, freeing the {@condition petrified} creature as well as ending the {@condition petrified} condition on it."
+						"The giant touches one Medium or smaller creature within 10 feet of it that is {@condition charmed} by it. The target must make a {@dc 17} Constitution saving throw. On a failed save, the target becomes {@condition petrified}, and the giant can adhere the target to its stony body. {@spell Greater restoration|MOD} spells and other magic that can undo petrification have no effect on a {@condition petrified} creature on the giant unless the giant is dead, in which case the magic works normally, freeing the {@condition petrified} creature as well as ending the {@condition petrified} condition on it."
 					]
 				},
 				{
@@ -17115,13 +17115,13 @@
 					],
 					"will": [
 						"{@spell command}",
-						"{@spell comprehend languages}",
+						"{@spell comprehend languages|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell confusion}",
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						]
 					},
 					"ability": "int"
@@ -17863,7 +17863,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell expeditious retreat}*",
 								"{@spell mage armor}"
 							]
@@ -17873,22 +17873,22 @@
 							"spells": [
 								"{@spell alter self}*",
 								"{@spell hold person}",
-								"{@spell knock}*"
+								"{@spell knock|MOD}*"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell blink}*",
-								"{@spell fireball}",
-								"{@spell slow}*"
+								"{@spell fireball|MOD}",
+								"{@spell slow|MOD}*"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell polymorph}*",
-								"{@spell stoneskin}"
+								"{@spell polymorph|MOD}*",
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -18140,18 +18140,18 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell confusion}",
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell eyebite}",
 							"{@spell feeblemind}",
-							"{@spell mass suggestion}",
-							"{@spell plane shift} (self only)",
-							"{@spell project image}",
-							"{@spell scrying}",
+							"{@spell mass suggestion|MOD}",
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell project image|MOD}",
+							"{@spell scrying|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -18162,7 +18162,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The ulitharid is aware of the presence of creatures within 2 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The ulitharid is aware of the presence of creatures within 2 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -18323,7 +18323,7 @@
 				{
 					"name": "Kiss",
 					"entries": [
-						"The vargouille kisses one {@condition incapacitated} humanoid within 5 feet of it. The target must succeed on a {@dc 12} Charisma saving throw or become cursed. The cursed target loses 1 point of Charisma after each hour, as its head takes on fiendish aspects. The curse doesn't advance while the target is in sunlight or the area of a {@spell illuminate|MOD} spell; don't count that time. When the cursed target's Charisma becomes 2, it dies, and its head tears from its body and becomes a new vargouille. Casting {@spell remove curse}, {@spell greater restoration}, or a similar spell on the target before the transformation is complete can end the curse. Doing so undoes the changes made to the target by the curse."
+						"The vargouille kisses one {@condition incapacitated} humanoid within 5 feet of it. The target must succeed on a {@dc 12} Charisma saving throw or become cursed. The cursed target loses 1 point of Charisma after each hour, as its head takes on fiendish aspects. The curse doesn't advance while the target is in sunlight or the area of a {@spell illuminate|MOD} spell; don't count that time. When the cursed target's Charisma becomes 2, it dies, and its head tears from its body and becomes a new vargouille. Casting {@spell remove curse}, {@spell greater restoration|MOD}, or a similar spell on the target before the transformation is complete can end the curse. Doing so undoes the changes made to the target by the curse."
 					]
 				},
 				{
@@ -18816,8 +18816,8 @@
 							"spells": [
 								"{@spell light}",
 								"{@spell mending}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							]
 						},
 						"1": {
@@ -18844,8 +18844,8 @@
 							"spells": [
 								"{@spell beacon of hope}",
 								"{@spell crusader's mantle}",
-								"{@spell dispel magic}",
-								"{@spell revivify}",
+								"{@spell dispel magic|MOD}",
+								"{@spell revivify|MOD}",
 								"{@spell spirit guardians}",
 								"{@spell water walk}"
 							]
@@ -18856,7 +18856,7 @@
 								"{@spell banishment}",
 								"{@spell freedom of movement}",
 								"{@spell guardian of faith}",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -19022,12 +19022,12 @@
 						"0": {
 							"spells": [
 								"{@spell dancing lights}",
-								"{@spell eldritch blast}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"5": {
@@ -19035,7 +19035,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell blink}",
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell dimension door}",
 								"{@spell dominate beast}",
 								"{@spell faerie fire}",
@@ -19199,7 +19199,7 @@
 					"will": [
 						"{@spell alter self}",
 						"{@spell false life}",
-						"{@spell levitate} (self only)",
+						"{@spell levitate|MOD} (self only)",
 						"{@spell mage armor} (self only)",
 						"{@spell silent image}"
 					],
@@ -19207,7 +19207,7 @@
 						"1e": [
 							"{@spell feeblemind}",
 							"{@spell finger of death}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -19221,8 +19221,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast}",
-								"{@spell fire bolt}",
+								"{@spell eldritch blast|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
@@ -19238,11 +19238,11 @@
 								"{@spell burning hands}",
 								"{@spell flame strike}",
 								"{@spell hellish rebuke}",
-								"{@spell magic circle}",
+								"{@spell magic circle|MOD}",
 								"{@spell scorching ray}",
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell stinking cloud}",
-								"{@spell suggestion}",
+								"{@spell suggestion|MOD}",
 								"{@spell wall of fire}"
 							]
 						}
@@ -19394,16 +19394,16 @@
 						"The warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save {@dc 15}), requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell jump}",
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell mage armor} (self only)",
 						"{@spell speak with dead}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell arcane gate}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -19417,9 +19417,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast}",
-								"{@spell guidance}",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}",
+								"{@spell guidance|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
@@ -19431,9 +19431,9 @@
 							"slots": 3,
 							"spells": [
 								"{@spell armor of Agathys}",
-								"{@spell arms of Hadar}",
+								"{@spell arms of Hadar|MOD}",
 								"{@spell crown of madness}",
-								"{@spell clairvoyance}",
+								"{@spell clairvoyance|MOD}",
 								"{@spell contact other plane}",
 								"{@spell detect thoughts}",
 								"{@spell dimension door}",
@@ -20213,7 +20213,7 @@
 						"The xvart's innate spellcasting ability is Charisma. it can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage armor} (self only)"
 					],
 					"ability": "cha"
@@ -20227,7 +20227,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell poison spray}",
@@ -20547,8 +20547,8 @@
 							"{@spell entangle}",
 							"{@spell fear}",
 							"{@spell haste}",
-							"{@spell suggestion}",
-							"{@spell polymorph}"
+							"{@spell suggestion|MOD}",
+							"{@spell polymorph|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -20939,7 +20939,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21128,7 +21128,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21324,7 +21324,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21338,9 +21338,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast} (range 300 ft., +3 bonus to each damage roll)",
+								"{@spell eldritch blast|MOD} (range 300 ft., +3 bonus to each damage roll)",
 								"{@spell friends}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell minor illusion}",
 								"{@spell poison spray}",
 								"{@spell prestidigitation}"
@@ -21350,13 +21350,13 @@
 							"lower": 1,
 							"slots": 2,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell crown of madness}",
 								"{@spell detect thoughts}",
 								"{@spell expeditious retreat}",
 								"{@spell fly}",
 								"{@spell hypnotic pattern}",
-								"{@spell illusory script}"
+								"{@spell illusory script|MOD}"
 							]
 						}
 					},
@@ -21570,7 +21570,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21584,10 +21584,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast} (range 300 ft., +3 bonus to each damage roll)",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD} (range 300 ft., +3 bonus to each damage roll)",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell poison spray}",
 								"{@spell prestidigitation}"
 							]
@@ -21596,13 +21596,13 @@
 							"lower": 1,
 							"slots": 2,
 							"spells": [
-								"{@spell arms of Hadar}",
+								"{@spell arms of Hadar|MOD}",
 								"{@spell darkness}",
 								"{@spell fear}",
 								"{@spell hex}",
 								"{@spell hold person}",
 								"{@spell hunger of Hadar}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						}
 					},
@@ -21832,7 +21832,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21846,11 +21846,11 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast} (range 300 ft., +3 bonus to each damage roll)",
+								"{@spell eldritch blast|MOD} (range 300 ft., +3 bonus to each damage roll)",
 								"{@spell friends}",
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell poison spray}"
 							]
 						},
@@ -21859,7 +21859,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell command}",
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell hellish rebuke}",
 								"{@spell invisibility}",
 								"{@spell misty step}",

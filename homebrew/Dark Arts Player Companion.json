@@ -1657,7 +1657,7 @@
 						],
 						[
 							"5th",
-							"{@spell cone of cold}, {@spell contagion}"
+							"{@spell cone of cold}, {@spell contagion|MOD}"
 						]
 					]
 				}
@@ -2134,8 +2134,8 @@
 						[
 							"3rd",
 							"{@spell feather fall}",
-							"{@spell thunderwave}",
-							"{@spell cause fear|XGE}"
+							"{@spell thunderwave|MOD}",
+							"{@spell cause fear|MOD}"
 						],
 						[
 							"5th",
@@ -2159,7 +2159,7 @@
 							"17th",
 							"{@spell seeming}",
 							"{@spell control winds|XGE}",
-							"{@spell contagion}"
+							"{@spell contagion|MOD}"
 						]
 					]
 				}
@@ -2321,8 +2321,8 @@
 						[
 							"3rd",
 							"{@spell feather fall}",
-							"{@spell thunderwave}",
-							"{@spell cause fear|XGE}"
+							"{@spell thunderwave|MOD}",
+							"{@spell cause fear|MOD}"
 						],
 						[
 							"5th",
@@ -2346,7 +2346,7 @@
 							"17th",
 							"{@spell seeming}",
 							"{@spell control winds|XGE}",
-							"{@spell contagion}"
+							"{@spell contagion|MOD}"
 						]
 					]
 				}
@@ -2507,15 +2507,15 @@
 					"rows": [
 						[
 							"3rd",
-							"{@spell inflict wounds}, {@spell ice knife|XGE}"
+							"{@spell inflict wounds}, {@spell ice knife|MOD}"
 						],
 						[
 							"5th",
-							"{@spell gentle repose}, {@spell Snilloc's snowball swarm|XGE}"
+							"{@spell gentle repose|MOD}, {@spell Snowball Swarm|MOD}"
 						],
 						[
 							"9th",
-							"{@spell sleet storm}, {@spell speak with dead}"
+							"{@spell sleet storm|MOD}, {@spell speak with dead}"
 						],
 						[
 							"13th",
@@ -2554,7 +2554,7 @@
 					"name": "Restbringer",
 					"type": "entries",
 					"entries": [
-						"As a bonus action, you can imbue one weapon that you are holding with necrotic energy, using your Channel Divinity. For 1 minute, you add 1 + your Charisma modifier necrotic damage (minimum 1) to your damage rolls made with that weapon. Additionally, hitting a target with the weapon marks them until the end of your next turn. A marked target can't regain hit points, and if it dies while marked, it is automatically placed under the effects of a {@spell gentle repose} spell.",
+						"As a bonus action, you can imbue one weapon that you are holding with necrotic energy, using your Channel Divinity. For 1 minute, you add 1 + your Charisma modifier necrotic damage (minimum 1) to your damage rolls made with that weapon. Additionally, hitting a target with the weapon marks them until the end of your next turn. A marked target can't regain hit points, and if it dies while marked, it is automatically placed under the effects of a {@spell gentle repose|MOD} spell.",
 						"You can end this effect on your turn as part of any other action. If you are no longer holding or carrying this weapon, or if you fall unconscious, this effect ends."
 					]
 				}
@@ -2939,7 +2939,7 @@
 					"rows": [
 						[
 							"3rd",
-							"{@spell darkness}, {@spell gentle repose}"
+							"{@spell darkness}, {@spell gentle repose|MOD}"
 						],
 						[
 							"5th",
@@ -6389,7 +6389,7 @@
 				}
 			],
 			"entries": [
-				"When you reduce a creature to 0 hit points with {@spell eldritch blast}, you can cause the beam to continue through the creature, taking on a crimson hue. Select a new target within range and make a ranged spell attack against it. That creature takes force damage equal to any excess damage left over from the previous attack, plus an additional {@dice 1d4} necrotic damage."
+				"When you reduce a creature to 0 hit points with {@spell eldritch blast|MOD}, you can cause the beam to continue through the creature, taking on a crimson hue. Select a new target within range and make a ranged spell attack against it. That creature takes force damage equal to any excess damage left over from the previous attack, plus an additional {@dice 1d4} necrotic damage."
 			],
 			"featureType": [
 				"EI"
@@ -7386,7 +7386,7 @@
 					"name": "Dominate {@recharge}",
 					"entries": [
 						"The rothorror releases a maggot into the ear of an {@condition incapacitated} creature that the rothorror is grappling. As the maggot reaches the brain, the creature must succeed on a Wisdom saving throw or lose control of its body as the maggot latches onto the creature's brain, taking total control of it. The creature's Intelligence, Wisdom, and Charisma scorce are replaced by the rothorrors, but it otherwise retains its statistics, though the rothorror doesn't gain access to the target's knowledge, class features, or proficiencies.",
-						"If the host body or the rothorror drops to 0 hit points, the maggot disintegrates and the creature regains control. A {@spell protection from evil and good} spell cast on the body drives the maggot out. The target is immune to this rothorror's dominate for 24 hours after succeeding on the saving throw or after the domination ends."
+						"If the host body or the rothorror drops to 0 hit points, the maggot disintegrates and the creature regains control. A {@spell protection from extraplanar beings|MOD} spell cast on the body drives the maggot out. The target is immune to this rothorror's dominate for 24 hours after succeeding on the saving throw or after the domination ends."
 					]
 				}
 			],
@@ -7626,7 +7626,7 @@
 					],
 					"will": [
 						"{@spell cloudkill}",
-						"{@spell contagion}",
+						"{@spell contagion|MOD}",
 						"{@spell insect plague}"
 					],
 					"ability": "wis",
@@ -8097,7 +8097,7 @@
 				{
 					"name": "Horrifying Visage",
 					"entries": [
-						"Each non-undead creature within 60ft. of the ghost that can see it must succeed on a {@dc 15} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 * 10|1d4 x 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration} spell, but only within 24 hours of it occurring."
+						"Each non-undead creature within 60ft. of the ghost that can see it must succeed on a {@dc 15} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 * 10|1d4 x 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration|MOD} spell, but only within 24 hours of it occurring."
 					]
 				},
 				{
@@ -9474,7 +9474,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}"
@@ -9482,10 +9482,10 @@
 						},
 						"1": {
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							],
 							"slots": 4
 						},
@@ -9501,9 +9501,9 @@
 						},
 						"3": {
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							],
 							"slots": 3
 						},
@@ -9518,7 +9518,7 @@
 						"5": {
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell wall of force}"
 							],
 							"slots": 3
@@ -9533,13 +9533,13 @@
 						"7": {
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							],
 							"slots": 2
 						},
 						"8": {
 							"spells": [
-								"{@spell dominate monster}",
+								"{@spell dominate monster|MOD}",
 								"{@spell power word stun}"
 							],
 							"slots": 1
@@ -9574,7 +9574,7 @@
 				{
 					"name": "Reanimating Presence",
 					"entries": [
-						"Whenever a humanoid dies within 60 feet of the archlich, it rises at the start of the archlich's next turn as a {@creature zombie|mm} under its control. If the humanoid's body was protected against raising or was too heavily damaged before being raised, such as through the {@spell disintegrate} spell, the {@spell gentle repose} spell, or decapitation, the rising fails."
+						"Whenever a humanoid dies within 60 feet of the archlich, it rises at the start of the archlich's next turn as a {@creature zombie|mm} under its control. If the humanoid's body was protected against raising or was too heavily damaged before being raised, such as through the {@spell disintegrate} spell, the {@spell gentle repose|MOD} spell, or decapitation, the rising fails."
 					]
 				},
 				{
@@ -9586,7 +9586,7 @@
 				{
 					"name": "Spell Mastery",
 					"entries": [
-						"The archlich can cast {@spell magic missile} and {@spell mirror image} at their lowest level without expending a spell slot, and may add its Intelligence modifier to any damage dealt by a spell."
+						"The archlich can cast {@spell magic missile|MOD} and {@spell mirror image} at their lowest level without expending a spell slot, and may add its Intelligence modifier to any damage dealt by a spell."
 					]
 				},
 				{

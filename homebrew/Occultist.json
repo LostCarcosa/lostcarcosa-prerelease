@@ -772,7 +772,7 @@
 									"type": "entries",
 									"name": "Quick Build",
 									"entries": [
-										"You can make an Occultist quickly by following these suggestions. First, Wisdom should be your highest ability score, followed by Constitution or Dexterity. Second, choose the {@background hermit} background. Third, choose the {@spell poison spray} and {@spell produce flame} cantrips, along with the 1st-level spells {@spell burning hands}, {@spell cause fear|XGE}, {@spell cure wounds}, and {@spell tasha's hideous laughter}."
+										"You can make an Occultist quickly by following these suggestions. First, Wisdom should be your highest ability score, followed by Constitution or Dexterity. Second, choose the {@background hermit} background. Third, choose the {@spell poison spray} and {@spell produce flame} cantrips, along with the 1st-level spells {@spell burning hands}, {@spell cause fear|MOD}, {@spell cure wounds}, and {@spell tasha's hideous laughter}."
 									]
 								}
 							]
@@ -850,7 +850,7 @@
 					"name": "Spell Slots",
 					"entries": [
 						"The Occultist table shows how many spell slots you have to cast your Occultist spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.",
-						"For example, if you know the 1st-level spell {@spell witch bolt|PHB|witchbolt} and have a 1st-level and a 2nd-level spell slot available, you can cast witchbolt using either slot."
+						"For example, if you know the 1st-level spell {@spell witch bolt|MOD|witchbolt} and have a 1st-level and a 2nd-level spell slot available, you can cast witchbolt using either slot."
 					]
 				},
 				{
@@ -1289,7 +1289,7 @@
 				}
 			],
 			"entries": [
-				"You learn the cantrip {@spell primal savagery|XGE}. When you deal damage to a creature with primal savagery, you can add your Wisdom modifier to the damage dealt. At 6th level, when you hit with primal savagery you can apply the effects of Witch's Touch as a bonus action."
+				"You learn the cantrip {@spell primal savagery|MOD}. When you deal damage to a creature with primal savagery, you can add your Wisdom modifier to the damage dealt. At 6th level, when you hit with primal savagery you can apply the effects of Witch's Touch as a bonus action."
 			]
 		},
 		{
@@ -1345,7 +1345,7 @@
 						],
 						[
 							"3rd",
-							"{@spell gentle repose}"
+							"{@spell gentle repose|MOD}"
 						],
 						[
 							"5th",
@@ -1397,11 +1397,11 @@
 						],
 						[
 							"3rd",
-							"{@spell continual flame}"
+							"{@spell continual flame|MOD}"
 						],
 						[
 							"5th",
-							"{@spell fireball}"
+							"{@spell fireball|MOD}"
 						],
 						[
 							"7th",
@@ -1449,7 +1449,7 @@
 						],
 						[
 							"3rd",
-							"{@spell warding bond}"
+							"{@spell warding bond|MOD}"
 						],
 						[
 							"5th",
@@ -1457,7 +1457,7 @@
 						],
 						[
 							"7th",
-							"{@spell aura of life}"
+							"{@spell aura of life|MOD}"
 						],
 						[
 							"9th",
@@ -1565,7 +1565,7 @@
 						],
 						[
 							"9th",
-							"{@spell raise dead}"
+							"{@spell raise dead|MOD}"
 						]
 					]
 				}
@@ -1935,7 +1935,7 @@
 				}
 			],
 			"entries": [
-				"You learn the {@spell investiture of flame|XGE|investiture of fire}, {@spell investiture of ice|XGE}, and {@spell investiture of stone|XGE} spells. These are Occultist spells for you. When you cast one of these spells, you can choose to shorten the duration of the spell to to 1 minute. When you do so, these spells do not require concentration."
+				"You learn the {@spell investiture of flame|MOD|investiture of fire}, {@spell investiture of ice|MOD}, and {@spell investiture of stone|MOD} spells. These are Occultist spells for you. When you cast one of these spells, you can choose to shorten the duration of the spell to to 1 minute. When you do so, these spells do not require concentration."
 			]
 		},
 		{
@@ -2099,15 +2099,15 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell earth tremor|XGE}"
+							"{@spell earth tremor|MOD}"
 						],
 						[
 							"3rd",
-							"{@spell earthbind|XGE}"
+							"{@spell earthbind|MOD}"
 						],
 						[
 							"5th",
-							"{@spell erupting earth|XGE}"
+							"{@spell erupting earth|MOD}"
 						],
 						[
 							"7th",
@@ -2151,15 +2151,15 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell ice knife|XGE}"
+							"{@spell ice knife|MOD}"
 						],
 						[
 							"3rd",
-							"{@spell snilloc's snowball swarm|XGE|snowball storm}"
+							"{@spell snowball swarm|MOD|snowball storm}"
 						],
 						[
 							"5th",
-							"{@spell sleet storm}"
+							"{@spell sleet storm|MOD}"
 						],
 						[
 							"7th",
@@ -2207,11 +2207,11 @@
 						],
 						[
 							"3rd",
-							"{@spell pyrotechnics|XGE}"
+							"{@spell pyrotechnics|MOD}"
 						],
 						[
 							"5th",
-							"{@spell fireball}"
+							"{@spell fireball|MOD}"
 						],
 						[
 							"7th",
@@ -2255,7 +2255,7 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						],
 						[
 							"3rd",
@@ -4740,7 +4740,7 @@
 			"header": 1,
 			"entries": [
 				"{@i 1st-level Tradition of the Witch feature}",
-				"When you select this Tradition at first level you learn the spell {@spell find familiar}, and when you summon a familiar with this spell, it acts on your initiative. Additionally, can select 2 additional cantrips of your choice from the Occultist spell list."
+				"When you select this Tradition at first level you learn the spell {@spell find familiar|MOD}, and when you summon a familiar with this spell, it acts on your initiative. Additionally, can select 2 additional cantrips of your choice from the Occultist spell list."
 			]
 		},
 		{
@@ -4772,7 +4772,7 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell rotting curse|OCC}, {@spell arms of hadar}"
+							"{@spell rotting curse|OCC}, {@spell arms of hadar|MOD}"
 						],
 						[
 							"3rd",
@@ -4784,11 +4784,11 @@
 						],
 						[
 							"7th",
-							"{@spell blight}, {@spell evard's black tentacles}"
+							"{@spell blight}, {@spell black tentacles|MOD}"
 						],
 						[
 							"9th",
-							"{@spell killing curse|OCC}, {@spell contagion}"
+							"{@spell killing curse|OCC}, {@spell contagion|MOD}"
 						]
 					]
 				},
@@ -4814,11 +4814,11 @@
 						],
 						[
 							"5th",
-							"{@spell revivify}, {@spell mass healing word}"
+							"{@spell revivify|MOD}, {@spell mass healing word}"
 						],
 						[
 							"7th",
-							"{@spell banishment}, {@spell otiluke's resilient sphere}"
+							"{@spell banishment}, {@spell resilient sphere|MOD}"
 						],
 						[
 							"9th",
@@ -4852,7 +4852,7 @@
 						],
 						[
 							"7th",
-							"{@spell greater invisibility}, {@spell polymorph}"
+							"{@spell greater invisibility}, {@spell polymorph|MOD}"
 						],
 						[
 							"9th",
@@ -4874,7 +4874,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 3rd-level Tradition of the Witch feature}",
-				"At 3rd level, when you cast {@spell find familiar}, your familiar gains an Intelligence, Wisdom and Charisma of 10, and the ability to speak any languages you speak.",
+				"At 3rd level, when you cast {@spell find familiar|MOD}, your familiar gains an Intelligence, Wisdom and Charisma of 10, and the ability to speak any languages you speak.",
 				{
 					"type": "entries",
 					"name": "Black Coven",
@@ -5056,7 +5056,7 @@
 			"header": 1,
 			"entries": [
 				"{@i 1st-level Tradition of the Oracle feature}",
-				"At 1st level when you select this Tradition, you have been touched by a divine revelation that has given you a gift of insight and a dramatic flair to deliver it - you learn the cantrips {@spell guidance} and {@spell thaumaturgy}.",
+				"At 1st level when you select this Tradition, you have been touched by a divine revelation that has given you a gift of insight and a dramatic flair to deliver it - you learn the cantrips {@spell guidance|MOD} and {@spell thaumaturgy}.",
 				"You learn the following spells at the following levels. These are occultist spells for you.",
 				{
 					"type": "table",
@@ -5071,7 +5071,7 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell identify}"
+							"{@spell identify|MOD}"
 						],
 						[
 							"3rd",
@@ -5079,15 +5079,15 @@
 						],
 						[
 							"5th",
-							"{@spell clairvoyance}"
+							"{@spell clairvoyance|MOD}"
 						],
 						[
 							"7th",
-							"{@spell locate creature}"
+							"{@spell locate creature|MOD}"
 						],
 						[
 							"9th",
-							"{@spell legend lore}"
+							"{@spell legend lore|MOD}"
 						]
 					]
 				}
@@ -5156,7 +5156,7 @@
 			"entries": [
 				"{@i 3rd-level Tradition of the Oracle feature}",
 				"Starting at 3rd level, your connection to the flow of fate gives you the ability to read from it, tracing outcomes and glimpsing the unknowable future. When you are hit by an attack, you can use your reaction to add your Wisdom modifier to your AC until the start of your next turn (including against the triggering attack). You can do this a number of times equal to your proficienecy bonus, regaining all uses on a long rest.",
-				"Additionally, you learn the spell {@spell augury} and can cast it at will without expending spell slot.",
+				"Additionally, you learn the spell {@spell augury|MOD} and can cast it at will without expending spell slot.",
 				{
 					"type": "inset",
 					"name": "Winding Paths of Fate",
@@ -5193,7 +5193,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 14th-level Tradition of the Oracle feature}",
-				"Starting at 14th level, you can cast {@spell augury} a number of times equal to your Wisdom modifier before per day before it starts having a chance to return random answers.",
+				"Starting at 14th level, you can cast {@spell augury|MOD} a number of times equal to your Wisdom modifier before per day before it starts having a chance to return random answers.",
 				"Additionally, when you divine the future with augury, you can issue a cryptic prophecy, with three specific points for rolls that may occur within the next 30 minutes. For each specific point you prophesize, if you specify only the type of roll (for example, an attack, a Strength ({@skill Athletics}) check, or an initiative roll, etc), a d4 is reserved (example \"someone will be particularly quick when rolling initiative\").",
 				"If you specify a specific action and a specific person, a d6 is reserved (for example, \"when the wizard Caius rolls for initiative, he will be unusually quick\"). If you give it a specific unlikely condition, a d8 can be reserved at the discretion of the DM.",
 				"A specific action or person can only have one prophesized event. If that prophesized event takes place (at the discretion of the DM it has occurred), the oracle can spend the reserved die and add it to the roll; if multiple events trigger the prophecy, the oracle can select which of them is effected by the reserved die."

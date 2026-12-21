@@ -522,7 +522,7 @@
 													"name": "Southern Alcove",
 													"page": 4,
 													"entries": [
-														"A bust of Klannk, Defiler of Wizards, stands atop a pile of tattered spellbooks. The books have been defaced and are unusable, and the bust looks immensely pleased with itself. The bust's septum is pierced with a pearl ring; the pearl bears the orc sigils for \"consume\" and \"remove magic\" upon it. If the pearl is consumed, you gain the effect of the {@spell dispel magic} spell (+7 to ability checks). It tastes like salty bones."
+														"A bust of Klannk, Defiler of Wizards, stands atop a pile of tattered spellbooks. The books have been defaced and are unusable, and the bust looks immensely pleased with itself. The bust's septum is pierced with a pearl ring; the pearl bears the orc sigils for \"consume\" and \"remove magic\" upon it. If the pearl is consumed, you gain the effect of the {@spell dispel magic|MOD} spell (+7 to ability checks). It tastes like salty bones."
 													],
 													"id": "021"
 												},
@@ -3939,7 +3939,7 @@
 											"name": "Door",
 											"page": 17,
 											"entries": [
-												"Thick iron doors, covered in dirt and rust, lead to the Heroes' Vault (area 41). Each door is locked and protected by an {@spell arcane lock} spell (included in the DCs below). They can be opened with a successful {@dc 25} Dexterity check using {@item thieves' tools|PHB}, or knocked down with a successful {@dc 30} Strength check."
+												"Thick iron doors, covered in dirt and rust, lead to the Heroes' Vault (area 41). Each door is locked and protected by an {@spell arcane lock|MOD} spell (included in the DCs below). They can be opened with a successful {@dc 25} Dexterity check using {@item thieves' tools|PHB}, or knocked down with a successful {@dc 30} Strength check."
 											],
 											"id": "0dd"
 										},
@@ -4935,7 +4935,7 @@
 											"name": "Water Font",
 											"page": 24,
 											"entries": [
-												"A four-foot-tall cylindrical container sits against the north wall, filled with dirty, viscous water. If cleansed with purify food and drink, or if the blood bond ritual is performed at the bridge in area 51, the water is clear. Once per day, if a character stares into the font's clear waters and makes a successful {@dc 16} Intelligence ({@skill Arcana}) check, they gain the benefit of a {@spell scrying} spell."
+												"A four-foot-tall cylindrical container sits against the north wall, filled with dirty, viscous water. If cleansed with purify food and drink, or if the blood bond ritual is performed at the bridge in area 51, the water is clear. Once per day, if a character stares into the font's clear waters and makes a successful {@dc 16} Intelligence ({@skill Arcana}) check, they gain the benefit of a {@spell scrying|MOD} spell."
 											],
 											"id": "121"
 										}
@@ -5690,7 +5690,7 @@
 							"page": 27,
 							"entries": [
 								"This dusty stone chamber has Orc carved on the walls from floor to ceiling; most of it faded beyond legibility. The few readable words are the names of worgs that died serving the city. Translated from Orc, these names are Drool Puppy, Great Claw, Howler, Quiet Step, and Snoof.",
-								"A {@spell detect magic} spell reveals that the readable names radiate auras of illusion magic. If a creature touches one of these names, the sound of the deceased worg's unique howl fills the chamber for a moment before fading away."
+								"A {@spell detect magic|MOD} spell reveals that the readable names radiate auras of illusion magic. If a creature touches one of these names, the sound of the deceased worg's unique howl fills the chamber for a moment before fading away."
 							],
 							"id": "135"
 						},
@@ -6199,7 +6199,7 @@
 											"name": "Spellbook",
 											"page": 29,
 											"entries": [
-												"The only book on the shelf is a spellbook with the following spells: {@spell banishment}, {@spell cone of cold}, {@spell counterspell}, {@spell detect magic}, {@spell detect thoughts}, {@spell fire shield}, {@spell fly}, {@spell globe of invulnerability}, {@spell identify}, {@spell lightning bolt}, {@spell mage armor}, {@spell magic missile}, {@spell mind blank}, {@spell mirror image}, {@spell misty step}, {@spell scrying}, {@spell stoneskin}, {@spell teleport}, {@spell time stop}, and {@spell wall of force}."
+												"The only book on the shelf is a spellbook with the following spells: {@spell banishment}, {@spell cone of cold}, {@spell counterspell|MOD}, {@spell detect magic|MOD}, {@spell detect thoughts}, {@spell fire shield}, {@spell fly}, {@spell globe of invulnerability}, {@spell identify|MOD}, {@spell lightning bolt}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell mind blank}, {@spell mirror image}, {@spell misty step}, {@spell scrying|MOD}, {@spell stoneskin|MOD}, {@spell teleport}, {@spell time stop|MOD}, and {@spell wall of force}."
 											],
 											"id": "14d"
 										}

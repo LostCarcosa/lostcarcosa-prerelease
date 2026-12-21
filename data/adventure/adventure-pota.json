@@ -8662,7 +8662,7 @@
 											"page": 59,
 											"id": "1dd",
 											"entries": [
-												"Urshnora keeps a small wooden chest by her bed. The chest contains 80 sp, 30 gp, a silk pouch that holds four excellent jaspers worth 70 gp each, a scroll of {@spell haste}, and a scroll of {@spell wall of water|XGE} (see {@adventure appendix B|PotA|8}).",
+												"Urshnora keeps a small wooden chest by her bed. The chest contains 80 sp, 30 gp, a silk pouch that holds four excellent jaspers worth 70 gp each, a scroll of {@spell haste}, and a scroll of {@spell wall of water|MOD} (see {@adventure appendix B|PotA|8}).",
 												"The books\u2014a dozen in all\u2014are worth 25 gp each. Most cover nautical topics and include charts, excerpts from ships' logs, and the like."
 											]
 										}
@@ -11568,7 +11568,7 @@
 											"page": 61,
 											"id": "204",
 											"entries": [
-												"A locked iron coffer beneath Qarbo's bunk contains 120 gp, 90 ep, cloth-of-gold priestly vestments worth 40 gp, a leather pouch containing 2 gold bracelets worth 30 gp each, a scroll of {@spell earthbind|XGE}, a scroll of {@spell Maximilian's earthen grasp|XGE}, and a scroll of {@spell transmute rock|XGE} (see {@adventure appendix B|PotA|8} for a description of these spells). Qarbo carries the coffer key, as well as the key to the locked doors in area M21."
+												"A locked iron coffer beneath Qarbo's bunk contains 120 gp, 90 ep, cloth-of-gold priestly vestments worth 40 gp, a leather pouch containing 2 gold bracelets worth 30 gp each, a scroll of {@spell earthbind|MOD}, a scroll of {@spell Maximilian's earthen grasp|XGE}, and a scroll of {@spell transmute rock|XGE} (see {@adventure appendix B|PotA|8} for a description of these spells). Qarbo carries the coffer key, as well as the key to the locked doors in area M21."
 											]
 										}
 									]
@@ -11751,7 +11751,7 @@
 											"page": 64,
 											"id": "217",
 											"entries": [
-												"Among the books and parchments are a scroll of {@spell dust devil|XGE} and a scroll of {@spell erupting earth|XGE} (see {@adventure appendix B|PotA|8} for descriptions of both spells). The monks set them aside, realizing that they are magical and can't be copied.",
+												"Among the books and parchments are a scroll of {@spell dust devil|XGE} and a scroll of {@spell erupting earth|MOD} (see {@adventure appendix B|PotA|8} for descriptions of both spells). The monks set them aside, realizing that they are magical and can't be copied.",
 												"Characters who take the time to sort through the books find that twenty have value to non-cultists. They're worth 25 gp each."
 											]
 										}
@@ -11901,7 +11901,7 @@
 									"page": 66,
 									"id": "227",
 									"entries": [
-										"The door from {@area area M14|223|x} to M16 is protected by an {@spell arcane lock} spell (cast by the lich {@creature Renwick|PotA}), as is the door leading to the passage to the southwest. Stairs to the north lead down to area M20.",
+										"The door from {@area area M14|223|x} to M16 is protected by an {@spell arcane lock|MOD} spell (cast by the lich {@creature Renwick|PotA}), as is the door leading to the passage to the southwest. Stairs to the north lead down to area M20.",
 										{
 											"type": "insetReadaloud",
 											"id": "228",
@@ -11917,7 +11917,7 @@
 											"page": 66,
 											"id": "229",
 											"entries": [
-												"{@creature Renwick|PotA} doesn't attack intruders. If he believes the characters are Black Earth cultists, he says, \"I have already told you no. Depart.\" If confronted by characters he believes aren't cultists, he says, \"I am not your enemy. Now go.\" If the characters provoke him, he provides fair warning: \"In a moment I will fill this room with deadly poisonous gas. You should leave now.\" If attacked without warning, {@creature Renwick|PotA} uses {@spell time stop}, then casts {@spell cloudkill} before taking his leave. (The lich has {@spell time stop} prepared instead of {@spell power word kill}. His list of prepared spells is otherwise the same as the lich presented in the {@i Monster Manual}.)",
+												"{@creature Renwick|PotA} doesn't attack intruders. If he believes the characters are Black Earth cultists, he says, \"I have already told you no. Depart.\" If confronted by characters he believes aren't cultists, he says, \"I am not your enemy. Now go.\" If the characters provoke him, he provides fair warning: \"In a moment I will fill this room with deadly poisonous gas. You should leave now.\" If attacked without warning, {@creature Renwick|PotA} uses {@spell time stop|MOD}, then casts {@spell cloudkill} before taking his leave. (The lich has {@spell time stop|MOD} prepared instead of {@spell power word kill}. His list of prepared spells is otherwise the same as the lich presented in the {@i Monster Manual}.)",
 												"If the characters recognize {@creature Renwick|PotA} (perhaps from the stories told at Summit Hall) and remind him of his heroic days, {@creature Renwick|PotA} might be moved to help them. He doesn't want to fight the cultists since he no longer has any wish to kill, but if persuaded to help, he bestows a gift on any paladin or good-aligned fighter in the party: an {@item amulet of health}. He also promises to keep more cultists from reoccupying the monastery after the characters drive them out, and he might part with some of the potions and scrolls described in the next section."
 											]
 										},
@@ -11927,7 +11927,7 @@
 											"page": 67,
 											"id": "22a",
 											"entries": [
-												"{@creature Renwick|PotA}'s curios and esoteric tomes aren't valuable and hold little magical power. For centuries he has been interested in the philosophy of magic, not bigger and more powerful spells or artifacts. However, scattered among the curios are a {@item potion of greater healing}, a {@item potion of hill giant strength}, a scroll of {@spell invisibility}, and a scroll of {@spell Snilloc's snowball swarm|XGE} (see {@adventure appendix B|PotA|8})."
+												"{@creature Renwick|PotA}'s curios and esoteric tomes aren't valuable and hold little magical power. For centuries he has been interested in the philosophy of magic, not bigger and more powerful spells or artifacts. However, scattered among the curios are a {@item potion of greater healing}, a {@item potion of hill giant strength}, a scroll of {@spell invisibility}, and a scroll of {@spell Snowball Swarm|MOD} (see {@adventure appendix B|PotA|8})."
 											]
 										}
 									]
@@ -12038,7 +12038,7 @@
 									"page": 67,
 									"id": "237",
 									"entries": [
-										"The doors leading into this area are made of old bronze plate. They aren't locked, but they are stuck ({@dc 10} Strength check to force open). The stairs to the southeast lead up to area M16, and the door here is locked with an {@spell arcane lock}.",
+										"The doors leading into this area are made of old bronze plate. They aren't locked, but they are stuck ({@dc 10} Strength check to force open). The stairs to the southeast lead up to area M16, and the door here is locked with an {@spell arcane lock|MOD}.",
 										{
 											"type": "insetReadaloud",
 											"id": "238",
@@ -12831,7 +12831,7 @@
 											"page": 70,
 											"id": "25b",
 											"entries": [
-												"The druids have a scroll of {@spell elemental bane|XGE} and a scroll of {@spell warding wind|XGE} (see {@adventure appendix B|PotA|8} for descriptions of both spells) in a wooden case in one of their tents."
+												"The druids have a scroll of {@spell elemental bane|XGE} and a scroll of {@spell warding wind|MOD} (see {@adventure appendix B|PotA|8} for descriptions of both spells) in a wooden case in one of their tents."
 											]
 										}
 									]
@@ -13254,7 +13254,7 @@
 											"page": 73,
 											"id": "28e",
 											"entries": [
-												"In Elizar's desk are 250 gp, two fire opals (worth 50 gp each), and a scroll of {@spell flame arrows|XGE} (see {@adventure appendix B|PotA|8})."
+												"In Elizar's desk are 250 gp, two fire opals (worth 50 gp each), and a scroll of {@spell flame arrows|MOD} (see {@adventure appendix B|PotA|8})."
 											]
 										}
 									]
@@ -13346,7 +13346,7 @@
 							"id": "297",
 							"entries": [
 								"Early in this part of the adventure, one or more characters receive messages from their factions, asking for help with other dangers in the area. This opportunity allows you to introduce the players to one of the side treks described in {@adventure chapter 6|PotA|5}.",
-								"The summons could be a verbal message entrusted to an NPC waiting in the characters' base town. A messenger might brave the wilds to find the characters at their campsite. Magic might be used, such as a {@spell sending} spell. Whether the party chooses to respond or continue on their current course is up to the players."
+								"The summons could be a verbal message entrusted to an NPC waiting in the characters' base town. A messenger might brave the wilds to find the characters at their campsite. Magic might be used, such as a {@spell sending|MOD} spell. Whether the party chooses to respond or continue on their current course is up to the players."
 							]
 						},
 						{
@@ -13474,7 +13474,7 @@
 								"After the characters force the third cult to abandon its shrine, run the \"{@area Race to Destruction|2a5|x}\" encounter."
 							]
 						},
-						"Parties that stay in the dungeon and choose not to return to town might be oblivious to the villains' retaliations. If the characters never leave, assume the cultists' effort to destroy a town in \"Reckless Hate\" causes great damage without the characters on hand to stop it. When \"{@area Race to Destruction|2a5|x}\" is triggered, the characters receive a {@spell sending} or similar warning from a faction NPC that a town is in great danger, providing them with a chance to stop the event.",
+						"Parties that stay in the dungeon and choose not to return to town might be oblivious to the villains' retaliations. If the characters never leave, assume the cultists' effort to destroy a town in \"Reckless Hate\" causes great damage without the characters on hand to stop it. When \"{@area Race to Destruction|2a5|x}\" is triggered, the characters receive a {@spell sending|MOD} or similar warning from a faction NPC that a town is in great danger, providing them with a chance to stop the event.",
 						{
 							"type": "entries",
 							"name": "Dire Tidings",
@@ -15231,7 +15231,7 @@
 													"page": 80,
 													"id": "2cb",
 													"entries": [
-														"The statue of Moradin is made of solid granite except for its eyes and the panels of the lantern, which are fashioned from quartz. A {@spell continual flame} spell cast within the lantern's hollow interior brightly lights this plaza."
+														"The statue of Moradin is made of solid granite except for its eyes and the panels of the lantern, which are fashioned from quartz. A {@spell continual flame|MOD} spell cast within the lantern's hollow interior brightly lights this plaza."
 													]
 												}
 											]
@@ -15851,7 +15851,7 @@
 											"page": 85,
 											"id": "30a",
 											"entries": [
-												"Cultists illuminate areas they use frequently with {@spell continual flame} spells cast on torches in bronze wall sconces. The rest of the level is dark."
+												"Cultists illuminate areas they use frequently with {@spell continual flame|MOD} spells cast on torches in bronze wall sconces. The rest of the level is dark."
 											]
 										},
 										{
@@ -18914,7 +18914,7 @@
 												"West and east of the bridge, and level with it, culverts carved in the shape of huge, yawning dwarven faces discharge streams of water into the canal. The small waterfalls make a lot of noise in the vicinity of the bridge. A hallway leads south from the quay on the south side of the canal."
 											]
 										},
-										"The mark on the door is the water cult's symbol. The doors leading to {@area area C25|35c|x} are unlocked but protected by a {@spell glyph of warding}. Any creature that opens either door without first making the hand sign of the water cult (an \"X\" of the forefingers, with thumbs overlapping) triggers the trap. A character searching the door for a trap finds the glyph with a successful {@dc 14} Wisdom ({@skill Perception}) check. The glyph deals {@dice 5d8} thunder damage on a failed {@dc 14} Dexterity saving throw or half as much damage on a successful one. Any explosion makes enough noise to alert all of the creatures in the Temple of the Crushing Wave.",
+										"The mark on the door is the water cult's symbol. The doors leading to {@area area C25|35c|x} are unlocked but protected by a {@spell glyph of warding|MOD}. Any creature that opens either door without first making the hand sign of the water cult (an \"X\" of the forefingers, with thumbs overlapping) triggers the trap. A character searching the door for a trap finds the glyph with a successful {@dc 14} Wisdom ({@skill Perception}) check. The glyph deals {@dice 5d8} thunder damage on a failed {@dc 14} Dexterity saving throw or half as much damage on a successful one. Any explosion makes enough noise to alert all of the creatures in the Temple of the Crushing Wave.",
 										{
 											"type": "entries",
 											"id": "35a",
@@ -18938,7 +18938,7 @@
 									"page": 93,
 									"id": "35c",
 									"entries": [
-										"A {@spell glyph of warding} (see area C24) protects the double doors at the south end of the room.",
+										"A {@spell glyph of warding|MOD} (see area C24) protects the double doors at the south end of the room.",
 										{
 											"type": "insetReadaloud",
 											"id": "35d",
@@ -18998,7 +18998,7 @@
 											"page": 94,
 											"id": "363",
 											"entries": [
-												"Several rusty iron coffers lie on the dry ledge at the south edge of the chamber. Two contain 730 gp, 900 sp, a silver ewer, a scroll of {@spell tidal wave|XGE}, and a scroll of {@spell vitriolic sphere|XGE} (see {@adventure appendix B|PotA|8} for both spells). Two more hold waterproofed leather satchels that contain nearly fifty heavy old tomes written in Dethek (the Dwarvish script). These are the missing books of Bruldenthar, the sage from Mirabar. The sage is held in the mines below the Sacred Stone Monastery."
+												"Several rusty iron coffers lie on the dry ledge at the south edge of the chamber. Two contain 730 gp, 900 sp, a silver ewer, a scroll of {@spell tidal wave|MOD}, and a scroll of {@spell vitriolic sphere|XGE} (see {@adventure appendix B|PotA|8} for both spells). Two more hold waterproofed leather satchels that contain nearly fifty heavy old tomes written in Dethek (the Dwarvish script). These are the missing books of Bruldenthar, the sage from Mirabar. The sage is held in the mines below the Sacred Stone Monastery."
 											]
 										}
 									]
@@ -19118,7 +19118,7 @@
 											"page": 95,
 											"id": "370",
 											"entries": [
-												"Cultists illuminate areas they use frequently with {@spell continual flame} spells cast on torches in bronze wall sconces. The rest of the level is dark."
+												"Cultists illuminate areas they use frequently with {@spell continual flame|MOD} spells cast on torches in bronze wall sconces. The rest of the level is dark."
 											]
 										},
 										{
@@ -22098,7 +22098,7 @@
 											"page": 104,
 											"id": "3d0",
 											"entries": [
-												"Cultists illuminate areas they use frequently with {@spell continual flame} spells cast on torches in bronze wall sconces. The rest of the level is dark."
+												"Cultists illuminate areas they use frequently with {@spell continual flame|MOD} spells cast on torches in bronze wall sconces. The rest of the level is dark."
 											]
 										},
 										{
@@ -24145,7 +24145,7 @@
 													"page": 110,
 													"id": "42f",
 													"entries": [
-														"Lyzzie and her magmins (area E29) investigate any commotion here. If appropriate, Lyzzie uses {@spell sending} to contact the chimera in area E30. The chimera moves to help Lyzzie as soon as it can."
+														"Lyzzie and her magmins (area E29) investigate any commotion here. If appropriate, Lyzzie uses {@spell sending|MOD} to contact the chimera in area E30. The chimera moves to help Lyzzie as soon as it can."
 													]
 												}
 											]
@@ -24367,7 +24367,7 @@
 											"page": 111,
 											"id": "449",
 											"entries": [
-												"A search of the desk reveals a scroll of {@spell Melf's minute meteors|XGE} and a scroll of {@spell wall of sand|XGE} (see {@adventure appendix B|PotA|8} for descriptions of both spells)."
+												"A search of the desk reveals a scroll of {@spell Minute Meteors|MOD} and a scroll of {@spell wall of sand|MOD} (see {@adventure appendix B|PotA|8} for descriptions of both spells)."
 											]
 										}
 									]
@@ -29530,7 +29530,7 @@
 											]
 										},
 										"This crypt marks the resting place of a dwarven hero of ancient Tyar-Besil who fought a great battle against monsters invading from the Underdark. Close inspection shows that the wall carvings depict a dwarf slaughtering minotaurs and grimlocks. The name Hendrel Foebreaker is inscribed in the Dethek script on the lid of the sarcophagus, followed by the Dwarvish phrase, \"Bow your head, and remember valor.\"",
-										"The crypt contains Hendrel's bones, interred here as a warning to Besilmer's enemies. His tomb is also the center of a {@spell hallow} spell, which extends to the doors of the room. Any good-aligned humanoid who heeds the tomb's carving receives the effect of a 5th-level {@spell aid} spell. A creature can benefit from this effect only once per day."
+										"The crypt contains Hendrel's bones, interred here as a warning to Besilmer's enemies. His tomb is also the center of a {@spell hallow|MOD} spell, which extends to the doors of the room. Any good-aligned humanoid who heeds the tomb's carving receives the effect of a 5th-level {@spell aid} spell. A creature can benefit from this effect only once per day."
 									]
 								},
 								{
@@ -29787,7 +29787,7 @@
 													"page": 121,
 													"id": "4ac",
 													"entries": [
-														"A {@spell glyph of warding} protects the sarcophagus. A character can find the glyph with a successful {@dc 18} Wisdom ({@skill Perception}) check. Triggered by any attempt to open the coffin, the glyph casts {@spell Mordenkainen's sword} (melee spell attack +10). The sword attacks any creature within 30 feet of the sarcophagus, starting with the triggering creature. It disappears after 1 minute."
+														"A {@spell glyph of warding|MOD} protects the sarcophagus. A character can find the glyph with a successful {@dc 18} Wisdom ({@skill Perception}) check. Triggered by any attempt to open the coffin, the glyph casts {@spell Mordenkainen's sword} (melee spell attack +10). The sword attacks any creature within 30 feet of the sarcophagus, starting with the triggering creature. It disappears after 1 minute."
 													]
 												},
 												{
@@ -29817,7 +29817,7 @@
 											]
 										},
 										"Drow carved this chamber and raised this idol to honor Ghaunadaur, a dark god associated with oozes. A character must succeed on a {@dc 20} Intelligence ({@skill Religion}) check to identify this obscure deity.",
-										"The \"crystal\" is worthless glass. Any creature that removes or destroys the stone must succeed on a {@dc 15} Wisdom saving throw or be subjected to Ghaunadaur's curse. The curse is like a {@spell polymorph} spell, except it turns the offender into an {@creature ochre jelly} that lacks the Split reaction. A {@spell greater restoration} or {@spell remove curse} spell ends this effect."
+										"The \"crystal\" is worthless glass. Any creature that removes or destroys the stone must succeed on a {@dc 15} Wisdom saving throw or be subjected to Ghaunadaur's curse. The curse is like a {@spell polymorph|MOD} spell, except it turns the offender into an {@creature ochre jelly} that lacks the Split reaction. A {@spell greater restoration|MOD} or {@spell remove curse} spell ends this effect."
 									]
 								},
 								{
@@ -33735,7 +33735,7 @@
 													"page": 126,
 													"id": "4f5",
 													"entries": [
-														"Two braziers light this area with {@spell continual flame} spells."
+														"Two braziers light this area with {@spell continual flame|MOD} spells."
 													]
 												},
 												{
@@ -33759,7 +33759,7 @@
 									"entries": [
 										"The wind is so strong in this chamber and the tunnel leading to {@area area N19|4f9|x} that each creature starting its turn in the area must succeed on a {@dc 10} Strength saving throw or be pushed 10 feet toward area N17. Flying creatures have disadvantage on the save. From this point on, a creature must spend 2 feet of movement for every 1 foot it moves when moving closer to area N19. Flying creatures spend 5 feet of movement instead of 2.",
 										"The wind disperses gas or vapor, and it extinguishes candles, torches, and similar unprotected flames in the area. It causes protected flames, such as those of lanterns, to dance wildly and has a fifty percent chance to extinguish them.",
-										"The characters spot the green light ({@spell continual flame}) from the brazier here before arriving.",
+										"The characters spot the green light ({@spell continual flame|MOD}) from the brazier here before arriving.",
 										{
 											"type": "insetReadaloud",
 											"id": "4f8",
@@ -39684,7 +39684,7 @@
 											]
 										},
 										"{@creature Gar Shatterkeel|PotA} uses this chamber as his personal retreat, where he reflects on the future of his cult.",
-										"The water here radiates divination magic under the scrutiny of a {@spell detect magic} spell. Once per day, when a creature touches the narwhal horn to the pool, a {@spell scrying} spell is instantaneously cast. The spell is limited to creatures and locations within the Plunging Torrents, allows no saving throw, and turns the pool's surface into a scrying sensor. If the horn's wielder doesn't specify a target before touching the horn to the pool, roll a {@dice d20}. The roll is the number of the area shown in the pool for the spell's duration. (For example, a roll of 9 focuses the scrying sensor on area P9.)",
+										"The water here radiates divination magic under the scrutiny of a {@spell detect magic|MOD} spell. Once per day, when a creature touches the narwhal horn to the pool, a {@spell scrying|MOD} spell is instantaneously cast. The spell is limited to creatures and locations within the Plunging Torrents, allows no saving throw, and turns the pool's surface into a scrying sensor. If the horn's wielder doesn't specify a target before touching the horn to the pool, roll a {@dice d20}. The roll is the number of the area shown in the pool for the spell's duration. (For example, a roll of 9 focuses the scrying sensor on area P9.)",
 										"A submerged passage leads to area P14. Characters swimming underwater spot it automatically.",
 										{
 											"type": "entries",
@@ -43544,7 +43544,7 @@
 											"page": 136,
 											"id": "570",
 											"entries": [
-												"The xorn's stomach still contains some undigested offerings: 9 gp, three egg-sized chunks of rough moonstone worth 25 gp each, three carnelians worth 50 gp each, and a cracked amethyst worth 100 gp. Keltar carries two more carnelians and hides a folded scroll of {@spell investiture of stone|XGE} (see {@adventure appendix B|PotA|8}) in a pocket."
+												"The xorn's stomach still contains some undigested offerings: 9 gp, three egg-sized chunks of rough moonstone worth 25 gp each, three carnelians worth 50 gp each, and a cracked amethyst worth 100 gp. Keltar carries two more carnelians and hides a folded scroll of {@spell investiture of stone|MOD} (see {@adventure appendix B|PotA|8}) in a pocket."
 											]
 										}
 									]
@@ -43711,7 +43711,7 @@
 												"Humanoid bones litter the floor of this cavern. Some skeletons are partially intact, their rib cages shattered by boulders lying atop them. Only one skeleton remains whole, and it clutches to its chest an open-faced steel helmet decorated with a golden circlet above the brow, from which seven small gold spikes project upward."
 											]
 										},
-										"The crowned helmet is an ancient dwarven relic (see \"Treasure\" below) that radiates strong magic when scrutinized with a {@spell detect magic} spell. As soon as someone tries to take it, the {@creature ghost} of a duergar treasure hunter named Reulek appears and uses his Horrifying Visage, screaming, \"Thieves! Learn from my folly! Even in death, the dwarves of Besilmer guard their fabled treasure!\" As the ghost intones these words, four {@creature Specter||specters} of dead drow killed here long ago in a cave collapse materialize and attack the living.",
+										"The crowned helmet is an ancient dwarven relic (see \"Treasure\" below) that radiates strong magic when scrutinized with a {@spell detect magic|MOD} spell. As soon as someone tries to take it, the {@creature ghost} of a duergar treasure hunter named Reulek appears and uses his Horrifying Visage, screaming, \"Thieves! Learn from my folly! Even in death, the dwarves of Besilmer guard their fabled treasure!\" As the ghost intones these words, four {@creature Specter||specters} of dead drow killed here long ago in a cave collapse materialize and attack the living.",
 										{
 											"type": "entries",
 											"id": "585",
@@ -45766,7 +45766,7 @@
 													"page": 144,
 													"id": "5cf",
 													"entries": [
-														"Most of the skulls are ordinary skulls with {@spell continual flame} spells cast on them. However, four of the skulls are actually {@creature Flameskull||flameskulls}. They attack if the prisoners in {@area area W6|5d4|x} try to escape. Otherwise, they remain motionless."
+														"Most of the skulls are ordinary skulls with {@spell continual flame|MOD} spells cast on them. However, four of the skulls are actually {@creature Flameskull||flameskulls}. They attack if the prisoners in {@area area W6|5d4|x} try to escape. Otherwise, they remain motionless."
 													]
 												},
 												{
@@ -48463,7 +48463,7 @@
 										"The tunnel opens into a square room. In the center of it, a black rock about a foot across hovers three feet from the floor."
 									]
 								},
-								"A normal rock floats here because of ancient magic that maintains an {@condition invisible} floor-to-ceiling cylinder that is 10 feet wide. Visible to {@spell detect magic} (transmutation school), the column enables objects placed and left in it to float where released. The column can hold up to 500 pounds. Objects in excess of this weight fall. If the characters move the rock, which weighs 20 pounds, out of the column, it is freed from the effect and crashes to the floor."
+								"A normal rock floats here because of ancient magic that maintains an {@condition invisible} floor-to-ceiling cylinder that is 10 feet wide. Visible to {@spell detect magic|MOD} (transmutation school), the column enables objects placed and left in it to float where released. The column can hold up to 500 pounds. Objects in excess of this weight fall. If the characters move the rock, which weighs 20 pounds, out of the column, it is freed from the effect and crashes to the floor."
 							]
 						},
 						{
@@ -48630,7 +48630,7 @@
 											"id": "64e",
 											"entries": [
 												"This area was a large storage cellar and workshop carved out by the dwarves of Besilmer thousands of years ago. The dwarves left behind an odd array of pillars, threshold stones, lintels, and carved stone doors. Human miners from the ancient kingdom of Phalorm discovered the dwarven delving. The miners chose to bury their dead here. Until the Believers of Red Larch discovered it, the chamber was forgotten again.",
-												"The dwarves enchanted the chamber floor to levitate stone in contact with it, so the floor's magic can be detected with {@spell detect magic} (transmutation school). A moderate impact on the floor, such as a dropped object weighing at least 1 pound or a firm stamp of the foot, activates the levitation effect, which lasts for 1 minute. When the floor is active, the stones hover less than an inch off the floor, and they move with a light touch. Thus, minor earth tremors can cause the stones to move. Intruders, even beasts, can move stones about accidentally.",
+												"The dwarves enchanted the chamber floor to levitate stone in contact with it, so the floor's magic can be detected with {@spell detect magic|MOD} (transmutation school). A moderate impact on the floor, such as a dropped object weighing at least 1 pound or a firm stamp of the foot, activates the levitation effect, which lasts for 1 minute. When the floor is active, the stones hover less than an inch off the floor, and they move with a light touch. Thus, minor earth tremors can cause the stones to move. Intruders, even beasts, can move stones about accidentally.",
 												"The Believers have never figured out the magic, and none have seen the stones levitating. Larrakh and the Black Earth cultists discovered how the floor works. They have been amusing themselves by shifting the stones around and telling the Believers that the mysterious movements are fearsome signs of impending doom."
 											]
 										}
@@ -49476,7 +49476,7 @@
 											]
 										},
 										"In the barrow, the structure is made of monoliths set into the earth and capped with other fieldstones. The ceilings are corbeled fieldstone 10 feet high and supported by carved stone pillars.",
-										"Motes of {@spell continual flame} light the passage and chambers. The flames produce no heat. They're Wiggan's addition, since the Uthgardt detest magic. A character who succeeds on a {@dc 10} Intelligence ({@skill History}) check knows of the Uthgardt prejudice.",
+										"Motes of {@spell continual flame|MOD} light the passage and chambers. The flames produce no heat. They're Wiggan's addition, since the Uthgardt detest magic. A character who succeeds on a {@dc 10} Intelligence ({@skill History}) check knows of the Uthgardt prejudice.",
 										"From the barrow entrance, the characters can see little within the burial chamber at the end of the hall, except vague details of the stone bier and the Elk beast altar at the bier's head."
 									]
 								},
@@ -50469,7 +50469,7 @@
 								{
 									"type": "list",
 									"items": [
-										"If a character is allied with the Harpers, a known contact sends a message through a {@spell sending} spell. The message says, \"Dangerous orb of fire stolen from Triboar. Hands of Yartar auctioning orb to highest bidder. Please recover orb and return it to Triboar.\"",
+										"If a character is allied with the Harpers, a known contact sends a message through a {@spell sending|MOD} spell. The message says, \"Dangerous orb of fire stolen from Triboar. Hands of Yartar auctioning orb to highest bidder. Please recover orb and return it to Triboar.\"",
 										"The Zhentarim sends word to an allied character through a local contact or a messenger. The Black Network needs to secure a magic orb the Hand of Yartar is trying to sell. The character is to obtain the orb at any cost.",
 										"Characters who keep up with underworld news hear that the Hand of Yartar found an elemental weapon. The thieves are auctioning it off.",
 										"Characters passing through Yartar hear rumors that the Hand of Yartar stole something dangerous. Now the thieves want to get rid of it."
@@ -50634,7 +50634,7 @@
 							"id": "6da",
 							"entries": [
 								"This adventure is best used late in the campaign for two reasons. First, the characters know more about the elemental cults and have a better perspective to understand the Dark Lady's information. Second, it strains credulity for any of the factions to send inexperienced agents into the Dark Lady's lair.",
-								"The characters receive a {@spell sending} spell, telling them to meet a faction agent at a local inn. When they do, read the following text:",
+								"The characters receive a {@spell sending|MOD} spell, telling them to meet a faction agent at a local inn. When they do, read the following text:",
 								{
 									"type": "insetReadaloud",
 									"id": "6db",
@@ -51475,7 +51475,7 @@
 								"Close inspection of the effigy reveals that there are no seams to indicate that a crypt lies behind it. In fact, there is none. A successful {@dc 10} Intelligence ({@skill Investigation}) check also reveals that the scepter is a separate piece of stonework that can be easily removed from the dwarf king's grip. The scepter is 2 feet long with a handle 2 inches thick; it weighs 25 pounds.",
 								"Inspection of the floor reveals that the 20-foot-square section in front of the crypt is different from the smooth stone found elsewhere in the hall. It consists of ten 20-foot-long, 1-foot-wide stone slabs neatly fitted together. Drilled next to the southernmost slab is a 2-inch wide, 6-inch deep hole, which can be found with a {@dc 10} Wisdom ({@skill Perception}) check.",
 								"The stone slabs are actually the topmost steps of a secret staircase that descends to area X10. Four locks hidden under the floor prevent the slabs from lowering. However, if the flywheels in {@area area X4|6fa|x} are properly lined up, these locks are now open. Once the locks are open, inserting the stone scepter or a similarly sized \"key\" into the hole causes the stone slabs to sink, forming the steps of the hidden staircase. The staircase remains open as long as the key (the scepter or some other object) remains in place.",
-								"\"Gargosh\" might be helpful at noticing the hidden staircase and the hole cut into the floor, but he's not much help when it comes to figuring out how to lower the stairs. If the characters have not yet turned the flywheels in area X4, Gargosh suggests that they look elsewhere for the symbols needed to open the way. Characters can also \"cheat\" by casting four {@spell knock} spells on the secret staircase.",
+								"\"Gargosh\" might be helpful at noticing the hidden staircase and the hole cut into the floor, but he's not much help when it comes to figuring out how to lower the stairs. If the characters have not yet turned the flywheels in area X4, Gargosh suggests that they look elsewhere for the symbols needed to open the way. Characters can also \"cheat\" by casting four {@spell knock|MOD} spells on the secret staircase.",
 								"If Gargosh is present when the characters open the secret staircase, read the following:",
 								{
 									"type": "insetReadaloud",
@@ -52121,7 +52121,7 @@
 							"type": "list",
 							"columns": 4,
 							"items": [
-								"{@spell Abi-Dalzim's Horrid Wilting|XGE}",
+								"{@spell Horrid Wilting|MOD}",
 								"{@spell Absorb Elements|XGE}",
 								"{@spell Aganazzar's Scorcher|XGE}",
 								"{@spell Beast Bond|XGE}",
@@ -52131,39 +52131,39 @@
 								"{@spell Control Winds|XGE}",
 								"{@spell Create Bonfire|XGE}",
 								"{@spell Dust Devil|XGE}",
-								"{@spell Earth Tremor|XGE}",
-								"{@spell Earthbind|XGE}",
+								"{@spell Earth Tremor|MOD}",
+								"{@spell Earthbind|MOD}",
 								"{@spell Elemental Bane|XGE}",
-								"{@spell Erupting Earth|XGE}",
-								"{@spell Flame Arrows|XGE}",
+								"{@spell Erupting Earth|MOD}",
+								"{@spell Flame Arrows|MOD}",
 								"{@spell Frostbite|XGE}",
 								"{@spell Gust|XGE}",
-								"{@spell Ice Knife|XGE}",
+								"{@spell Ice Knife|MOD}",
 								"{@spell Immolation|XGE}",
-								"{@spell Investiture of Flame|XGE}",
-								"{@spell Investiture of Ice|XGE}",
-								"{@spell Investiture of Stone|XGE}",
-								"{@spell Investiture of Wind|XGE}",
+								"{@spell Investiture of Flame|MOD}",
+								"{@spell Investiture of Ice|MOD}",
+								"{@spell Investiture of Stone|MOD}",
+								"{@spell Investiture of Wind|MOD}",
 								"{@spell Maelstrom|XGE}",
 								"{@spell Magic Stone|XGE}",
 								"{@spell Maximilian's Earthen Grasp|XGE}",
-								"{@spell Melf's Minute Meteors|XGE}",
+								"{@spell Minute Meteors|MOD}",
 								"{@spell Mold Earth|XGE}",
 								"{@spell Primordial Ward|XGE}",
-								"{@spell Pyrotechnics|XGE}",
+								"{@spell Pyrotechnics|MOD}",
 								"{@spell Shape Water|XGE}",
 								"{@spell Skywrite|XGE}",
-								"{@spell Snilloc's Snowball Swarm|XGE}",
+								"{@spell Snowball Swarm|MOD}",
 								"{@spell Storm Sphere|XGE}",
-								"{@spell Thunderclap|XGE}",
-								"{@spell Tidal Wave|XGE}",
+								"{@spell Thunderclap|MOD}",
+								"{@spell Tidal Wave|MOD}",
 								"{@spell Transmute Rock|XGE}",
 								"{@spell Vitriolic Sphere|XGE}",
-								"{@spell Wall of Sand|XGE}",
-								"{@spell Wall of Water|XGE}",
-								"{@spell Warding Wind|XGE}",
+								"{@spell Wall of Sand|MOD}",
+								"{@spell Wall of Water|MOD}",
+								"{@spell Warding Wind|MOD}",
 								"{@spell Watery Sphere|XGE}",
-								"{@spell Whirlwind|XGE}"
+								"{@spell Whirlwind|MOD}"
 							]
 						}
 					]

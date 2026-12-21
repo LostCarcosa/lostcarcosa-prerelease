@@ -515,7 +515,7 @@
 													"entries": [
 														"The flumph casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 12}):",
 														"At will: {@spell mage hand}, {@spell minor illusion}",
-														"1/day each: {@spell magic missile}, {@spell unseen servant}"
+														"1/day each: {@spell magic missile|MOD}, {@spell unseen servant}"
 													]
 												}
 											]
@@ -795,7 +795,7 @@
 									"id": "028",
 									"entries": [
 										"Once the ships are close enough, the three {@creature Astral Elf Warrior|BAM|astral elf warriors} board the {@i Moondancer}, their faces hidden behind visors, and haughtily demand Captain Sartell's surrender. She politely declines, prompting the astral elves to attack while the plasmoids use the {@i Dark Star}'s ballistae to fire on characters they can see. Captain Sartell fights alongside the characters, but Traevus and his thugs, if they are aboard, come to the {@i Moondancer}'s defense only if it looks like the characters are about to lose.",
-										"The astral elves are confident they can conquer the {@i Moondancer}, but if two of the warriors fall, the third tries to retreat to the {@i Dark Star}. After that attempt succeeds or fails, the star moth beats a hasty retreat. The star priest, Altura, remains aboard the {@i Dark Star} and uses a {@spell sending} spell to relay what has happened to Helix, an astral elf on the Rock of Bral (see {@area chapter 4|05a|x}). The plasmoids, meanwhile, are not great fighters and either flee or surrender if the characters engage them in melee."
+										"The astral elves are confident they can conquer the {@i Moondancer}, but if two of the warriors fall, the third tries to retreat to the {@i Dark Star}. After that attempt succeeds or fails, the star moth beats a hasty retreat. The star priest, Altura, remains aboard the {@i Dark Star} and uses a {@spell sending|MOD} spell to relay what has happened to Helix, an astral elf on the Rock of Bral (see {@area chapter 4|05a|x}). The plasmoids, meanwhile, are not great fighters and either flee or surrender if the characters engage them in melee."
 									]
 								},
 								{
@@ -2498,7 +2498,7 @@
 												{
 													"type": "item",
 													"name": "Illumination",
-													"entry": "{@spell Continual flame} spells bathe the interior in bright light. {@creature Topolah|LoX} can suppress or reactivate the illumination on a particular floor by clapping three times while she is on that floor."
+													"entry": "{@spell Continual flame|MOD} spells bathe the interior in bright light. {@creature Topolah|LoX} can suppress or reactivate the illumination on a particular floor by clapping three times while she is on that floor."
 												},
 												{
 													"type": "item",
@@ -2557,7 +2557,7 @@
 											"page": 28,
 											"id": "07c",
 											"entries": [
-												"{@creature Topolah|LoX}'s wardrobe contains an assortment of wizardly garments, including a {@item robe of useful items}, and her spellbook, the cover of which is splattered with dry bird droppings. The spellbook contains all the spells {@creature Topolah|LoX} has prepared plus the following: {@spell air bubble|AAG},* {@spell grease}, {@spell haste}, and {@spell Rary's telepathic bond}. (Spells marked with an asterisk appear in the {@book Astral Adventurer's Guide|AAG}.)"
+												"{@creature Topolah|LoX}'s wardrobe contains an assortment of wizardly garments, including a {@item robe of useful items}, and her spellbook, the cover of which is splattered with dry bird droppings. The spellbook contains all the spells {@creature Topolah|LoX} has prepared plus the following: {@spell air bubble|AAG},* {@spell grease}, {@spell haste}, and {@spell Telepathic Bond|MOD}. (Spells marked with an asterisk appear in the {@book Astral Adventurer's Guide|AAG}.)"
 											]
 										}
 									]
@@ -4287,7 +4287,7 @@
 									"page": 44,
 									"id": "0e1",
 									"entries": [
-										"{@creature Vocath|LoX} employs giff and githyanki guards, each of whom has the mercane's personal sigil tattooed on the back of their right hand. Having this mark allows its bearer to bypass certain security features (see \"Magical Effects\" below). As an action, a bearer of {@creature Vocath|LoX}'s sigil can use the tattoo to cast the {@spell message} spell, communicating only with {@creature Vocath|LoX}."
+										"{@creature Vocath|LoX} employs giff and githyanki guards, each of whom has the mercane's personal sigil tattooed on the back of their right hand. Having this mark allows its bearer to bypass certain security features (see \"Magical Effects\" below). As an action, a bearer of {@creature Vocath|LoX}'s sigil can use the tattoo to cast the {@spell message|MOD} spell, communicating only with {@creature Vocath|LoX}."
 									]
 								},
 								{
@@ -4309,7 +4309,7 @@
 												{
 													"type": "item",
 													"name": "Lighting",
-													"entry": "{@creature Vocath|LoX}'s base is brightly lit with {@spell continual flame} spells in braziers, lamps, and sconces."
+													"entry": "{@creature Vocath|LoX}'s base is brightly lit with {@spell continual flame|MOD} spells in braziers, lamps, and sconces."
 												},
 												{
 													"type": "item",
@@ -5030,7 +5030,7 @@
 							"page": 48,
 							"id": "103",
 							"entries": [
-								"{@creature Prince Xeleth|LoX} is a chaotic evil {@creature astral elf aristocrat|BAM} (see {@book Boo's Astral Menagerie|BAM}) who wears a {@item ring of shooting stars}. After learning of his sister's escape from custody, Xeleth used the power of the Astral Font (see {@area chapter 11|151|x}) to cast {@spell divination}. This spell enabled him to determine the whereabouts of his sister's {@item ring of shooting stars}.",
+								"{@creature Prince Xeleth|LoX} is a chaotic evil {@creature astral elf aristocrat|BAM} (see {@book Boo's Astral Menagerie|BAM}) who wears a {@item ring of shooting stars}. After learning of his sister's escape from custody, Xeleth used the power of the Astral Font (see {@area chapter 11|151|x}) to cast {@spell divination|MOD}. This spell enabled him to determine the whereabouts of his sister's {@item ring of shooting stars}.",
 								{
 									"type": "image",
 									"href": {
@@ -5042,7 +5042,7 @@
 									"height": 1591,
 									"credit": "Robson Michel"
 								},
-								"The {@creature young solar dragon|BAM} (see {@book Boo's Astral Menagerie|BAM}) that appeared at the end of the previous session was summoned by Xeleth using Summon Solar Dragon. The figure riding the dragon, however, is not Xeleth himself but an illusion of him, created by Xeleth's {@spell mislead} spell. As long as he maintains concentration on the spell, Xeleth can interact with anyone present through this illusion. If the characters attack the illusory Xeleth or the dragon, the dragon retaliates.",
+								"The {@creature young solar dragon|BAM} (see {@book Boo's Astral Menagerie|BAM}) that appeared at the end of the previous session was summoned by Xeleth using Summon Solar Dragon. The figure riding the dragon, however, is not Xeleth himself but an illusion of him, created by Xeleth's {@spell mislead|MOD} spell. As long as he maintains concentration on the spell, Xeleth can interact with anyone present through this illusion. If the characters attack the illusory Xeleth or the dragon, the dragon retaliates.",
 								{
 									"type": "entries",
 									"name": "Star Moth Fleet",
@@ -5084,7 +5084,7 @@
 												"\"Not everyone in the Xaryxian Empire supports Xeleth's claim to the throne. He needs me to legitimize it and prevent any unrest that might otherwise occur. No matter. I see that I have no choice but to return home with my brother.\""
 											]
 										},
-										"Xeleth doesn't deny his sister's accusation, nor do her words change the present situation. Xedalli sees no better option than to accompany her brother back to Xaryxispace. As the encounter unfolds, however, she uses the same trick as Xeleth: she casts {@spell mislead}, turning {@condition invisible} while creating an illusory duplicate of herself. While {@condition invisible}, Xedalli addresses the characters through her illusion and praises them for their heroic attitude while discouraging them from getting involved in Xaryxian politics. While her illusion chatters on, Xedalli surreptitiously removes her {@item ring of shooting stars}, drops it on the sandy arena floor, and uses a {@spell sending} spell to communicate the following information to a character she can trust to act on it:",
+										"Xeleth doesn't deny his sister's accusation, nor do her words change the present situation. Xedalli sees no better option than to accompany her brother back to Xaryxispace. As the encounter unfolds, however, she uses the same trick as Xeleth: she casts {@spell mislead|MOD}, turning {@condition invisible} while creating an illusory duplicate of herself. While {@condition invisible}, Xedalli addresses the characters through her illusion and praises them for their heroic attitude while discouraging them from getting involved in Xaryxian politics. While her illusion chatters on, Xedalli surreptitiously removes her {@item ring of shooting stars}, drops it on the sandy arena floor, and uses a {@spell sending|MOD} spell to communicate the following information to a character she can trust to act on it:",
 										{
 											"type": "insetReadaloud",
 											"id": "109",
@@ -5092,7 +5092,7 @@
 												"\"You'll need my ring to save your world. I've dropped the ring in the sand. Keep it safe. I'll be waiting for you in Xaryxispace.\""
 											]
 										},
-										"After giving up her ring, Xedalli moves back into the space occupied by her illusory image and ends her {@spell mislead} spell, making it seem like she was there the whole time.",
+										"After giving up her ring, Xedalli moves back into the space occupied by her illusory image and ends her {@spell mislead|MOD} spell, making it seem like she was there the whole time.",
 										"After parting with her ring, Xedalli surrenders to her brother. If Xeleth's solar dragon is still around, it bears her safely to the {@i Xaryxia}, where she is taken into custody. If the characters defeated Xeleth's dragon, Xedalli travels to her brother's ship on the back of another solar dragon she summons for herself. After his sister is aboard the {@i Xaryxia}, Xeleth orders his fleet back to Xaryxispace. As long as Xedalli is his prisoner, Xeleth doesn't care about what happens to her ring.",
 										"If he thinks Xedalli is dead, Xeleth assumes the characters have her ring and demands that it be tossed into his dragon's mouth (so that the dragon can safely transport it back to Xeleth's ship). If his dragon is defeated before it can deliver the ring, Xeleth orders Commander Vael to teleport to {@creature Vocath|LoX}'s base with eight {@creature Astral Elf Warrior|BAM|astral elf warriors}, obtain the ring at any cost, and teleport back to the Xaryxia. {@creature Vocath|LoX}, if he's alive, helps the astral elves retrieve the ring. He hopes they'll leave in peace afterward, which they do."
 									]
@@ -6805,7 +6805,7 @@
 												"\"The emperor has ascended!\" the priest announces. \"His spirit is one with the light of Xaryxis. As his firstborn heirs, {@creature Prince Xeleth|LoX} and {@creature Princess Xedalli|LoX} are both in line to rule, but {@creature Princess Xedalli|LoX} stands accused of treason. Are there any who would defend her claim?\""
 											]
 										},
-										"{@creature Prince Xeleth|LoX} is a chaotic evil {@creature astral elf aristocrat|BAM} with a {@item ring of shooting stars}. {@creature Princess Xedalli|LoX} is a chaotic neutral {@creature astral elf aristocrat|BAM}. If Xedalli died previously, the figure standing here is a clone (created using a {@spell clone} spell). Also present is Andavier, a lawful neutral {@creature astral elf star priest|BAM}, who is overseeing Emperor Xavan's ascension. Watching from the perimeter of the room are twelve {@creature Astral Elf Honor Guard|BAM|astral elf honor guards} of various alignments. See {@book Boo's Astral Menagerie|BAM} for the {@book astral elves' stat blocks|BAM|0|Bestiary}.",
+										"{@creature Prince Xeleth|LoX} is a chaotic evil {@creature astral elf aristocrat|BAM} with a {@item ring of shooting stars}. {@creature Princess Xedalli|LoX} is a chaotic neutral {@creature astral elf aristocrat|BAM}. If Xedalli died previously, the figure standing here is a clone (created using a {@spell clone|MOD} spell). Also present is Andavier, a lawful neutral {@creature astral elf star priest|BAM}, who is overseeing Emperor Xavan's ascension. Watching from the perimeter of the room are twelve {@creature Astral Elf Honor Guard|BAM|astral elf honor guards} of various alignments. See {@book Boo's Astral Menagerie|BAM} for the {@book astral elves' stat blocks|BAM|0|Bestiary}.",
 										"If the characters don't speak up, Xedalli tries to mount her own defense, accusing her brother of trying to get rid of her and then fabricating the story of her sedition. It is obvious her words do not move the crowd, however. When Xeleth then tells of finding her engaged in a conspiracy to overthrow him, the crowd boos Xedalli and calls for Xeleth to be crowned emperor. Xedalli, in desperation, demands a chance to prove her innocence in a trial by combat\u2014a request that Xeleth mocks:",
 										{
 											"type": "insetReadaloud",
@@ -6890,7 +6890,7 @@
 									"page": 61,
 									"id": "155",
 									"entries": [
-										"The zodar tries to knock characters {@condition unconscious} instead of killing them. A character reduced to 0 hit points by the zodar is stable at 0 hit points. (The zodar saves its {@spell wish} spell for the {@area next chapter|160|x}.)",
+										"The zodar tries to knock characters {@condition unconscious} instead of killing them. A character reduced to 0 hit points by the zodar is stable at 0 hit points. (The zodar saves its {@spell wish|MOD} spell for the {@area next chapter|160|x}.)",
 										"If the zodar is reduced to 0 hit points, it slumps in place, apparently inert."
 									]
 								},
@@ -6977,7 +6977,7 @@
 								"{@i The Xaryxian Empire bombarded the characters' world with astral seeds, which sprouted into crystal vines that began harvesting the planet's energy. Determined to save their world, the characters fought their way to the imperial citadel orbiting Xaryxis, where the next emperor of the Xaryxian Empire was declared}!"
 							]
 						},
-						"Regardless of which sibling\u2014Xeleth or Xedalli\u2014ascends to the Xaryxian throne, the new emperor orders the execution of the characters. Before that can happen, the {@creature zodar|BAM} intervenes on the party's behalf, using its {@spell wish} spell to restore the characters to full health.",
+						"Regardless of which sibling\u2014Xeleth or Xedalli\u2014ascends to the Xaryxian throne, the new emperor orders the execution of the characters. Before that can happen, the {@creature zodar|BAM} intervenes on the party's behalf, using its {@spell wish|MOD} spell to restore the characters to full health.",
 						{
 							"type": "entries",
 							"name": "Dying Wish",
@@ -6993,7 +6993,7 @@
 										"A resounding, supernal voice issues from the zodar, astonishing everyone. \"TAKE THE RING OF STARS INTO THE HEART OF THE STAR WHERE IT WAS FORGED, AND YOUR WORLD WILL BE SAVED.\" At this pronouncement, golden light spills from the zodar's eyes and washes over you. The zodar then crumbles into dust."
 									]
 								},
-								"As a result of the zodar's {@spell wish}, the characters regain all their hit points. Each character also receives the benefit of a {@spell greater restoration} spell. Seeing the characters invigorated in this way causes all the astral elves in the Temple of Light, including Xeleth and Xedalli, to wonder if the gods have forsaken them. Why else, as they see it, would the zodar, which has defended the royal family for eons, bestow such a gift on the empire's enemies?",
+								"As a result of the zodar's {@spell wish|MOD}, the characters regain all their hit points. Each character also receives the benefit of a {@spell greater restoration|MOD} spell. Seeing the characters invigorated in this way causes all the astral elves in the Temple of Light, including Xeleth and Xedalli, to wonder if the gods have forsaken them. Why else, as they see it, would the zodar, which has defended the royal family for eons, bestow such a gift on the empire's enemies?",
 								"The zodar's pronouncement tells the characters what they must do to save their world: hurl Xeleth's or Xedalli's {@item ring of shooting stars} into the heart of Xaryxis. Doing so not only destroys the star but also kills off the crystal vines threatening the characters' world.",
 								"Depending on how the previous chapter played out, the characters might have Xedalli's ring in their possession. If not, they will need to acquire that ring or obtain its twin, which is worn by Xeleth.",
 								{

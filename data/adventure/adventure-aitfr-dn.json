@@ -1047,7 +1047,7 @@
 			"name": "Part 2: The Inner Lair",
 			"page": 5,
 			"entries": [
-				"The colossal sphere that is now Kyrilla's lair was meant to traverse various planes of existence for decades, until someone could decide what to do with the Stone of Creation. The idea was to use an extradimensional space conjured by Kyrilla's keystone of creation to feed and house Kyrilla and Kathikon. They would navigate the well shaft using {@spell levitate} spells\u2014to which Kyrilla no longer has access. Almost nothing went as hoped.",
+				"The colossal sphere that is now Kyrilla's lair was meant to traverse various planes of existence for decades, until someone could decide what to do with the Stone of Creation. The idea was to use an extradimensional space conjured by Kyrilla's keystone of creation to feed and house Kyrilla and Kathikon. They would navigate the well shaft using {@spell levitate|MOD} spells\u2014to which Kyrilla no longer has access. Almost nothing went as hoped.",
 				{
 					"type": "entries",
 					"entries": [
@@ -1169,7 +1169,7 @@
 						},
 						"The statue, of course, is the {@condition petrified} form of {@creature Hamish Hewland|AitFR-DN} (see appendix A), the giant who accompanied Sylvene, Waltarn, and Artura here more than 50 years ago. Hamish tried to reseal the lair but caught sight of Kathikon on the other side just as he was fixing the slab into position. Kathikon was satisfied to leave Hamish there, holding the slab in place, in hopes that it would slow or thwart future visitors.",
 						"Hamish's round, wooden shield\u2014big enough for a giant\u2014is still propped up near the statue's feet, but it has rotted beyond practical use.",
-						"If restored to life with a {@spell greater restoration} spell or similar magic, Hamish comes back to life with a gasp. As far as Hamish is concerned, he had been fleeing the dark well beyond, alongside his adventuring peers, just moments ago. He realized he was being {@condition petrified} for one fleeting moment, then he was unthinking stone. Hamish was down to 11 hit points when he was {@condition petrified}.",
+						"If restored to life with a {@spell greater restoration|MOD} spell or similar magic, Hamish comes back to life with a gasp. As far as Hamish is concerned, he had been fleeing the dark well beyond, alongside his adventuring peers, just moments ago. He realized he was being {@condition petrified} for one fleeting moment, then he was unthinking stone. Hamish was down to 11 hit points when he was {@condition petrified}.",
 						"Hamish is willing to help the adventurers if he believes their intentions are good. He shares any lore he knows from the section \"Hamish's Tale,\" if he thinks it won't get people needlessly hurt. He wants to avoid descending the well shaft, or venturing beyond, after his last experience in there. He's happy to help with climbing gear, provide light, and otherwise be of use.",
 						{
 							"type": "image",
@@ -1357,7 +1357,7 @@
 							"name": "Tuning Chaos",
 							"page": 9,
 							"entries": [
-								"The instruments tuned to the arcane frequency of the Elemental Chaos can be used in at least two ways. First, the chimes can be used to create components for a {@spell plane shift} spell leading to the tumultuous Elemental Chaos\u2014components like the tuning fork itself, which is already crafted for such a purpose. Second, the fork (or another of its kind tuned to the Elemental Chaos) can be used to destroy the {@item Stone of Creation|AitFR-AVT} or its related artifacts, as described in appendix B."
+								"The instruments tuned to the arcane frequency of the Elemental Chaos can be used in at least two ways. First, the chimes can be used to create components for a {@spell plane shift|MOD} spell leading to the tumultuous Elemental Chaos\u2014components like the tuning fork itself, which is already crafted for such a purpose. Second, the fork (or another of its kind tuned to the Elemental Chaos) can be used to destroy the {@item Stone of Creation|AitFR-AVT} or its related artifacts, as described in appendix B."
 							],
 							"id": "031"
 						}

@@ -338,7 +338,7 @@
 			"level": 14,
 			"header": 2,
 			"entries": [
-				"Starting at 14th level, you gain the ability to cast {@spell barkskin} and {@spell speak with plants} at will, without expending a spell slot or material components."
+				"Starting at 14th level, you gain the ability to cast {@spell barkskin|MOD} and {@spell speak with plants} at will, without expending a spell slot or material components."
 			]
 		},
 		{
@@ -1055,7 +1055,7 @@
 				"NAT:D"
 			],
 			"entries": [
-				"You can spend 5 ki points to cast {@spell grasping vine}."
+				"You can spend 5 ki points to cast {@spell grasping vine|MOD}."
 			],
 			"prerequisite": [
 				{

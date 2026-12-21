@@ -380,12 +380,12 @@
 										{
 											"type": "item",
 											"name": "Planar Travel",
-											"entry": "Effects that allow interplanar travel, such as {@spell astral projection} or {@spell plane shift}, fail if used to try to enter or leave Sigil, with one exception (see the \"Teleportation Circles\" section below)."
+											"entry": "Effects that allow interplanar travel, such as {@spell astral projection} or {@spell plane shift|MOD}, fail if used to try to enter or leave Sigil, with one exception (see the \"Teleportation Circles\" section below)."
 										},
 										{
 											"type": "item",
 											"name": "Summoning",
-											"entry": "Spells, magic items, and effects that summon creatures or objects from other planes, such as a {@item ring of djinni summoning}, instead summon targets from within Sigil if possible or otherwise fail. Effects that summon a specific target from outside Sigil, as with a {@spell Leomund's secret chest} spell, fail automatically."
+											"entry": "Spells, magic items, and effects that summon creatures or objects from other planes, such as a {@item ring of djinni summoning}, instead summon targets from within Sigil if possible or otherwise fail. Effects that summon a specific target from outside Sigil, as with a {@spell Secret Chest|MOD} spell, fail automatically."
 										},
 										{
 											"type": "item",
@@ -395,7 +395,7 @@
 										{
 											"type": "item",
 											"name": "Teleportation Circles",
-											"entry": "Permanent teleportation circles exist within Sigil, but attempts to create new ones fail. Those with permission can use them to enter the city via the {@spell plane shift} spell but not to leave."
+											"entry": "Permanent teleportation circles exist within Sigil, but attempts to create new ones fail. Those with permission can use them to enter the city via the {@spell plane shift|MOD} spell but not to leave."
 										}
 									]
 								},
@@ -546,7 +546,7 @@
 							"id": "03e",
 							"entries": [
 								"Most portals aren't always open. Instead, they open at certain times, when a particular condition is met, in response to a command word or phrase, or when a traveler is holding a particular object called a portal key. When a creature with a portal's key crosses a portal's threshold, the portal remains open until the start of that creature's next turn.",
-								"Portals are usually invisible when they're inactive (including to {@spell detect magic} spells), but they can be detected by the {@spell true seeing} or {@spell warp sense|SatO} spell (see {@book chapter 1|SatO|1|Warp Sense} of this book for a description of the latter). When a portal activates, it typically becomes outlined in light with its destination visible beyond."
+								"Portals are usually invisible when they're inactive (including to {@spell detect magic|MOD} spells), but they can be detected by the {@spell true seeing|MOD} or {@spell warp sense|SatO} spell (see {@book chapter 1|SatO|1|Warp Sense} of this book for a description of the latter). When a portal activates, it typically becomes outlined in light with its destination visible beyond."
 							]
 						},
 						{
@@ -3288,7 +3288,7 @@
 									"id": "0b9",
 									"entries": [
 										"Nearly every faction in Sigil keeps a secret hoard of knowledge available only to its members. Kesto Brighteyes (chaotic good, gnome {@creature Athar null|MPP}; see {@book Morte's Planar Parade|MPP}), does his best to even out that imbalance. Kesto runs the Parted Veil, a bookstore on Forgotten Lane not far from the Shattered Temple. The shop contains a motley array of texts available for sale: histories, novels, atlases, dictionaries, maps, spellbooks, biographies, newspapers, and anything else printed or scribed.",
-										"A {@spell magic mouth} spell over the front door of the Parted Veil welcomes visitors with short inspirational messages. Once inside, customers are greeted by a wondrous sight\u2014the walls, ceilings, and floors are made of books. Shoppers tread across the spines of volumes underfoot as they peruse titles above and below. With no shelves or clear system of organization, the shop is a labyrinth of knowledge that only Kesto can navigate, but the shopkeep is always happy to help a customer find what they're after.",
+										"A {@spell magic mouth|MOD} spell over the front door of the Parted Veil welcomes visitors with short inspirational messages. Once inside, customers are greeted by a wondrous sight\u2014the walls, ceilings, and floors are made of books. Shoppers tread across the spines of volumes underfoot as they peruse titles above and below. With no shelves or clear system of organization, the shop is a labyrinth of knowledge that only Kesto can navigate, but the shopkeep is always happy to help a customer find what they're after.",
 										"Kesto is a venerable gnome with round spectacles and a wiry, unkempt beard. A proud member of the Athar, the open-minded Kesto aims to empower his customers through knowledge. He is accompanied by the gaunt-faced Sir Cleave, a friendly, lawful good {@creature bodak|MPMM} (see {@book Mordenkainen Presents: Monsters of the Multiverse|MPMM}; replace with a lawful good {@creature revenant} if you don't have that book). Sir Cleave eagerly assists customers, regardless of how uncomfortable it makes them.",
 										{
 											"type": "entries",
@@ -3310,23 +3310,23 @@
 													],
 													"rows": [
 														[
-															"{@spell Comprehend languages}, {@spell detect magic}, {@spell disguise self}, {@spell feather fall}, {@spell illusory script}, {@spell protection from evil and good}, {@spell shield}, {@spell Tenser's floating disk}",
+															"{@spell Comprehend languages|MOD}, {@spell detect magic|MOD}, {@spell disguise self}, {@spell feather fall}, {@spell illusory script|MOD}, {@spell protection from extraplanar beings|MOD}, {@spell shield}, {@spell Floating Disk|MOD}",
 															"25 gp"
 														],
 														[
-															"{@spell Arcane lock}, {@spell darkvision}, {@spell detect thoughts}, {@spell hold person}, {@spell invisibility}, {@spell knock}, {@spell Nystul's magic aura}, {@spell warp sense|SatO}*",
+															"{@spell Arcane lock|MOD}, {@spell darkvision|MOD}, {@spell detect thoughts}, {@spell hold person}, {@spell invisibility}, {@spell knock|MOD}, {@spell Mask Aura|MOD}, {@spell warp sense|SatO}*",
 															"75 gp"
 														],
 														[
-															"{@spell Dispel magic}, {@spell fly}, {@spell glyph of warding}, {@spell magic circle}, {@spell sending}, {@spell tongues}",
+															"{@spell Dispel magic|MOD}, {@spell fly}, {@spell glyph of warding|MOD}, {@spell magic circle|MOD}, {@spell sending|MOD}, {@spell tongues}",
 															"150 gp"
 														],
 														[
-															"{@spell Dimension door}, {@spell fabricate}, {@spell gate seal|SatO},* {@spell locate creature}",
+															"{@spell Dimension door}, {@spell fabricate}, {@spell gate seal|SatO},* {@spell locate creature|MOD}",
 															"300 gp"
 														],
 														[
-															"{@spell Contact other plane}, {@spell legend lore}, {@spell planar binding}, {@spell Rary's telepathic bond}",
+															"{@spell Contact other plane}, {@spell legend lore|MOD}, {@spell planar binding|MOD}, {@spell Telepathic Bond|MOD}",
 															"750 gp"
 														]
 													]
@@ -4950,7 +4950,7 @@
 									"page": 72,
 									"id": "111",
 									"entries": [
-										"Deep in the vine-choked ruins rests Faunel's gate, a tranquil pool at the foot of a stone statue. The pool's waters replicate the effects of an {@spell awaken} spell. Beasts that lap from its crystalline waters find their tongues capable of speech, and saplings weaned on the reservoir eventually uproot as wooden guardians that defend the town. Creatures that submerge themselves in the pond emerge in the untamed wilds of the Beastlands.",
+										"Deep in the vine-choked ruins rests Faunel's gate, a tranquil pool at the foot of a stone statue. The pool's waters replicate the effects of an {@spell awaken|MOD} spell. Beasts that lap from its crystalline waters find their tongues capable of speech, and saplings weaned on the reservoir eventually uproot as wooden guardians that defend the town. Creatures that submerge themselves in the pond emerge in the untamed wilds of the Beastlands.",
 										{
 											"type": "image",
 											"href": {
@@ -5811,7 +5811,7 @@
 												{
 													"type": "item",
 													"name": "Diabolical Surveillance",
-													"entry": "Fiendish, yellow eyes peer through windows, pools, and other reflective surfaces to judge citizens of Ribcage. Meanwhile, the duchess and her senators can listen in on any {@spell message} and {@spell sending} spells cast within Ribcage, occasionally intercepting them."
+													"entry": "Fiendish, yellow eyes peer through windows, pools, and other reflective surfaces to judge citizens of Ribcage. Meanwhile, the duchess and her senators can listen in on any {@spell message|MOD} and {@spell sending|MOD} spells cast within Ribcage, occasionally intercepting them."
 												},
 												{
 													"type": "item",
@@ -6439,7 +6439,7 @@
 									"page": 90,
 									"id": "15e",
 									"entries": [
-										"Visitors struggle to locate the gate to Bytopia, a living portal that appears as a bearded bariaur called the Trade Master. His long, recurved horns are easy to spot, gilded appendages embellished with dangling coins from across the multiverse. Rumored to be an incarnation of a deity of commerce or a planar manifestation of trade itself, the Trade Master appears as a {@creature bariaur wanderer|MPP} (see {@book Morte's Planar Parade|MPP}) who can cast the {@spell gate} spell at will, requiring no material components.",
+										"Visitors struggle to locate the gate to Bytopia, a living portal that appears as a bearded bariaur called the Trade Master. His long, recurved horns are easy to spot, gilded appendages embellished with dangling coins from across the multiverse. Rumored to be an incarnation of a deity of commerce or a planar manifestation of trade itself, the Trade Master appears as a {@creature bariaur wanderer|MPP} (see {@book Morte's Planar Parade|MPP}) who can cast the {@spell gate|MOD} spell at will, requiring no material components.",
 										"Entrants must barter with the Trade Master to enter Bytopia. The many-horned bariaur knows everything an interested traveler owns down to the last coin, including abstract holdings and objects of sentimental value\u2014memories, keepsakes, and songs. The Trade Master's price is high but fair, tailored to the individual's wealth. Those who attempt to swindle the Trade Master or threaten their way into Bytopia might be banished to some remote plane with a stamp of the bariaur's hoof."
 									]
 								},

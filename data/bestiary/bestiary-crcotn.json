@@ -431,7 +431,7 @@
 						"Alyxian casts one of the following spells, requiring no material components and using Charisma as the spellcasting modifier (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -1492,7 +1492,7 @@
 					"daily": {
 						"1e": [
 							"{@spell animal friendship}",
-							"{@spell goodberry}"
+							"{@spell goodberry|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -1636,8 +1636,8 @@
 					"daily": {
 						"1e": [
 							"{@spell animal friendship}",
-							"{@spell goodberry}",
-							"{@spell pass without trace}"
+							"{@spell goodberry|MOD}",
+							"{@spell pass without trace|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -1792,8 +1792,8 @@
 						"1e": [
 							"{@spell animal friendship}",
 							"{@spell freedom of movement}",
-							"{@spell goodberry}",
-							"{@spell pass without trace}",
+							"{@spell goodberry|MOD}",
+							"{@spell pass without trace|MOD}",
 							"{@spell protection from energy}"
 						]
 					},
@@ -2322,9 +2322,9 @@
 						"Dermot casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 13}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}",
-						"{@spell spare the dying}"
+						"{@spell spare the dying|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -2461,13 +2461,13 @@
 						"Dermot casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}",
-						"{@spell spare the dying}"
+						"{@spell spare the dying|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						],
 						"2e": [
 							"{@spell bless} (at 2nd level)",
@@ -2606,13 +2606,13 @@
 						"Dermot casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}",
-						"{@spell spare the dying}"
+						"{@spell spare the dying|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						],
 						"2e": [
 							"{@spell bless} (at 3rd level)",
@@ -2965,7 +2965,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell longstrider}"
+							"{@spell longstrider|MOD}"
 						]
 					},
 					"ability": "int",
@@ -3103,9 +3103,9 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell longstrider}",
-							"{@spell scrying} (as an action)",
-							"{@spell slow}"
+							"{@spell longstrider|MOD}",
+							"{@spell scrying|MOD} (as an action)",
+							"{@spell slow|MOD}"
 						]
 					},
 					"ability": "int",
@@ -3256,9 +3256,9 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell longstrider}",
-							"{@spell scrying} (as an action)",
-							"{@spell slow}",
+							"{@spell longstrider|MOD}",
+							"{@spell scrying|MOD} (as an action)",
+							"{@spell slow|MOD}",
 							"{@spell telekinesis}",
 							"{@spell water breathing}"
 						]
@@ -3483,9 +3483,9 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell comprehend languages}",
+							"{@spell comprehend languages|MOD}",
 							"{@spell mage armor}",
-							"{@spell zone of truth}"
+							"{@spell zone of truth|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4064,7 +4064,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -4771,13 +4771,13 @@
 						"The high curator casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell detect thoughts}",
-							"{@spell identify} (as an action)",
-							"{@spell scrying} (as an action)"
+							"{@spell identify|MOD} (as an action)",
+							"{@spell scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "wis",
@@ -4914,7 +4914,7 @@
 						],
 						"1e": [
 							"{@spell dimension door}",
-							"{@spell zone of truth}"
+							"{@spell zone of truth|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -5318,8 +5318,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell detect magic}",
-							"{@spell levitate}"
+							"{@spell detect magic|MOD}",
+							"{@spell levitate|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -5440,9 +5440,9 @@
 							"{@spell dimension door}"
 						],
 						"2e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell mage armor}",
-							"{@spell sending}"
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -5843,8 +5843,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell comprehend languages}",
-							"{@spell identify} (as an action)",
+							"{@spell comprehend languages|MOD}",
+							"{@spell identify|MOD} (as an action)",
 							"{@spell mage armor}"
 						]
 					},
@@ -6042,9 +6042,9 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell comprehend languages}",
+							"{@spell comprehend languages|MOD}",
 							"{@spell mage armor}",
-							"{@spell zone of truth}"
+							"{@spell zone of truth|MOD}"
 						]
 					},
 					"ability": "int",
@@ -6291,7 +6291,7 @@
 						"Shira casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 10}, {@hit 2} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell chill touch}"
+						"{@spell grave assault|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -6767,7 +6767,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha",

@@ -411,9 +411,9 @@
 							"{@spell mage armor}"
 						],
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell invisibility}",
-							"{@spell polymorph}"
+							"{@spell polymorph|MOD}"
 						]
 					},
 					"ability": "int",
@@ -738,7 +738,7 @@
 							"items": {
 								"name": "Spell Immunity",
 								"entries": [
-									"The helmed horror is immune to {@spell burning hands}, {@spell fireball}, and {@spell scorching ray}."
+									"The helmed horror is immune to {@spell burning hands}, {@spell fireball|MOD}, and {@spell scorching ray}."
 								]
 							}
 						}
@@ -853,7 +853,7 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell fog cloud}"
 						],
 						"1e": [
@@ -1304,7 +1304,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell project image}"
+							"{@spell project image|MOD}"
 						],
 						"2e": [
 							"{@spell blindness/deafness}",
@@ -1501,8 +1501,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell arms of Hadar}",
-							"{@spell charm person}",
+							"{@spell arms of Hadar|MOD}",
+							"{@spell charm person|MOD}",
 							"{@spell mage armor}"
 						]
 					},
@@ -2033,7 +2033,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell faerie fire}",
 							"{@spell unseen servant}"
 						]
@@ -2252,7 +2252,7 @@
 						"Tockworth casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell nondetection} (self only)"
+						"{@spell nondetection|MOD} (self only)"
 					],
 					"daily": {
 						"2": [

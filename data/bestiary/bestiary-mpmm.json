@@ -72,17 +72,17 @@
 					"will": [
 						"{@spell dancing lights}",
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell lightning bolt}",
 							"{@spell mage armor}"
 						],
 						"1e": [
-							"{@spell arcane lock}",
+							"{@spell arcane lock|MOD}",
 							"{@spell banishment}",
 							"{@spell globe of invulnerability}",
 							"{@spell invisibility}",
@@ -358,7 +358,7 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person} (as 5th-level spell)",
+							"{@spell charm person|MOD} (as 5th-level spell)",
 							"{@spell detect thoughts}",
 							"{@spell hypnotic pattern}"
 						]
@@ -403,7 +403,7 @@
 				{
 					"name": "Eat Memories",
 					"entries": [
-						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 15} Wisdom saving throw or take 18 ({@damage 4d8}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration} or {@spell heal} spell. Constructs, Oozes, Plants, and Undead succeed on the save automatically.",
+						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 15} Wisdom saving throw or take 18 ({@damage 4d8}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration|MOD} or {@spell heal} spell. Constructs, Oozes, Plants, and Undead succeed on the save automatically.",
 						"While memory drained, the target must roll a {@dice d4} and subtract the number rolled from its ability checks and attack rolls. Each time the target is memory drained beyond the first, the die size increases by one: the {@dice d4} becomes a {@dice d6}, the {@dice d6} becomes a {@dice d8}, and so on until the die becomes a {@dice d20}, at which point the target becomes {@condition unconscious} for 1 hour. The effect then ends.",
 						"The oblex learns all the languages a memory-drained target knows and gains all its skill proficiencies."
 					]
@@ -700,7 +700,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell disguise self}",
 						"{@spell mage hand}",
@@ -708,11 +708,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell globe of invulnerability}",
 							"{@spell invisibility}",
 							"{@spell modify memory}",
-							"{@spell plane shift} (self only)",
+							"{@spell plane shift|MOD} (self only)",
 							"{@spell wall of force}"
 						]
 					},
@@ -1262,7 +1262,7 @@
 							"{@spell feeblemind}"
 						],
 						"3": [
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2281,7 +2281,7 @@
 				{
 					"name": "Demiplanar Donjon",
 					"entries": [
-						"Anything the dreadnought swallows is transported to a demiplane that can be entered by no other means except a {@spell wish} spell or the dreadnought's Bite and Donjon Visit. A creature can leave the demiplane only by using magic that enables planar travel, such as the {@spell plane shift} spell. The demiplane resembles a stone cave roughly 1,000 feet in diameter with a ceiling 100 feet high. Like a stomach, it contains the remains of past meals. The dreadnought can't be harmed from within the demiplane. If the dreadnought dies, the demiplane disappears, and everything inside it appears around the dreadnought's corpse. The demiplane is otherwise indestructible."
+						"Anything the dreadnought swallows is transported to a demiplane that can be entered by no other means except a {@spell wish|MOD} spell or the dreadnought's Bite and Donjon Visit. A creature can leave the demiplane only by using magic that enables planar travel, such as the {@spell plane shift|MOD} spell. The demiplane resembles a stone cave roughly 1,000 feet in diameter with a ceiling 100 feet high. Like a stomach, it contains the remains of past meals. The dreadnought can't be harmed from within the demiplane. If the dreadnought dies, the demiplane disappears, and everything inside it appears around the dreadnought's corpse. The demiplane is otherwise indestructible."
 					]
 				},
 				{
@@ -2534,8 +2534,8 @@
 							"{@spell lesser restoration}"
 						],
 						"1e": [
-							"{@spell greater restoration}",
-							"{@spell revivify}"
+							"{@spell greater restoration|MOD}",
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2734,10 +2734,10 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell fear}",
 						"{@spell heat metal}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"ability": "wis",
 					"displayAs": "action"
@@ -2903,19 +2903,19 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium)",
-						"{@spell charm person}",
-						"{@spell detect magic}",
+						"{@spell charm person|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell invisibility}",
 						"{@spell major image}"
 					],
 					"daily": {
 						"1": [
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						],
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fly}",
-							"{@spell suggestion}",
+							"{@spell suggestion|MOD}",
 							"{@spell wall of fire}"
 						]
 					},
@@ -3452,9 +3452,9 @@
 							"{@spell teleport}"
 						],
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell dominate beast}",
-							"{@spell maze}",
+							"{@spell maze|MOD}",
 							"{@spell wall of stone}"
 						]
 					},
@@ -3466,7 +3466,7 @@
 				{
 					"name": "Labyrinthine Recall",
 					"entries": [
-						"Baphomet can perfectly recall any path he has traveled, and he is immune to the {@spell maze} spell."
+						"Baphomet can perfectly recall any path he has traveled, and he is immune to the {@spell maze|MOD} spell."
 					]
 				},
 				{
@@ -3647,7 +3647,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell invisibility}",
 							"{@spell sleep}"
 						]
@@ -3827,15 +3827,15 @@
 						"The barghest casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 12}):"
 					],
 					"will": [
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell minor illusion}",
-						"{@spell pass without trace}"
+						"{@spell pass without trace|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell dimension door}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -4009,7 +4009,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int",
@@ -4164,7 +4164,7 @@
 						"1e": [
 							"{@spell cone of cold}",
 							"{@spell ice storm}",
-							"{@spell wall of ice}"
+							"{@spell wall of ice|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -4523,7 +4523,7 @@
 					"daily": {
 						"2e": [
 							"{@spell command}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell find steed}"
 						]
 					},
@@ -4734,8 +4734,8 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell charm person}",
-							"{@spell dispel magic}",
+							"{@spell charm person|MOD}",
+							"{@spell dispel magic|MOD}",
 							"{@spell greater invisibility}",
 							"{@spell wall of force}"
 						]
@@ -6499,7 +6499,7 @@
 						"The choldrith casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 12}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
@@ -7234,7 +7234,7 @@
 						"The giant casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}",
 						"{@spell minor illusion}"
@@ -7243,7 +7243,7 @@
 						"3e": [
 							"{@spell invisibility}",
 							"{@spell silent image}",
-							"{@spell suggestion}",
+							"{@spell suggestion|MOD}",
 							"{@spell tongues}"
 						],
 						"1e": [
@@ -7402,14 +7402,14 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell mage armor}",
 							"{@spell unseen servant}"
 						],
 						"1e": [
 							"{@spell fly}",
 							"{@spell stinking cloud}",
-							"{@spell web}"
+							"{@spell web|MOD}"
 						]
 					},
 					"ability": "int",
@@ -8194,17 +8194,17 @@
 						"The deathlock casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 13}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell mage armor}",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell hunger of Hadar}",
 							"{@spell invisibility}",
-							"{@spell spider climb}"
+							"{@spell spider climb|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -8376,7 +8376,7 @@
 						"The deathlock casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell mage armor}",
 						"{@spell minor illusion}"
@@ -8385,7 +8385,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell dimension door}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fly}",
 							"{@spell invisibility}"
 						]
@@ -8562,7 +8562,7 @@
 						"The deathlock casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 13}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell mage armor}"
 					],
@@ -9104,18 +9104,18 @@
 						"Demogorgon casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell major image}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fear}",
 							"{@spell telekinesis}"
 						],
 						"1e": [
 							"{@spell feeblemind}",
-							"{@spell project image}"
+							"{@spell project image|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -9454,14 +9454,14 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell invisibility}",
 							"{@spell sleep}",
-							"{@spell spider climb}"
+							"{@spell spider climb|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -10126,22 +10126,22 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell arcane eye}",
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell detect thoughts}",
 							"{@spell fly}",
 							"{@spell lightning bolt}",
 							"{@spell locate object}",
 							"{@spell mage armor}",
-							"{@spell Rary's telepathic bond}"
+							"{@spell Telepathic Bond|MOD}"
 						],
 						"1e": [
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "int",
@@ -10671,7 +10671,7 @@
 					"daily": {
 						"1e": [
 							"{@spell darkness}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell etherealness}",
 							"{@spell faerie fire}",
 							"{@spell fly}",
@@ -10876,18 +10876,18 @@
 						"{@spell dancing lights}",
 						"{@spell mage armor}",
 						"{@spell mage hand}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell dimension door}",
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell invisibility}"
 						],
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "int",
@@ -11066,7 +11066,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha",
@@ -11268,21 +11268,21 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}",
-						"{@spell message}",
+						"{@spell detect magic|MOD}",
+						"{@spell message|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell darkness}",
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)",
+							"{@spell levitate|MOD} (self only)",
 							"{@spell silence}",
-							"{@spell suggestion}",
-							"{@spell true seeing}"
+							"{@spell suggestion|MOD}",
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -11477,7 +11477,7 @@
 					"will": [
 						"{@spell command}",
 						"{@spell dancing lights}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
@@ -11486,18 +11486,18 @@
 							"{@spell blade barrier}",
 							"{@spell cure wounds}",
 							"{@spell hold person}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell silence}"
 						],
 						"1e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell darkness}",
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell faerie fire}",
-							"{@spell gate}",
-							"{@spell levitate} (self only)",
-							"{@spell suggestion}"
+							"{@spell gate|MOD}",
+							"{@spell levitate|MOD} (self only)",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -11736,7 +11736,7 @@
 					"daily": {
 						"1e": [
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha",
@@ -13705,15 +13705,15 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"3": [
 							"{@spell modify memory}"
 						],
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int",
@@ -13724,7 +13724,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The elder brain is aware of creatures within 5 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The elder brain is aware of creatures within 5 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each one's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -13934,13 +13934,13 @@
 						"The oblex casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell charm person} (as 5th-level spell)",
+						"{@spell charm person|MOD} (as 5th-level spell)",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell dimension door}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell hypnotic pattern}",
 							"{@spell telekinesis}"
 						]
@@ -13985,7 +13985,7 @@
 				{
 					"name": "Eat Memories",
 					"entries": [
-						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 18} Wisdom saving throw or take 44 ({@damage 8d10}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration} or {@spell heal} spell. Constructs, Oozes, Plants, and Undead succeed on the save automatically.",
+						"The oblex targets one creature it can see within 5 feet of it. The target must succeed on a {@dc 18} Wisdom saving throw or take 44 ({@damage 8d10}) psychic damage and become memory drained until it finishes a short or long rest or until it benefits from the {@spell greater restoration|MOD} or {@spell heal} spell. Constructs, Oozes, Plants, and Undead succeed on the save automatically.",
 						"While memory drained, the target must roll a {@dice d4} and subtract the number rolled from any ability check or attack roll it makes. Each time the target is memory drained beyond the first, the die size increases by one: the {@dice d4} becomes a {@dice d6}, the {@dice d6} becomes a {@dice d8}, and so on until the die becomes a {@dice d20}, at which point the target becomes {@condition unconscious} for 1 hour. The effect then ends.",
 						"The oblex learns all the languages a memory-drained target knows and gains all its skill proficiencies."
 					]
@@ -14308,15 +14308,15 @@
 					"will": [
 						"{@spell friends}",
 						"{@spell mage hand}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell mage armor}",
 							"{@spell hold person}",
 							"{@spell invisibility}",
-							"{@spell suggestion}",
+							"{@spell suggestion|MOD}",
 							"{@spell tongues}"
 						]
 					},
@@ -14442,7 +14442,7 @@
 					"will": [
 						"{@spell light}",
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
@@ -14452,7 +14452,7 @@
 							"{@spell mage armor}"
 						],
 						"1e": [
-							"{@spell wall of ice}"
+							"{@spell wall of ice|MOD}"
 						]
 					},
 					"ability": "int",
@@ -14942,7 +14942,7 @@
 						"The firenewt casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 12}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}",
 						"{@spell mage armor}",
 						"{@spell mage hand}",
@@ -15517,19 +15517,19 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell phantasmal force}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell mislead}",
-							"{@spell programmed illusion}",
+							"{@spell mislead|MOD}",
+							"{@spell programmed illusion|MOD}",
 							"{@spell seeming}"
 						],
 						"1e": [
 							"{@spell modify memory}",
-							"{@spell project image}"
+							"{@spell project image|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -16549,12 +16549,12 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell ice storm}",
 						"{@spell invisibility} (self only)",
 						"{@spell locate object}",
-						"{@spell suggestion}",
-						"{@spell wall of ice}"
+						"{@spell suggestion|MOD}",
+						"{@spell wall of ice|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -17123,17 +17123,17 @@
 					"will": [
 						"{@spell light}",
 						"{@spell mage hand} (the hand is invisible)",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell invisibility}",
-							"{@spell nondetection} (self only)"
+							"{@spell nondetection|MOD} (self only)"
 						],
 						"1e": [
 							"{@spell dimension door}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -17285,10 +17285,10 @@
 					"daily": {
 						"3e": [
 							"{@spell blur}",
-							"{@spell nondetection} (self only)"
+							"{@spell nondetection|MOD} (self only)"
 						],
 						"1e": [
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -17441,13 +17441,13 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell levitate} (self only)",
-							"{@spell nondetection} (self only)"
+							"{@spell levitate|MOD} (self only)",
+							"{@spell nondetection|MOD} (self only)"
 						],
 						"1e": [
-							"{@spell Bigby's hand}",
-							"{@spell mass suggestion}",
-							"{@spell plane shift}",
+							"{@spell Arcane Hand|MOD}",
+							"{@spell mass suggestion|MOD}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -17637,7 +17637,7 @@
 						],
 						"1e": [
 							"{@spell globe of invulnerability}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell wall of force}"
 						]
 					},
@@ -17804,7 +17804,7 @@
 							"{@spell see invisibility}"
 						],
 						"1e": [
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell teleport}"
 						]
 					},
@@ -18471,19 +18471,19 @@
 						"Graz'zt casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
 					],
 					"will": [
-						"{@spell charm person}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}"
+						"{@spell charm person|MOD}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell darkness}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell telekinesis}",
 							"{@spell teleport}"
 						],
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell greater invisibility}"
 						]
 					},
@@ -18709,14 +18709,14 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell detect thoughts}",
 							"{@spell fear}"
 						],
 						"1e": [
 							"{@spell confusion}",
-							"{@spell dominate person}",
-							"{@spell mass suggestion}"
+							"{@spell dominate person|MOD}",
+							"{@spell mass suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -20145,7 +20145,7 @@
 									"type": "item",
 									"entries": [
 										"The hellfire engine targets a point within 120 feet of it that it can see. Each creature within 30 feet of that point must make a {@dc 20} Dexterity saving throw, taking 27 ({@damage 5d10}) bludgeoning damage plus 19 ({@damage 3d12}) thunder damage on a failed save, or half as much damage on a successful one.",
-										"If the chosen option kills a creature, the creature's soul rises from the River Styx as a {@creature lemure} in Avernus in {@dice 1d4} hours. If the creature isn't revived before then, only a {@spell wish} spell or killing the {@creature lemure} and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
+										"If the chosen option kills a creature, the creature's soul rises from the River Styx as a {@creature lemure} in Avernus in {@dice 1d4} hours. If the creature isn't revived before then, only a {@spell wish|MOD} spell or killing the {@creature lemure} and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
 									]
 								}
 							]
@@ -20261,7 +20261,7 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell fly}",
 							"{@spell fog cloud}",
 							"{@spell gust of wind}",
@@ -20420,7 +20420,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell disguise self}",
 							"{@spell silent image}"
 						]
@@ -20859,16 +20859,16 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell hold monster}",
 						"{@spell invisibility} (self only)",
 						"{@spell lightning bolt}",
-						"{@spell suggestion}",
+						"{@spell suggestion|MOD}",
 						"{@spell wall of fire}"
 					],
 					"daily": {
 						"3": [
-							"{@spell dispel magic}"
+							"{@spell dispel magic|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -21123,8 +21123,8 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)"
 					],
 					"daily": {
@@ -21132,7 +21132,7 @@
 							"{@spell control water}",
 							"{@spell crown of madness}",
 							"{@spell fear}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int",
@@ -21187,7 +21187,7 @@
 				{
 					"name": "Steal Memory (1/Day)",
 					"entries": [
-						"The hydroloth targets one creature it can see within 60 feet of it. The target takes 14 ({@damage 4d6}) psychic damage, and it must make a {@dc 16} Intelligence saving throw. On a successful save, the target becomes immune to this hydroloth's Steal Memory for 24 hours. On a failed save, the target loses all proficiencies; it can't cast spells; it can't understand language; and if its Intelligence and Charisma scores are higher than 5, they become 5. Each time the target finishes a long rest, it can repeat the saving throw, ending the effect on itself on a success. A {@spell greater restoration} or {@spell remove curse} spell cast on the target ends this effect early."
+						"The hydroloth targets one creature it can see within 60 feet of it. The target takes 14 ({@damage 4d6}) psychic damage, and it must make a {@dc 16} Intelligence saving throw. On a successful save, the target becomes immune to this hydroloth's Steal Memory for 24 hours. On a failed save, the target loses all proficiencies; it can't cast spells; it can't understand language; and if its Intelligence and Charisma scores are higher than 5, they become 5. Each time the target finishes a long rest, it can repeat the saving throw, ending the effect on itself on a success. A {@spell greater restoration|MOD} or {@spell remove curse} spell cast on the target ends this effect early."
 					]
 				},
 				{
@@ -21320,7 +21320,7 @@
 							"{@spell mage armor}",
 							"{@spell major image}",
 							"{@spell phantasmal force}",
-							"{@spell phantom steed}"
+							"{@spell phantom steed|MOD}"
 						]
 					},
 					"ability": "int",
@@ -21488,11 +21488,11 @@
 						"Juiblex casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 20}):"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell contagion}",
+							"{@spell contagion|MOD}",
 							"{@spell gaseous form}"
 						]
 					},
@@ -21709,18 +21709,18 @@
 					"daily": {
 						"3e": [
 							"{@spell cure wounds}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell lesser restoration}",
-							"{@spell sending}"
+							"{@spell sending|MOD}"
 						],
 						"1e": [
 							"{@spell banishment}",
 							"{@spell calm emotions}",
 							"{@spell create food and water}",
-							"{@spell greater restoration}",
-							"{@spell plane shift}",
-							"{@spell protection from evil and good}",
-							"{@spell revivify}",
+							"{@spell greater restoration|MOD}",
+							"{@spell plane shift|MOD}",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell revivify|MOD}",
 							"{@spell wind walk}"
 						]
 					},
@@ -22221,9 +22221,9 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell fog cloud}",
-							"{@spell levitate}"
+							"{@spell levitate|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -22399,7 +22399,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell Otto's irresistible dance}"
+							"{@spell Irresistible Dance|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -22563,7 +22563,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell Evard's black tentacles}"
+							"{@spell Black Tentacles|MOD}"
 						],
 						"3e": [
 							"{@spell control water}",
@@ -23700,11 +23700,11 @@
 					"name": "Plane Shift (3/Day)",
 					"type": "spellcasting",
 					"headerEntries": [
-						"The marut casts {@spell plane shift}, requiring no material components and using Intelligence as the spellcasting ability. The marut can cast the spell normally, or it can cast the spell on an unwilling creature it can see within 60 feet of it. If it uses the latter option, the targeted creature must succeed on a {@dc 20} Charisma saving throw or be banished to a teleportation circle in the Hall of Concordance in Sigil."
+						"The marut casts {@spell plane shift|MOD}, requiring no material components and using Intelligence as the spellcasting ability. The marut can cast the spell normally, or it can cast the spell on an unwilling creature it can see within 60 feet of it. If it uses the latter option, the targeted creature must succeed on a {@dc 20} Charisma saving throw or be banished to a teleportation circle in the Hall of Concordance in Sigil."
 					],
 					"daily": {
 						"3": [
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "int",
@@ -24270,7 +24270,7 @@
 					"name": "Shadow Teleport {@recharge 5}",
 					"entries": [
 						"The meazel, any equipment it is wearing or carrying, and any creature it is grappling teleport to an unoccupied space within 500 feet of it, provided that the starting space and the destination are in dim light or darkness. The destination must be a place the meazel has seen before, but it need not be within line of sight. If the destination space is occupied, the teleportation leads to the nearest unoccupied space.",
-						"Any other creature the meazel teleports becomes cursed for 1 hour or until the curse is ended by {@spell remove curse} or {@spell greater restoration}. Until this curse ends, every Undead and every creature native to the Shadowfell within 300 feet of the cursed creature can sense it, which prevents that creature from hiding from them."
+						"Any other creature the meazel teleports becomes cursed for 1 hour or until the curse is ended by {@spell remove curse} or {@spell greater restoration|MOD}. Until this curse ends, every Undead and every creature native to the Shadowfell within 300 feet of the cursed creature can sense it, which prevents that creature from hiding from them."
 					]
 				}
 			],
@@ -24691,10 +24691,10 @@
 						"The merrenoloth casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 13}):"
 					],
 					"will": [
-						"{@spell charm person}",
+						"{@spell charm person|MOD}",
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell gust of wind}"
 					],
 					"daily": {
@@ -25093,11 +25093,11 @@
 					"will": [
 						"{@spell alter self} (can become Medium when changing his appearance)",
 						"{@spell confusion}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fly}",
 						"{@spell major image}",
 						"{@spell stinking cloud}",
-						"{@spell suggestion}",
+						"{@spell suggestion|MOD}",
 						"{@spell wall of fire}"
 					],
 					"ability": "cha",
@@ -25337,8 +25337,8 @@
 						"The molydeus casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 22}):"
 					],
 					"will": [
-						"{@spell dispel magic}",
-						"{@spell polymorph}",
+						"{@spell dispel magic|MOD}",
+						"{@spell polymorph|MOD}",
 						"{@spell telekinesis}",
 						"{@spell teleport}"
 					],
@@ -25381,7 +25381,7 @@
 				{
 					"name": "Snakebite",
 					"entries": [
-						"{@atk mw} {@hit 16} to hit, reach 15 ft., one creature. {@h}16 ({@damage 2d6 + 9}) poison damage. The target must succeed on a {@dc 22} Constitution saving throw, or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target transforms into a {@creature manes} if this reduces its hit point maximum to 0. This transformation can be ended only by a {@spell wish} spell."
+						"{@atk mw} {@hit 16} to hit, reach 15 ft., one creature. {@h}16 ({@damage 2d6 + 9}) poison damage. The target must succeed on a {@dc 22} Constitution saving throw, or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target transforms into a {@creature manes} if this reduces its hit point maximum to 0. This transformation can be ended only by a {@spell wish|MOD} spell."
 					]
 				},
 				{
@@ -25551,16 +25551,16 @@
 						"The morkoth casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell darkness}",
 							"{@spell dimension door}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell lightning bolt}",
-							"{@spell sending}"
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -25891,7 +25891,7 @@
 				{
 					"name": "Devour Soul",
 					"entries": [
-						"A nabassu can eat the soul of a creature it has killed within the last hour, provided that creature is neither a Construct nor an Undead. The devouring requires the nabassu to be within 5 feet of the corpse for at least 10 minutes, after which it gains a number of Hit Dice (d8s) equal to half the creature's number of Hit Dice. Roll those dice, and increase the nabassu's hit points by the numbers rolled. For every 4 Hit Dice the nabassu gains in this way, its attacks deal an extra 3 ({@damage 1d6}) damage on a hit. The nabassu retains these benefits for 6 days. A creature devoured by a nabassu can be restored to life only by a {@spell wish} spell."
+						"A nabassu can eat the soul of a creature it has killed within the last hour, provided that creature is neither a Construct nor an Undead. The devouring requires the nabassu to be within 5 feet of the corpse for at least 10 minutes, after which it gains a number of Hit Dice (d8s) equal to half the creature's number of Hit Dice. Roll those dice, and increase the nabassu's hit points by the numbers rolled. For every 4 Hit Dice the nabassu gains in this way, its attacks deal an extra 3 ({@damage 1d6}) damage on a hit. The nabassu retains these benefits for 6 days. A creature devoured by a nabassu can be restored to life only by a {@spell wish|MOD} spell."
 					]
 				},
 				{
@@ -26038,21 +26038,21 @@
 						"The nagpa casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 20}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell minor illusion}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell fly}",
 							"{@spell hold person}",
-							"{@spell suggestion}",
+							"{@spell suggestion|MOD}",
 							"{@spell wall of fire}"
 						],
 						"1e": [
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell etherealness}",
 							"{@spell feeblemind}"
 						]
@@ -26267,7 +26267,7 @@
 				{
 					"name": "Hellfire Lance",
 					"entries": [
-						"{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}11 ({@damage 1d12 + 5}) piercing damage plus 16 ({@damage 3d10}) fire damage. If this damage kills a creature with a soul, the soul rises from the River Styx as a {@creature lemure} in Avernus in {@dice 1d4} hours. If the creature isn't revived before then, only a {@spell wish} spell or killing the lemure and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
+						"{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}11 ({@damage 1d12 + 5}) piercing damage plus 16 ({@damage 3d10}) fire damage. If this damage kills a creature with a soul, the soul rises from the River Styx as a {@creature lemure} in Avernus in {@dice 1d4} hours. If the creature isn't revived before then, only a {@spell wish|MOD} spell or killing the lemure and casting true resurrection on the creature's original body can restore it to life. Constructs and devils are immune to this effect."
 					]
 				},
 				{
@@ -26403,10 +26403,10 @@
 							"{@spell bestow curse}",
 							"{@spell dimension door}",
 							"{@spell mage armor}",
-							"{@spell web}"
+							"{@spell web|MOD}"
 						],
 						"1e": [
-							"{@spell circle of death}"
+							"{@spell circle of death|MOD}"
 						]
 					},
 					"ability": "int",
@@ -26797,7 +26797,7 @@
 						"The neogi casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell mage hand}",
 						"{@spell minor illusion}",
 						"{@spell prestidigitation}"
@@ -26988,7 +26988,7 @@
 						"The neothelid casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -27005,7 +27005,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The neothelid is aware of the presence of creatures within 1 mile of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The neothelid is aware of the presence of creatures within 1 mile of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's Intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -27169,7 +27169,7 @@
 				{
 					"name": "Life Eater",
 					"entries": [
-						"A creature dies if reduced to 0 hit points by the nightwalker and can't be revived except by a {@spell wish} spell."
+						"A creature dies if reduced to 0 hit points by the nightwalker and can't be revived except by a {@spell wish|MOD} spell."
 					]
 				},
 				{
@@ -28109,8 +28109,8 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell hold monster}",
 						"{@spell invisibility} (self only)"
 					],
@@ -28148,7 +28148,7 @@
 				{
 					"name": "Corrupted Healing {@recharge}",
 					"entries": [
-						"The oinoloth touches one willing creature within 5 feet of it. The target regains all its hit points. In addition, the oinoloth can end one disease on the target or remove one of the following conditions from it: {@condition blinded}, {@condition deafened}, {@condition paralyzed}, or {@condition poisoned}. The target then gains 1 level of {@condition exhaustion}, and its hit point maximum is reduced by 7 ({@dice 2d6}). This reduction can be removed only by a {@spell wish} spell or by casting {@spell greater restoration} on the target three times within the same hour. The target dies if its hit point maximum is reduced to 0."
+						"The oinoloth touches one willing creature within 5 feet of it. The target regains all its hit points. In addition, the oinoloth can end one disease on the target or remove one of the following conditions from it: {@condition blinded}, {@condition deafened}, {@condition paralyzed}, or {@condition poisoned}. The target then gains 1 level of {@condition exhaustion}, and its hit point maximum is reduced by 7 ({@dice 2d6}). This reduction can be removed only by a {@spell wish|MOD} spell or by casting {@spell greater restoration|MOD} on the target three times within the same hour. The target dies if its hit point maximum is reduced to 0."
 					]
 				},
 				{
@@ -28328,14 +28328,14 @@
 						"Orcus casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						],
 						"3": [
-							"{@spell dispel magic}"
+							"{@spell dispel magic|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -28354,7 +28354,7 @@
 					],
 					"charges": {
 						"1e": [
-							"{@spell circle of death}",
+							"{@spell circle of death|MOD}",
 							"{@spell finger of death}"
 						],
 						"2e": [
@@ -28381,7 +28381,7 @@
 				{
 					"name": "Master of Undeath",
 					"entries": [
-						"Orcus can cast {@spell animate dead} (at will) and {@spell create undead} (3/day). He chooses the level at which the spells are cast, and the creatures created by them remain under his control indefinitely. Additionally, he can cast {@spell create undead} even when it isn't night."
+						"Orcus can cast {@spell animate dead} (at will) and {@spell create undead|MOD} (3/day). He chooses the level at which the spells are cast, and the creatures created by them remain under his control indefinitely. Additionally, he can cast {@spell create undead|MOD} even when it isn't night."
 					]
 				},
 				{
@@ -29568,8 +29568,8 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell plane shift} (only self and up to one incapacitated creature, which is considered willing for the spell)",
-							"{@spell web}"
+							"{@spell plane shift|MOD} (only self and up to one incapacitated creature, which is considered willing for the spell)",
+							"{@spell web|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -29852,7 +29852,7 @@
 				{
 					"name": "Bite",
 					"entries": [
-						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}12 ({@damage 3d6 + 2}) piercing damage. If the target is a creature, it must succeed on a {@dc 13} Constitution saving throw against disease or become {@condition poisoned}. At the end of each long rest, the {@condition poisoned} target can repeat the saving throw, ending the effect on itself on a success. If the target is reduced to 0 hit points while {@condition poisoned} in this way, it dies and instantly transforms into a living {@creature manes}. The transformation can be undone only by a {@spell wish} spell."
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}12 ({@damage 3d6 + 2}) piercing damage. If the target is a creature, it must succeed on a {@dc 13} Constitution saving throw against disease or become {@condition poisoned}. At the end of each long rest, the {@condition poisoned} target can repeat the saving throw, ending the effect on itself on a success. If the target is reduced to 0 hit points while {@condition poisoned} in this way, it dies and instantly transforms into a living {@creature manes}. The transformation can be undone only by a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -30264,7 +30264,7 @@
 							"{@spell darkness}",
 							"{@spell fear}",
 							"{@spell major image}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -31182,7 +31182,7 @@
 					],
 					"will": [
 						"{@spell command}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell hold monster}"
 					],
 					"daily": {
@@ -31236,7 +31236,7 @@
 				{
 					"name": "Warp Creature",
 					"entries": [
-						"The sibriex targets up to three creatures it can see within 120 feet of it. Each target must make a {@dc 20} Constitution saving throw. On a successful save, a creature becomes immune to this sibriex's Warp Creature. On a failed save, the target is {@condition poisoned}, which causes it to also gain 1 level of {@condition exhaustion}. While {@condition poisoned} in this way, the target must repeat the saving throw at the start of each of its turns. Three successful saves against the poison end it, and ending the poison removes any levels of {@condition exhaustion} caused by it. Each failed save causes the target to gain another level of {@condition exhaustion}. Once the target reaches 6 levels of {@condition exhaustion}, it dies and instantly transforms into a living {@creature manes} under the sibriex's control. The transformation of the body can be undone only by a {@spell wish} spell."
+						"The sibriex targets up to three creatures it can see within 120 feet of it. Each target must make a {@dc 20} Constitution saving throw. On a successful save, a creature becomes immune to this sibriex's Warp Creature. On a failed save, the target is {@condition poisoned}, which causes it to also gain 1 level of {@condition exhaustion}. While {@condition poisoned} in this way, the target must repeat the saving throw at the start of each of its turns. Three successful saves against the poison end it, and ending the poison removes any levels of {@condition exhaustion} caused by it. Each failed save causes the target to gain another level of {@condition exhaustion}. Once the target reaches 6 levels of {@condition exhaustion}, it dies and instantly transforms into a living {@creature manes} under the sibriex's control. The transformation of the body can be undone only by a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -31654,7 +31654,7 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"2e": [
@@ -32297,7 +32297,7 @@
 					"daily": {
 						"1e": [
 							"{@spell major image}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -32722,12 +32722,12 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell minor illusion}"
 					],
 					"daily": {
 						"1": [
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -33232,7 +33232,7 @@
 					"daily": {
 						"3e": [
 							"{@spell dimension door} (self only)",
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "wis",
@@ -33708,7 +33708,7 @@
 				{
 					"name": "Petrifying Touch",
 					"entries": [
-						"The giant touches one Medium or smaller creature within 10 feet of it that is {@condition charmed} by it. The target must make a {@dc 17} Constitution saving throw. On a failed save, the target becomes {@condition petrified}, and the giant can adhere the target to its stony body. {@spell greater restoration} spells and other magic that can undo petrification have no effect on a {@condition petrified} creature adhered to the giant unless the giant is dead, in which case the magic works normally, freeing the {@condition petrified} creature as well as ending the {@condition petrified} condition on it."
+						"The giant touches one Medium or smaller creature within 10 feet of it that is {@condition charmed} by it. The target must make a {@dc 17} Constitution saving throw. On a failed save, the target becomes {@condition petrified}, and the giant can adhere the target to its stony body. {@spell greater restoration|MOD} spells and other magic that can undo petrification have no effect on a {@condition petrified} creature adhered to the giant unless the giant is dead, in which case the magic works normally, freeing the {@condition petrified} creature as well as ending the {@condition petrified} condition on it."
 					]
 				}
 			],
@@ -34168,13 +34168,13 @@
 					],
 					"will": [
 						"{@spell command}",
-						"{@spell comprehend languages}",
+						"{@spell comprehend languages|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell confusion}",
-							"{@spell dominate monster}"
+							"{@spell dominate monster|MOD}"
 						]
 					},
 					"ability": "int",
@@ -35119,13 +35119,13 @@
 					"will": [
 						"{@spell alter self}",
 						"{@spell major image}",
-						"{@spell nondetection}",
-						"{@spell sending}",
-						"{@spell suggestion}"
+						"{@spell nondetection|MOD}",
+						"{@spell sending|MOD}",
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell mislead}",
+							"{@spell mislead|MOD}",
 							"{@spell modify memory}"
 						]
 					},
@@ -35562,14 +35562,14 @@
 					],
 					"will": [
 						"{@spell druidcraft}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell cure wounds}",
 							"{@spell hold person}",
 							"{@spell speak with animals}",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -35711,17 +35711,17 @@
 					],
 					"will": [
 						"{@spell light}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell hold person}",
-							"{@spell knock}",
+							"{@spell knock|MOD}",
 							"{@spell mage armor}",
-							"{@spell polymorph}",
-							"{@spell slow}"
+							"{@spell polymorph|MOD}",
+							"{@spell slow|MOD}"
 						],
 						"1e": [
 							"{@spell telekinesis}"
@@ -36000,16 +36000,16 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell feeblemind}",
-							"{@spell mass suggestion}",
-							"{@spell plane shift} (self only)",
-							"{@spell project image}",
-							"{@spell scrying}",
+							"{@spell mass suggestion|MOD}",
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell project image|MOD}",
+							"{@spell scrying|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -36021,7 +36021,7 @@
 				{
 					"name": "Creature Sense",
 					"entries": [
-						"The ulitharid is aware of the presence of creatures within 2 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection} spell, or similar magic can't be perceived in this manner."
+						"The ulitharid is aware of the presence of creatures within 2 miles of it that have an Intelligence score of 4 or higher. It knows the distance and direction to each creature, as well as each creature's intelligence score, but can't sense anything else about it. A creature protected by a {@spell mind blank} spell, a {@spell nondetection|MOD} spell, or similar magic can't be perceived in this manner."
 					]
 				},
 				{
@@ -36352,7 +36352,7 @@
 				{
 					"name": "Abyssal Curse",
 					"entries": [
-						"The vargouille targets one {@condition incapacitated} Humanoid within 5 feet of it. The target must succeed on a {@dc 12} Charisma saving throw or become cursed. The cursed target loses 1 point of Charisma after each hour, as its head takes on fiendish aspects. The curse doesn't advance while the target is in sunlight or the area of a {@spell illuminate|MOD} spell; don't count that time. When the cursed target's Charisma becomes 2, it dies, and its head tears from its body and becomes a new vargouille. Casting {@spell remove curse}, {@spell greater restoration}, or a similar spell on the target before the transformation is complete can end the curse. Doing so undoes the changes made to the target by the curse."
+						"The vargouille targets one {@condition incapacitated} Humanoid within 5 feet of it. The target must succeed on a {@dc 12} Charisma saving throw or become cursed. The cursed target loses 1 point of Charisma after each hour, as its head takes on fiendish aspects. The curse doesn't advance while the target is in sunlight or the area of a {@spell illuminate|MOD} spell; don't count that time. When the cursed target's Charisma becomes 2, it dies, and its head tears from its body and becomes a new vargouille. Casting {@spell remove curse}, {@spell greater restoration|MOD}, or a similar spell on the target before the transformation is complete can end the curse. Doing so undoes the changes made to the target by the curse."
 					]
 				},
 				{
@@ -36958,19 +36958,19 @@
 					],
 					"will": [
 						"{@spell light}",
-						"{@spell spare the dying}",
+						"{@spell spare the dying|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell banishment}",
 							"{@spell command}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell flame strike}",
 							"{@spell guardian of faith}",
 							"{@spell hold person}",
 							"{@spell lesser restoration}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -37133,7 +37133,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell dimension door}",
 							"{@spell hold monster}"
 						]
@@ -37296,8 +37296,8 @@
 					"daily": {
 						"1e": [
 							"{@spell banishment}",
-							"{@spell plane shift}",
-							"{@spell suggestion}"
+							"{@spell plane shift|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -37462,9 +37462,9 @@
 						"The warlock casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 15}): "
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell guidance}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell guidance|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell mage armor} (self only)",
 						"{@spell mage hand}",
 						"{@spell minor illusion}",
@@ -37474,7 +37474,7 @@
 						"1e": [
 							"{@spell arcane gate}",
 							"{@spell detect thoughts}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -38259,7 +38259,7 @@
 					"will": [
 						"{@spell fog cloud}",
 						"{@spell gust of wind}",
-						"{@spell sleet storm}"
+						"{@spell sleet storm|MOD}"
 					],
 					"ability": "int",
 					"displayAs": "action"
@@ -38772,7 +38772,7 @@
 						"The xvart casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 11}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage armor} (self only)",
 						"{@spell mage hand}",
 						"{@spell minor illusion}",
@@ -38971,10 +38971,10 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"3": [
@@ -39184,14 +39184,14 @@
 						"Yeenoghu casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1": [
 							"{@spell teleport}"
 						],
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fear}",
 							"{@spell invisibility}"
 						]
@@ -39677,8 +39677,8 @@
 							"{@spell darkness}",
 							"{@spell entangle}",
 							"{@spell fear}",
-							"{@spell polymorph}",
-							"{@spell suggestion}"
+							"{@spell polymorph|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -40005,13 +40005,13 @@
 					],
 					"will": [
 						"{@spell animal friendship} (snakes only)",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell minor illusion}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"2e": [
 							"{@spell detect thoughts}",
@@ -40205,12 +40205,12 @@
 					"will": [
 						"{@spell animal friendship} (snakes only)",
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"2e": [
 							"{@spell darkness}",
@@ -40414,13 +40414,13 @@
 					],
 					"will": [
 						"{@spell animal friendship} (snakes only)",
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell mage hand}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"2e": [
 							"{@spell hold person}",
@@ -40841,8 +40841,8 @@
 					],
 					"will": [
 						"{@spell alter self} (can become Medium when changing her appearance)",
-						"{@spell detect evil and good}",
-						"{@spell fireball}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell fireball|MOD}",
 						"{@spell invisibility} (self only)",
 						"{@spell major image}",
 						"{@spell wall of fire}"
@@ -41100,12 +41100,12 @@
 						"Zuggtmoy casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 22}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell locate animals or plants}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell entangle}",
 							"{@spell plant growth}"
 						],

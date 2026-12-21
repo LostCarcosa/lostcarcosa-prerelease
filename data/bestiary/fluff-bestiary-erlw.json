@@ -967,7 +967,7 @@
 										"{@b Damage Immunity}. Replace the living spell's damage immunity with immunity to the type (or types) of damage dealt by the chosen spell.",
 										"{@b Magical Strike}. Replace the damage that Magical Strike deals with one type of damage dealt by the chosen spell.",
 										"{@b Spell Mimicry}. Replace the effect of Spell Mimicry with the effect of the chosen spell. If that spell requires a saving throw, use spell save DC from the replaced spell, and if the spell involves an attack roll, use the attack bonus from the living spell's Magical Strike.",
-										"For example, if you turn {@spell fireball} (a 3rd-level spell) into a living spell, customize the {@creature living lightning bolt|ERLW}. The living fireball has immunity to fire damage, instead of lightning damage; deals fire damage with its Magical Strike; and replicates {@spell fireball} with Spell Mimicry."
+										"For example, if you turn {@spell fireball|MOD} (a 3rd-level spell) into a living spell, customize the {@creature living lightning bolt|ERLW}. The living fireball has immunity to fire damage, instead of lightning damage; deals fire damage with its Magical Strike; and replicates {@spell fireball|MOD} with Spell Mimicry."
 									]
 								}
 							]
@@ -980,7 +980,7 @@
 			"name": "Magewright",
 			"source": "ERLW",
 			"entries": [
-				"In Khorvaire, magic is part of everyday life. A chef might use {@spell prestidigitation} to heat and season food, while a blacksmith uses {@spell mending} to perform minor repairs and {@spell guidance} to help inspire their work. Those who work minor magic into their labors are called magewrights.",
+				"In Khorvaire, magic is part of everyday life. A chef might use {@spell prestidigitation} to heat and season food, while a blacksmith uses {@spell mending} to perform minor repairs and {@spell guidance|MOD} to help inspire their work. Those who work minor magic into their labors are called magewrights.",
 				"Far more limited in magical power than a typical spellcaster, a magewright is dedicated to learning a handful of spells, and magewrights cast their non-cantrip spells as rituals\u2014even spells that can't normally be cast in this way. Most magewright rituals take 10 minutes to perform, but certain complex rituals can take up to 1 hour. However long the ritual takes, it requires extra material components, usually in the form of dragonshards.",
 				{
 					"type": "entries",
@@ -1006,7 +1006,7 @@
 								[
 									"1",
 									"Artisan",
-									"{@spell Guidance}, {@spell mending}",
+									"{@spell Guidance|MOD}, {@spell mending}",
 									"One type of artisan's tools"
 								],
 								[
@@ -1018,25 +1018,25 @@
 								[
 									"3",
 									"Healer",
-									"{@spell Resistance}, {@spell spare the dying}. Ritual only: {@spell detect poison and disease}, {@spell lesser restoration} (1 hour).",
+									"{@spell Resistance|MOD}, {@spell spare the dying|MOD}. Ritual only: {@spell detect poison and disease}, {@spell lesser restoration} (1 hour).",
 									"{@skill Medicine} (+4), {@item herbalism kit|PHB}"
 								],
 								[
 									"4",
 									"Lamplighter",
-									"{@spell Light}. Ritual only: {@spell continual flame} (1 hour).",
+									"{@spell Light}. Ritual only: {@spell continual flame|MOD} (1 hour).",
 									"{@item Tinker's tools|PHB}"
 								],
 								[
 									"5",
 									"Locksmith",
-									"{@spell Mending}. Ritual only: {@spell arcane lock} (1 hour), {@spell knock}.",
+									"{@spell Mending}. Ritual only: {@spell arcane lock|MOD} (1 hour), {@spell knock|MOD}.",
 									"{@item Thieves' tools|PHB}, {@item tinker's tools|PHB}"
 								],
 								[
 									"6",
 									"Mediator",
-									"{@spell Guidance}. Ritual only: {@spell comprehend languages}, {@spell zone of truth}.",
+									"{@spell Guidance|MOD}. Ritual only: {@spell comprehend languages|MOD}, {@spell zone of truth|MOD}.",
 									"{@skill Insight} (+4), {@skill Persuasion} (+3)"
 								],
 								[
@@ -1048,7 +1048,7 @@
 								[
 									"8",
 									"Oracle",
-									"{@spell Guidance}. Ritual only: {@spell augury}, {@spell divination} (1 hour).",
+									"{@spell Guidance|MOD}. Ritual only: {@spell augury|MOD}, {@spell divination|MOD} (1 hour).",
 									"{@skill History} (+4), {@skill Religion} (+4)"
 								]
 							]
@@ -1357,13 +1357,13 @@
 											"rows": [
 												[
 													"1",
-													"{@spell Fire bolt} ({@dice 2d10})",
+													"{@spell Fire bolt|MOD} ({@dice 2d10})",
 													"{@spell Burning hands} ({@dice 3d6})"
 												],
 												[
 													"2",
 													"{@spell Shocking grasp} ({@dice 2d8})",
-													"{@spell Chromatic orb} ({@dice 4d8})"
+													"{@spell Chromatic orb|MOD} ({@dice 4d8})"
 												],
 												[
 													"3",
@@ -1373,12 +1373,12 @@
 												[
 													"4",
 													"{@spell Friends}",
-													"{@spell Charm person} (two creatures)"
+													"{@spell Charm person|MOD} (two creatures)"
 												],
 												[
 													"5",
 													"{@spell Minor illusion}",
-													"{@spell Thunderwave} ({@dice 2d8})"
+													"{@spell Thunderwave|MOD} ({@dice 2d8})"
 												],
 												[
 													"6",

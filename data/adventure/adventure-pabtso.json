@@ -6466,7 +6466,7 @@
 											"id": "0b2",
 											"entries": [
 												"This steep-sided fissure is 5 to 10 feet wide and 20 feet deep. Its rough walls are easily climbed without a check.",
-												"The bottom of the crevasse feels unnaturally cold. When viewed with a {@spell detect magic} spell, the area emanates a faint necromantic aura. The magic causes all organic matter in the crevasse to age and decompose at half the normal rate.",
+												"The bottom of the crevasse feels unnaturally cold. When viewed with a {@spell detect magic|MOD} spell, the area emanates a faint necromantic aura. The magic causes all organic matter in the crevasse to age and decompose at half the normal rate.",
 												"Heaped at the bottom is the skeleton of Thel Dendrar, the woodcarver of Phandalin who was murdered by the Redbrands. Ssarnak has picked the bones clean, but the body is wearing a carved wooden pendant shaped like a unicorn's head. Mirna Dendrar in {@area area R5|0a2|x} of the Redbrand hideout can identify the pendant and body as her husband's."
 											]
 										},
@@ -6499,7 +6499,7 @@
 										},
 										"Four {@creature Bugbear||bugbears} and one {@creature goblin} are present. The goblin, Droop, is at the bugbears' mercy. He faints at the sight of the party, but another creature can use an action to wake him. Otherwise, Droop has the {@condition unconscious} condition for {@dice 1d10} minutes.",
 										"The bugbears work for the Spider and were sent here to help Glasstaff keep the Redbrands and the citizens of Phandalin in line. The leader of the group is named Nosk.",
-										"The bugbears are the only ones in the Redbrands' hideout who know the location of Wave Echo Cave. They won't willingly divulge this information, since they fear the Spider more than they fear the characters, though a {@spell charm person} spell might coax the information from one of them.",
+										"The bugbears are the only ones in the Redbrands' hideout who know the location of Wave Echo Cave. They won't willingly divulge this information, since they fear the Spider more than they fear the characters, though a {@spell charm person|MOD} spell might coax the information from one of them.",
 										"The bugbears also know the location of Cragmaw Castle, but again, they won't share this information willingly.",
 										"The bugbears avoid the human members of the Redbrands. If the characters are wearing scarlet cloaks, the bugbears assume they serve Glasstaff. Clever characters might even persuade the bugbears to help deal with \"traitors\" or \"impostors\" elsewhere in the dungeon.",
 										{
@@ -6715,7 +6715,7 @@
 											"page": 45,
 											"id": "0c6",
 											"entries": [
-												"At the foot of the bed is a sturdy, unlocked wooden chest holding the best pickings of the Redbrands' loot over the last few months. It contains 180 sp, 130 gp, and a silk {@item pouch|PHB} with five carnelians worth 10 gp each and two peridots worth 15 gp each. It also contains two scrolls that Glasstaff brought with him from Neverwinter: a {@item Spell Scroll (2nd Level)||spell scroll} of {@spell hold person} and a {@item Spell Scroll (3rd Level)||spell scroll} of {@spell fireball}.",
+												"At the foot of the bed is a sturdy, unlocked wooden chest holding the best pickings of the Redbrands' loot over the last few months. It contains 180 sp, 130 gp, and a silk {@item pouch|PHB} with five carnelians worth 10 gp each and two peridots worth 15 gp each. It also contains two scrolls that Glasstaff brought with him from Neverwinter: a {@item Spell Scroll (2nd Level)||spell scroll} of {@spell hold person} and a {@item Spell Scroll (3rd Level)||spell scroll} of {@spell fireball|MOD}.",
 												"Glasstaff also wields a {@item staff of defense|PaBTSO}."
 											]
 										}
@@ -9392,7 +9392,7 @@
 											"id": "133",
 											"entries": [
 												"The stone brazier contains a mound of coal, under which is buried a gold {@item Statuette of Augury|PaBTSO|statuette} of an elf worth 100 gp, wrapped in crimson cloth. A goblin hid the figurine here, hoping his fellow goblins wouldn't steal it.",
-												"A {@spell detect magic} spell reveals that the statuette is imbued with divination magic. A non-evil creature grasping the statue can ask it a question and receive a telepathic response, as though the creature had cast {@spell augury}. Once a creature has asked its question and received a response, it can never activate the statuette again."
+												"A {@spell detect magic|MOD} spell reveals that the statuette is imbued with divination magic. A non-evil creature grasping the statue can ask it a question and receive a telepathic response, as though the creature had cast {@spell augury|MOD}. Once a creature has asked its question and received a response, it can never activate the statuette again."
 											]
 										}
 									]
@@ -9506,7 +9506,7 @@
 											"page": 63,
 											"id": "140",
 											"entries": [
-												"The grell's nest in the upper part of the tower contains a battered wooden chest the monster found in the wreckage of the room below. The chest can't be seen from the floor, and it takes a successful {@dc 15} Strength ({@skill Athletics}) check to climb up to the ledge upon which it rests. The chest is unlocked and contains 90 ep, 120 gp, a {@item potion of healing}, a {@item Spell Scroll (2nd Level)||spell scroll} of {@spell silence}, and a {@item Spell Scroll (3rd Level)||spell scroll} of {@spell revivify}."
+												"The grell's nest in the upper part of the tower contains a battered wooden chest the monster found in the wreckage of the room below. The chest can't be seen from the floor, and it takes a successful {@dc 15} Strength ({@skill Athletics}) check to climb up to the ledge upon which it rests. The chest is unlocked and contains 90 ep, 120 gp, a {@item potion of healing}, a {@item Spell Scroll (2nd Level)||spell scroll} of {@spell silence}, and a {@item Spell Scroll (3rd Level)||spell scroll} of {@spell revivify|MOD}."
 											]
 										}
 									]
@@ -14081,7 +14081,7 @@
 										},
 										"The structural damage and the skeletal remains in this area are evidence of the destructive spell battle fought here centuries ago when the bandits and their mercenary wizards stormed the mines.",
 										"The damaged rooms are described in areas {@area W14|178|x} and {@area W15|17b|x}. The skeletons are inanimate and pose no danger. The minerals in the ceiling are pretty, but they are neither magic nor valuable.",
-										"Any character proficient in the {@skill Arcana} skill can sense a subtle aura of magic in this cavern. (A {@spell detect magic} spell reveals the same.) The aura becomes stronger as one approaches the northernmost room (area W15)."
+										"Any character proficient in the {@skill Arcana} skill can sense a subtle aura of magic in this cavern. (A {@spell detect magic|MOD} spell reveals the same.) The aura becomes stronger as one approaches the northernmost room (area W15)."
 									]
 								},
 								{
@@ -17995,7 +17995,7 @@
 												"The towering stone double door before you is free of ornamentation. Two arrow slits, one on each side of the door and each about 10 feet above the ground, guard the entrance."
 											]
 										},
-										"The entry door is unlocked but closed and is too heavy to push open except with 1 minute of effort, though a {@spell knock} spell or similar magic opens it with ease. Pulling a lever in area Z2 causes the doors to swing inward, stone grinding against stone.",
+										"The entry door is unlocked but closed and is too heavy to push open except with 1 minute of effort, though a {@spell knock|MOD} spell or similar magic opens it with ease. Pulling a lever in area Z2 causes the doors to swing inward, stone grinding against stone.",
 										{
 											"type": "entries",
 											"name": "Arrow Slits",
@@ -18528,7 +18528,7 @@
 											"page": 96,
 											"id": "20a",
 											"entries": [
-												"This monument is now infused with evil Far Realm energy. The first time a character touches or examines the shrine, the character must make a {@dc 20} Charisma saving throw. On a failed save, the character is plagued by a piercing headache, and whenever the character closes or opens their eyes, they briefly see a flash of shadowy, alien tendrils creeping at the edge of their vision. Additionally, the character has vulnerability to psychic damage. The effect lasts until it is ended by a spell or magical effect that lifts a curse, such as {@spell greater restoration} or {@spell remove curse}."
+												"This monument is now infused with evil Far Realm energy. The first time a character touches or examines the shrine, the character must make a {@dc 20} Charisma saving throw. On a failed save, the character is plagued by a piercing headache, and whenever the character closes or opens their eyes, they briefly see a flash of shadowy, alien tendrils creeping at the edge of their vision. Additionally, the character has vulnerability to psychic damage. The effect lasts until it is ended by a spell or magical effect that lifts a curse, such as {@spell greater restoration|MOD} or {@spell remove curse}."
 											]
 										},
 										{
@@ -19266,7 +19266,7 @@
 											"page": 107,
 											"id": "23a",
 											"entries": [
-												"A {@creature Psionic Shambling Mound|PaBTSO|shambling mound} consumed a careless psionic goblin and gained some of the goblin's powers. The shambling mound stumbled upon the miners in the mountains and thought they'd be an easy meal. The shambling mound cast {@spell charm person} to lure Wallin into its clutches, but it was surprised when the other miners ushered Wallin into a chamber that's too narrow for the shambling mound to enter. The miners are now trapped by the relentless plant monster."
+												"A {@creature Psionic Shambling Mound|PaBTSO|shambling mound} consumed a careless psionic goblin and gained some of the goblin's powers. The shambling mound stumbled upon the miners in the mountains and thought they'd be an easy meal. The shambling mound cast {@spell charm person|MOD} to lure Wallin into its clutches, but it was surprised when the other miners ushered Wallin into a chamber that's too narrow for the shambling mound to enter. The miners are now trapped by the relentless plant monster."
 											]
 										},
 										{
@@ -19317,7 +19317,7 @@
 															"entries": [
 																"The shambling mound casts one of the following spells, requiring no material components and using Intelligence as its spellcasting ability (spell save {@dc 8}):",
 																"At will: {@spell minor illusion}",
-																"1/day: {@spell charm person} (already cast)"
+																"1/day: {@spell charm person|MOD} (already cast)"
 															]
 														}
 													]
@@ -23477,7 +23477,7 @@
 									"page": 127,
 									"id": "2ce",
 									"entries": [
-										"{@spell Continual flame} spells still illuminate the natural tunnels after many years, but the chambers are unlit and the current denizens rely on {@sense darkvision} to see. Descriptions of unlit areas assume that the characters have a light source or some other method of seeing in the dark."
+										"{@spell Continual flame|MOD} spells still illuminate the natural tunnels after many years, but the chambers are unlit and the current denizens rely on {@sense darkvision} to see. Descriptions of unlit areas assume that the characters have a light source or some other method of seeing in the dark."
 									]
 								},
 								{
@@ -28638,7 +28638,7 @@
 														}
 													]
 												},
-												"If the characters don't learn how to shrink the {@item mudslick tower|PaBTSO} from Zoklork, they can learn its command word with an {@spell identify} spell or by perusing the notes in the drow shrine ({@area area G20|300|x}).",
+												"If the characters don't learn how to shrink the {@item mudslick tower|PaBTSO} from Zoklork, they can learn its command word with an {@spell identify|MOD} spell or by perusing the notes in the drow shrine ({@area area G20|300|x}).",
 												"If the characters shrink the {@item mudslick tower|PaBTSO}, whether with {@condition petrified} gravel or its command word, the path opens between the killing hall ({@area area G23|309|x}) and the vault to the east ({@area area G25|311|x}). If the characters haven't yet dealt with {@creature Qunbraxel|PaBTSO}, the mind flayer and associated grimlocks relocate from the guard room ({@area area G24|30d|x}) to the vault."
 											]
 										},
@@ -32054,7 +32054,7 @@
 									"id": "357",
 									"entries": [
 										"Rooms in Illithinoch the mind flayer fanatics claimed as their own (areas {@area X3|35e|x}, {@area X7|36b|x}, {@area X8|36e|x}, and {@area X14|385|x}) are inscribed with messages in Qualith, a form of tactile writing. Mind flayers use their tentacles to read Qualith, which is composed in four-line stanzas indecipherable to other creatures. A creature that touches a Qualith inscription, however, can receive fragmentary insight into the multilayered thoughts contained in it.",
-										"A non-illithid who wants to understand a Qualith inscription in Illithinoch can make a {@dc 18} Intelligence check to interpret the inscription. A failed attempt results in a crushing headache and requires the creature to succeed on a {@dc 13} Wisdom saving throw. The creature takes 17 ({@dice 5d6}) psychic damage on a failed save, or half as much damage on a successful one. A {@spell comprehend languages} spell provides understanding of the inscription roughly equivalent to what a mind flayer would get from it."
+										"A non-illithid who wants to understand a Qualith inscription in Illithinoch can make a {@dc 18} Intelligence check to interpret the inscription. A failed attempt results in a crushing headache and requires the creature to succeed on a {@dc 13} Wisdom saving throw. The creature takes 17 ({@dice 5d6}) psychic damage on a failed save, or half as much damage on a successful one. A {@spell comprehend languages|MOD} spell provides understanding of the inscription roughly equivalent to what a mind flayer would get from it."
 									]
 								}
 							]
@@ -33504,7 +33504,7 @@
 											"page": 152,
 											"id": "36a",
 											"entries": [
-												"The characters might find the {@item Mind Crystal (Heightened)|PaBTSO|heightened mind crystal} among the crystals stored here by chance, or they might note that its magic aura is different by casting a spell such as {@spell detect magic}."
+												"The characters might find the {@item Mind Crystal (Heightened)|PaBTSO|heightened mind crystal} among the crystals stored here by chance, or they might note that its magic aura is different by casting a spell such as {@spell detect magic|MOD}."
 											]
 										}
 									]
@@ -36691,7 +36691,7 @@
 											]
 										},
 										"Because of the motion of the fleshy surfaces, everything in this room is slowly pulling away from area S2 and toward {@area area S3|3ad|x}. This movement is so gradual that the characters don't notice it without spending at least 1 hour here, or by succeeding on a {@dc 15} Intelligence ({@skill Investigation}) or Wisdom ({@skill Perception}) check.",
-										"Both passages are protected. The slaad overseer, Chalaag, cast a {@spell glyph of warding} spell (save {@dc 12}) of the explosive runes variety in each passage. The explosive runes deal thunder damage. If the glyph activates, Chalaag casts {@spell invisibility} on itself and investigates."
+										"Both passages are protected. The slaad overseer, Chalaag, cast a {@spell glyph of warding|MOD} spell (save {@dc 12}) of the explosive runes variety in each passage. The explosive runes deal thunder damage. If the glyph activates, Chalaag casts {@spell invisibility} on itself and investigates."
 									]
 								},
 								{
@@ -36724,8 +36724,8 @@
 												"Chalk lines connect the warts along the walls of this room. The chalk and warts become denser toward a vortex near the ceiling in an alcove."
 											]
 										},
-										"This chamber is where Chalaag, the {@creature gray slaad} explorer who discovered Spawn Hollow, studies the migrating flesh by tracking its warts. Chalaag is a gangly slaad that speaks Common and Deep Speech in addition to Slaad, and can cast {@spell glyph of warding} once per day in addition to its other spells.",
-										"Unless the characters triggered the {@spell Glyph of Warding||glyphs of warding} in {@area area S1|3a9|x}, Chalaag is engrossed in its work and has disadvantage on its initiative check. Once it's aware of intruders, however, the slaad is quick to attack. It does its best to kill all but one character so it can experiment with implanting both slaad tadpoles and warty flesh into the survivor to replicate this region's strange effect. Chalaag explains its plan in grisly detail while it fights.",
+										"This chamber is where Chalaag, the {@creature gray slaad} explorer who discovered Spawn Hollow, studies the migrating flesh by tracking its warts. Chalaag is a gangly slaad that speaks Common and Deep Speech in addition to Slaad, and can cast {@spell glyph of warding|MOD} once per day in addition to its other spells.",
+										"Unless the characters triggered the {@spell Glyph of Warding|MOD|glyphs of warding} in {@area area S1|3a9|x}, Chalaag is engrossed in its work and has disadvantage on its initiative check. Once it's aware of intruders, however, the slaad is quick to attack. It does its best to kill all but one character so it can experiment with implanting both slaad tadpoles and warty flesh into the survivor to replicate this region's strange effect. Chalaag explains its plan in grisly detail while it fights.",
 										{
 											"type": "entries",
 											"name": "Into the Vortex",
@@ -37191,8 +37191,8 @@
 											"page": 165,
 											"id": "3b8",
 											"entries": [
-												"A {@spell detect magic} spell or similar magic reveals an aura of divination magic on the unbroken eyepiece. A character who looks into the eyepiece sees the entirety of the miles-deep Briny Pool (see {@adventure chapter 8|PaBTSO|8}). The mind-shatteringly expansive view of the pool that birthed Ilvaash is dangerous. The viewer is targeted by a {@spell feeblemind} spell (save {@dc 18}). Regardless of the result of this saving throw, the viewer realizes that a tiny, dark hole at the pool's bottom is a powerful gate to a deeper place in the Far Realm. The character can also more easily navigate the Briny Pool, as described in chapter 8, although a creature affected with the {@spell feeblemind} spell must have the spell removed first.",
-												"A {@spell dispel magic} spell ({@dc 18}) cast on the eyepiece causes the eyepiece to become inactive for 24 hours. Breaking off the eyepiece requires only a firm blow, which destroys its magic for good."
+												"A {@spell detect magic|MOD} spell or similar magic reveals an aura of divination magic on the unbroken eyepiece. A character who looks into the eyepiece sees the entirety of the miles-deep Briny Pool (see {@adventure chapter 8|PaBTSO|8}). The mind-shatteringly expansive view of the pool that birthed Ilvaash is dangerous. The viewer is targeted by a {@spell feeblemind} spell (save {@dc 18}). Regardless of the result of this saving throw, the viewer realizes that a tiny, dark hole at the pool's bottom is a powerful gate to a deeper place in the Far Realm. The character can also more easily navigate the Briny Pool, as described in chapter 8, although a creature affected with the {@spell feeblemind} spell must have the spell removed first.",
+												"A {@spell dispel magic|MOD} spell ({@dc 18}) cast on the eyepiece causes the eyepiece to become inactive for 24 hours. Breaking off the eyepiece requires only a firm blow, which destroys its magic for good."
 											]
 										}
 									]
@@ -37637,7 +37637,7 @@
 											"page": 166,
 											"id": "3be",
 											"entries": [
-												"Necrotic energy has built up within the corpse to dangerous levels. A successful {@dc 15} Wisdom ({@skill Perception}) check reveals that the corpse's limbs aren't as withered as its head and torso. A character who succeeds on a {@dc 13} Intelligence ({@skill Investigation}) check recognizes the dangerous buildup of necrotic energy that can be released by carefully manipulating the strips of leather armor covering the corpse's chest. Doing so requires a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) or Intelligence ({@skill Religion}) check; on a failed check, the trap triggers. If the corpse is touched, each creature within 15 feet of the corpse must make a {@dc 15} Constitution saving throw, taking 22 ({@dice 5d8}) necrotic damage on a failed save, or half as much damage on a successful one. A successful {@spell dispel magic} ({@dc 15}) cast on the corpse also causes the energy to dissipate, rendering the corpse safe to touch."
+												"Necrotic energy has built up within the corpse to dangerous levels. A successful {@dc 15} Wisdom ({@skill Perception}) check reveals that the corpse's limbs aren't as withered as its head and torso. A character who succeeds on a {@dc 13} Intelligence ({@skill Investigation}) check recognizes the dangerous buildup of necrotic energy that can be released by carefully manipulating the strips of leather armor covering the corpse's chest. Doing so requires a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) or Intelligence ({@skill Religion}) check; on a failed check, the trap triggers. If the corpse is touched, each creature within 15 feet of the corpse must make a {@dc 15} Constitution saving throw, taking 22 ({@dice 5d8}) necrotic damage on a failed save, or half as much damage on a successful one. A successful {@spell dispel magic|MOD} ({@dc 15}) cast on the corpse also causes the energy to dissipate, rendering the corpse safe to touch."
 											]
 										},
 										{
@@ -42107,7 +42107,7 @@
 											"page": 177,
 											"id": "3ff",
 											"entries": [
-												"Jomlus keeps Klaudel's belongings in a tidy pile. They include a pair of well-made spectacles worth 100 gp, two {@item Spell Scroll (1st Level)||spell scrolls} of {@spell comprehend languages}, and a {@item Spell Scroll (3rd Level)||spell scroll} of {@spell tongues}.",
+												"Jomlus keeps Klaudel's belongings in a tidy pile. They include a pair of well-made spectacles worth 100 gp, two {@item Spell Scroll (1st Level)||spell scrolls} of {@spell comprehend languages|MOD}, and a {@item Spell Scroll (3rd Level)||spell scroll} of {@spell tongues}.",
 												"Jomlus doesn't part with {@i Truths of the Inward Facing Mind} willingly, but characters who obtain it can sell it for 2,000 gp. A character can make a {@dc 16} Charisma ({@skill Persuasion}) check to convince Jomlus to hand over Klaudel's other possessions."
 											]
 										}
@@ -42312,7 +42312,7 @@
 												"This vaulted chamber is coated with slick mucus and smells of rancid grease. The only exit is a hole in the ceiling. Two metal rods jut from the wall."
 											]
 										},
-										"Two individuals seeking to weaken Ilvaash hide in this secure chamber. {@creature Lowarnizel|PaBTSO} is a young amethyst dragon (see the accompanying stat block), and his companion is a lawful neutral human {@creature mage} named Gossa. Both hate the Far Realm and anything tainted by it. An errant {@item Spell Scroll (7th Level)||spell scroll} of {@spell plane shift} deposited these two friends in the Briny Maze, and they felt lucky to find an isolated place beneath an old storage room, despite the unpleasant smell. They've been making occasional raids into other parts of the Briny Maze for days. They've been careful to remain hidden, and none of the other denizens know they're here except Shalfi and Jitterjaws.",
+										"Two individuals seeking to weaken Ilvaash hide in this secure chamber. {@creature Lowarnizel|PaBTSO} is a young amethyst dragon (see the accompanying stat block), and his companion is a lawful neutral human {@creature mage} named Gossa. Both hate the Far Realm and anything tainted by it. An errant {@item Spell Scroll (7th Level)||spell scroll} of {@spell plane shift|MOD} deposited these two friends in the Briny Maze, and they felt lucky to find an isolated place beneath an old storage room, despite the unpleasant smell. They've been making occasional raids into other parts of the Briny Maze for days. They've been careful to remain hidden, and none of the other denizens know they're here except Shalfi and Jitterjaws.",
 										{
 											"type": "image",
 											"href": {
@@ -42781,7 +42781,7 @@
 										"A nodule almost two hundred feet wide floats in the void. A dome of blackened crystal sixty feet across bulges from its top like a bizarre growth. From where you emerge, you see a long walkway made of the same crystal extending from an opening in the dome."
 									]
 								},
-								"Five {@creature Shield Guardian||shield guardians} shaped like mind flayers normally guard the walkway, but the Ilvaash fanatics have relocated the shield guardians inside the dome where they guard four imprisoned Phandalin townspeople. The shield guardians lurk just inside the dome, and they attack any intruders who enter it. The shield guardians each store a {@spell magic missile} spell (cast at 3rd level), which they cast when the spell could affect more than one character.",
+								"Five {@creature Shield Guardian||shield guardians} shaped like mind flayers normally guard the walkway, but the Ilvaash fanatics have relocated the shield guardians inside the dome where they guard four imprisoned Phandalin townspeople. The shield guardians lurk just inside the dome, and they attack any intruders who enter it. The shield guardians each store a {@spell magic missile|MOD} spell (cast at 3rd level), which they cast when the spell could affect more than one character.",
 								{
 									"type": "entries",
 									"id": "43b",
@@ -42885,7 +42885,7 @@
 											"page": 185,
 											"id": "441",
 											"entries": [
-												"A {@spell symbol} spell (save {@dc 19}) is inscribed in the center of the bridge. Anyone who steps on the bridge and fails their save has the {@condition blinded} condition in addition to the symbol's hopelessness effect. The aboleth and the water elemental know the symbol is there and can't be affected by it."
+												"A {@spell symbol|MOD} spell (save {@dc 19}) is inscribed in the center of the bridge. Anyone who steps on the bridge and fails their save has the {@condition blinded} condition in addition to the symbol's hopelessness effect. The aboleth and the water elemental know the symbol is there and can't be affected by it."
 											]
 										},
 										{
@@ -42894,7 +42894,7 @@
 											"page": 185,
 											"id": "442",
 											"entries": [
-												"The tower was briefly the home of a plane-traveling wizard who came to study the Endless Void. The tower has three floors and a door on the ground floor. Stairs connect the levels, and only the topmost level is furnished. A {@spell continual flame} spell in the wizard's study on the top floor still burns. The wizard's headless corpse sits at his desk, which is covered with gore. A successful {@dc 12} Intelligence ({@skill Investigation}) or Wisdom ({@skill Medicine}) check reveals that the corpse's skull exploded a few months ago.",
+												"The tower was briefly the home of a plane-traveling wizard who came to study the Endless Void. The tower has three floors and a door on the ground floor. Stairs connect the levels, and only the topmost level is furnished. A {@spell continual flame|MOD} spell in the wizard's study on the top floor still burns. The wizard's headless corpse sits at his desk, which is covered with gore. A successful {@dc 12} Intelligence ({@skill Investigation}) or Wisdom ({@skill Medicine}) check reveals that the corpse's skull exploded a few months ago.",
 												"The desk holds a journal splattered with blood and brains. The journal outlines the wizard's plan to survey the Endless Void by first listing its observable floating nodules. The tone of the writing is dismissive and arrogant; in multiple places, the writer confidently insists that his magic amulet makes him utterly immune to Ilvaash's detection.",
 												"The journal contains the following notes:",
 												{
@@ -44039,7 +44039,7 @@
 										"A roiling, roughly spherical, yellow-green cloud tumbles through the void."
 									]
 								},
-								"The poisonous fog is a permanent {@spell cloudkill} effect that's 200 feet in diameter and can't be dispersed by wind. The fog conceals a small nodule made of dirt, only 25 feet across, at its center. A smooth, flat ribbon of metal about a foot long is the only thing on the nodule. The metal is bumpy on one side and smooth on the bottom, resembling an oversized human tongue (see below). If a character casts {@spell detect magic} within 30 feet of the tongue, the tongue gives off an abjuration aura.",
+								"The poisonous fog is a permanent {@spell cloudkill} effect that's 200 feet in diameter and can't be dispersed by wind. The fog conceals a small nodule made of dirt, only 25 feet across, at its center. A smooth, flat ribbon of metal about a foot long is the only thing on the nodule. The metal is bumpy on one side and smooth on the bottom, resembling an oversized human tongue (see below). If a character casts {@spell detect magic|MOD} within 30 feet of the tongue, the tongue gives off an abjuration aura.",
 								"Three {@creature Invisible Stalker||invisible stalkers} lurk in the fog. The mind flayer fanatics summoned the stalkers to watch over the metal tongue. The invisible stalkers don't have any special way to see through the fog and simply fly through it in irregular patrols. They're immediately aware if anyone touches the tongue.",
 								{
 									"type": "entries",
@@ -46013,7 +46013,7 @@
 											"id": "486",
 											"entries": [
 												"The fanatics here have tied their life energy to the obelisk to empower the ritual. Damage to the obelisk therefore creates backlash that harms them. The obelisk has AC 17 and immunity to poison and psychic damage. The obelisk can't be directly destroyed and therefore doesn't have hit points.",
-												"When the obelisk would take damage, the nearest fanatic instead takes the damage. If the characters retrieved one or more obelisk fragments during {@adventure chapter 6|PaBTSO|6}, the fanatic takes twice as much damage as the obelisk. If the characters didn't retrieve any obelisk fragments, the fanatic takes the same amount of damage dealt to the obelisk. This backlash affects one fanatic each time the obelisk takes damage no matter where the fanatic is located, even if all the fanatics used {@spell plane shift} to leave the Far Realm.",
+												"When the obelisk would take damage, the nearest fanatic instead takes the damage. If the characters retrieved one or more obelisk fragments during {@adventure chapter 6|PaBTSO|6}, the fanatic takes twice as much damage as the obelisk. If the characters didn't retrieve any obelisk fragments, the fanatic takes the same amount of damage dealt to the obelisk. This backlash affects one fanatic each time the obelisk takes damage no matter where the fanatic is located, even if all the fanatics used {@spell plane shift|MOD} to leave the Far Realm.",
 												"The fanatics don't know about this backlash until the first time it occurs. Once one of them experiences the backlash, the fanatics might struggle with one another to not be nearest to the obelisk."
 											]
 										},
@@ -46092,7 +46092,7 @@
 								{
 									"type": "item",
 									"name": "Sealed Illithinoch",
-									"entry": "The gateway to Illithinoch begins to close. The gateway gets noticeably smaller with each passing minute. One hour after the refraction's defeat, the gateway closes entirely, and it doesn't leave a scar as described in area B1. If the characters are still in the Briny Maze at this point, they must find another way home. A {@spell plane shift} spell would do the trick, as would any other plane-hopping magic."
+									"entry": "The gateway to Illithinoch begins to close. The gateway gets noticeably smaller with each passing minute. One hour after the refraction's defeat, the gateway closes entirely, and it doesn't leave a scar as described in area B1. If the characters are still in the Briny Maze at this point, they must find another way home. A {@spell plane shift|MOD} spell would do the trick, as would any other plane-hopping magic."
 								}
 							]
 						},

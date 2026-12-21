@@ -175,8 +175,8 @@
 						},
 						"1": {
 							"spells": [
-								"{@spell charm person}",
-								"{@spell magic missile}"
+								"{@spell charm person|MOD}",
+								"{@spell magic missile|MOD}"
 							],
 							"slots": 4
 						},

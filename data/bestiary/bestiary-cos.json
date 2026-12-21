@@ -235,8 +235,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell fire bolt}",
+								"{@spell acid splash|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -245,10 +245,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell sleep}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -262,8 +262,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
-								"{@spell fireball}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell lightning bolt}"
 							]
 						},
@@ -271,23 +271,23 @@
 							"slots": 3,
 							"spells": [
 								"{@spell blight}",
-								"{@spell Evard's black tentacles}",
-								"{@spell polymorph}"
+								"{@spell Black Tentacles|MOD}",
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell geas}",
-								"{@spell scrying}"
+								"{@spell geas|MOD}",
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell programmed illusion}",
-								"{@spell true seeing}"
+								"{@spell programmed illusion|MOD}",
+								"{@spell true seeing|MOD}"
 							]
 						},
 						"7": {
@@ -317,7 +317,7 @@
 				{
 					"name": "Blessing of Mother Night",
 					"entries": [
-						"Baba Lysaga is shielded against divination magic, as though protected by a {@spell nondetection} spell."
+						"Baba Lysaga is shielded against divination magic, as though protected by a {@spell nondetection|MOD} spell."
 					]
 				}
 			],
@@ -455,7 +455,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The hut is {@condition incapacitated} while the magic gem that animates it is in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the hut must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The hut is {@condition incapacitated} while the magic gem that animates it is in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the hut must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -872,7 +872,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The broom is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the broom must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The broom is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the broom must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -1284,7 +1284,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -1293,25 +1293,25 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell protection from evil and good}",
-								"{@spell magic missile}",
+								"{@spell protection from extraplanar beings|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell darkvision}",
-								"{@spell knock}",
+								"{@spell darkvision|MOD}",
+								"{@spell knock|MOD}",
 								"{@spell mirror image}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}",
+								"{@spell clairvoyance|MOD}",
 								"{@spell lightning bolt}",
-								"{@spell magic circle}"
+								"{@spell magic circle|MOD}"
 							]
 						},
 						"4": {
@@ -1360,7 +1360,7 @@
 				{
 					"name": "Curse (Recharges after a Long Rest)",
 					"entries": [
-						"Ezmerelda targets one creature that she can see within 30 feet of her. The target must succeed on a {@dc 14} Wisdom saving throw or be cursed. While cursed, the target has vulnerability to one type of damage of Ezmerelda's choice. The curse lasts until ended with a {@spell greater restoration} spell, a {@spell remove curse} spell, or similar magic. When the curse ends, Ezmerelda takes {@damage 3d6} psychic damage."
+						"Ezmerelda targets one creature that she can see within 30 feet of her. The target must succeed on a {@dc 14} Wisdom saving throw or be cursed. While cursed, the target has vulnerability to one type of damage of Ezmerelda's choice. The curse lasts until ended with a {@spell greater restoration|MOD} spell, a {@spell remove curse} spell, or similar magic. When the curse ends, Ezmerelda takes {@damage 3d6} psychic damage."
 					]
 				},
 				{
@@ -1525,7 +1525,7 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell counterspell}",
+							"{@spell counterspell|MOD}",
 							"{@spell crown of madness}",
 							"{@spell hypnotic pattern}",
 							"{@spell telekinesis}"
@@ -1545,7 +1545,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The portrait is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the portrait must succeed on a Constitution saving throw against the caster's spell save DC or become {@condition unconscious} for 1 minute."
+						"The portrait is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the portrait must succeed on a Constitution saving throw against the caster's spell save DC or become {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -1818,7 +1818,7 @@
 							{
 								"name": "Special Equipment",
 								"entries": [
-									"Kasimir wears a {@item ring of warmth} and carries a spellbook containing all the spells he has prepared plus the following spells: {@spell arcane lock}, {@spell comprehend languages}, {@spell hold person}, {@spell identify}, {@spell locate object}, {@spell nondetection}, {@spell polymorph}, {@spell protection from evil and good}, and {@spell wall of stone}."
+									"Kasimir wears a {@item ring of warmth} and carries a spellbook containing all the spells he has prepared plus the following spells: {@spell arcane lock|MOD}, {@spell comprehend languages|MOD}, {@spell hold person}, {@spell identify|MOD}, {@spell locate object}, {@spell nondetection|MOD}, {@spell polymorph|MOD}, {@spell protection from extraplanar beings|MOD}, and {@spell wall of stone}."
 								]
 							}
 						]
@@ -1851,7 +1851,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -1860,9 +1860,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -1870,14 +1870,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell misty step}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -2050,8 +2050,8 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell augury}",
-								"{@spell gentle repose}",
+								"{@spell augury|MOD}",
+								"{@spell gentle repose|MOD}",
 								"{@spell hold person}"
 							]
 						},
@@ -2257,7 +2257,7 @@
 							"spells": [
 								"{@spell light}",
 								"{@spell mending}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2266,8 +2266,8 @@
 							"spells": [
 								"{@spell bane}",
 								"{@spell command}",
-								"{@spell detect evil and good}",
-								"{@spell protection from evil and good}"
+								"{@spell detect extraplanar beings|MOD}",
+								"{@spell protection from extraplanar beings|MOD}"
 							]
 						},
 						"2": {
@@ -2289,7 +2289,7 @@
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell divination}",
+								"{@spell divination|MOD}",
 								"{@spell freedom of movement}",
 								"{@spell guardian of faith}"
 							]
@@ -2297,22 +2297,22 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell greater restoration}",
-								"{@spell raise dead}"
+								"{@spell greater restoration|MOD}",
+								"{@spell raise dead|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell find the path}",
+								"{@spell find the path|MOD}",
 								"{@spell harm}",
-								"{@spell true seeing}"
+								"{@spell true seeing|MOD}"
 							]
 						},
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell fire storm}",
+								"{@spell fire storm|MOD}",
 								"{@spell regenerate}"
 							]
 						},
@@ -2336,13 +2336,13 @@
 				{
 					"name": "Curse (Recharges after a Long Rest)",
 					"entries": [
-						"Madam Eva targets one creature that she can see within 30 feet of her. The target must succeed on a {@dc 17} Wisdom saving throw or be cursed. While cursed, the target is {@condition blinded} and {@condition deafened}. The curse lasts until ended with a {@spell greater restoration} spell, a {@spell remove curse} spell, or similar magic. When the curse ends, Madam Eva takes {@damage 5d6} psychic damage."
+						"Madam Eva targets one creature that she can see within 30 feet of her. The target must succeed on a {@dc 17} Wisdom saving throw or be cursed. While cursed, the target is {@condition blinded} and {@condition deafened}. The curse lasts until ended with a {@spell greater restoration|MOD} spell, a {@spell remove curse} spell, or similar magic. When the curse ends, Madam Eva takes {@damage 5d6} psychic damage."
 					]
 				},
 				{
 					"name": "Evil Eye (Recharges after a Short or Long Rest)",
 					"entries": [
-						"Madam Eva targets one creature that she can see within 10 feet of her and casts one of the following spells on the target (save {@dc 17}), requiring neither somatic nor material components to do so: {@spell animal friendship}, {@spell charm person}, or {@spell hold person}. If the target succeeds on the initial saving throw, Madam Eva is {@condition blinded} until the end of her next turn. Once a target succeeds on a saving throw against this effect, it is immune to the Evil Eye power of all Vistani for 24 hours."
+						"Madam Eva targets one creature that she can see within 10 feet of her and casts one of the following spells on the target (save {@dc 17}), requiring neither somatic nor material components to do so: {@spell animal friendship}, {@spell charm person|MOD}, or {@spell hold person}. If the target succeeds on the initial saving throw, Madam Eva is {@condition blinded} until the end of her next turn. Once a target succeeds on a saving throw against this effect, it is immune to the Evil Eye power of all Vistani for 24 hours."
 					]
 				}
 			],
@@ -3142,11 +3142,11 @@
 					"daily": {
 						"1": [
 							"{@spell magic weapon}",
-							"{@spell nondetection}"
+							"{@spell nondetection|MOD}"
 						],
 						"3": [
 							"{@spell misty step}",
-							"{@spell phantom steed}"
+							"{@spell phantom steed|MOD}"
 						]
 					},
 					"ability": "int"
@@ -3303,7 +3303,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell light}",
 								"{@spell mending}",
 								"{@spell thaumaturgy}"
@@ -3313,15 +3313,15 @@
 							"slots": 4,
 							"spells": [
 								"{@spell cure wounds}",
-								"{@spell detect evil and good}",
-								"{@spell protection from evil and good}",
+								"{@spell detect extraplanar beings|MOD}",
+								"{@spell protection from extraplanar beings|MOD}",
 								"{@spell sanctuary}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell augury}",
+								"{@spell augury|MOD}",
 								"{@spell lesser restoration}",
 								"{@spell protection from poison}"
 							]
@@ -3329,7 +3329,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell magic circle}",
+								"{@spell magic circle|MOD}",
 								"{@spell remove curse}",
 								"{@spell speak with dead}"
 							]
@@ -3337,7 +3337,7 @@
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell death ward}",
+								"{@spell death ward|MOD}",
 								"{@spell freedom of movement}"
 							]
 						},
@@ -3355,7 +3355,7 @@
 				{
 					"name": "Special Equipment",
 					"entries": [
-						"In addition to his sword cane, Rictavio wears a {@item hat of disguise} and a {@item ring of mind shielding}, and he carries a {@item spell scroll (5th level)||spell scroll} of {@spell raise dead}."
+						"In addition to his sword cane, Rictavio wears a {@item hat of disguise} and a {@item ring of mind shielding}, and he carries a {@item spell scroll (5th level)||spell scroll} of {@spell raise dead|MOD}."
 					]
 				},
 				{
@@ -3565,7 +3565,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell blinding smite}",
-								"{@spell dispel magic}"
+								"{@spell dispel magic|MOD}"
 							]
 						},
 						"4": {
@@ -3679,7 +3679,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell mage armor}",
 								"{@spell shield}",
 								"{@spell sleep}"
@@ -3689,14 +3689,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell misty step}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell phantom steed}",
+								"{@spell phantom steed|MOD}",
 								"{@spell vampiric touch}"
 							]
 						},
@@ -3704,13 +3704,13 @@
 							"slots": 3,
 							"spells": [
 								"{@spell greater invisibility}",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate person}"
+								"{@spell dominate person|MOD}"
 							]
 						}
 					},
@@ -3842,7 +3842,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell comprehend languages}",
+								"{@spell comprehend languages|MOD}",
 								"{@spell fog cloud}",
 								"{@spell sleep}"
 							]
@@ -3859,8 +3859,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell fireball}",
-								"{@spell nondetection}"
+								"{@spell fireball|MOD}",
+								"{@spell nondetection|MOD}"
 							]
 						},
 						"4": {
@@ -3868,14 +3868,14 @@
 							"spells": [
 								"{@spell blight}",
 								"{@spell greater invisibility}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell animate objects}",
-								"{@spell scrying}"
+								"{@spell animate objects|MOD}",
+								"{@spell scrying|MOD}"
 							]
 						}
 					},
@@ -4245,7 +4245,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The armor is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the armor must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The armor is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the armor must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -4400,7 +4400,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
@@ -4410,9 +4410,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -4421,13 +4421,13 @@
 							"spells": [
 								"{@spell mirror image}",
 								"{@spell misty step}",
-								"{@spell web}"
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -4436,22 +4436,22 @@
 							"slots": 3,
 							"spells": [
 								"{@spell Mordenkainen's faithful hound}",
-								"{@spell polymorph}",
-								"{@spell stoneskin}"
+								"{@spell polymorph|MOD}",
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
-								"{@spell Bigby's hand}",
+								"{@spell Arcane Hand|MOD}",
 								"{@spell cone of cold}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell true seeing}"
+								"{@spell true seeing|MOD}"
 							]
 						},
 						"7": {
@@ -4469,7 +4469,7 @@
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -4956,7 +4956,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"When Vladimir's body is destroyed, his soul lingers. After 24 hours, the soul inhabits and animates another corpse on the same plane of existence and regains all its hit points. While the soul is bodiless, a {@spell wish} spell can be used to force the soul to go to the afterlife and not return."
+						"When Vladimir's body is destroyed, his soul lingers. After 24 hours, the soul inhabits and animates another corpse on the same plane of existence and regains all its hit points. While the soul is bodiless, a {@spell wish|MOD} spell can be used to force the soul to go to the afterlife and not return."
 					]
 				},
 				{

@@ -110,7 +110,7 @@
 							"id": "00c",
 							"entries": [
 								"The eyeball serves as both a map and a key to the cult's hideout. When a creature holding the eyeball speaks the key phrase, \"Hail the Undying,\" the eyeball glows with green light before spinning to look in the direction of the cult's hideout (acting like a compass).",
-								"A {@spell Detect Magic} spell or similar effect reveals an aura of divination magic around the eyeball. Casting {@spell Identify} while targeting the eyeball reveals its function and its key phrase. Alternatively, a character can rifle through Delvin's pockets and find a slip of parchment with the key phrase scribbled on it.",
+								"A {@spell Detect Magic|MOD} spell or similar effect reveals an aura of divination magic around the eyeball. Casting {@spell Identify|MOD} while targeting the eyeball reveals its function and its key phrase. Alternatively, a character can rifle through Delvin's pockets and find a slip of parchment with the key phrase scribbled on it.",
 								"Following the activated eyeball's directions leads the characters to a catacomb entrance in one of the still-ruined sections of Neverwinter (see \"Into Neverwinter's Catacombs\")."
 							]
 						}
@@ -2273,7 +2273,7 @@
 											"name": "Treasure",
 											"id": "01e",
 											"entries": [
-												"Nestled among the bookshelves are five incense sticks (worth 10 gp each) and a {@item component pouch|PHB}. A character who inspects the area and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check also finds a hidden compartment in one of the shelved books. Inside is a {@item Spell Scroll} of {@spell Protection from Evil and Good}."
+												"Nestled among the bookshelves are five incense sticks (worth 10 gp each) and a {@item component pouch|PHB}. A character who inspects the area and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check also finds a hidden compartment in one of the shelved books. Inside is a {@item Spell Scroll} of {@spell Protection from Extraplanar Beings|MOD}."
 											]
 										}
 									]
@@ -2424,7 +2424,7 @@
 												"A double door made of green-tinged stone seals off further progression into the catacombs. Facing the double door is a large carving of a grinning skull; one eye socket bears a wide eyeball with a jeweled iris, while the other is an empty divot."
 											]
 										},
-										"The double door is locked and has no keyholes. To open the door from the north side, a desiccated eyeball (such as the one obtained from Delvin) must be placed in the divot of the grinning skull. Once placed there, the eyeball pulses with sickly green light, and the double door swings open to reveal a staircase leading further down. If the eyeball is removed from the divot, the door remains open for 1 minute before closing and locking on its own. A {@spell Knock} spell or similar magic also opens the door.",
+										"The double door is locked and has no keyholes. To open the door from the north side, a desiccated eyeball (such as the one obtained from Delvin) must be placed in the divot of the grinning skull. Once placed there, the eyeball pulses with sickly green light, and the double door swings open to reveal a staircase leading further down. If the eyeball is removed from the divot, the door remains open for 1 minute before closing and locking on its own. A {@spell Knock|MOD} spell or similar magic also opens the door.",
 										"Neither magic nor an eyeball is needed to open the double door from the south. On the door's south side is a stone pedal; stepping on it causes the double door to swing open."
 									]
 								},

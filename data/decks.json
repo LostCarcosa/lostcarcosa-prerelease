@@ -3094,9 +3094,9 @@
 				"height": 561
 			},
 			"entries": [
-				"Elder runes are ancient symbols imbued with magical power. With years of study, any creature that can cast the {@spell symbol} spell can learn an elder rune and add it to the selection of symbols that can be created with the spell. Halaster has spent lifetimes studying elder runes, inventing new ones, and harnessing their volatile magic. He likes to place them throughout Undermountain as hazards.",
+				"Elder runes are ancient symbols imbued with magical power. With years of study, any creature that can cast the {@spell symbol|MOD} spell can learn an elder rune and add it to the selection of symbols that can be created with the spell. Halaster has spent lifetimes studying elder runes, inventing new ones, and harnessing their volatile magic. He likes to place them throughout Undermountain as hazards.",
 				"{@adventure Appendix B|WDMM|26} presents several {@deck elder runes deck|WDMM|elder runes on paper cards} that you can photocopy and cut out to create an {@deck Elder Runes Deck|WDMM}. When circumstances call for the appearance of an elder rune, a card is drawn from this deck to determine which rune appears and what it does.",
-				"Elder runes function as symbols cast using the {@spell symbol} spell, with these changes:",
+				"Elder runes function as symbols cast using the {@spell symbol|MOD} spell, with these changes:",
 				{
 					"type": "list",
 					"items": [
@@ -6141,7 +6141,7 @@
 			},
 			"entries": [
 				"You immediately transform into a {@filter random Beast with a CR of 5 or lower|bestiary|source=|Challenge Rating=[&0;&5]|type=beast}. Your game statistics\u2014including your ability scores, hit points, and possible actions\u2014are replaced by the Beast's game statistics, and any nonmagical equipment you're wearing or carrying melds into your new form and can't be used. Any magic items you're carrying drop in an unoccupied space within 5 feet of your new form.",
-				"You remain transformed in this way for {@dice 2d12} days; nothing can alter your form while you're under the effects of this card, but the {@spell Wish} spell can end the transformation early. When you revert to your normal form, you return to the same state you were in when you initially transformed."
+				"You remain transformed in this way for {@dice 2d12} days; nothing can alter your form while you're under the effects of this card, but the {@spell Wish|MOD} spell can end the transformation early. When you revert to your normal form, you return to the same state you were in when you initially transformed."
 			]
 		},
 		{
@@ -6179,7 +6179,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"You gain the ability to cast the {@spell Time Stop} spell {@dice 1d3} times. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
+				"You gain the ability to cast the {@spell Time Stop|MOD} spell {@dice 1d3} times. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
 			]
 		},
 		{
@@ -6293,7 +6293,7 @@
 				"height": 1231
 			},
 			"entries": [
-				"You immediately drop to 0 hit points, have the {@condition unconscious} condition, and must begin making death saving throws. Spells and other magical effects that restore hit points have no effect on you until you are stabilized. If you fail three death saving throws, you die and can be resurrected only by the {@spell Wish} spell."
+				"You immediately drop to 0 hit points, have the {@condition unconscious} condition, and must begin making death saving throws. Spells and other magical effects that restore hit points have no effect on you until you are stabilized. If you fail three death saving throws, you die and can be resurrected only by the {@spell Wish|MOD} spell."
 			]
 		},
 		{
@@ -6312,7 +6312,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"Roll a {@dice d20}. If the roll is even, you age {@dice 1d10} years. If the roll is odd, you become younger by {@dice 1d10} years, to a minimum of 1 year. This effect can be undone only by the {@spell Wish} spell, divine intervention, or similar magic."
+				"Roll a {@dice d20}. If the roll is even, you age {@dice 1d10} years. If the roll is odd, you become younger by {@dice 1d10} years, to a minimum of 1 year. This effect can be undone only by the {@spell Wish|MOD} spell, divine intervention, or similar magic."
 			]
 		},
 		{
@@ -6331,7 +6331,7 @@
 				"height": 1228
 			},
 			"entries": [
-				"You disappear and become entombed in a state of suspended animation in an extradimensional sphere. Everything you were wearing and carrying stays behind in the space you occupied when you disappeared. You remain imprisoned until you are found and removed from the sphere. You can't be located by any divination magic, but a {@spell wish} spell can reveal the location of your prison. You draw no more cards."
+				"You disappear and become entombed in a state of suspended animation in an extradimensional sphere. Everything you were wearing and carrying stays behind in the space you occupied when you disappeared. You remain imprisoned until you are found and removed from the sphere. You can't be located by any divination magic, but a {@spell wish|MOD} spell can reveal the location of your prison. You draw no more cards."
 			]
 		},
 		{
@@ -6350,7 +6350,7 @@
 				"height": 1233
 			},
 			"entries": [
-				"You gain the ability to cast the {@spell Gate} spell {@dice 1d4} times, requiring no material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
+				"You gain the ability to cast the {@spell Gate|MOD} spell {@dice 1d4} times, requiring no material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
 			]
 		},
 		{
@@ -6769,7 +6769,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"You are granted the ability to cast the {@spell wish} spell {@dice 1d3} times."
+				"You are granted the ability to cast the {@spell wish|MOD} spell {@dice 1d3} times."
 			]
 		},
 		{
@@ -6883,7 +6883,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"Glowing chains made of magical force appear and wrap around you. You have the {@condition restrained} condition until the chains are destroyed or you are freed. While you have this condition, you can't cast spells, and any magic items you're wearing or carrying have their properties suppressed. You draw no more cards. The chains are immune to damage and can't be dispelled using the {@spell Dispel Magic} spell or similar magic. However, a {@spell Disintegrate} spell destroys the chains instantly, freeing you. Another creature can also free you by succeeding on a {@dc 30} Dexterity check using {@item thieves' tools|PHB}."
+				"Glowing chains made of magical force appear and wrap around you. You have the {@condition restrained} condition until the chains are destroyed or you are freed. While you have this condition, you can't cast spells, and any magic items you're wearing or carrying have their properties suppressed. You draw no more cards. The chains are immune to damage and can't be dispelled using the {@spell Dispel Magic|MOD} spell or similar magic. However, a {@spell Disintegrate} spell destroys the chains instantly, freeing you. Another creature can also free you by succeeding on a {@dc 30} Dexterity check using {@item thieves' tools|PHB}."
 			]
 		},
 		{
@@ -6943,7 +6943,7 @@
 				"height": 1228
 			},
 			"entries": [
-				"A nonplayer character of the DM's choice becomes hostile toward you. The identity of your new enemy isn't known until the NPC or someone else reveals it. Nothing less than a {@spell wish} spell or divine intervention can end the NPC's hostility toward you."
+				"A nonplayer character of the DM's choice becomes hostile toward you. The identity of your new enemy isn't known until the NPC or someone else reveals it. Nothing less than a {@spell wish|MOD} spell or divine intervention can end the NPC's hostility toward you."
 			]
 		},
 		{
@@ -7117,7 +7117,7 @@
 				"height": 1230
 			},
 			"entries": [
-				"You immediately have the {@condition petrified} condition as your body is transformed into marble. The petrification lasts until you are freed with the {@spell Greater Restoration} spell or similar magic."
+				"You immediately have the {@condition petrified} condition as your body is transformed into marble. The petrification lasts until you are freed with the {@spell Greater Restoration|MOD} spell or similar magic."
 			]
 		},
 		{
@@ -7193,7 +7193,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"A deity or entity of similar power becomes bound to aid you. At any point in time between drawing the card and when you die, you can use your action to call on this entity for divine intervention, and the entity is bound to answer. The parameters and nature of this intervention are chosen by the DM. If you die without having used this intervention, the deity fulfills its obligation by casting the {@spell Resurrection} spell on you. Once the entity has answered your call for divine intervention or resurrected you, the entity is no longer bound to aid you."
+				"A deity or entity of similar power becomes bound to aid you. At any point in time between drawing the card and when you die, you can use your action to call on this entity for divine intervention, and the entity is bound to answer. The parameters and nature of this intervention are chosen by the DM. If you die without having used this intervention, the deity fulfills its obligation by casting the {@spell Resurrection|MOD} spell on you. Once the entity has answered your call for divine intervention or resurrected you, the entity is no longer bound to aid you."
 			]
 		},
 		{
@@ -7231,7 +7231,7 @@
 				"height": 1230
 			},
 			"entries": [
-				"At any time you choose within 1 year of drawing this card, you can cast the {@spell True Resurrection} spell once without expending a spell slot or requiring material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
+				"At any time you choose within 1 year of drawing this card, you can cast the {@spell True Resurrection|MOD} spell once without expending a spell slot or requiring material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
 			]
 		},
 		{
@@ -7269,7 +7269,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"Your skin immediately becomes rough, like tree bark. Your base AC now equals 15 + your Dexterity modifier while you aren't wearing armor, but you have vulnerability to fire damage. This transformation can be undone only by the {@spell Wish} spell, divine intervention, or similar magic."
+				"Your skin immediately becomes rough, like tree bark. Your base AC now equals 15 + your Dexterity modifier while you aren't wearing armor, but you have vulnerability to fire damage. This transformation can be undone only by the {@spell Wish|MOD} spell, divine intervention, or similar magic."
 			]
 		},
 		{
@@ -7288,7 +7288,7 @@
 				"height": 1232
 			},
 			"entries": [
-				"Somewhere on the Material Plane, a {@creature revenant} rises. This revenant blames you for its existence and relentlessly hunts you to exact its revenge. The revenant exists until either 1 year passes, the revenant kills you, or you use a {@spell Wish} spell to banish it permanently to the afterlife."
+				"Somewhere on the Material Plane, a {@creature revenant} rises. This revenant blames you for its existence and relentlessly hunts you to exact its revenge. The revenant exists until either 1 year passes, the revenant kills you, or you use a {@spell Wish|MOD} spell to banish it permanently to the afterlife."
 			]
 		},
 		{
@@ -7307,7 +7307,7 @@
 				"height": 1229
 			},
 			"entries": [
-				"This black card spells disaster. Your soul is drawn from your body and contained in an object in a place of the DM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is {@condition incapacitated}. A {@spell wish} spell can't restore your soul, but the spell reveals the location of the object that holds it. You draw no more cards."
+				"This black card spells disaster. Your soul is drawn from your body and contained in an object in a place of the DM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is {@condition incapacitated}. A {@spell wish|MOD} spell can't restore your soul, but the spell reveals the location of the object that holds it. You draw no more cards."
 			]
 		},
 		{
@@ -7697,7 +7697,7 @@
 								{
 									"type": "item",
 									"name": "Creature or Trap",
-									"entry": "A trap involving written runes (such as a {@spell Glyph of Warding} or {@spell Symbol} spell)."
+									"entry": "A trap involving written runes (such as a {@spell Glyph of Warding|MOD} or {@spell Symbol|MOD} spell)."
 								},
 								{
 									"type": "item",
@@ -10832,7 +10832,7 @@
 								{
 									"type": "item",
 									"name": "Treasure",
-									"entry": "An art object depicting a road or path, or a magic item that allows divination (such as a {@item Crystal Ball} or a {@item Spell Scroll (6th Level)|DMG|Spell Scroll} of {@spell Find the Path})."
+									"entry": "An art object depicting a road or path, or a magic item that allows divination (such as a {@item Crystal Ball} or a {@item Spell Scroll (6th Level)|DMG|Spell Scroll} of {@spell Find the Path|MOD})."
 								},
 								{
 									"type": "item",
@@ -15407,7 +15407,7 @@
 				"credit": "Tinnel Lovitt"
 			},
 			"entries": [
-				"As an action, you can brandish this card at one creature you can see within 30 feet of yourself and attempt to turn it to stone. The target must succeed on a {@dc 17} Constitution saving throw, or it begins to turn to stone and has the {@condition restrained} condition. The affected target must repeat the saving throw at the end of its next turn. On a successful save, the effect ends on the target. On a failed save, the target has the {@condition petrified} condition (instead of the {@condition restrained} condition) until it is removed by the {@spell Greater Restoration} spell or similar magic. Once this property is used, it can't be used again until the next dawn."
+				"As an action, you can brandish this card at one creature you can see within 30 feet of yourself and attempt to turn it to stone. The target must succeed on a {@dc 17} Constitution saving throw, or it begins to turn to stone and has the {@condition restrained} condition. The affected target must repeat the saving throw at the end of its next turn. On a successful save, the effect ends on the target. On a failed save, the target has the {@condition petrified} condition (instead of the {@condition restrained} condition) until it is removed by the {@spell Greater Restoration|MOD} spell or similar magic. Once this property is used, it can't be used again until the next dawn."
 			]
 		},
 		{
@@ -15502,7 +15502,7 @@
 				"credit": "Harry Conway"
 			},
 			"entries": [
-				"As an action, you can brandish this card and use it to cast the {@spell Otto's Irresistible Dance} spell (save {@dc 17}), and you have advantage on Constitution saving throws to maintain concentration on it. Once this property is used, it can't be used again until the next dawn."
+				"As an action, you can brandish this card and use it to cast the {@spell Irresistible Dance|MOD} spell (save {@dc 17}), and you have advantage on Constitution saving throws to maintain concentration on it. Once this property is used, it can't be used again until the next dawn."
 			]
 		},
 		{
@@ -15521,7 +15521,7 @@
 				"credit": "Tinnel Lovitt"
 			},
 			"entries": [
-				"As an action, you can brandish this card and use it to cast the {@spell Knock} spell, with no sound made by the spell. This property can be used five times, and it regains all expended uses at dawn."
+				"As an action, you can brandish this card and use it to cast the {@spell Knock|MOD} spell, with no sound made by the spell. This property can be used five times, and it regains all expended uses at dawn."
 			]
 		},
 		{
@@ -15812,7 +15812,7 @@
 				"height": 959
 			},
 			"entries": [
-				"You disappear and become entombed in a state of suspended animation in an extradimensional sphere. Everything you were wearing and carrying stays behind in the space you occupied when you disappeared. You remain imprisoned until you are found and removed from the sphere. You can't be located by any divination magic, but a {@spell wish} spell can reveal the location of your prison. You draw no more cards."
+				"You disappear and become entombed in a state of suspended animation in an extradimensional sphere. Everything you were wearing and carrying stays behind in the space you occupied when you disappeared. You remain imprisoned until you are found and removed from the sphere. You can't be located by any divination magic, but a {@spell wish|MOD} spell can reveal the location of your prison. You draw no more cards."
 			]
 		},
 		{
@@ -15983,7 +15983,7 @@
 				"height": 959
 			},
 			"entries": [
-				"You are granted the ability to cast the {@spell wish} spell {@dice 1d3} times."
+				"You are granted the ability to cast the {@spell wish|MOD} spell {@dice 1d3} times."
 			]
 		},
 		{
@@ -16002,7 +16002,7 @@
 				"height": 959
 			},
 			"entries": [
-				"A nonplayer character of the DM's choice becomes hostile toward you. The identity of your new enemy isn't known until the NPC or someone else reveals it. Nothing less than a {@spell wish} spell or divine intervention can end the NPC's hostility toward you."
+				"A nonplayer character of the DM's choice becomes hostile toward you. The identity of your new enemy isn't known until the NPC or someone else reveals it. Nothing less than a {@spell wish|MOD} spell or divine intervention can end the NPC's hostility toward you."
 			]
 		},
 		{
@@ -16135,7 +16135,7 @@
 				"height": 959
 			},
 			"entries": [
-				"This black card spells disaster. Your soul is drawn from your body and contained in an object in a place of the DM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is {@condition incapacitated}. A {@spell wish} spell can't restore your soul, but the spell reveals the location of the object that holds it. You draw no more cards."
+				"This black card spells disaster. Your soul is drawn from your body and contained in an object in a place of the DM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is {@condition incapacitated}. A {@spell wish|MOD} spell can't restore your soul, but the spell reveals the location of the object that holds it. You draw no more cards."
 			]
 		},
 		{
@@ -16973,7 +16973,7 @@
 				"height": 959
 			},
 			"entries": [
-				"This black card spells disaster. Your soul is drawn from your body and held within machinery in either the control room of the Monastery of the Distressed Body (area M8) or Kwalish's lab in Daoine Gloine (area O7), whichever comes later in the adventure. While your soul is trapped in this way, your body is {@condition incapacitated}. {@spell Divination}, {@spell contact other plane}, or a similar spell of 4th level or higher reveals the location of the machinery that holds your soul. You draw no more cards."
+				"This black card spells disaster. Your soul is drawn from your body and held within machinery in either the control room of the Monastery of the Distressed Body (area M8) or Kwalish's lab in Daoine Gloine (area O7), whichever comes later in the adventure. While your soul is trapped in this way, your body is {@condition incapacitated}. {@spell Divination|MOD}, {@spell contact other plane}, or a similar spell of 4th level or higher reveals the location of the machinery that holds your soul. You draw no more cards."
 			]
 		},
 		{
@@ -17066,7 +17066,7 @@
 				"height": 2233
 			},
 			"entries": [
-				"Within 8 hours of drawing this card, you can cast {@spell Augury} once as an action, requiring no material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
+				"Within 8 hours of drawing this card, you can cast {@spell Augury|MOD} once as an action, requiring no material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
 			]
 		},
 		{
@@ -17294,7 +17294,7 @@
 				"height": 2233
 			},
 			"entries": [
-				"You gain the ability to cast {@spell Knock} {@dice 1d3} times. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
+				"You gain the ability to cast {@spell Knock|MOD} {@dice 1d3} times. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice)."
 			]
 		},
 		{
@@ -17450,7 +17450,7 @@
 					"type": "entries",
 					"name": "Bane Effect:",
 					"entries": [
-						"The target must succeed on a Constitution saving throw or it can't regain hit points until a {@spell remove curse} or {@spell greater restoration} spell is cast on it."
+						"The target must succeed on a Constitution saving throw or it can't regain hit points until a {@spell remove curse} or {@spell greater restoration|MOD} spell is cast on it."
 					]
 				},
 				{
@@ -17649,7 +17649,7 @@
 					"type": "entries",
 					"name": "Boon Effect:",
 					"entries": [
-						"The target can cast the {@spell augury} spell as an action three times, requiring no components and with no chance of a random reading."
+						"The target can cast the {@spell augury|MOD} spell as an action three times, requiring no components and with no chance of a random reading."
 					]
 				}
 			]
@@ -17718,7 +17718,7 @@
 							"type": "list",
 							"items": [
 								"The effects of the {@spell freedom of movement} spell",
-								"The ability to cast the {@spell knock} spell at will, requiring no components"
+								"The ability to cast the {@spell knock|MOD} spell at will, requiring no components"
 							]
 						}
 					]

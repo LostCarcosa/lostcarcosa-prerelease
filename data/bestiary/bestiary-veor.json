@@ -102,20 +102,20 @@
 					],
 					"will": [
 						"{@spell Dancing Lights}",
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Mage Armor} (self only)",
 						"{@spell Mage Hand}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell Detect Thoughts}",
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Tongues}"
 						],
 						"1e": [
 							"{@spell Telepathy}",
 							"{@spell Teleport}",
-							"{@spell Time Stop}"
+							"{@spell Time Stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -1342,10 +1342,10 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell Dispel Magic}"
+							"{@spell Dispel Magic|MOD}"
 						],
 						"2e": [
-							"{@spell Pass without Trace}",
+							"{@spell Pass without Trace|MOD}",
 							"{@spell Spike Growth}"
 						]
 					},
@@ -1834,14 +1834,14 @@
 						"The false lich casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 22}):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Fly}",
 						"{@spell Mage Hand}",
 						"{@spell Prestidigitation}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Invisibility} (self only)"
 						],
 						"1e": [
@@ -3442,12 +3442,12 @@
 						"{@spell Invisibility}",
 						"{@spell Mage Hand}",
 						"{@spell Minor Illusion}",
-						"{@spell Web}"
+						"{@spell Web|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell Dominate Monster}",
-							"{@spell Mass Suggestion}",
+							"{@spell Dominate Monster|MOD}",
+							"{@spell Mass Suggestion|MOD}",
 							"{@spell Mirror Image}",
 							"{@spell Telekinesis}",
 							"{@spell Teleport}"
@@ -4225,8 +4225,8 @@
 					"daily": {
 						"2e": [
 							"{@spell Darkness}",
-							"{@spell Dominate Monster}",
-							"{@spell Mass Suggestion}",
+							"{@spell Dominate Monster|MOD}",
+							"{@spell Mass Suggestion|MOD}",
 							"{@spell Telekinesis}",
 							"{@spell Teleport}"
 						]
@@ -5031,12 +5031,12 @@
 							"{@spell Animate Dead} (as an action)",
 							"{@spell Gust of Wind}",
 							"{@spell Mirror Image}",
-							"{@spell Nondetection}"
+							"{@spell Nondetection|MOD}"
 						],
 						"1e": [
 							"{@spell Greater Invisibility}",
-							"{@spell Polymorph}",
-							"{@spell Scrying} (as an action)"
+							"{@spell Polymorph|MOD}",
+							"{@spell Scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "int",
@@ -5287,21 +5287,21 @@
 						"Tasha casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 22}, {@hit 14} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Disguise Self}",
-						"{@spell Dispel Magic}",
+						"{@spell Dispel Magic|MOD}",
 						"{@spell Light}",
 						"{@spell Mage Hand}",
-						"{@spell Message}",
+						"{@spell Message|MOD}",
 						"{@spell Prestidigitation}",
 						"{@spell Tasha's Hideous Laughter}"
 					],
 					"daily": {
 						"2": [
-							"{@spell Polymorph}"
+							"{@spell Polymorph|MOD}"
 						],
 						"1e": [
-							"{@spell Maze}",
+							"{@spell Maze|MOD}",
 							"{@spell Telekinesis}"
 						]
 					},
@@ -5635,8 +5635,8 @@
 					],
 					"will": [
 						"{@spell Animate Dead} (as an action)",
-						"{@spell Detect Magic}",
-						"{@spell Dispel Magic}",
+						"{@spell Detect Magic|MOD}",
+						"{@spell Dispel Magic|MOD}",
 						"{@spell Fly}",
 						"{@spell Lightning Bolt}",
 						"{@spell Mage Hand}",
@@ -5646,12 +5646,12 @@
 						"2e": [
 							"{@spell Dimension Door}",
 							"{@spell Invisibility}",
-							"{@spell Scrying} (as an action)"
+							"{@spell Scrying|MOD} (as an action)"
 						],
 						"1e": [
-							"{@spell Dominate Monster}",
+							"{@spell Dominate Monster|MOD}",
 							"{@spell Globe of Invulnerability}",
-							"{@spell Plane Shift} (self only)"
+							"{@spell Plane Shift|MOD} (self only)"
 						]
 					},
 					"ability": "int",
@@ -6242,7 +6242,7 @@
 						"Windfall casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Light}",
 						"{@spell Thaumaturgy}"
 					],
@@ -6256,7 +6256,7 @@
 						],
 						"2e": [
 							"{@spell Hypnotic Pattern}",
-							"{@spell Sending}"
+							"{@spell Sending|MOD}"
 						]
 					},
 					"ability": "cha",

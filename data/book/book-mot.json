@@ -2770,7 +2770,7 @@
 											"items": [
 												"The character's piety score might decrease by 1 each day, or each play session, for as long as the character continues to refuse the quest.",
 												"The god might intervene to steer the champion toward the quest: Thassa could cause a storm to blow the character's ship off course, for example, bringing the champion to where the god wants them to be.",
-												"In extreme instances, the god might place a magical command on the character, similar to a {@spell geas} spell."
+												"In extreme instances, the god might place a magical command on the character, similar to a {@spell geas|MOD} spell."
 											]
 										}
 									]
@@ -2831,7 +2831,7 @@
 							],
 							"by": "The Callapheia"
 						},
-						"The gods are fond of meddling in mortal affairs, and heroes sometimes call on their gods for aid in times of desperate need. Spells such as {@spell divination} and {@spell commune} give characters the opportunity to ask their gods for information, and clerics who beseech their gods for assistance sometimes receive miracles in answer. Heroes also have the opportunity to ask the gods for favors, after proving their worth by enduring a divine ordeal.",
+						"The gods are fond of meddling in mortal affairs, and heroes sometimes call on their gods for aid in times of desperate need. Spells such as {@spell divination|MOD} and {@spell commune} give characters the opportunity to ask their gods for information, and clerics who beseech their gods for assistance sometimes receive miracles in answer. Heroes also have the opportunity to ask the gods for favors, after proving their worth by enduring a divine ordeal.",
 						{
 							"type": "image",
 							"href": {
@@ -2895,8 +2895,8 @@
 											"page": 111,
 											"id": "23b",
 											"entries": [
-												"The gods usually send omens as either warnings or as signs of their favor. The response to the {@spell augury} spell takes the form of an omen foretelling weal or woe, and the gods might use omens in the same way, even without being asked to provide a sign. When a divine champion sets out on a course of action, a god might express approval or disapproval, hoping to either encourage or dissuade the mortal.",
-												"The {@spell augury} spell requests an omen. At your option, you can simply provide the short answers offered in the spell description\u2014weal, woe, weal and woe, or nothing\u2014but you can also describe more elaborate omens. The form of the response might vary depending on the method of divination used, which can go beyond the inlaid sticks, dragon bones, or ornate cards mentioned in the spell description. Diviners in Theros look for signs in the stars, in the patterns of flocks of birds in flight, in the shapes of clouds, in the organs of sacrificed animals, in the sounds of thunder, in the designs left by waves on sand, and through many other means. So if an oracle stands on a beach imploring Thassa for an augury regarding a course of action you believe to be disastrous, you might describe the waves washing over the beach\u2014and circling around the oracle's feet, leaving them completely dry. (If necessary, though, you should clarify that the oracle knows the answer to be \"woe.\")",
+												"The gods usually send omens as either warnings or as signs of their favor. The response to the {@spell augury|MOD} spell takes the form of an omen foretelling weal or woe, and the gods might use omens in the same way, even without being asked to provide a sign. When a divine champion sets out on a course of action, a god might express approval or disapproval, hoping to either encourage or dissuade the mortal.",
+												"The {@spell augury|MOD} spell requests an omen. At your option, you can simply provide the short answers offered in the spell description\u2014weal, woe, weal and woe, or nothing\u2014but you can also describe more elaborate omens. The form of the response might vary depending on the method of divination used, which can go beyond the inlaid sticks, dragon bones, or ornate cards mentioned in the spell description. Diviners in Theros look for signs in the stars, in the patterns of flocks of birds in flight, in the shapes of clouds, in the organs of sacrificed animals, in the sounds of thunder, in the designs left by waves on sand, and through many other means. So if an oracle stands on a beach imploring Thassa for an augury regarding a course of action you believe to be disastrous, you might describe the waves washing over the beach\u2014and circling around the oracle's feet, leaving them completely dry. (If necessary, though, you should clarify that the oracle knows the answer to be \"woe.\")",
 												{
 													"type": "list",
 													"style": "list-hang-notitle",
@@ -3675,7 +3675,7 @@
 									"page": 111,
 									"id": "23c",
 									"entries": [
-										"Clerics and oracles have spells at their disposal that allow them to ask the gods for insight. The {@spell divination} and {@spell commune} spells contact a god and promise a truthful reply to the caster's questions. The reply takes the form of a simple \"yes\" or \"no,\" a cryptic rhyme, or an omen. It might be transmitted through a disembodied voice, a vision only the caster can see, or any other mystical manner. A verbal reply to a {@spell divination} or {@spell commune} spell must be truthful, but it might still be misleading. A god can't speak a deliberate lie in response to either spell, but they can be evasive while remaining within the boundaries of the truth. If a character casts one of these spells more than once in the same day, however, there is an increasing chance of receiving an unclear answer or none at all (as described in the spells' entries in the {@book Player's Handbook|PHB}). This might happen because another god, alerted to the connection between the caster and their god by the first casting of the spell, intercepts the second one and chooses to mislead the character. Or it could simply mean that the god is tired of the character's pestering and chooses not to answer."
+										"Clerics and oracles have spells at their disposal that allow them to ask the gods for insight. The {@spell divination|MOD} and {@spell commune} spells contact a god and promise a truthful reply to the caster's questions. The reply takes the form of a simple \"yes\" or \"no,\" a cryptic rhyme, or an omen. It might be transmitted through a disembodied voice, a vision only the caster can see, or any other mystical manner. A verbal reply to a {@spell divination|MOD} or {@spell commune} spell must be truthful, but it might still be misleading. A god can't speak a deliberate lie in response to either spell, but they can be evasive while remaining within the boundaries of the truth. If a character casts one of these spells more than once in the same day, however, there is an increasing chance of receiving an unclear answer or none at all (as described in the spells' entries in the {@book Player's Handbook|PHB}). This might happen because another god, alerted to the connection between the caster and their god by the first casting of the spell, intercepts the second one and chooses to mislead the character. Or it could simply mean that the god is tired of the character's pestering and chooses not to answer."
 									]
 								},
 								{
@@ -3851,7 +3851,7 @@
 									"id": "249",
 									"entries": [
 										"The first stage of a divine ordeal is entering Nyx. Callaphe the mariner is said to have sailed her ship over the waterfall at the edge of the world and right into Nyx, where she can still be seen among the constellations. Additionally, Kruphix's Temple of Mystery at the edge of the world and the shrine of Nykthos are known to hold portals that lead to the gates of Nyx.",
-										"In theory, high-level characters can use spells such as {@spell plane shift} or {@spell gate} to move from the mortal realm to Nyx. In practice, securing the proper material component to travel to Nyx through the {@spell plane shift} spell is roughly as difficult as sailing to the edge of the world, and Kruphix can (and usually does) prevent the {@spell gate} spell from opening a portal into Nyx.",
+										"In theory, high-level characters can use spells such as {@spell plane shift|MOD} or {@spell gate|MOD} to move from the mortal realm to Nyx. In practice, securing the proper material component to travel to Nyx through the {@spell plane shift|MOD} spell is roughly as difficult as sailing to the edge of the world, and Kruphix can (and usually does) prevent the {@spell gate|MOD} spell from opening a portal into Nyx.",
 										"There might be other ways to get into Nyx, and each one is a challenge suited for the greatest heroes."
 									]
 								},
@@ -6066,7 +6066,7 @@
 												],
 												[
 													"8",
-													"A {@creature druid} uses the {@spell awaken} spell on beasts in the arena to make them more capable competitors."
+													"A {@creature druid} uses the {@spell awaken|MOD} spell on beasts in the arena to make them more capable competitors."
 												]
 											]
 										}
@@ -8765,7 +8765,7 @@
 												],
 												[
 													"5",
-													"A {@creature giant boar} affected by the {@spell awaken} spell convinces the shrine's druids to cast the spell on other boars to strike back at a contingent of hunting nobles."
+													"A {@creature giant boar} affected by the {@spell awaken|MOD} spell convinces the shrine's druids to cast the spell on other boars to strike back at a contingent of hunting nobles."
 												],
 												[
 													"6",
@@ -10513,7 +10513,7 @@
 												],
 												[
 													"5",
-													"A {@creature giant octopus} under the effects of the {@spell awaken} spell hunts in the temple at high tide."
+													"A {@creature giant octopus} under the effects of the {@spell awaken|MOD} spell hunts in the temple at high tide."
 												],
 												[
 													"6",
@@ -10822,7 +10822,7 @@
 											"page": 178,
 											"id": "302",
 											"entries": [
-												"Visitors to this island risk being afflicted by the Curse of the Swine. At the end of each long rest it takes on this island, a visitor must succeed on a {@dc 10} Wisdom saving throw or be affected by the {@spell polymorph} spell and transformed into a pig (use the {@creature boar} stat block). The curse lasts until the visitor leaves the isle or until it is broken by a spell like {@spell remove curse}."
+												"Visitors to this island risk being afflicted by the Curse of the Swine. At the end of each long rest it takes on this island, a visitor must succeed on a {@dc 10} Wisdom saving throw or be affected by the {@spell polymorph|MOD} spell and transformed into a pig (use the {@creature boar} stat block). The curse lasts until the visitor leaves the isle or until it is broken by a spell like {@spell remove curse}."
 											]
 										},
 										{
@@ -11065,7 +11065,7 @@
 									"page": 182,
 									"id": "311",
 									"entries": [
-										"By far the simplest means of return for a dead soul is for someone who yet lives to cast a {@spell raise dead}, {@spell resurrection}, or {@spell true resurrection} spell. If a mortal is a frequent recipient of resurrection magic, Erebos might take a special interest in that soul. A soul in the clutches of Erebos himself isn't free, so it can't be returned to life by mortal magic."
+										"By far the simplest means of return for a dead soul is for someone who yet lives to cast a {@spell raise dead|MOD}, {@spell resurrection|MOD}, or {@spell true resurrection|MOD} spell. If a mortal is a frequent recipient of resurrection magic, Erebos might take a special interest in that soul. A soul in the clutches of Erebos himself isn't free, so it can't be returned to life by mortal magic."
 									]
 								},
 								{
@@ -11946,7 +11946,7 @@
 											"type": "list",
 											"items": [
 												"{@creature Arasta|MOT} learns about any creature touching her webs. Each creature {@condition restrained} by a web or {@creature Arasta|MOT}'s Web of Hair must make a {@dc 21} Intelligence saving throw. On a failed save, {@creature Arasta|MOT} gains knowledge of a creature's name, race, where they consider home, and what brought them to her web.",
-												"{@creature Arasta|MOT} casts the {@spell giant insect} spell (spiders only). It lasts until she uses this lair action again or until she dies."
+												"{@creature Arasta|MOT} casts the {@spell giant insect|MOD} spell (spiders only). It lasts until she uses this lair action again or until she dies."
 											]
 										},
 										{

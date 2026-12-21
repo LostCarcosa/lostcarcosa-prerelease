@@ -100,7 +100,7 @@
 										],
 										[
 											"4\u20135",
-											"{@dice 1d4} {@creature Lorehold Apprentice|SCC|Lorehold apprentices} (see {@book chapter 7|SCC|8|Lorehold Apprentice}) affected by an {@spell Otto's irresistible dance} spell"
+											"{@dice 1d4} {@creature Lorehold Apprentice|SCC|Lorehold apprentices} (see {@book chapter 7|SCC|8|Lorehold Apprentice}) affected by an {@spell Irresistible Dance|MOD} spell"
 										],
 										[
 											"6\u20137",
@@ -696,7 +696,7 @@
 										"A duelist may not kill another duelist."
 									]
 								},
-								"Any duelist who breaks these rules loses the duel. If a duelist kills an opponent, the killer, if discovered, is expelled from the university and forced to pay for {@spell raise dead} to be cast on the dead duelist.",
+								"Any duelist who breaks these rules loses the duel. If a duelist kills an opponent, the killer, if discovered, is expelled from the university and forced to pay for {@spell raise dead|MOD} to be cast on the dead duelist.",
 								"As mentioned in the \"Magic Protections\" portion of the \"{@adventure Furygale Repository Features|SCC-TMM|0|Furygale Repository Features}\" section, creatures that take damage in this area are healed by Furygale's magic.",
 								{
 									"type": "image",
@@ -747,7 +747,7 @@
 									"id": "304",
 									"entries": [
 										"Once the danger is dealt with, the characters must decide what to do about the {@condition unconscious} students.",
-										"A character who casts {@spell detect magic} on the {@condition unconscious} students discovers an aura of enchantment magic surrounding each of them, along with some strange element they can't quite place. This is an oddity caused by {@item Murgaxor's orb|SCC}. A character who detected similar magic in a previous Strixhaven adventure realizes this magic has the same unusual signature.",
+										"A character who casts {@spell detect magic|MOD} on the {@condition unconscious} students discovers an aura of enchantment magic surrounding each of them, along with some strange element they can't quite place. This is an oddity caused by {@item Murgaxor's orb|SCC}. A character who detected similar magic in a previous Strixhaven adventure realizes this magic has the same unusual signature.",
 										"Shaking or slapping the {@condition unconscious} opponents rouses them. When they come to, the students all have terrible headaches and recall vague but dreadful nightmares. They don't know what happened to them, but some are eager to go to the infirmary. They have no more desire to duel the characters and might even be visibly scared of them. They won't publicly accuse the characters of a crime, though, as doing so would mean openly admitting that they snuck into the Furygale Repository.",
 										"Should Strixhaven faculty members find out about the characters sneaking into the repository, the characters are warned that further rule-breaking will result in disciplinary consequences."
 									]
@@ -777,7 +777,7 @@
 										"\"A historian interrogates the stories we tell ourselves about the past, learning how true they are\u2014or otherwise,\" lectures Dean Tullus. \"Only by understanding the truth of the past might we learn lessons applicable to our magic in the present. Take this, for example.\" The professor reveals a translucent orb. Within it a coil of green mist endlessly knots around itself. \"I unearthed this in the Fortress Badlands during my most recent expedition. Its creator and use remain uncertain. But by investigating the reason for its creation, we stand to learn more about those who made it and how their lessons might teach us more about our own magic.\""
 									]
 								},
-								"Dean Tullus eagerly takes questions on her lecture or the relic she exhibits, but she doesn't know much about it yet. She suspects it was used as a magical focus by an ancient wizard she has yet to identify. A character who subtly casts {@spell detect magic} in class learns the object exudes an aura of enchantment.",
+								"Dean Tullus eagerly takes questions on her lecture or the relic she exhibits, but she doesn't know much about it yet. She suspects it was used as a magical focus by an ancient wizard she has yet to identify. A character who subtly casts {@spell detect magic|MOD} in class learns the object exudes an aura of enchantment.",
 								"The class ends with a reminder that the first Exam is only a few days away and that it will test students on their knowledge of historical relics and the relics' use in magic.",
 								{
 									"type": "image",
@@ -1509,12 +1509,12 @@
 												{
 													"type": "item",
 													"name": "Doors",
-													"entry": "At night, all exterior doors to the hall are locked and sealed with {@spell arcane lock} spells. Only Lorehold College faculty members, including Dean Tullus, know the password to bypass these spells. Opening a lock requires thieves' tools and a successful {@dc 25} Dexterity check ({@dc 35} while the {@spell arcane lock} spell is active)."
+													"entry": "At night, all exterior doors to the hall are locked and sealed with {@spell arcane lock|MOD} spells. Only Lorehold College faculty members, including Dean Tullus, know the password to bypass these spells. Opening a lock requires thieves' tools and a successful {@dc 25} Dexterity check ({@dc 35} while the {@spell arcane lock|MOD} spell is active)."
 												},
 												{
 													"type": "item",
 													"name": "Illumination",
-													"entry": "Light from the domed skylight and {@spell continual flame} spells cast on hanging lanterns provide bright illumination throughout the hall."
+													"entry": "Light from the domed skylight and {@spell continual flame|MOD} spells cast on hanging lanterns provide bright illumination throughout the hall."
 												},
 												{
 													"type": "item",
@@ -3801,7 +3801,7 @@
 							"id": "38d",
 							"entries": [
 								"If Dean Tullus survives her confrontation with the characters, she's free of {@creature Murgaxor|SCC}'s influence and grateful to these resourceful students. She covers for the characters when other faculty members ask about any strangeness (or missing possessions) in the Deans' Wing.",
-								"If Dean Tullus was killed, the masters of Strixhaven cast {@spell raise dead} to restore her to life. She quickly realizes what transpired and keeps the characters' role in her death between her and the characters.",
+								"If Dean Tullus was killed, the masters of Strixhaven cast {@spell raise dead|MOD} to restore her to life. She quickly realizes what transpired and keeps the characters' role in her death between her and the characters.",
 								{
 									"type": "image",
 									"href": {

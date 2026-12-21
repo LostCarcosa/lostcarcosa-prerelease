@@ -129,14 +129,14 @@
 						},
 						"2": {
 							"spells": [
-								"{@spell arcane lock}",
-								"{@spell knock}"
+								"{@spell arcane lock|MOD}",
+								"{@spell knock|MOD}"
 							]
 						},
 						"3": {
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}"
+								"{@spell counterspell|MOD}"
 							]
 						},
 						"4": {
@@ -159,7 +159,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell chain lightning}",
-								"{@spell circle of death}",
+								"{@spell circle of death|MOD}",
 								"{@spell disintegrate}"
 							]
 						},
@@ -167,14 +167,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell plane shift}",
+								"{@spell plane shift|MOD}",
 								"{@spell teleport}"
 							]
 						},
 						"8": {
 							"slots": 2,
 							"spells": [
-								"{@spell maze}",
+								"{@spell maze|MOD}",
 								"{@spell mind blank}"
 							]
 						},
@@ -182,7 +182,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell power word kill}",
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -231,7 +231,7 @@
 				{
 					"name": "Invoke Curse",
 					"entries": [
-						"While holding the Staff of the Forgotten One, Acererak expends 1 charge from it and targets one creature he can see within 60 feet of him. The target must succeed on a {@dc 23} Constitution saving throw or be cursed. Until the curse is ended, the target can't regain hit points and has vulnerability to necrotic damage. {@spell Greater restoration}, {@spell remove curse}, or similar magic ends the curse on the target."
+						"While holding the Staff of the Forgotten One, Acererak expends 1 charge from it and targets one creature he can see within 60 feet of him. The target must succeed on a {@dc 23} Constitution saving throw or be cursed. Until the curse is ended, the target can't regain hit points and has vulnerability to necrotic damage. {@spell Greater restoration|MOD}, {@spell remove curse}, or similar magic ends the curse on the target."
 					]
 				}
 			],
@@ -397,7 +397,7 @@
 						"1e": [
 							"{@spell hunter's mark}",
 							"{@spell jump}",
-							"{@spell pass without trace}",
+							"{@spell pass without trace|MOD}",
 							"{@spell speak with animals}",
 							"{@spell speak with plants}"
 						]
@@ -684,7 +684,7 @@
 				{
 					"name": "Familiar",
 					"entries": [
-						"With the DM's permission, the {@spell find familiar} spell can summon an almiraj."
+						"With the DM's permission, the {@spell find familiar|MOD} spell can summon an almiraj."
 					]
 				}
 			],
@@ -872,7 +872,7 @@
 								"Cause a blue gem set into the dagger's pommel to shed bright light in a 20-foot radius and dim light for an additional 20 feet, or make the gem go dark.",
 								"Turn the dagger into a compass that, while resting on your palm, points north.",
 								"Cast {@spell dimension door} from the dagger. Once this property is used, it can't be used again until the next dawn.",
-								"Cast {@spell compulsion} (save {@dc 15}) from the dagger. The range of the spell increases to 90 feet but it targets only spiders that are beasts. Once this property is used, it can't be used again until the next dawn."
+								"Cast {@spell compulsion|MOD} (save {@dc 15}) from the dagger. The range of the spell increases to 90 feet but it targets only spiders that are beasts. Once this property is used, it can't be used again until the next dawn."
 							]
 						}
 					]
@@ -905,7 +905,7 @@
 							"type": "list",
 							"items": [
 								"Artus can expend 1 charge and use the ring to lower the temperature in a 120-foot-radius sphere centered on a point he can see within 300 feet of him. The temperature in that area drops 20 degrees per minute, to a minimum of \u221230 degrees Fahrenheit. Frost and ice begin to form on surfaces once the temperature drops below 32 degrees. This effect is permanent unless Artus uses the ring to end the effect as an action, at which point the temperature in the area returns to normal at a rate of 10 degrees per minute.",
-								"Artus can cast one of the following spells from the ring (spell save {@dc 17}) by expending the necessary number of charges: {@spell Bigby's hand} (2 charges) the hand is made of ice, is immune to cold damage, and deals bludgeoning damage instead of force damage as a clenched fist, {@spell cone of cold} (2 charges), {@spell flesh to stone||flesh to ice} (3 charges); as flesh to stone except that the target turns to solid ice with the density and durability of stone, {@spell ice storm} (2 charges), {@spell Otiluke's freezing sphere} (3 charges), {@spell sleet storm} (1 charge), {@spell spike growth} (1 charge) the spikes are made of ice, or {@spell wall of ice} (2 charges).",
+								"Artus can cast one of the following spells from the ring (spell save {@dc 17}) by expending the necessary number of charges: {@spell Arcane Hand|MOD} (2 charges) the hand is made of ice, is immune to cold damage, and deals bludgeoning damage instead of force damage as a clenched fist, {@spell cone of cold} (2 charges), {@spell flesh to stone||flesh to ice} (3 charges); as flesh to stone except that the target turns to solid ice with the density and durability of stone, {@spell ice storm} (2 charges), {@spell Freezing Sphere|MOD} (3 charges), {@spell sleet storm|MOD} (1 charge), {@spell spike growth} (1 charge) the spikes are made of ice, or {@spell wall of ice|MOD} (2 charges).",
 								"Artus can expend the necessary number of charges and use the ring to create either an inanimate ice object (2 charges) or an animated ice creature (4 charges). The ice object can't have any moving parts, must be able to fit inside a 10-foot cube, and has the density and durability of metal or stone (Artus's choice). The ice creature must be modeled after a beast with a challenge rating of 2 or less. The ice creature has the same statistics as the beast it models, with the following changes: the creature is a construct with vulnerability to fire damage, immunity to cold and poison damage, and immunity to the following conditions: {@condition charmed}, {@condition exhaustion}, {@condition frightened}, {@condition paralyzed}, {@condition petrified}, and {@condition poisoned}. The ice creature obeys only its creator's commands. The object or creature appears in an unoccupied space within 60 feet of Artus. It melts into a pool of normal water after 24 hours or when it drops to 0 hit points. In extreme heat, it loses 5 ({@dice 1d10}) hit points per minute as it melts. Use the guidelines in chapter 8 of the Dungeon Master's Guide to determine the hit points of an inanimate object if they become necessary."
 							]
 						}
@@ -1004,9 +1004,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell faerie fire}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -1673,9 +1673,9 @@
 					],
 					"will": [
 						"{@spell druidcraft}",
-						"{@spell guidance}",
-						"{@spell pass without trace}",
-						"{@spell resistance}"
+						"{@spell guidance|MOD}",
+						"{@spell pass without trace|MOD}",
+						"{@spell resistance|MOD}"
 					],
 					"ability": "wis"
 				}
@@ -2274,7 +2274,7 @@
 				{
 					"name": "Familiar",
 					"entries": [
-						"With the DM's permission, the {@spell find familiar} spell can summon a flying monkey."
+						"With the DM's permission, the {@spell find familiar|MOD} spell can summon a flying monkey."
 					]
 				}
 			],
@@ -3621,7 +3621,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell mage hand}"
 							]
 						},
@@ -3629,8 +3629,8 @@
 							"lower": 1,
 							"slots": 2,
 							"spells": [
-								"{@spell charm person}",
-								"{@spell protection from evil and good}",
+								"{@spell charm person|MOD}",
+								"{@spell protection from extraplanar beings|MOD}",
 								"{@spell unseen servant}"
 							]
 						}
@@ -4091,7 +4091,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -4106,8 +4106,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell fire bolt}",
+								"{@spell grave assault|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell mending}",
 								"{@spell poison spray}"
@@ -4118,7 +4118,7 @@
 							"spells": [
 								"{@spell expeditious retreat}",
 								"{@spell false life}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -4134,28 +4134,28 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell blight}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
 								"{@spell contact other plane}",
-								"{@spell geas}"
+								"{@spell geas|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell create undead}"
+								"{@spell create undead|MOD}"
 							]
 						}
 					},
@@ -5689,10 +5689,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -5708,9 +5708,9 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -5724,7 +5724,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -5738,13 +5738,13 @@
 							"slots": 1,
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate monster}",
+								"{@spell dominate monster|MOD}",
 								"{@spell power word stun}"
 							]
 						},
@@ -5762,7 +5762,7 @@
 				{
 					"name": "Mask",
 					"entries": [
-						"As a bonus action, Valindra can mask her shriveled flesh and appear to be a living elf. This magical illusion lasts until she ends it as a bonus action or until she uses her Frightening Gaze legendary action. The effect also ends if Valindra drops to 30 hit points or fewer, or if {@spell dispel magic} is cast on her."
+						"As a bonus action, Valindra can mask her shriveled flesh and appear to be a living elf. This magical illusion lasts until she ends it as a bonus action or until she uses her Frightening Gaze legendary action. The effect also ends if Valindra drops to 30 hit points or fewer, or if {@spell dispel magic|MOD} is cast on her."
 					]
 				},
 				{
@@ -5964,8 +5964,8 @@
 						"1": {
 							"slots": 2,
 							"spells": [
-								"{@spell comprehend languages}",
-								"{@spell detect magic}",
+								"{@spell comprehend languages|MOD}",
+								"{@spell detect magic|MOD}",
 								"{@spell disguise self}"
 							]
 						}
@@ -6145,7 +6145,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}"
@@ -6154,10 +6154,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell expeditious retreat}",
 								"{@spell feather fall}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -6171,7 +6171,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell lightning bolt}"
 							]
 						},
@@ -6343,8 +6343,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell fire bolt}",
+								"{@spell acid splash|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell ray of frost}"
@@ -6353,7 +6353,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell feather fall}",
 								"{@spell shield}"
 							]
@@ -6368,7 +6368,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -6376,13 +6376,13 @@
 							"slots": 3,
 							"spells": [
 								"{@spell ice storm}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate person}"
+								"{@spell dominate person|MOD}"
 							]
 						}
 					},
@@ -6647,13 +6647,13 @@
 					],
 					"will": [
 						"{@spell animal friendship} (snakes only)",
-						"{@spell eldritch blast} (2 beams)",
+						"{@spell eldritch blast|MOD} (2 beams)",
 						"{@spell minor illusion}",
 						"{@spell poison spray}"
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -6840,18 +6840,18 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell friends}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell mending}",
-								"{@spell message}"
+								"{@spell message|MOD}"
 							]
 						},
 						"1": {
 							"slots": 6,
 							"spells": [
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
 								"{@spell sleep}"
 							]
@@ -6860,13 +6860,13 @@
 							"slots": 4,
 							"spells": [
 								"{@spell detect thoughts}",
-								"{@spell knock}"
+								"{@spell knock|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}",
+								"{@spell clairvoyance|MOD}",
 								"{@spell tongues}"
 							]
 						},
@@ -6874,7 +6874,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell dominate beast}",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -6887,13 +6887,13 @@
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell true seeing}"
+								"{@spell true seeing|MOD}"
 							]
 						},
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell fire storm}"
+								"{@spell fire storm|MOD}"
 							]
 						}
 					},

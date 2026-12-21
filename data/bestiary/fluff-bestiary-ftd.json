@@ -1320,7 +1320,7 @@
 												],
 												[
 													"3",
-													"A {@spell geas} spell forces an ancient dragon turtle to carry a lich's tower."
+													"A {@spell geas|MOD} spell forces an ancient dragon turtle to carry a lich's tower."
 												],
 												[
 													"4",
@@ -2245,7 +2245,7 @@
 												],
 												[
 													"6",
-													"An orphaned deep dragon wyrmling is cared for by a giant constrictor snake that is the recipient of a druid's {@spell awaken} spell."
+													"An orphaned deep dragon wyrmling is cared for by a giant constrictor snake that is the recipient of a druid's {@spell awaken|MOD} spell."
 												]
 											]
 										}
@@ -4536,7 +4536,7 @@
 												],
 												[
 													"3",
-													"A topaz dragon wyrmling has developed a taste for crab meat and persistently hunts a giant crab that always manages to evade the wyrmling. (The crab might have been the recipient of a druid's {@spell awaken} spell.)"
+													"A topaz dragon wyrmling has developed a taste for crab meat and persistently hunts a giant crab that always manages to evade the wyrmling. (The crab might have been the recipient of a druid's {@spell awaken|MOD} spell.)"
 												],
 												[
 													"4",

@@ -53,7 +53,7 @@
 					"will": [
 						"{@spell minor illusion}",
 						{
-							"entry": "{@spell Fire Bolt}",
+							"entry": "{@spell Fire Bolt|MOD}",
 							"hidden": true
 						}
 					],
@@ -175,9 +175,9 @@
 						"You cast one the following cleric spells (spell save {@dc 11}), using Wisdom as the spellcasting ability:"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						{
-							"entry": "{@spell Sacred Flame}",
+							"entry": "{@spell Sacred Flame|MOD}",
 							"hidden": true
 						}
 					],

@@ -80,7 +80,7 @@
 							"{@spell cure wounds}",
 							"{@spell entangle}",
 							"{@spell faerie fire}",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -234,14 +234,14 @@
 					],
 					"will": [
 						"{@spell friends}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell disguise self}"
 						]
 					},
@@ -656,11 +656,11 @@
 						"2e": [
 							"{@spell fog cloud}",
 							"{@spell mage armor}",
-							"{@spell magic missile}",
-							"{@spell spider climb}"
+							"{@spell magic missile|MOD}",
+							"{@spell spider climb|MOD}"
 						],
 						"1e": [
-							"{@spell Bigby's hand}",
+							"{@spell Arcane Hand|MOD}",
 							"{@spell major image}"
 						]
 					},
@@ -816,22 +816,22 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell bestow curse}",
-							"{@spell Bigby's hand}",
+							"{@spell Arcane Hand|MOD}",
 							"{@spell dimension door}",
 							"{@spell mage armor}",
-							"{@spell Otiluke's resilient sphere}",
-							"{@spell thunderwave}"
+							"{@spell Resilient Sphere|MOD}",
+							"{@spell thunderwave|MOD}"
 						],
 						"1e": [
-							"{@spell Evard's black tentacles}",
+							"{@spell Black Tentacles|MOD}",
 							"{@spell finger of death}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",

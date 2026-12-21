@@ -1119,8 +1119,8 @@
 								"{@spell fear}"
 							],
 							"1e": [
-								"{@spell fire storm}",
-								"{@spell mass suggestion}"
+								"{@spell fire storm|MOD}",
+								"{@spell mass suggestion|MOD}"
 							]
 						}
 					}
@@ -1573,7 +1573,7 @@
 					"_": {
 						"mode": "addSpells",
 						"will": [
-							"{@spell polymorph} (self only)"
+							"{@spell polymorph|MOD} (self only)"
 						]
 					}
 				}
@@ -1848,7 +1848,7 @@
 						"The pari casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"2e": [
@@ -2082,7 +2082,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell greater restoration}"
+							"{@spell greater restoration|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2350,7 +2350,7 @@
 				{
 					"name": "Enthralled Lure (1/Day)",
 					"entries": [
-						"The soul shaker can cast the {@spell geas} spell, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 12})."
+						"The soul shaker can cast the {@spell geas|MOD} spell, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 12})."
 					]
 				},
 				{

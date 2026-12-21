@@ -221,7 +221,7 @@
 					],
 					"will": [
 						"{@spell druidcraft}",
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell purify food and drink}"
 					],
 					"daily": {
@@ -230,7 +230,7 @@
 						],
 						"2e": [
 							"{@spell entangle}",
-							"{@spell goodberry}"
+							"{@spell goodberry|MOD}"
 						]
 					},
 					"ability": "cha",

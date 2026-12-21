@@ -364,7 +364,7 @@
 							"type": "entries",
 							"name": "Spirit Whispers",
 							"entries": [
-								"You learn the {@spell message} cantrip if you don't already know it, and require no components to cast it. When you cast the spell, the messages are delivered by one of your whispering spirits rather than you or the target's voice. Your spellcasting ability for this spell is Intelligence, Wisdom, or Charisma (your choice when you gain this Dark Gift)."
+								"You learn the {@spell message|MOD} cantrip if you don't already know it, and require no components to cast it. When you cast the spell, the messages are delivered by one of your whispering spirits rather than you or the target's voice. Your spellcasting ability for this spell is Intelligence, Wisdom, or Charisma (your choice when you gain this Dark Gift)."
 							]
 						},
 						{
@@ -405,7 +405,7 @@
 										],
 										[
 											"4",
-											"Within the next 10 minutes, you can ask your spirits about the results of a specific course of action that you plan to take within the next 30 minutes. You can receive an omen as if you had cast the {@spell augury} spell. The omen manifests as whisperings from your spirits perceptible only to you."
+											"Within the next 10 minutes, you can ask your spirits about the results of a specific course of action that you plan to take within the next 30 minutes. You can receive an omen as if you had cast the {@spell augury|MOD} spell. The omen manifests as whisperings from your spirits perceptible only to you."
 										]
 									]
 								}
@@ -547,7 +547,7 @@
 							"name": "Enlightened Protection",
 							"page": 12,
 							"entries": [
-								"You can cast {@spell protection from evil and good} with this trait, targeting only yourself and requiring no material components. Once you do so, you can't cast it in this way again until you finish a long rest. Wisdom is your spellcasting ability for this trait."
+								"You can cast {@spell protection from extraplanar beings|MOD} with this trait, targeting only yourself and requiring no material components. Once you do so, you can't cast it in this way again until you finish a long rest. Wisdom is your spellcasting ability for this trait."
 							]
 						},
 						{
@@ -565,7 +565,7 @@
 					"page": 12,
 					"entries": [
 						"{@i 5th-level Iconoclast trait}",
-						"You can cast {@spell dispel magic} with this trait. Once you do so, you can't cast it in this way again until you finish a long rest."
+						"You can cast {@spell dispel magic|MOD} with this trait. Once you do so, you can't cast it in this way again until you finish a long rest."
 					]
 				},
 				{
@@ -575,7 +575,7 @@
 					"entries": [
 						"{@i 11th-level Iconoclast trait}",
 						"You can cast {@spell dispel evil and good} with this trait, requiring no material components. Once you do so, you can't cast it in this way again until you finish a long rest.",
-						"In addition, when you cast {@spell dispel magic} using your Iconoclast Hero trait, you cast it as a 4th-level spell."
+						"In addition, when you cast {@spell dispel magic|MOD} using your Iconoclast Hero trait, you cast it as a 4th-level spell."
 					]
 				},
 				{
@@ -585,7 +585,7 @@
 					"entries": [
 						"{@i 17th-level Iconoclast trait}",
 						"You can cast {@spell antimagic field} with this trait, requiring no material components. Once you do so, you can't cast it in this way again until you finish a long rest.",
-						"In addition, when you cast {@spell dispel magic} using your Iconoclast Hero trait, you cast it as a 5th-level spell.",
+						"In addition, when you cast {@spell dispel magic|MOD} using your Iconoclast Hero trait, you cast it as a 5th-level spell.",
 						{
 							"type": "table",
 							"caption": "Iconoclast Characteristics",
@@ -1121,7 +1121,7 @@
 					"page": 16,
 					"entries": [
 						"{@i Piety 3+ Oracle trait}",
-						"You can cast {@spell augury} as a ritual with this trait. Once you do so, you can't cast it in this way again until you finish a long rest."
+						"You can cast {@spell augury|MOD} as a ritual with this trait. Once you do so, you can't cast it in this way again until you finish a long rest."
 					]
 				},
 				{
@@ -1130,7 +1130,7 @@
 					"page": 16,
 					"entries": [
 						"{@i Piety 10+ Oracle trait}",
-						"You can cast {@spell divination} as a ritual with this trait. Once you do so, you can't cast it in this way again until you finish a long rest."
+						"You can cast {@spell divination|MOD} as a ritual with this trait. Once you do so, you can't cast it in this way again until you finish a long rest."
 					]
 				},
 				{
@@ -1348,7 +1348,7 @@
 				"CS"
 			],
 			"entries": [
-				"I died and was brought back to life by a friendly human druid using the {@spell reincarnate} spell. I have no idea what became of the druid, whose name I don't know. I retain the memories of my previous life, some or all of which was spent in Icewind Dale. (Roll on the table in the spell's description to determine your character's previous race, or choose a race from the table that you like, then flesh out the story of your previous life.)"
+				"I died and was brought back to life by a friendly human druid using the {@spell reincarnate|MOD} spell. I have no idea what became of the druid, whose name I don't know. I retain the memories of my previous life, some or all of which was spent in Icewind Dale. (Roll on the table in the spell's description to determine your character's previous race, or choose a race from the table that you like, then flesh out the story of your previous life.)"
 			]
 		},
 		{
@@ -1874,7 +1874,7 @@
 							"type": "entries",
 							"name": "Dread Presence",
 							"entries": [
-								"You have disadvantage on Charisma ({@skill Deception}), Charisma ({@skill Performance}), and Charisma ({@skill Persuasion}) checks made against creatures that can see the watchers, and you have disadvantage on saving throws made against the {@spell scrying} spell.",
+								"You have disadvantage on Charisma ({@skill Deception}), Charisma ({@skill Performance}), and Charisma ({@skill Persuasion}) checks made against creatures that can see the watchers, and you have disadvantage on saving throws made against the {@spell scrying|MOD} spell.",
 								"You can temporarily disperse or hide the watchers with some effort. With 1 minute of work and a successful {@dc 15} Charisma ({@skill Animal Handling}) check, you can suppress your Borrowed Eyes and Dread Presence for 1 hour. Once you successfully suppress these features, you can't do so again until you finish a long rest."
 							]
 						}

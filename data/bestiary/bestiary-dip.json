@@ -84,13 +84,13 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell thunderwave} ({@damage 2d8} damage)"
+							"{@spell thunderwave|MOD} ({@damage 2d8} damage)"
 						],
 						"1e": [
-							"{@spell augury}",
+							"{@spell augury|MOD}",
 							"{@spell bless}",
 							"{@spell lightning bolt} ({@damage 8d6} damage)",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -550,9 +550,9 @@
 						"1": {
 							"slots": 3,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile} (see \"Actions\" below)",
+								"{@spell magic missile|MOD} (see \"Actions\" below)",
 								"{@spell shield}"
 							]
 						}

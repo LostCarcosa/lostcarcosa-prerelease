@@ -192,7 +192,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell dispel magic}"
+							"{@spell dispel magic|MOD}"
 						],
 						"2e": [
 							"{@spell aid}",
@@ -254,7 +254,7 @@
 				{
 					"name": "Void",
 					"entries": [
-						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands, plus 7 ({@damage 2d6}) necrotic damage. A creature reduced to 0 hit points from damage dealt by the sword Void dies and can't be revived by any means short of a {@spell wish} spell."
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands, plus 7 ({@damage 2d6}) necrotic damage. A creature reduced to 0 hit points from damage dealt by the sword Void dies and can't be revived by any means short of a {@spell wish|MOD} spell."
 					]
 				},
 				{
@@ -410,19 +410,19 @@
 					"will": [
 						"{@spell animate dead}",
 						"{@spell darkness}",
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell dispel evil and good}",
-						"{@spell hallow}",
+						"{@spell hallow|MOD}",
 						"{@spell hold monster}",
-						"{@spell suggestion}",
+						"{@spell suggestion|MOD}",
 						"{@spell teleport}",
-						"{@spell true seeing}"
+						"{@spell true seeing|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell symbol} (pain or insanity)",
-							"{@spell wish}"
+							"{@spell symbol|MOD} (pain or insanity)",
+							"{@spell wish|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -489,7 +489,7 @@
 				{
 					"name": "Heart of Pestilence {@recharge 5}",
 					"entries": [
-						"Baalzebul channels pestilence into his body, sickening creatures within 50 feet that can see him. Sickened creatures must make a {@dc 21} Charisma saving throw, followed by a {@dc 21} Constitution saving throw. Failing the Charisma save makes a creature have the {@condition frightened} condition, while failing the Constitution save makes a creature weak. While weakened, a creature deals half damage on melee attacks. Both effects last for 1 minute or until a {@spell greater restoration} spell or similar is cast."
+						"Baalzebul channels pestilence into his body, sickening creatures within 50 feet that can see him. Sickened creatures must make a {@dc 21} Charisma saving throw, followed by a {@dc 21} Constitution saving throw. Failing the Charisma save makes a creature have the {@condition frightened} condition, while failing the Constitution save makes a creature weak. While weakened, a creature deals half damage on melee attacks. Both effects last for 1 minute or until a {@spell greater restoration|MOD} spell or similar is cast."
 					]
 				}
 			],
@@ -882,13 +882,13 @@
 				{
 					"name": "Claw",
 					"entries": [
-						"{@atk mw} {@hit 16} to hit, reach 5 ft., one target. {@h}22 ({@damage 3d8 + 9}) slashing damage plus 7 ({@damage 2d6}) necrotic damage. If the target is a creature, it must succeed on a {@dc 21} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the {@spell greater restoration} spell or other magic."
+						"{@atk mw} {@hit 16} to hit, reach 5 ft., one target. {@h}22 ({@damage 3d8 + 9}) slashing damage plus 7 ({@damage 2d6}) necrotic damage. If the target is a creature, it must succeed on a {@dc 21} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the {@spell greater restoration|MOD} spell or other magic."
 					]
 				},
 				{
 					"name": "Bite",
 					"entries": [
-						"{@atk mw} {@hit 16} to hit, reach 5 ft., one target. {@h}25 ({@damage 3d10 + 9}) piercing damage plus 7 ({@damage 2d6}) necrotic damage. If the target is a creature, it must succeed on a {@dc 21} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the {@spell greater restoration} spell or other magic. Large or smaller creatures damaged by this attack are {@condition grappled} (escape {@dc 20}) and the ravager can't make another Bite attack until this grapple ends."
+						"{@atk mw} {@hit 16} to hit, reach 5 ft., one target. {@h}25 ({@damage 3d10 + 9}) piercing damage plus 7 ({@damage 2d6}) necrotic damage. If the target is a creature, it must succeed on a {@dc 21} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the {@spell greater restoration|MOD} spell or other magic. Large or smaller creatures damaged by this attack are {@condition grappled} (escape {@dc 20}) and the ravager can't make another Bite attack until this grapple ends."
 					]
 				},
 				{
@@ -1078,7 +1078,7 @@
 				{
 					"name": "Claw",
 					"entries": [
-						"{@atk mw} {@hit 13} to hit, reach 5 ft., one target. {@h}16 ({@damage 2d8 + 7}) slashing damage plus 3 ({@damage 1d6}) necrotic damage. If the target is a creature, it must succeed on a {@dc 19} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the {@spell greater restoration} spell or other magic."
+						"{@atk mw} {@hit 13} to hit, reach 5 ft., one target. {@h}16 ({@damage 2d8 + 7}) slashing damage plus 3 ({@damage 1d6}) necrotic damage. If the target is a creature, it must succeed on a {@dc 19} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the {@spell greater restoration|MOD} spell or other magic."
 					]
 				}
 			],
@@ -1432,10 +1432,10 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell cordon of arrows}",
+							"{@spell cordon of arrows|MOD}",
 							"{@spell illuminate|MOD}",
 							"{@spell lesser restoration}",
-							"{@spell nondetection}"
+							"{@spell nondetection|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -1604,20 +1604,20 @@
 						"Doc Watson casts one of the following spells using Intelligence as his spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell identify}",
+						"{@spell detect magic|MOD}",
+						"{@spell identify|MOD}",
 						"{@spell mage armor}",
-						"{@spell Rary's telepathic bond}"
+						"{@spell Telepathic Bond|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell clairvoyance}",
+							"{@spell clairvoyance|MOD}",
 							"{@spell locate object}",
-							"{@spell scrying}"
+							"{@spell scrying|MOD}"
 						],
 						"1e": [
 							"{@spell foresight}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "int",
@@ -1764,13 +1764,13 @@
 					],
 					"will": [
 						"{@spell ice storm}",
-						"{@spell sleet storm}",
-						"{@spell wall of ice}"
+						"{@spell sleet storm|MOD}",
+						"{@spell wall of ice|MOD}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell cone of cold}",
-							"{@spell otiluke's freezing sphere} (45 ({@damage 13d6}) damage)"
+							"{@spell freezing sphere|MOD} (45 ({@damage 13d6}) damage)"
 						]
 					},
 					"ability": "cha",
@@ -1977,9 +1977,9 @@
 					"will": [
 						"{@spell alter self}",
 						"{@spell disguise self}",
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell major image}",
-						"{@spell vicious mockery}"
+						"{@spell vicious mockery|MOD}"
 					],
 					"daily": {
 						"2e": [
@@ -2156,7 +2156,7 @@
 					"will": [
 						"{@spell alter self}",
 						"{@spell blade ward}",
-						"{@spell chill touch}",
+						"{@spell grave assault|MOD}",
 						"{@spell disguise self}",
 						"{@spell false life}",
 						"{@spell invisibility}",
@@ -2174,14 +2174,14 @@
 							"{@spell hypnotic pattern}",
 							"{@spell major image}",
 							"{@spell mirror image}",
-							"{@spell mislead}",
-							"{@spell sleet storm}"
+							"{@spell mislead|MOD}",
+							"{@spell sleet storm|MOD}"
 						],
 						"1e": [
 							"{@spell dream}",
 							"{@spell feeblemind}",
-							"{@spell mass suggestion}",
-							"{@spell project image}"
+							"{@spell mass suggestion|MOD}",
+							"{@spell project image|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2476,7 +2476,7 @@
 						],
 						"1e": [
 							"{@spell mirror image}",
-							"{@spell mislead}"
+							"{@spell mislead|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2632,16 +2632,16 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell contingency}",
-							"{@spell counterspell}",
-							"{@spell dispel magic}",
-							"{@spell fireball}",
+							"{@spell contingency|MOD}",
+							"{@spell counterspell|MOD}",
+							"{@spell dispel magic|MOD}",
+							"{@spell fireball|MOD}",
 							"{@spell simulacrum}",
-							"{@spell scrying}"
+							"{@spell scrying|MOD}"
 						],
 						"1e": [
-							"{@spell clone}",
-							"{@spell maze}",
+							"{@spell clone|MOD}",
+							"{@spell maze|MOD}",
 							"{@spell meteor swarm}",
 							"{@spell teleport}"
 						]
@@ -2662,7 +2662,7 @@
 				{
 					"name": "Contingency",
 					"entries": [
-						"If Edwin has the {@condition incapacitated}, {@condition paralyzed}, or {@condition stunned} condition, a {@spell contingency} spell triggers, casting {@spell dispel magic} at 6th level, targeting Edwin. He also has a body created by the {@spell clone} spell stored in a cavern one mile beneath the city of Baldur's Gate."
+						"If Edwin has the {@condition incapacitated}, {@condition paralyzed}, or {@condition stunned} condition, a {@spell contingency|MOD} spell triggers, casting {@spell dispel magic|MOD} at 6th level, targeting Edwin. He also has a body created by the {@spell clone|MOD} spell stored in a cavern one mile beneath the city of Baldur's Gate."
 					]
 				},
 				{
@@ -2830,11 +2830,11 @@
 						"Eo casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 17}, {@hit 9} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell light}",
 						"{@spell mage hand}",
-						"{@spell magic missile}",
+						"{@spell magic missile|MOD}",
 						"{@spell prestidigitation}",
 						"{@spell shield}",
 						"{@spell shocking grasp}"
@@ -2842,9 +2842,9 @@
 					"daily": {
 						"2e": [
 							"{@spell banishment}",
-							"{@spell counterspell}",
-							"{@spell dominate person}",
-							"{@spell fireball}",
+							"{@spell counterspell|MOD}",
+							"{@spell dominate person|MOD}",
+							"{@spell fireball|MOD}",
 							"{@spell lightning bolt}",
 							"{@spell mirror image}",
 							"{@spell misty step}"
@@ -2854,7 +2854,7 @@
 							"{@spell finger of death}",
 							"{@spell power word stun}",
 							"{@spell teleport}",
-							"{@spell wish}*"
+							"{@spell wish|MOD}*"
 						]
 					},
 					"footerEntries": [
@@ -2888,7 +2888,7 @@
 				{
 					"name": "Discharge (1/Day)",
 					"entries": [
-						"Eo emits a thin green ray at a creature within 60 feet. The target must make a {@dc 17} Dexterity saving throw. On a failed save the target takes 89 ({@damage 14d6 + 40}) force damage. If this damage reduces the target to 0 hit points, it is disintegrated. A disintegrated creature and everything it is wearing and carrying, except magic items, are reduced to a pile of fine gray dust. The creature can be restored to life only by means of a true resurrection or a {@spell wish} spell."
+						"Eo emits a thin green ray at a creature within 60 feet. The target must make a {@dc 17} Dexterity saving throw. On a failed save the target takes 89 ({@damage 14d6 + 40}) force damage. If this damage reduces the target to 0 hit points, it is disintegrated. A disintegrated creature and everything it is wearing and carrying, except magic items, are reduced to a pile of fine gray dust. The creature can be restored to life only by means of a true resurrection or a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -2961,7 +2961,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -3011,9 +3011,9 @@
 					"daily": {
 						"2e": [
 							"{@spell entangle}",
-							"{@spell locate creature}",
+							"{@spell locate creature|MOD}",
 							"{@spell speak with animals}",
-							"{@spell stoneskin}",
+							"{@spell stoneskin|MOD}",
 							"{@spell tree stride}",
 							"{@spell water breathing}"
 						],
@@ -3035,11 +3035,11 @@
 							"type": "list",
 							"style": "list-hang-notitle",
 							"items": [
-								"0 charges: {@spell pass without trace}",
+								"0 charges: {@spell pass without trace|MOD}",
 								"1 charge each: {@spell animal friendship}, {@spell speak with animals}",
-								"2 charges each: {@spell barkskin}, {@spell locate animals or plants}",
+								"2 charges each: {@spell barkskin|MOD}, {@spell locate animals or plants}",
 								"3 charges: {@spell speak with plants}",
-								"5 charges: {@spell awaken}",
+								"5 charges: {@spell awaken|MOD}",
 								"6 charges: {@spell wall of thorns}"
 							]
 						}
@@ -3350,7 +3350,7 @@
 						"Flimp casts one of the following spells using Intelligence as his spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -3362,7 +3362,7 @@
 						],
 						"1e": [
 							"{@spell blink}",
-							"{@spell elemental weapon}",
+							"{@spell elemental weapon|MOD}",
 							"{@spell fire shield}"
 						]
 					},
@@ -3577,7 +3577,7 @@
 				13,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -3618,9 +3618,9 @@
 							"{@spell entangle}"
 						],
 						"1e": [
-							"{@spell barkskin}",
-							"{@spell grasping vine}",
-							"{@spell pass without trace}"
+							"{@spell barkskin|MOD}",
+							"{@spell grasping vine|MOD}",
+							"{@spell pass without trace|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -3865,7 +3865,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -3910,7 +3910,7 @@
 						"Jaheira casts ones of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell barkskin}",
+						"{@spell barkskin|MOD}",
 						"{@spell druidcraft}",
 						"{@spell poison spray}",
 						"{@spell produce flame}",
@@ -3925,8 +3925,8 @@
 						],
 						"1e": [
 							"{@spell heal}",
-							"{@spell heroes' feast}",
-							"{@spell stoneskin}"
+							"{@spell heroes' feast|MOD}",
+							"{@spell stoneskin|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -4108,10 +4108,10 @@
 					],
 					"will": [
 						"{@spell Melf's acid arrow}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell invisibility}",
-						"{@spell magic missile}",
+						"{@spell magic missile|MOD}",
 						"{@spell mage hand}",
 						"{@spell mirror image}",
 						"{@spell prestidigitation}",
@@ -4122,17 +4122,17 @@
 						"2e": [
 							"{@spell animate dead}",
 							"{@spell dimension door}",
-							"{@spell dispel magic}",
-							"{@spell fireball}",
-							"{@spell scrying}"
+							"{@spell dispel magic|MOD}",
+							"{@spell fireball|MOD}",
+							"{@spell scrying|MOD}"
 						],
 						"1e": [
 							"{@spell disintegrate}",
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell finger of death}",
 							"{@spell power word kill}",
 							"{@spell power word stun}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4503,16 +4503,16 @@
 						"The kelubar casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell clairvoyance}",
-						"{@spell detect magic}",
+						"{@spell clairvoyance|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell fear}",
 						"{@spell invisibility} (self only)",
-						"{@spell spider climb}",
+						"{@spell spider climb|MOD}",
 						"{@spell tongues}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fog cloud}"
 						]
 					},
@@ -4855,18 +4855,18 @@
 					],
 					"will": [
 						"{@spell blade ward}",
-						"{@spell eldritch blast}",
-						"{@spell message}"
+						"{@spell eldritch blast|MOD}",
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell bane}",
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell illuminate|MOD}",
 							"{@spell faerie fire}",
 							"{@spell fear}",
 							"{@spell misty step}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -5054,26 +5054,26 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
-						"{@spell geas} (duration 1 year)",
-						"{@spell greater restoration}",
-						"{@spell hallow}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
+						"{@spell geas|MOD} (duration 1 year)",
+						"{@spell greater restoration|MOD}",
+						"{@spell hallow|MOD}",
 						"{@spell hold monster}",
-						"{@spell locate creature}",
+						"{@spell locate creature|MOD}",
 						"{@spell locate object}",
 						"{@spell major image}",
-						"{@spell resurrection}",
-						"{@spell scrying}",
-						"{@spell suggestion}",
+						"{@spell resurrection|MOD}",
+						"{@spell scrying|MOD}",
+						"{@spell suggestion|MOD}",
 						"{@spell wall of fire}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell meteor swarm}",
-							"{@spell symbol}",
-							"{@spell wish}"
+							"{@spell symbol|MOD}",
+							"{@spell wish|MOD}"
 						]
 					},
 					"ability": "int",
@@ -5927,10 +5927,10 @@
 					"will": [
 						"{@spell astral projection}",
 						"{@spell blight}",
-						"{@spell charm person}",
-						"{@spell detect evil and good}",
-						"{@spell dispel magic}",
-						"{@spell hallow}",
+						"{@spell charm person|MOD}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell dispel magic|MOD}",
+						"{@spell hallow|MOD}",
 						"{@spell insect plague}",
 						"{@spell telekinesis}",
 						"{@spell teleport}",
@@ -5938,12 +5938,12 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell wish}"
+							"{@spell wish|MOD}"
 						],
 						"2e": [
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell hypnotic pattern}",
-							"{@spell plane shift} (only itself and willing creatures)"
+							"{@spell plane shift|MOD} (only itself and willing creatures)"
 						]
 					},
 					"ability": "cha",
@@ -6006,7 +6006,7 @@
 				{
 					"name": "Dispel",
 					"entries": [
-						"Pazuzu casts {@spell dispel magic}, automatically dispelling any spell of 6th level or lower on the target."
+						"Pazuzu casts {@spell dispel magic|MOD}, automatically dispelling any spell of 6th level or lower on the target."
 					]
 				},
 				{
@@ -6168,21 +6168,21 @@
 						"Pelyious casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 15}, {@hit 7} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell fire bolt}",
+						"{@spell fire bolt|MOD}",
 						"{@spell light}",
 						"{@spell mage hand}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell mage armor}",
 							"{@spell shield}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
 							"{@spell cone of cold}",
-							"{@spell counterspell}",
+							"{@spell counterspell|MOD}",
 							"{@spell fly}",
 							"{@spell greater invisibility}"
 						]
@@ -6377,20 +6377,20 @@
 						"2e": [
 							"{@spell crown of madness}",
 							"{@spell detect thoughts}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell fear}",
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell phantasmal force}",
-							"{@spell magic missile}",
+							"{@spell magic missile|MOD}",
 							"{@spell shield}"
 						],
 						"1e": [
 							"{@spell chain lightning}",
 							"{@spell confusion}",
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell greater invisibility}",
 							"{@spell hold monster}",
-							"{@spell mass suggestion}",
+							"{@spell mass suggestion|MOD}",
 							"{@spell prismatic spray}",
 							"{@spell reverse gravity}"
 						]
@@ -6579,19 +6579,19 @@
 						"Saemon casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell fire bolt}",
+						"{@spell fire bolt|MOD}",
 						"{@spell light}",
 						"{@spell mage hand}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell counterspell}",
-							"{@spell detect magic}",
+							"{@spell counterspell|MOD}",
+							"{@spell detect magic|MOD}",
 							"{@spell mage armor}",
-							"{@spell magic missile}",
+							"{@spell magic missile|MOD}",
 							"{@spell misty step}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
 							"{@spell fly}",
@@ -6649,7 +6649,7 @@
 				{
 					"name": "Animate Objects (Costs 3 Actions)",
 					"entries": [
-						"Saemon casts {@spell animate objects}, targeting up to 10 handaxes he has thrown at enemies. If there are not 10 handaxes available, then he provides the remaining handaxes from his {@item quiver of Ehlonna}. Handaxes are Tiny objects."
+						"Saemon casts {@spell animate objects|MOD}, targeting up to 10 handaxes he has thrown at enemies. If there are not 10 handaxes available, then he provides the remaining handaxes from his {@item quiver of Ehlonna}. Handaxes are Tiny objects."
 					]
 				}
 			],
@@ -6770,17 +6770,17 @@
 						"Sarevok casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell resistance}",
-						"{@spell sacred flame}",
+						"{@spell resistance|MOD}",
+						"{@spell sacred flame|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell animate dead}",
 							"{@spell command}",
-							"{@spell contagion}",
-							"{@spell dispel magic}",
-							"{@spell divination}",
+							"{@spell contagion|MOD}",
+							"{@spell dispel magic|MOD}",
+							"{@spell divination|MOD}",
 							"{@spell harm}",
 							"{@spell hold person}",
 							"{@spell silence}"
@@ -6800,7 +6800,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"If Sarevok is killed he gains a new body in 24 hours, regaining all his hit points and becoming active again. The new body appears on the altar of the temple of Bhaal beneath Baldur's Gate. This ability ceases to function if a cleric of good alignment casts {@spell Hallow} on the altar in the temple of Bhaal."
+						"If Sarevok is killed he gains a new body in 24 hours, regaining all his hit points and becoming active again. The new body appears on the altar of the temple of Bhaal beneath Baldur's Gate. This ability ceases to function if a cleric of good alignment casts {@spell Hallow|MOD} on the altar in the temple of Bhaal."
 					]
 				}
 			],
@@ -6834,7 +6834,7 @@
 				{
 					"name": "Unholy Flame",
 					"entries": [
-						"Sarevok casts {@spell sacred flame}."
+						"Sarevok casts {@spell sacred flame|MOD}."
 					]
 				},
 				{
@@ -6982,18 +6982,18 @@
 						"The shator casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell clairvoyance}",
-						"{@spell detect magic}",
+						"{@spell clairvoyance|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell fear}",
 						"{@spell invisibility} (self only)",
-						"{@spell spider climb}",
+						"{@spell spider climb|MOD}",
 						"{@spell tongues}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell cloudkill}",
-							"{@spell dispel magic}",
-							"{@spell plane shift}",
+							"{@spell dispel magic|MOD}",
+							"{@spell plane shift|MOD}",
 							"{@spell Tasha's hideous laughter}"
 						]
 					},
@@ -7216,7 +7216,7 @@
 				{
 					"name": "Sirene's Song (2/Day)",
 					"entries": [
-						"The sirene casts {@spell suggestion} with a range of 1 mile that affects all creatures of the sirene's choosing in range. Each target has disadvantage on the saving throw."
+						"The sirene casts {@spell suggestion|MOD} with a range of 1 mile that affects all creatures of the sirene's choosing in range. Each target has disadvantage on the saving throw."
 					]
 				}
 			],
@@ -7620,14 +7620,14 @@
 						"Ssendam casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
 					],
 					"will": [
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell fear}",
 						"{@spell fly}",
-						"{@spell mass suggestion}",
-						"{@spell plane shift}"
+						"{@spell mass suggestion|MOD}",
+						"{@spell plane shift|MOD}"
 					],
 					"daily": {
 						"2e": [
@@ -7867,7 +7867,7 @@
 						"Suldil casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell light}",
 						"{@spell mage hand}"
 					],
@@ -7876,7 +7876,7 @@
 							"{@spell disintegrate}"
 						],
 						"2e": [
-							"{@spell counterspell}",
+							"{@spell counterspell|MOD}",
 							"{@spell shield}"
 						]
 					},
@@ -8741,14 +8741,14 @@
 					"daily": {
 						"2e": [
 							"{@spell cure wounds}",
-							"{@spell death ward}",
+							"{@spell death ward|MOD}",
 							"{@spell lesser restoration}"
 						],
 						"1e": [
 							"{@spell darkness}",
 							"{@spell divine word}",
 							"{@spell faerie fire}",
-							"{@spell holy aura}"
+							"{@spell holy aura|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -8922,8 +8922,8 @@
 						"1e": [
 							"{@spell banishment}",
 							"{@spell blinding smite}",
-							"{@spell death ward}",
-							"{@spell revivify}"
+							"{@spell death ward|MOD}",
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -9106,7 +9106,7 @@
 				{
 					"name": "Lethargic Song (Humanoid form only)",
 					"entries": [
-						"The wolfwere plays a magical melody on an instrument. Every Humanoid within 200 feet of the wolfwere that hears the melody must succeed on a {@dc 13} Wisdom saving throw or be slowed for 10 minutes, as if the {@spell slow} spell has been cast on them. A creature can repeat the saving throw at the end of each of its turns. If a creature's saving throw is successful, the effect ends on it. A target that successfully saves is immune to this wolfwere's melody for the next 24 hours."
+						"The wolfwere plays a magical melody on an instrument. Every Humanoid within 200 feet of the wolfwere that hears the melody must succeed on a {@dc 13} Wisdom saving throw or be slowed for 10 minutes, as if the {@spell slow|MOD} spell has been cast on them. A creature can repeat the saving throw at the end of each of its turns. If a creature's saving throw is successful, the effect ends on it. A target that successfully saves is immune to this wolfwere's melody for the next 24 hours."
 					]
 				},
 				{
@@ -9249,7 +9249,7 @@
 				{
 					"name": "Lethargic Song (Humanoid form only)",
 					"entries": [
-						"The wolfwere plays a magical melody on an instrument. Every Humanoid within 200 feet of the wolfwere that hears the melody must succeed on a {@dc 16} Wisdom saving throw or be slowed for 10 minutes, as if the {@spell slow} spell has been cast on them. A creature can repeat the saving throw at the end of each of its turns. If a creature's saving throw is successful, the effect ends on it. A target that successfully saves is immune to this wolfwere's melody for the next 24 hours."
+						"The wolfwere plays a magical melody on an instrument. Every Humanoid within 200 feet of the wolfwere that hears the melody must succeed on a {@dc 16} Wisdom saving throw or be slowed for 10 minutes, as if the {@spell slow|MOD} spell has been cast on them. A creature can repeat the saving throw at the end of each of its turns. If a creature's saving throw is successful, the effect ends on it. A target that successfully saves is immune to this wolfwere's melody for the next 24 hours."
 					]
 				},
 				{
@@ -9356,7 +9356,7 @@
 						"Xan casts one of the following spells using Intelligence as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell acid splash}",
+						"{@spell acid splash|MOD}",
 						"{@spell light}",
 						"{@spell mage armor}",
 						"{@spell mage hand}",
@@ -9364,14 +9364,14 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell Tasha's hideous laughter}",
 							"{@spell misty step}",
 							"{@spell shield}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
-							"{@spell counterspell}",
+							"{@spell counterspell|MOD}",
 							"{@spell fly}",
 							"{@spell greater invisibility}",
 							"{@spell hold person}"
@@ -9539,8 +9539,8 @@
 						"Xzar casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 17}, {@hit 9} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell acid splash}",
-						"{@spell fire bolt}",
+						"{@spell acid splash|MOD}",
+						"{@spell fire bolt|MOD}",
 						"{@spell mage hand}"
 					],
 					"daily": {
@@ -9551,11 +9551,11 @@
 							"{@spell mage armor}",
 							"{@spell ray of enfeeblement}*",
 							"{@spell ray of sickness}*",
-							"{@spell scrying}",
+							"{@spell scrying|MOD}",
 							"{@spell vampiric touch}*"
 						],
 						"1e": [
-							"{@spell abi-dalzim's horrid wilting|XGE}*",
+							"{@spell horrid wilting|MOD}*",
 							"{@spell finger of death}*"
 						]
 					},
@@ -9591,7 +9591,7 @@
 				{
 					"name": "No Soul",
 					"entries": [
-						"Since Xzar doesn't have a soul, resurrection magic is able to work upon him no matter how much time has passed. For example, the {@spell revivify} spell would work on Xzar even a week after he died. However, spells like true resurrection and wish are unable to bring Xzar back to life if no body exists."
+						"Since Xzar doesn't have a soul, resurrection magic is able to work upon him no matter how much time has passed. For example, the {@spell revivify|MOD} spell would work on Xzar even a week after he died. However, spells like true resurrection and wish are unable to bring Xzar back to life if no body exists."
 					]
 				}
 			],

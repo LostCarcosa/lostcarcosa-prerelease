@@ -85,7 +85,7 @@
 					"will": [
 						"{@spell alter self}",
 						"{@spell false life}",
-						"{@spell levitate} (self only)",
+						"{@spell levitate|MOD} (self only)",
 						"{@spell mage armor} (self only)",
 						"{@spell silent image}"
 					],
@@ -93,7 +93,7 @@
 						"1e": [
 							"{@spell feeblemind}",
 							"{@spell finger of death}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -107,8 +107,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast}",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
@@ -125,11 +125,11 @@
 								"{@spell burning hands}",
 								"{@spell cloudkill}",
 								"{@spell flame strike}",
-								"{@spell magic circle}",
+								"{@spell magic circle|MOD}",
 								"{@spell scorching ray}",
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell stinking cloud}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						}
 					},

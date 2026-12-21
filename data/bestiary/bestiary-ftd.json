@@ -92,9 +92,9 @@
 						"1e": [
 							"{@spell blink}",
 							"{@spell control water}",
-							"{@spell dispel magic}",
-							"{@spell protection from evil and good}",
-							"{@spell sending}"
+							"{@spell dispel magic|MOD}",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -396,12 +396,12 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell command}",
-							"{@spell divination}",
+							"{@spell divination|MOD}",
 							"{@spell hypnotic pattern}",
 							"{@spell lesser restoration}"
 						]
@@ -1000,7 +1000,7 @@
 					"daily": {
 						"1e": [
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell invisibility}",
 							"{@spell major image}"
 						]
@@ -1309,7 +1309,7 @@
 						"1e": [
 							"{@spell calm emotions}",
 							"{@spell invisibility}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2251,8 +2251,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell protection from evil and good}",
-							"{@spell Tenser's floating disk}",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell Floating Disk|MOD}",
 							"{@spell unseen servant}"
 						]
 					},
@@ -2479,11 +2479,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell forcecage}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell reverse gravity}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2803,12 +2803,12 @@
 						"1e": [
 							"{@spell blink}",
 							"{@spell control water}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell freedom of movement}",
 							"{@spell globe of invulnerability}",
-							"{@spell plane shift}",
-							"{@spell protection from evil and good}",
-							"{@spell sending}"
+							"{@spell plane shift|MOD}",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -3111,13 +3111,13 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell command}",
-							"{@spell divination}",
-							"{@spell greater restoration}",
+							"{@spell divination|MOD}",
+							"{@spell greater restoration|MOD}",
 							"{@spell hypnotic pattern}",
 							"{@spell invisibility}"
 						]
@@ -4002,10 +4002,10 @@
 					"daily": {
 						"1e": [
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell etherealness}",
 							"{@spell major image}",
-							"{@spell mislead}"
+							"{@spell mislead|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4312,9 +4312,9 @@
 					"daily": {
 						"2e": [
 							"{@spell calm emotions}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell invisibility}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -7526,7 +7526,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"ability": "int",
 					"displayAs": "action"
@@ -7748,11 +7748,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell forcecage}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell reverse gravity}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -8847,7 +8847,7 @@
 						"2e": [
 							"{@spell dimension door}",
 							"{@spell disguise self}",
-							"{@spell sending}"
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -9406,7 +9406,7 @@
 							"{@spell enhance ability}",
 							"{@spell flame strike}",
 							"{@spell mass cure wounds}",
-							"{@spell revivify}",
+							"{@spell revivify|MOD}",
 							"{@spell tongues}"
 						]
 					},
@@ -9637,9 +9637,9 @@
 					"daily": {
 						"1e": [
 							"{@spell calm emotions}",
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell command}",
-							"{@spell comprehend languages}"
+							"{@spell comprehend languages|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -10329,7 +10329,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell Bigby's hand}",
+							"{@spell Arcane Hand|MOD}",
 							"{@spell hypnotic pattern}",
 							"{@spell telekinesis}"
 						]
@@ -11266,7 +11266,7 @@
 					"entries": [
 						"The dragon exhales brine in a 120-foot line that is 15 feet wide. Each creature in that area must make a {@dc 22} Constitution saving throw, taking 55 ({@damage 10d10}) psychic damage on a failed save, or half as much damage on a successful one. On a success or failure, if the creature isn't a Construct or an Undead, it becomes infested with illithid tadpoles.",
 						"While infested, the creature takes 16 ({@damage 3d10}) psychic damage at the start of each of its turns. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself after it succeeds on three of these saves. If the creature is targeted by magic that ends a curse or restores 40 hit points or more, the tadpoles infesting the creature are killed instantly, ending the effect on the creature.",
-						"If a Humanoid is reduced to 0 hit points while infested, the creature is stable but remains {@condition unconscious} for {@dice 6d12} hours. When the period of unconsciousness ends, the creature transforms into a {@creature mind flayer} (see the Monster Manual) with all its hit points. Casting a {@spell wish} spell on the {@condition unconscious} creature rids it of the infestation and prevents it from turning into a mind flayer."
+						"If a Humanoid is reduced to 0 hit points while infested, the creature is stable but remains {@condition unconscious} for {@dice 6d12} hours. When the period of unconsciousness ends, the creature transforms into a {@creature mind flayer} (see the Monster Manual) with all its hit points. Casting a {@spell wish|MOD} spell on the {@condition unconscious} creature rids it of the infestation and prevents it from turning into a mind flayer."
 					]
 				}
 			],
@@ -11634,11 +11634,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell forcecage}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell reverse gravity}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -13217,7 +13217,7 @@
 				{
 					"name": "Scale Dust (1/Day)",
 					"entries": [
-						"The scarab releases magical glittering dust from its wings. Each creature within 5 feet of the scarab must succeed on a {@dc 13} Dexterity saving throw or be outlined in blue light for 10 minutes. While outlined in this way, a creature sheds dim light in a 10-foot radius and can't benefit from being {@condition invisible}. In addition, every Dragon within 1 mile of the creature becomes aware of it and can unerringly track the creature. Casting {@spell dispel magic} on the creature ends the effect on it."
+						"The scarab releases magical glittering dust from its wings. Each creature within 5 feet of the scarab must succeed on a {@dc 13} Dexterity saving throw or be outlined in blue light for 10 minutes. While outlined in this way, a creature sheds dim light in a 10-foot radius and can't benefit from being {@condition invisible}. In addition, every Dragon within 1 mile of the creature becomes aware of it and can unerringly track the creature. Casting {@spell dispel magic|MOD} on the creature ends the effect on it."
 					]
 				}
 			],
@@ -14331,7 +14331,7 @@
 					"daily": {
 						"1e": [
 							"{@spell alarm}",
-							"{@spell Tenser's floating disk}"
+							"{@spell Floating Disk|MOD}"
 						]
 					},
 					"ability": "int",
@@ -14574,11 +14574,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell forcecage}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell reverse gravity}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -15212,7 +15212,7 @@
 				{
 					"name": "Scale Dust (1/Day)",
 					"entries": [
-						"The swarm releases magical glittering dust from its wings. Each creature within 10 feet of the swarm must succeed on a {@dc 13} Dexterity saving throw or be outlined in blue light for 10 minutes. While outlined in this way, a creature sheds dim light in a 10-foot radius and can't benefit from being {@condition invisible}. In addition, every Dragon within 1 mile of the creature becomes aware of it and can unerringly track the creature. Casting {@spell dispel magic} on the creature ends the effect on it."
+						"The swarm releases magical glittering dust from its wings. Each creature within 10 feet of the swarm must succeed on a {@dc 13} Dexterity saving throw or be outlined in blue light for 10 minutes. While outlined in this way, a creature sheds dim light in a 10-foot radius and can't benefit from being {@condition invisible}. In addition, every Dragon within 1 mile of the creature becomes aware of it and can unerringly track the creature. Casting {@spell dispel magic|MOD} on the creature ends the effect on it."
 					]
 				}
 			],
@@ -15542,11 +15542,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell forcecage}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell reverse gravity}",
-							"{@spell time stop}"
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "int",
@@ -16150,9 +16150,9 @@
 					"daily": {
 						"1e": [
 							"{@spell blink}",
-							"{@spell dispel magic}",
-							"{@spell protection from evil and good}",
-							"{@spell sending}"
+							"{@spell dispel magic|MOD}",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -16388,7 +16388,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"daily": {
 						"1e": [

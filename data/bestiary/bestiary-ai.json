@@ -224,7 +224,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell augury}"
+							"{@spell augury|MOD}"
 						]
 					},
 					"ability": "int"
@@ -338,16 +338,16 @@
 						"0": {
 							"spells": [
 								"{@spell mage hand}",
-								"{@spell message}",
-								"{@spell vicious mockery}"
+								"{@spell message|MOD}",
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell heroism}",
-								"{@spell illusory script}",
+								"{@spell illusory script|MOD}",
 								"{@spell sleep}",
 								"{@spell unseen servant}"
 							]
@@ -834,7 +834,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell compelled duel}",
+								"{@spell compelled duel|MOD}",
 								"{@spell cure wounds}",
 								"{@spell wrathful smite}"
 							]
@@ -845,8 +845,8 @@
 								"{@spell aid}",
 								"{@spell branding smite}",
 								"{@spell lesser restoration}",
-								"{@spell warding bond}",
-								"{@spell zone of truth}"
+								"{@spell warding bond|MOD}",
+								"{@spell zone of truth|MOD}"
 							]
 						}
 					},
@@ -1000,7 +1000,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -1009,7 +1009,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
 								"{@spell distort value|AI}*"
 							]
@@ -1018,7 +1018,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell gift of gab|AI}*",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
@@ -1156,7 +1156,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
@@ -1167,7 +1167,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell disguise self}",
-								"{@spell Jim's magic missile|AI}*",
+								"{@spell Magic Missile|MOD}*",
 								"{@spell mage armor}"
 							]
 						},
@@ -1182,20 +1182,20 @@
 							"slots": 3,
 							"spells": [
 								"{@spell incite greed|AI}*",
-								"{@spell fireball}"
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
 								"{@spell conjure minor elementals}",
-								"{@spell polymorph}"
+								"{@spell polymorph|MOD}"
 							]
 						},
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell mislead}"
+								"{@spell mislead|MOD}"
 							]
 						}
 					},
@@ -1361,12 +1361,12 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast}",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell mending}",
 								"{@spell prestidigitation}",
 								"{@spell thorn whip}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"3": {
@@ -1377,7 +1377,7 @@
 								"{@spell fly}",
 								"{@spell hex}",
 								"{@spell misty step}",
-								"{@spell sending}",
+								"{@spell sending|MOD}",
 								"{@spell shatter}"
 							]
 						}
@@ -1389,7 +1389,7 @@
 				{
 					"name": "Special Equipment",
 					"entries": [
-						"K'thriss wears a {@item robe of stars} (accounted for in his statistics). The robe allows him to cast the following spells: 6/day: {@spell magic missile} (7 missiles)"
+						"K'thriss wears a {@item robe of stars} (accounted for in his statistics). The robe allows him to cast the following spells: 6/day: {@spell magic missile|MOD} (7 missiles)"
 					]
 				},
 				{
@@ -1691,7 +1691,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell pass without trace}",
+								"{@spell pass without trace|MOD}",
 								"{@spell spike growth}"
 							]
 						},
@@ -1981,9 +1981,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2011,7 +2011,7 @@
 							"spells": [
 								"{@spell beacon of hope}",
 								"{@spell crusader's mantle}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell mass healing word}",
 								"{@spell spirit guardians}"
 							]
@@ -2019,10 +2019,10 @@
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell death ward}",
+								"{@spell death ward|MOD}",
 								"{@spell freedom of movement}",
-								"{@spell locate creature}",
-								"{@spell stoneskin}"
+								"{@spell locate creature|MOD}",
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -2031,8 +2031,8 @@
 								"{@spell dispel evil and good}",
 								"{@spell flame strike}",
 								"{@spell hold monster}",
-								"{@spell greater restoration}",
-								"{@spell legend lore}"
+								"{@spell greater restoration|MOD}",
+								"{@spell legend lore|MOD}"
 							]
 						}
 					},
@@ -2186,7 +2186,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
@@ -2196,9 +2196,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell sleep}"
 							]
 						},
@@ -2328,10 +2328,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell light}",
 								"{@spell mending}",
-								"{@spell sacred flame}"
+								"{@spell sacred flame|MOD}"
 							]
 						},
 						"1": {
@@ -2594,7 +2594,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2616,7 +2616,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell spirit guardians}"
 							]
 						}
@@ -2748,15 +2748,15 @@
 					],
 					"will": [
 						"{@spell minor illusion}",
-						"{@spell sacred flame}",
+						"{@spell sacred flame|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell command}",
 							"{@spell darkness}",
-							"{@spell darkvision}",
-							"{@spell pass without trace}",
+							"{@spell darkvision|MOD}",
+							"{@spell pass without trace|MOD}",
 							"{@spell silence}"
 						]
 					},
@@ -3217,22 +3217,22 @@
 							"spells": [
 								"{@spell cure wounds}",
 								"{@spell entangle}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell flame blade}",
-								"{@spell moonbeam}",
-								"{@spell pass without trace}"
+								"{@spell moonbeam|MOD}",
+								"{@spell pass without trace|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell call lightning}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell plant growth}"
 							]
 						},

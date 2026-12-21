@@ -2042,12 +2042,26 @@ class ListPage {
 
 		// Otherwise, try to find the source in prerelease/homebrew, load it, and reload
 		const loaded = await DataLoader.pCacheAndGetHash(UrlUtil.getCurrentPage(), link, {isSilent: true});
-		if (!loaded) return false;
+		if (!loaded) return this._pHandleUnknownHash_pDoRedirect({link, sub, locStart});
 
 		// If navigation has occurred while we were loading the hash, bail out
 		if (locStart !== window.location.hash) return false;
 
 		return this._pHandleUnknownHash_doSourceReload({source});
+	}
+
+	/**
+	 * Lost Carcosa: a link to an entry that doesn't exist (e.g. a spell that moved to Modified Content) follows
+	 *   `data/generated/gendata-tag-redirects.json` to the entry it now points at.
+	 */
+	async _pHandleUnknownHash_pDoRedirect ({link, sub, locStart}) {
+		const redirect = await Renderer.redirect.pGetRedirectByHash(UrlUtil.getCurrentPage(), link);
+		if (!redirect || locStart !== window.location.hash) return false;
+
+		const hashNxt = [redirect.hash, ...sub].join(HASH_PART_SEP);
+		if (redirect.page === UrlUtil.getCurrentPage()) window.location.replace(`#${hashNxt}`);
+		else window.location.replace(`${redirect.page}#${hashNxt}`);
+		return true;
 	}
 
 	_pHandleUnknownHash_isRequireReload ({source}) {

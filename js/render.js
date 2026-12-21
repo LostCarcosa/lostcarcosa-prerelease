@@ -15483,10 +15483,11 @@ Renderer.hover = class {
 			toRender = await Renderer.hover.pApplyCustomHashId(page, toRender, customHashId);
 			this._pHandleLinkMouseOver_doVerifyToRender({toRender, page, source, hash, preloadId, customHashId, isFluff: meta.isFluff});
 		} else if (meta.isFluff) {
-			const entity = await DataLoader.pCacheAndGet(page, source, hash);
+			let entity;
+			({entity, page, source, hash} = await this._pHandleLinkMouseOver_pGetWithRedirectFallback({page, source, hash}));
 			if (entity) toRender = await Renderer.utils.pGetProxyFluff({entity});
 		} else {
-			toRender = await DataLoader.pCacheAndGet(page, source, hash);
+			({entity: toRender, page, source, hash} = await this._pHandleLinkMouseOver_pGetWithRedirectFallback({page, source, hash}));
 			this._pHandleLinkMouseOver_doVerifyToRender({toRender, page, source, hash, preloadId, customHashId, isFluff: meta.isFluff});
 		}
 
@@ -15568,6 +15569,23 @@ Renderer.hover = class {
 		if (VetoolsConfig.get("styleSwitcher", "style") === "classic") return null;
 
 		return Renderer.redirect.pGetRedirectByHash(page, hash);
+	}
+
+	/**
+	 * Lost Carcosa: if a link's target doesn't exist (e.g. a spell that moved to Modified Content), follow
+	 *   `data/generated/gendata-tag-redirects.json` instead of failing. Works in any style, and for links with
+	 *   an explicit source. Links whose target exists are never redirected.
+	 */
+	static async _pHandleLinkMouseOver_pGetWithRedirectFallback ({page, source, hash}) {
+		const entity = await DataLoader.pCacheAndGet(page, source, hash, {isSilent: true});
+		if (entity) return {entity, page, source, hash};
+
+		const redirect = await Renderer.redirect.pGetRedirectByHash(page, hash);
+		if (!redirect) return {entity, page, source, hash};
+
+		const entityRedirected = await DataLoader.pCacheAndGet(redirect.page, redirect.source, redirect.hash, {isSilent: true});
+		if (!entityRedirected) return {entity, page, source, hash};
+		return {entity: entityRedirected, page: redirect.page, source: redirect.source, hash: redirect.hash};
 	}
 
 	static _pHandleLinkMouseOver_doVerifyToRender ({toRender, page, source, hash, preloadId, customHashId, isFluff}) {

@@ -283,7 +283,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell magic missile}",
+							"{@spell magic missile|MOD}",
 							"{@spell unseen servant}"
 						]
 					},

@@ -344,7 +344,7 @@
 							"id": "3a5",
 							"entries": [
 								"The characters are tasked with mentoring a group of misbehaving students for the day. {@adventure Map 6.1|SCC-ARiR|0|Detention Bog Locations} shows the Detention Bog, where this part of the adventure takes place.",
-								"The faculty member in charge during detention is a Prismari instructor named Arkin Minexes (lawful good orc {@creature Prismari professor of expression|SCC}, except he casts {@spell Tenser's floating disk} instead of {@spell fog cloud}; see {@book chapter 7|SCC|8|Prismari Professor of Expression}). Instructor Minexes is a recent addition to the faculty who is enthusiastic about learning and team-building.",
+								"The faculty member in charge during detention is a Prismari instructor named Arkin Minexes (lawful good orc {@creature Prismari professor of expression|SCC}, except he casts {@spell Floating Disk|MOD} instead of {@spell fog cloud}; see {@book chapter 7|SCC|8|Prismari Professor of Expression}). Instructor Minexes is a recent addition to the faculty who is enthusiastic about learning and team-building.",
 								"Earlier in the week, a load of supply crates failed to arrive at a storage area on Witherbloom's campus when a {@creature hydra} attacked the {@creature Ruin Grinder|SCC|ruin grinders} (described in {@book chapter 7|SCC|8|Ruin Grinder}) that were hauling the cargo. The ruin grinders are now malfunctioning and wandering the bayou confusedly. The cargo they hauled is scattered about. Instructor Minexes has tasked the students in detention with retrieving the cargo and bringing it to dry land.",
 								"Ten students are scheduled to serve detention during the characters' shift. The characters can easily find out these students' identities beforehand from Professor Lang (see \"{@adventure Students in Detention|SCC-ARiR|0|Students in Detention}\"). The students in detention are already there when the characters arrive for their shift.",
 								{
@@ -386,7 +386,7 @@
 														"\"I am so pleased to have you all here with me today! This is an opportunity for all of us to learn more about ourselves, our fellow students, and the amazing world around us. Today we'll be heading out into the bog to recover some lost supplies and return them to dry land.\""
 													]
 												},
-												"Once he finishes his welcome, the instructor pairs each character with a student. He gives each pair of students a {@item spell scroll} of {@spell Tenser's floating disk}. If no one in detention can read the scroll, the instructor does so for each pair.",
+												"Once he finishes his welcome, the instructor pairs each character with a student. He gives each pair of students a {@item spell scroll} of {@spell Floating Disk|MOD}. If no one in detention can read the scroll, the instructor does so for each pair.",
 												"Neither Instructor Minexes nor Professor Lang is aware of the hydra attack that caused the supply run to go awry. If the characters inquire how the crates came to be lost, Minexes guesses that the ruin grinders used to haul the supplies malfunctioned. If the characters are amenable, the instructor would appreciate them finding and repairing the ruin grinders, although they don't need to complete that task today."
 											]
 										}
@@ -508,7 +508,7 @@
 											"page": 162,
 											"id": "3af",
 											"entries": [
-												"When the characters examine any of the crates except for the empty crate in {@book area D5|SCC|14|D5. Empty Crate}, they get an unsettling feeling. {@spell Detect magic} reveals latent, sinister magic in the air, as well as a strange sense of magically generated protection.",
+												"When the characters examine any of the crates except for the empty crate in {@book area D5|SCC|14|D5. Empty Crate}, they get an unsettling feeling. {@spell Detect magic|MOD} reveals latent, sinister magic in the air, as well as a strange sense of magically generated protection.",
 												"The characters can deduce that this magical signature belongs to {@creature Murgaxor|SCC}, who must have contaminated all of these supplies. If the players don't figure it out on their own, a successful {@dc 15} Intelligence ({@skill Investigation}) check reveals that {@creature Murgaxor|SCC} has cloaked himself with magical protection, but only from something very specific. It's possible that he has protected himself from the spells of specific spellcasters, although it isn't clear yet who."
 											]
 										},
@@ -518,7 +518,7 @@
 											"page": 162,
 											"id": "3b0",
 											"entries": [
-												"The instructor has brought a number of {@item Spell Scroll||spell scrolls} of {@spell Tenser's floating disk} equal to twice the number of pairs of students. Either the instructor or a character must read each scroll and cast its spell, which must be used to transport the crates to the northwest corner of the map. If the task takes longer than the duration of two scrolls (2 hours), the characters must figure out how to move the crates on their own."
+												"The instructor has brought a number of {@item Spell Scroll||spell scrolls} of {@spell Floating Disk|MOD} equal to twice the number of pairs of students. Either the instructor or a character must read each scroll and cast its spell, which must be used to transport the crates to the northwest corner of the map. If the task takes longer than the duration of two scrolls (2 hours), the characters must figure out how to move the crates on their own."
 											]
 										}
 									]
@@ -2785,7 +2785,7 @@
 												}
 											]
 										},
-										"Unless noted otherwise, entryways and ceilings in the caves are 10 feet high, and the caves are lit by {@spell continual flame} spells cast on wall sconces.",
+										"Unless noted otherwise, entryways and ceilings in the caves are 10 feet high, and the caves are lit by {@spell continual flame|MOD} spells cast on wall sconces.",
 										{
 											"type": "entries",
 											"name": "T1. Watchtowers",
@@ -3082,7 +3082,7 @@
 													"page": 171,
 													"id": "3f2",
 													"entries": [
-														"A character who searches the north wall of the cave and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check finds a door disguised to blend with the surrounding stone. This 5-foot-wide, 10-foot-tall stone door pulls open to reveal an unlit room containing a pair of hostile {@creature Black Pudding||black puddings}. The puddings spill out and attack as soon as the secret door is opened. Unless the characters were able to see into the room (with the aid of a {@spell clairvoyance} spell or similar magic) before opening the door, they are {@status surprised} at the start of this encounter."
+														"A character who searches the north wall of the cave and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check finds a door disguised to blend with the surrounding stone. This 5-foot-wide, 10-foot-tall stone door pulls open to reveal an unlit room containing a pair of hostile {@creature Black Pudding||black puddings}. The puddings spill out and attack as soon as the secret door is opened. Unless the characters were able to see into the room (with the aid of a {@spell clairvoyance|MOD} spell or similar magic) before opening the door, they are {@status surprised} at the start of this encounter."
 													]
 												}
 											]
@@ -3937,7 +3937,7 @@
 												{
 													"type": "item",
 													"name": "Light",
-													"entry": "All areas are lit by {@spell continual flame} spells cast on wall sconces."
+													"entry": "All areas are lit by {@spell continual flame|MOD} spells cast on wall sconces."
 												},
 												{
 													"type": "item",
@@ -5153,7 +5153,7 @@
 													"page": 177,
 													"id": "41c",
 													"entries": [
-														"\"When last we saw him, he was scribing magical glyphs in the ruins.\" (The wights are referring to the {@spell Glyph of Warding||glyphs of warding} in area N6.)"
+														"\"When last we saw him, he was scribing magical glyphs in the ruins.\" (The wights are referring to the {@spell Glyph of Warding|MOD|glyphs of warding} in area N6.)"
 													]
 												},
 												{
@@ -5216,7 +5216,7 @@
 													"page": 177,
 													"id": "422",
 													"entries": [
-														"In each 5-foot square marked X on {@adventure map 6.4|SCC-ARiR|0|Map 6.4: ruins of caerdoon} is a {@spell glyph of warding} placed by {@creature Murgaxor|SCC}. Finding each glyph requires a successful {@dc 16} Intelligence ({@skill Investigation}) check. If the wights in area N5 warned the characters about the glyphs, checks made to find them have advantage.",
+														"In each 5-foot square marked X on {@adventure map 6.4|SCC-ARiR|0|Map 6.4: ruins of caerdoon} is a {@spell glyph of warding|MOD} placed by {@creature Murgaxor|SCC}. Finding each glyph requires a successful {@dc 16} Intelligence ({@skill Investigation}) check. If the wights in area N5 warned the characters about the glyphs, checks made to find them have advantage.",
 														"Once a glyph is found, a successful {@dc 16} Intelligence ({@skill Arcana}) check disables it. Otherwise, the glyph triggers the first time a creature enters the 5-foot square, activating a {@spell hypnotic pattern} spell (save {@dc 16}) centered on the glyph."
 													]
 												},
@@ -5350,7 +5350,7 @@
 										{
 											"type": "item",
 											"name": "Illumination",
-											"entry": "Sconces hold torches that have {@spell continual flame} spells cast on them. The sconces are spaced at 20-foot intervals along the walls."
+											"entry": "Sconces hold torches that have {@spell continual flame|MOD} spells cast on them. The sconces are spaced at 20-foot intervals along the walls."
 										}
 									]
 								}

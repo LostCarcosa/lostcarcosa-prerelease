@@ -187,7 +187,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
@@ -198,9 +198,9 @@
 							"slots": 4,
 							"spells": [
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -214,7 +214,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}",
 								"{@spell major image}*"
@@ -226,14 +226,14 @@
 								"{@spell banishment}",
 								"{@spell hallucinatory terrain}*",
 								"{@spell phantasmal killer}*",
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
 								"{@spell conjure elemental}",
-								"{@spell mislead}*",
+								"{@spell mislead|MOD}*",
 								"{@spell telekinesis}"
 							]
 						},
@@ -246,13 +246,13 @@
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell maze}"
+								"{@spell maze|MOD}"
 							]
 						}
 					},

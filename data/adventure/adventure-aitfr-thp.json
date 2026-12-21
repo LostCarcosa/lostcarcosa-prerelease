@@ -1122,7 +1122,7 @@
 							"id": "045"
 						},
 						"Speaking the proper command words within 30 feet of the deerhound statue activates the statue's magic and instantly casts {@spell Mordenkainen's faithful hound} centered on the statue. The faithful hound cannot be conjured again until 8 hours have passed. The command words are \"Come here, Coriander.\"",
-						"Morwena does not know the command words but has cast {@spell detect magic} as a ritual in this area, so she knows the statue is magical."
+						"Morwena does not know the command words but has cast {@spell detect magic|MOD} as a ritual in this area, so she knows the statue is magical."
 					],
 					"id": "043"
 				},

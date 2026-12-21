@@ -2433,8 +2433,8 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2458,7 +2458,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell dispel magic}"
+								"{@spell dispel magic|MOD}"
 							]
 						}
 					},
@@ -3388,14 +3388,14 @@
 						"Mr. Dory's innate spellcasting ability is Charisma (save {@dc 15}, {@hit 7} to hit with spell attacks). Mr. Dory can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell invisibility} (self only)"
 					],
 					"daily": {
 						"2e": [
 							"{@spell fear}",
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell fly}"
 						],
 						"1e": [
@@ -3916,7 +3916,7 @@
 								"{@spell disguise self}",
 								"{@spell fog cloud}",
 								"{@spell mage armor}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -4125,7 +4125,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
@@ -4136,7 +4136,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell expeditious retreat}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -4150,7 +4150,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell sleet storm}"
+								"{@spell sleet storm|MOD}"
 							]
 						}
 					},
@@ -4906,9 +4906,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -4916,7 +4916,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell bless}",
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell guiding bolt}"
 							]
 						},
@@ -5086,11 +5086,11 @@
 						"The wave shaper's spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). It can cast the following spells, requiring only verbal components:"
 					],
 					"will": [
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell comprehend languages}"
+							"{@spell comprehend languages|MOD}"
 						]
 					},
 					"ability": "int"
@@ -5232,16 +5232,16 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell color spray}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell silent image}"
 							]
 						},
 						"2": {
 							"slots": 2,
 							"spells": [
-								"{@spell magic mouth}",
+								"{@spell magic mouth|MOD}",
 								"{@spell scorching ray}"
 							]
 						}

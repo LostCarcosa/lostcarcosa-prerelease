@@ -511,15 +511,15 @@
 						"The aurumach casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell fly}",
-							"{@spell geas} (as an action)",
-							"{@spell slow}",
-							"{@spell suggestion}"
+							"{@spell geas|MOD} (as an action)",
+							"{@spell slow|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int",
@@ -843,13 +843,13 @@
 					"will": [
 						"{@spell detect thoughts}",
 						"{@spell phantasmal force}",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell cloudkill}",
-							"{@spell plane shift} (self only)",
-							"{@spell scrying} (as an action)"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "int",
@@ -1056,8 +1056,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell goodberry}",
-							"{@spell pass without trace}",
+							"{@spell goodberry|MOD}",
+							"{@spell pass without trace|MOD}",
 							"{@spell tongues}"
 						]
 					},
@@ -1204,7 +1204,7 @@
 						"The void soother casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 12}):"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -1437,12 +1437,12 @@
 					"will": [
 						"{@spell command} *",
 						"{@spell detect thoughts} *",
-						"{@spell sending} *"
+						"{@spell sending|MOD} *"
 					],
 					"daily": {
 						"1e": [
 							"{@spell confusion} *",
-							"{@spell dominate monster} *"
+							"{@spell dominate monster|MOD} *"
 						]
 					},
 					"footerEntries": [
@@ -1456,7 +1456,7 @@
 				{
 					"name": "Psychic Messenger",
 					"entries": [
-						"The swarm can use its {@spell sending} spell to target someone familiar to a creature in telepathic contact with the swarm."
+						"The swarm can use its {@spell sending|MOD} spell to target someone familiar to a creature in telepathic contact with the swarm."
 					]
 				},
 				{
@@ -1585,7 +1585,7 @@
 						"The cuprilach casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}"
 					],
 					"daily": {
@@ -2014,14 +2014,14 @@
 						"The decaton casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 13}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell mending} (as an action)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
-							"{@spell protection from evil and good}"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell protection from extraplanar beings|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2388,17 +2388,17 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only, 0 brains)",
-							"{@spell detect magic} (1 brain)",
+							"{@spell plane shift|MOD} (self only, 0 brains)",
+							"{@spell detect magic|MOD} (1 brain)",
 							"{@spell silent image} (2 brains)",
 							"{@spell invisibility} (3 brains)",
 							"{@spell hypnotic pattern} (4 brains)",
 							"{@spell major image} (5 brains)",
 							"{@spell telekinesis} (6 brains)",
 							"{@spell arcane eye} (7 brains)",
-							"{@spell mislead} (8 brains)",
+							"{@spell mislead|MOD} (8 brains)",
 							"{@spell greater invisibility} (9 brains)",
-							"{@spell mass suggestion} (10 or more brains)"
+							"{@spell mass suggestion|MOD} (10 or more brains)"
 						]
 					},
 					"ability": "int",
@@ -2692,7 +2692,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fog cloud}"
 						]
 					},
@@ -2845,7 +2845,7 @@
 						"1e": [
 							"{@spell enlarge/reduce}",
 							"{@spell fly}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -2999,11 +2999,11 @@
 						"The ferrumach casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell ice storm}"
 						]
 					},
@@ -3141,7 +3141,7 @@
 						"The law bender casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability:"
 					],
 					"will": [
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell fly}",
 						"{@spell mage armor}",
 						"{@spell mage hand}",
@@ -3283,16 +3283,16 @@
 						"The githzerai casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell dispel magic}",
-						"{@spell levitate} (self only)",
+						"{@spell dispel magic|MOD}",
+						"{@spell levitate|MOD} (self only)",
 						"{@spell mage hand} (the hand is invisible)",
 						"{@spell see invisibility}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
-							"{@spell scrying} (as an action)",
-							"{@spell slow}",
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell scrying|MOD} (as an action)",
+							"{@spell slow|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -3439,7 +3439,7 @@
 					"daily": {
 						"1e": [
 							"{@spell jump}",
-							"{@spell plane shift} (self only)",
+							"{@spell plane shift|MOD} (self only)",
 							"{@spell see invisibility}"
 						]
 					},
@@ -3603,7 +3603,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
+							"{@spell plane shift|MOD} (self only)",
 							"{@spell telekinesis}"
 						]
 					},
@@ -4037,7 +4037,7 @@
 						"1e": [
 							"{@spell bane}",
 							"{@spell dimension door}",
-							"{@spell web}"
+							"{@spell web|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4172,14 +4172,14 @@
 						"The hexton casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell mending} (as an action)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
-							"{@spell protection from evil and good}"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell protection from extraplanar beings|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4358,12 +4358,12 @@
 						"The archon casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability:"
 					],
 					"will": [
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell aid}",
-							"{@spell continual flame}"
+							"{@spell continual flame|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -4526,8 +4526,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
-							"{@spell scrying} (as an action)"
+							"{@spell dispel magic|MOD}",
+							"{@spell scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "cha",
@@ -4788,7 +4788,7 @@
 				{
 					"name": "Plane Shift (3/Day)",
 					"entries": [
-						"The kolyarut casts {@spell plane shift}, requiring no material components and using Intelligence as the spellcasting ability. The kolyarut can cast the spell normally, or it can cast the spell on an unwilling creature it can see within 60 feet of itself. If it uses the latter option, the targeted creature must succeed on a {@dc 18} Charisma saving throw or be sent to a teleportation circle in the Hall of Concordance in Sigil."
+						"The kolyarut casts {@spell plane shift|MOD}, requiring no material components and using Intelligence as the spellcasting ability. The kolyarut can cast the spell normally, or it can cast the spell on an unwilling creature it can see within 60 feet of itself. If it uses the latter option, the targeted creature must succeed on a {@dc 18} Charisma saving throw or be sent to a teleportation circle in the Hall of Concordance in Sigil."
 					]
 				}
 			],
@@ -4911,7 +4911,7 @@
 						"The archon casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability:"
 					],
 					"will": [
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -5585,14 +5585,14 @@
 						"The nonaton casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell mending} (as an action)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
-							"{@spell protection from evil and good}"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell protection from extraplanar beings|MOD}"
 						]
 					},
 					"ability": "int",
@@ -5746,14 +5746,14 @@
 						"The octon casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell mending} (as an action)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
-							"{@spell protection from evil and good}"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell protection from extraplanar beings|MOD}"
 						]
 					},
 					"ability": "int",
@@ -6211,15 +6211,15 @@
 						"The septon casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 16}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell mending} (as an action)"
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift} (self only)",
-							"{@spell protection from evil and good}",
-							"{@spell sending}"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -6386,13 +6386,13 @@
 					],
 					"will": [
 						"{@spell invisibility} (self only)",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
-							"{@spell plane shift} (to Carceri only)",
-							"{@spell scrying} (as an action)"
+							"{@spell dispel magic|MOD}",
+							"{@spell plane shift|MOD} (to Carceri only)",
+							"{@spell scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "int",
@@ -6409,7 +6409,7 @@
 				{
 					"name": "Jailer (1/Day)",
 					"entries": [
-						"The shator can cast the {@spell imprisonment} spell, requiring no material components and using Intelligence as the spellcasting ability (chaining effect only; spell save {@dc 18})."
+						"The shator can cast the {@spell imprisonment|MOD} spell, requiring no material components and using Intelligence as the spellcasting ability (chaining effect only; spell save {@dc 18})."
 					]
 				},
 				{
@@ -6621,7 +6621,7 @@
 						"2e": [
 							"{@spell detect thoughts}",
 							"{@spell dimension door}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
 							"{@spell banishment}",
@@ -6817,7 +6817,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell comprehend languages}",
+							"{@spell comprehend languages|MOD}",
 							"{@spell hypnotic pattern}"
 						]
 					},
@@ -7628,14 +7628,14 @@
 						"The archon casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell aid}",
-							"{@spell continual flame}",
-							"{@spell protection from evil and good}",
-							"{@spell scrying} (as an action)"
+							"{@spell continual flame|MOD}",
+							"{@spell protection from extraplanar beings|MOD}",
+							"{@spell scrying|MOD} (as an action)"
 						]
 					},
 					"ability": "cha",

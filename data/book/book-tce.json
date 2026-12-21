@@ -455,10 +455,10 @@
 											"items": [
 												"1st level: {@spell Color spray}, {@spell Command}",
 												"2nd level: {@spell Aid}, {@spell Enlarge/reduce}, {@spell Mirror image}",
-												"3rd level: {@spell Intellect fortress|TCE},* {@spell Mass healing word}, {@spell Slow}",
+												"3rd level: {@spell Intellect fortress|TCE},* {@spell Mass healing word}, {@spell Slow|MOD}",
 												"4th level: {@spell Phantasmal killer}",
-												"5th level: {@spell Rary's telepathic bond} (ritual)",
-												"6th level: {@spell Heroes' feast}",
+												"5th level: {@spell Telepathic Bond|MOD} (ritual)",
+												"6th level: {@spell Heroes' feast|MOD}",
 												"7th level: {@spell Dream of the blue veil|TCE},* {@spell Prismatic spray}",
 												"8th level: {@spell Antipathy/sympathy}",
 												"9th level: {@spell Prismatic wall}"
@@ -543,12 +543,12 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"3rd level: {@spell Aura of vitality}, {@spell Spirit shroud|TCE}*",
-												"4th level: {@spell Aura of life}, {@spell Aura of purity}",
+												"3rd level: {@spell Aura of vitality|MOD}, {@spell Spirit shroud|TCE}*",
+												"4th level: {@spell Aura of life|MOD}, {@spell Aura of purity|MOD}",
 												"5th level: {@spell Summon celestial|TCE}*",
 												"6th level: {@spell Sunbeam}",
 												"8th level: {@spell Sunburst}",
-												"9th level: {@spell Power word heal}"
+												"9th level: {@spell Power word heal|MOD}"
 											]
 										}
 									]
@@ -653,13 +653,13 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"1st level: {@spell Protection from evil and good}",
-												"2nd level: {@spell Augury}, (ritual) {@spell Continual flame}, {@spell Enlarge/reduce}, {@spell Summon beast|TCE}*",
-												"3rd level: {@spell Aura of vitality}, {@spell Elemental weapon}, {@spell Revivify}, {@spell Summon fey|TCE}*",
-												"4th level: {@spell Divination}, (ritual) {@spell Fire shield}, {@spell Summon elemental|TCE}*",
+												"1st level: {@spell Protection from Extraplanar Beings|MOD}",
+												"2nd level: {@spell Augury|MOD}, (ritual) {@spell Continual flame|MOD}, {@spell Enlarge/reduce}, {@spell Summon beast|TCE}*",
+												"3rd level: {@spell Aura of vitality|MOD}, {@spell Elemental weapon|MOD}, {@spell Revivify|MOD}, {@spell Summon fey|TCE}*",
+												"4th level: {@spell Divination|MOD}, (ritual) {@spell Fire shield}, {@spell Summon elemental|TCE}*",
 												"5th level: {@spell Cone of cold}",
 												"6th level: {@spell Flesh to stone}",
-												"7th level: {@spell Symbol}",
+												"7th level: {@spell Symbol|MOD}",
 												"8th level: {@spell Incendiary cloud}"
 											]
 										}
@@ -1340,7 +1340,7 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"2nd level: {@spell Gentle repose}, {@spell Prayer of healing}, {@spell Warding bond}",
+												"2nd level: {@spell Gentle repose|MOD}, {@spell Prayer of healing}, {@spell Warding bond|MOD}",
 												"3rd level: {@spell Spirit shroud|TCE}*",
 												"5th level: {@spell Summon celestial|TCE}*"
 											]
@@ -1458,9 +1458,9 @@
 											"items": [
 												"1st level: {@spell Entangle}, {@spell Searing smite}",
 												"2nd level: {@spell Aid}, {@spell Enhance ability}, {@spell Gust of wind}, {@spell Magic weapon}, {@spell Summon beast|TCE}*",
-												"3rd level: {@spell Elemental weapon}, {@spell Meld into stone}, {@spell Revivify}, {@spell Summon fey|TCE}*",
+												"3rd level: {@spell Elemental weapon|MOD}, {@spell Meld into stone}, {@spell Revivify|MOD}, {@spell Summon fey|TCE}*",
 												"4th level: {@spell Dominate beast}, {@spell Summon elemental|TCE}*",
-												"5th level: {@spell Greater restoration}"
+												"5th level: {@spell Greater restoration|MOD}"
 											]
 										}
 									]
@@ -1656,13 +1656,13 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"Cantrip (0 Level): {@spell Booming blade|TCE},* {@spell Green-flame blade|TCE},* {@spell Lightning lure|TCE},* {@spell Mind sliver|TCE},* {@spell Sword burst|TCE}*",
-												"1st Level: {@spell Grease}, {@spell Tasha's caustic brew|TCE}*",
-												"2nd Level: {@spell Flame blade}, {@spell Flaming sphere}, {@spell Magic weapon}, {@spell Tasha's mind whip|TCE}*",
+												"Cantrip (0 Level): {@spell Booming blade|TCE},* {@spell Green-flame blade|TCE},* {@spell Lightning lure|TCE},* {@spell Mind sliver|MOD},* {@spell Sword burst|TCE}*",
+												"1st Level: {@spell Grease}, {@spell Caustic Brew|MOD}*",
+												"2nd Level: {@spell Flame blade}, {@spell Flaming sphere}, {@spell Magic weapon}, {@spell Mind Whip|MOD}*",
 												"3rd Level: {@spell Intellect fortress|TCE},* {@spell Vampiric touch}",
 												"4th Level: {@spell Fire shield}",
-												"5th Level: {@spell Bigby's hand}",
-												"6th Level: {@spell Flesh to stone}, {@spell Otiluke's freezing sphere}, {@spell Tasha's otherworldly guise|TCE}*",
+												"5th Level: {@spell Arcane Hand|MOD}",
+												"6th Level: {@spell Flesh to stone}, {@spell Freezing Sphere|MOD}, {@spell Otherworldly Guise|MOD}*",
 												"7th Level: {@spell Dream of the blue veil|TCE}*",
 												"8th Level: {@spell Demiplane}",
 												"9th Level: {@spell Blade of disaster|TCE}*"
@@ -1758,13 +1758,13 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"Cantrip (0 level): {@spell Booming blade|TCE},* {@spell Green-flame blade|TCE},* {@spell Lightning lure|TCE},* {@spell Mind sliver|TCE},* {@spell Sword burst|TCE}*",
+												"Cantrip (0 level): {@spell Booming blade|TCE},* {@spell Green-flame blade|TCE},* {@spell Lightning lure|TCE},* {@spell Mind sliver|MOD},* {@spell Sword burst|TCE}*",
 												"3rd level: {@spell Intellect fortress|TCE},* {@spell Spirit shroud|TCE},* {@spell Summon fey|TCE},* {@spell Summon Shadowspawn|TCE},* {@spell Summon undead|TCE}*",
 												"4th level: {@spell Summon aberration|TCE}*",
-												"5th level: {@spell Mislead}, {@spell Planar binding}, {@spell Teleportation circle}",
-												"6th level: {@spell Summon fiend|TCE},* {@spell Tasha's otherworldly guise|TCE}*",
+												"5th level: {@spell Mislead|MOD}, {@spell Planar binding|MOD}, {@spell Teleportation circle|MOD}",
+												"6th level: {@spell Summon fiend|TCE},* {@spell Otherworldly Guise|MOD}*",
 												"7th level: {@spell Dream of the blue veil|TCE}*",
-												"9th level: {@spell Blade of disaster|TCE},* {@spell Gate}, {@spell Weird}"
+												"9th level: {@spell Blade of disaster|TCE},* {@spell Gate|MOD}, {@spell Weird|MOD}"
 											]
 										}
 									]
@@ -1889,12 +1889,12 @@
 											"type": "list",
 											"style": "list-hang-notitle",
 											"items": [
-												"Cantrip (0 level): {@spell Booming blade|TCE},* (evoc.) {@spell Green-flame blade|TCE},* (evoc.) {@spell Lightning lure|TCE},* (evoc.) {@spell Mind sliver|TCE},* (ench.) {@spell Sword burst|TCE}* (conj.)",
-												"1st level: {@spell Tasha's caustic brew|TCE}* (evoc.)",
-												"2nd level: {@spell Augury}, (divin., ritual) {@spell Enhance ability}, (trans.) {@spell Tasha's mind whip|TCE}* (ench.)",
+												"Cantrip (0 level): {@spell Booming blade|TCE},* (evoc.) {@spell Green-flame blade|TCE},* (evoc.) {@spell Lightning lure|TCE},* (evoc.) {@spell Mind sliver|MOD},* (ench.) {@spell Sword burst|TCE}* (conj.)",
+												"1st level: {@spell Caustic Brew|MOD}* (evoc.)",
+												"2nd level: {@spell Augury|MOD}, (divin., ritual) {@spell Enhance ability}, (trans.) {@spell Mind Whip|MOD}* (ench.)",
 												"3rd level: {@spell Intellect fortress|TCE},* (abjur.) {@spell Speak with dead}, (necro.) {@spell Spirit shroud|TCE},* (necro.) {@spell Summon fey|TCE},* (conj.) {@spell Summon Shadowspawn|TCE},* (conj.) {@spell Summon undead|TCE}* (conj.)",
-												"4th level: {@spell Divination}, (divin., ritual) {@spell Summon aberration|TCE},* (conj.) {@spell Summon construct|TCE},* (conj.) {@spell Summon elemental|TCE}* (conj.)",
-												"6th level: {@spell Summon fiend|TCE},* (conj.) {@spell Tasha's otherworldly guise|TCE}* (trans.)",
+												"4th level: {@spell Divination|MOD}, (divin., ritual) {@spell Summon aberration|TCE},* (conj.) {@spell Summon construct|TCE},* (conj.) {@spell Summon elemental|TCE}* (conj.)",
+												"6th level: {@spell Summon fiend|TCE},* (conj.) {@spell Otherworldly Guise|MOD}* (trans.)",
 												"7th level: {@spell Dream of the blue veil|TCE}* (conj.)",
 												"9th level: {@spell Blade of disaster|TCE}* (conj.)"
 											]
@@ -4326,7 +4326,7 @@
 								],
 								[
 									"0",
-									"{@spell Mind Sliver|TCE}",
+									"{@spell Mind Sliver|MOD}",
 									"Enchantment",
 									"No",
 									"No",
@@ -4342,7 +4342,7 @@
 								],
 								[
 									"1st",
-									"{@spell Tasha's Caustic Brew|TCE}",
+									"{@spell Caustic Brew|MOD}",
 									"Evocation",
 									"Yes",
 									"No",
@@ -4358,7 +4358,7 @@
 								],
 								[
 									"2nd",
-									"{@spell Tasha's Mind Whip|TCE}",
+									"{@spell Mind Whip|MOD}",
 									"Enchantment",
 									"No",
 									"No",
@@ -4446,7 +4446,7 @@
 								],
 								[
 									"6th",
-									"{@spell Tasha's Otherworldly Guise|TCE}",
+									"{@spell Otherworldly Guise|MOD}",
 									"Transmutation",
 									"Yes",
 									"No",
@@ -4485,9 +4485,9 @@
 							],
 							"by": "Tasha"
 						},
-						"Just as every performer lends their art a personal flair and every warrior asserts their fighting styles through the lens of their own training, so too can a spellcaster use magic to express their individuality. Regardless of what type of spellcaster you're playing, you can customize the cosmetic effects of your character's spells. Perhaps you wish the effects of your caster's spells to appear in their favorite color, to suggest the training they received from a celestial mentor, or to exhibit their connection to a season of the year. The possibilities for how you might cosmetically customize your character's spells are endless. However, such alterations can't change the effects of a spell. They also can't make one spell seem like another\u2014you can't, for example, make a {@spell magic missile} look like a {@spell fireball}.",
+						"Just as every performer lends their art a personal flair and every warrior asserts their fighting styles through the lens of their own training, so too can a spellcaster use magic to express their individuality. Regardless of what type of spellcaster you're playing, you can customize the cosmetic effects of your character's spells. Perhaps you wish the effects of your caster's spells to appear in their favorite color, to suggest the training they received from a celestial mentor, or to exhibit their connection to a season of the year. The possibilities for how you might cosmetically customize your character's spells are endless. However, such alterations can't change the effects of a spell. They also can't make one spell seem like another\u2014you can't, for example, make a {@spell magic missile|MOD} look like a {@spell fireball|MOD}.",
 						"When customizing your spellcaster's magic, consider developing a theme\u2014often, the broader and more versatile the better. You may describe your caster's magic whenever you wish, particularly when it makes an interesting addition to a story. You may also use it to reinforce other choices you've made for your character, like making a bard's spells tied more closely to their favored art form or a cleric's spells themed around their deity.",
-						"For example, the {@spell fireball} of a wizard with a fondness for storms might erupt to look like burning clouds or a burst of red lightning (without affecting the spell's damage type), while the same wizard's {@spell haste} spell might limn the target in faint thunderheads.",
+						"For example, the {@spell fireball|MOD} of a wizard with a fondness for storms might erupt to look like burning clouds or a burst of red lightning (without affecting the spell's damage type), while the same wizard's {@spell haste} spell might limn the target in faint thunderheads.",
 						"Alternatively, a cleric who serves a moon god might radiate faint moonlight around their hands when they cast {@spell cure wounds}, or their {@spell shield of faith} might surround the target with glimmering crescent moons.",
 						"Further still, a druid could choose a cherry blossom theme for their magic, causing delicate branches and pink leaves to grow when they cast {@spell entangle} or {@spell shillelagh}, and their {@spell faerie fire} spell could appear more like wind-tossed petals than flames.",
 						"The Magic Themes table offers just a few suggestions that might inspire you while personalizing your character's spells.",
@@ -5954,11 +5954,11 @@
 												],
 												[
 													"73\u201378",
-													"One character in the region gains the ability to cure afflictions for 1 hour. As an action, they can cast {@spell lesser restoration} or {@spell greater restoration} without expending a spell slot and requiring no material components."
+													"One character in the region gains the ability to cure afflictions for 1 hour. As an action, they can cast {@spell lesser restoration} or {@spell greater restoration|MOD} without expending a spell slot and requiring no material components."
 												],
 												[
 													"79\u201384",
-													"The effects of a {@spell hallow} spell (save {@dc 17}), with one of its extra effects (DM's choice), settle over the region for 24 hours."
+													"The effects of a {@spell hallow|MOD} spell (save {@dc 17}), with one of its extra effects (DM's choice), settle over the region for 24 hours."
 												],
 												[
 													"85\u201390",
@@ -6066,7 +6066,7 @@
 												],
 												[
 													"96\u201300",
-													"A tear in reality creates a rift in the region, similar to the spell {@spell gate}, that passes through the Far Realm and connects with a random plane. Any creature that enters the rift takes {@dice 10d10} psychic damage from the horrors of the Far Realm and appears in an empty space closest to the rift's opening on another random plane. The rift vanishes after {@dice 2d10 + 2} hours."
+													"A tear in reality creates a rift in the region, similar to the spell {@spell gate|MOD}, that passes through the Far Realm and connects with a random plane. Any creature that enters the rift takes {@dice 10d10} psychic damage from the horrors of the Far Realm and appears in an empty space closest to the rift's opening on another random plane. The rift vanishes after {@dice 2d10 + 2} hours."
 												]
 											]
 										}
@@ -6147,7 +6147,7 @@
 												],
 												[
 													"41\u201345",
-													"One random creature in the region is targeted by the {@spell levitate} spell (save {@dc 15}) for 1 minute."
+													"One random creature in the region is targeted by the {@spell levitate|MOD} spell (save {@dc 15}) for 1 minute."
 												],
 												[
 													"46\u201350",
@@ -6171,7 +6171,7 @@
 												],
 												[
 													"71\u201375",
-													"A spectral force manifests to one character in the region, allowing them to ask one question and receive a short answer as through the {@spell augury} spell. The force manifests as a planchette moving on a talking board, writing on foggy glass, or insects swarming to create messages."
+													"A spectral force manifests to one character in the region, allowing them to ask one question and receive a short answer as through the {@spell augury|MOD} spell. The force manifests as a planchette moving on a talking board, writing on foggy glass, or insects swarming to create messages."
 												],
 												[
 													"76\u201380",
@@ -6183,11 +6183,11 @@
 												],
 												[
 													"86\u201390",
-													"Over the next 24 hours, whenever any creature in the region regains hit points from a spell, the healing magic leaves scars. This might be accompanied by a purging of black bile or a spectral force tearing free from the creature. These scars can be removed only by {@spell greater restoration} or {@spell wish}."
+													"Over the next 24 hours, whenever any creature in the region regains hit points from a spell, the healing magic leaves scars. This might be accompanied by a purging of black bile or a spectral force tearing free from the creature. These scars can be removed only by {@spell greater restoration|MOD} or {@spell wish|MOD}."
 												],
 												[
 													"91\u201395",
-													"For 24 hours, a luminous wisp of vapor floats above a corpse or grave in the region. If the wisp is put in a container, a creature holding the receptacle can cast the {@spell resurrection} spell once, requiring no components and causing the wisp to vanish. Any creature returned to life in this way experiences strange dreams."
+													"For 24 hours, a luminous wisp of vapor floats above a corpse or grave in the region. If the wisp is put in a container, a creature holding the receptacle can cast the {@spell resurrection|MOD} spell once, requiring no components and causing the wisp to vanish. Any creature returned to life in this way experiences strange dreams."
 												],
 												[
 													"96\u201300",
@@ -6291,7 +6291,7 @@
 												],
 												[
 													"71\u201375",
-													"One of the characters in the region must succeed on a {@dc 15} Wisdom saving throw or be transformed into a giant spider, as if by the {@spell polymorph} spell. The spell lasts for 1 hour or until dispelled."
+													"One of the characters in the region must succeed on a {@dc 15} Wisdom saving throw or be transformed into a giant spider, as if by the {@spell polymorph|MOD} spell. The spell lasts for 1 hour or until dispelled."
 												],
 												[
 													"76\u201380",
@@ -6391,7 +6391,7 @@
 												],
 												[
 													"53\u201358",
-													"One character can cast the {@spell scrying} spell (save {@dc 17}) once within the next 24 hours, requiring no components but using a mirror or other reflective surface."
+													"One character can cast the {@spell scrying|MOD} spell (save {@dc 17}) once within the next 24 hours, requiring no components but using a mirror or other reflective surface."
 												],
 												[
 													"59\u201364",
@@ -6411,7 +6411,7 @@
 												],
 												[
 													"83\u201388",
-													"The next time one character in the party sees their {@creature reflection|TCE} in the region, that {@creature reflection|TCE} of comes to life and engages its counterpart in conversation. It offers to answer one question posed to it as if the creature cast the {@spell divination} spell. After answering the question, the {@creature reflection|TCE} returns to normal."
+													"The next time one character in the party sees their {@creature reflection|TCE} in the region, that {@creature reflection|TCE} of comes to life and engages its counterpart in conversation. It offers to answer one question posed to it as if the creature cast the {@spell divination|MOD} spell. After answering the question, the {@creature reflection|TCE} returns to normal."
 												],
 												[
 													"89\u201394",
@@ -6537,7 +6537,7 @@
 											"page": 161,
 											"id": "380",
 											"entries": [
-												"Legends are filled with natural forces and mundane objects that take on humanoid characteristics to guide or confound heroes: statues that sing, animals that whisper secrets, clouds that speak their mind. While monsters like elementals, {@creature galeb duhr}, and {@creature Treant||treants} represent natural forces brought to life, not every chatty rock or sagacious stream needs a stat block. Perhaps your adventures take a party to a land where plants speak freely or a cursed realm where petrified souls beg for help. Don't feel restricted by the options in the {@book Monster Manual|MM} or by the limitations of the {@spell Animate Objects||animate object} spell should you want to breathe extra life into your story. Filling a witch's redoubt with murmuring relics, a fey forest with eavesdropping vegetation, or a sky god's temple with avian choirs makes a place especially memorable. Spells such as {@spell animate objects}, {@spell awaken}, {@spell speak with animals}, {@spell speak with plants}, and the like provide guidance on how to bring commonplace creatures and objects to life."
+												"Legends are filled with natural forces and mundane objects that take on humanoid characteristics to guide or confound heroes: statues that sing, animals that whisper secrets, clouds that speak their mind. While monsters like elementals, {@creature galeb duhr}, and {@creature Treant||treants} represent natural forces brought to life, not every chatty rock or sagacious stream needs a stat block. Perhaps your adventures take a party to a land where plants speak freely or a cursed realm where petrified souls beg for help. Don't feel restricted by the options in the {@book Monster Manual|MM} or by the limitations of the {@spell Animate Objects|MOD|animate object} spell should you want to breathe extra life into your story. Filling a witch's redoubt with murmuring relics, a fey forest with eavesdropping vegetation, or a sky god's temple with avian choirs makes a place especially memorable. Spells such as {@spell animate objects|MOD}, {@spell awaken|MOD}, {@spell speak with animals}, {@spell speak with plants}, and the like provide guidance on how to bring commonplace creatures and objects to life."
 											]
 										}
 									]
@@ -6591,7 +6591,7 @@
 												],
 												[
 													"11\u201315",
-													"One random creature in the region must succeed on a {@dc 15} Dexterity saving throw or be enclosed in {@spell Otiluke's resilient sphere} for 1 minute."
+													"One random creature in the region must succeed on a {@dc 15} Dexterity saving throw or be enclosed in {@spell Resilient Sphere|MOD} for 1 minute."
 												],
 												[
 													"16\u201320",
@@ -6603,7 +6603,7 @@
 												],
 												[
 													"26\u201330",
-													"One of the characters in the region must succeed on a {@dc 15} Wisdom saving throw or be transformed into a {@creature blink dog}, as if by the {@spell polymorph} spell. The spell lasts for 1 hour or until dispelled."
+													"One of the characters in the region must succeed on a {@dc 15} Wisdom saving throw or be transformed into a {@creature blink dog}, as if by the {@spell polymorph|MOD} spell. The spell lasts for 1 hour or until dispelled."
 												],
 												[
 													"31\u201335",
@@ -6659,7 +6659,7 @@
 												],
 												[
 													"96\u201300",
-													"One random creature in the region can suddenly cast the {@spell wish} spell once, within the next minute. Reroll if you've rolled this effect in the past 24 hours."
+													"One random creature in the region can suddenly cast the {@spell wish|MOD} spell once, within the next minute. Reroll if you've rolled this effect in the past 24 hours."
 												]
 											]
 										}
@@ -6710,7 +6710,7 @@
 									"page": 164,
 									"id": "387",
 									"entries": [
-										"Occasionally a place becomes infused with the powerful emotions of those who once dwelt, worked, celebrated, or suffered there. Areas with emotional echoes are typically associated with one common emotion, such as joy or sorrow. Such an area might be as small as a room in a house or as large as a forest. Once per day, if a creature within the area expresses even the faintest hint of the prevailing emotion, the land seeks to hold onto that creature and inspire it to produce more of the feeling tied to the emotional echo. The creature is targeted by a {@spell suggestion} spell ({@dc 16}), with the intent of making it linger in the area and perform an act related to its associated emotion. The effect lasts 24 hours.",
+										"Occasionally a place becomes infused with the powerful emotions of those who once dwelt, worked, celebrated, or suffered there. Areas with emotional echoes are typically associated with one common emotion, such as joy or sorrow. Such an area might be as small as a room in a house or as large as a forest. Once per day, if a creature within the area expresses even the faintest hint of the prevailing emotion, the land seeks to hold onto that creature and inspire it to produce more of the feeling tied to the emotional echo. The creature is targeted by a {@spell suggestion|MOD} spell ({@dc 16}), with the intent of making it linger in the area and perform an act related to its associated emotion. The effect lasts 24 hours.",
 										"The following list notes some of the most common emotional echoes, where they tend to appear, and how they typically influence creatures:",
 										{
 											"type": "entries",
@@ -6825,11 +6825,11 @@
 												],
 												[
 													"4",
-													"Bathing in the spring grants a creature the benefits of the {@spell greater restoration} spell. As a side effect, the creature's skin, hair, and eyes become a shimmering golden color for {@dice 1d4} days."
+													"Bathing in the spring grants a creature the benefits of the {@spell greater restoration|MOD} spell. As a side effect, the creature's skin, hair, and eyes become a shimmering golden color for {@dice 1d4} days."
 												],
 												[
 													"5",
-													"Bathing in the spring grants a creature the benefits of the {@spell spider climb} spell for 24 hours."
+													"Bathing in the spring grants a creature the benefits of the {@spell spider climb|MOD} spell for 24 hours."
 												],
 												[
 													"6",
@@ -6897,7 +6897,7 @@
 											"rows": [
 												[
 													"1",
-													"The creature's skin turns an unusual color. Roll a {@dice d4}: 1, purple with yellow splotches; 2, bright orange with tiger stripes; 3, tree-frog green with red squiggles; 4, hot pink with yellow spots. This change is permanent unless removed by a {@spell greater restoration} spell or similar magic."
+													"The creature's skin turns an unusual color. Roll a {@dice d4}: 1, purple with yellow splotches; 2, bright orange with tiger stripes; 3, tree-frog green with red squiggles; 4, hot pink with yellow spots. This change is permanent unless removed by a {@spell greater restoration|MOD} spell or similar magic."
 												],
 												[
 													"2",
@@ -6925,7 +6925,7 @@
 												],
 												[
 													"8",
-													"The creature immediately casts the {@spell time stop} spell, requiring no components. Constitution is the spellcasting ability for this spell."
+													"The creature immediately casts the {@spell time stop|MOD} spell, requiring no components. Constitution is the spellcasting ability for this spell."
 												],
 												[
 													"9",
@@ -6996,7 +6996,7 @@
 									"entries": [
 										"In wild places brimming with nature's power, gardens meticulously tended by eccentric wizards, and blessed groves touched by divine providence, plants can sometimes produce fruit bursting with primal magic. Not every fruit-bearing plant holds this stored magic, but those that do bear obvious signs: their colors are more vibrant or shift randomly, their skin sparkles in the light or glows in the dark, soft hums emanate from them, or they feel peculiar to the touch.",
 										"A fruit-bearing plant that is suffused with magic might produce {@dice 1d6} pieces of primal fruit every week. Primal fruit remains potent for 1 week, after which it loses its magical properties but remains edible.",
-										"As an action, a creature can eat a piece of primal fruit to gain its effects. This fruit can be squeezed into juice or cooked into a dish and retains its magic. Choose an effect or roll on the Primal Fruit Effects table to determine what happens when a piece of the fruit is consumed. An {@spell identify} spell or similar magic reveals the beneficial effect of a piece of fruit before it is eaten, but it doesn't reveal a curse or side effect.",
+										"As an action, a creature can eat a piece of primal fruit to gain its effects. This fruit can be squeezed into juice or cooked into a dish and retains its magic. Choose an effect or roll on the Primal Fruit Effects table to determine what happens when a piece of the fruit is consumed. An {@spell identify|MOD} spell or similar magic reveals the beneficial effect of a piece of fruit before it is eaten, but it doesn't reveal a curse or side effect.",
 										{
 											"type": "image",
 											"href": {
@@ -7038,7 +7038,7 @@
 												],
 												[
 													"5",
-													"Euphoric visions of bright light swim through the creature's mind. The creature gains the benefits of the {@spell death ward} spell for 8 hours and must succeed on a {@dc 13} Constitution saving throw or be {@condition poisoned} for the duration."
+													"Euphoric visions of bright light swim through the creature's mind. The creature gains the benefits of the {@spell death ward|MOD} spell for 8 hours and must succeed on a {@dc 13} Constitution saving throw or be {@condition poisoned} for the duration."
 												],
 												[
 													"6",
@@ -7154,11 +7154,11 @@
 											"rows": [
 												[
 													"Ball lightning",
-													"{@spell Chromatic orb}"
+													"{@spell Chromatic orb|MOD}"
 												],
 												[
 													"Blizzard",
-													"{@spell Cone of cold}, {@spell ice storm}, {@spell sleet storm}"
+													"{@spell Cone of cold}, {@spell ice storm}, {@spell sleet storm|MOD}"
 												],
 												[
 													"Earthquake",
@@ -7166,7 +7166,7 @@
 												],
 												[
 													"Falling debris",
-													"{@spell Conjure barrage}, {@spell conjure volley}"
+													"{@spell Conjure barrage|MOD}, {@spell conjure volley|MOD}"
 												],
 												[
 													"Flood",
@@ -7178,7 +7178,7 @@
 												],
 												[
 													"Lava bomb",
-													"{@spell Fireball}, {@spell produce flame}"
+													"{@spell Fireball|MOD}, {@spell produce flame}"
 												],
 												[
 													"Lightning",
@@ -7186,7 +7186,7 @@
 												],
 												[
 													"Meteor",
-													"{@spell Fireball}, {@spell meteor swarm}"
+													"{@spell Fireball|MOD}, {@spell meteor swarm}"
 												],
 												[
 													"Mirage",
@@ -7198,7 +7198,7 @@
 												],
 												[
 													"Radiation",
-													"{@spell Blight}, {@spell circle of death}"
+													"{@spell Blight}, {@spell circle of death|MOD}"
 												],
 												[
 													"Smoke",
@@ -7218,7 +7218,7 @@
 												],
 												[
 													"Toxic eruption",
-													"{@spell Acid splash}"
+													"{@spell Acid splash|MOD}"
 												],
 												[
 													"Toxic gas",
@@ -7226,11 +7226,11 @@
 												],
 												[
 													"Thunder",
-													"{@spell Thunderwave}"
+													"{@spell Thunderwave|MOD}"
 												],
 												[
 													"Volcanic lightning",
-													"{@spell Storm of vengeance}"
+													"{@spell Storm of vengeance|MOD}"
 												],
 												[
 													"Whirlpool",
@@ -7238,7 +7238,7 @@
 												],
 												[
 													"Wildfire",
-													"{@spell Fire storm}, {@spell wall of fire}"
+													"{@spell Fire storm|MOD}, {@spell wall of fire}"
 												],
 												[
 													"Windstorm",
@@ -7600,7 +7600,7 @@
 														{
 															"type": "item",
 															"name": "Abjuration",
-															"entry": "The trap casts {@spell dispel magic} on each creature in the room, using a 9th-level spell slot."
+															"entry": "The trap casts {@spell dispel magic|MOD} on each creature in the room, using a 9th-level spell slot."
 														},
 														{
 															"type": "item",
@@ -7615,7 +7615,7 @@
 														{
 															"type": "item",
 															"name": "Enchantment",
-															"entry": "The trap casts {@spell suggestion} (save {@dc 15}) on the creature that triggered it. On a failed save, a gentle voice only the creature can hear tells it to move 5 feet in a random direction. This movement might cause it to trigger another trap."
+															"entry": "The trap casts {@spell suggestion|MOD} (save {@dc 15}) on the creature that triggered it. On a failed save, a gentle voice only the creature can hear tells it to move 5 feet in a random direction. This movement might cause it to trigger another trap."
 														},
 														{
 															"type": "item",
@@ -7635,7 +7635,7 @@
 														{
 															"type": "item",
 															"name": "Transmutation",
-															"entry": "The trap casts {@spell polymorph} (save {@dc 15}) on the creature that triggered it. On a failed save, the creature turns into a {@creature giant frog}."
+															"entry": "The trap casts {@spell polymorph|MOD} (save {@dc 15}) on the creature that triggered it. On a failed save, the creature turns into a {@creature giant frog}."
 														}
 													]
 												}

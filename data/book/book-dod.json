@@ -90,7 +90,7 @@
 							"type": "entries",
 							"name": "Spells in the Feywild",
 							"entries": [
-								"Spells that manifest one way in the Material Plane might do so differently in the Feywild. A {@spell magic missile} spell might take the form of a giggling sprite that materializes next to the caster, fires off a barrage of tiny, glowing arrows, and disappears in a puff of sparkling fairy dust. Here are some other examples of how spells can be cosmetically reinterpreted in the Feywild:",
+								"Spells that manifest one way in the Material Plane might do so differently in the Feywild. A {@spell magic missile|MOD} spell might take the form of a giggling sprite that materializes next to the caster, fires off a barrage of tiny, glowing arrows, and disappears in a puff of sparkling fairy dust. Here are some other examples of how spells can be cosmetically reinterpreted in the Feywild:",
 								{
 									"type": "entries",
 									"entries": [
@@ -452,7 +452,7 @@
 									"type": "entries",
 									"name": "Accidental Fey Contracts",
 									"entries": [
-										"A creature can accidentally stumble into a fey contract in a number of ways. The one bit of good news for the novice Feywild explorer is that most fey contracts can be broken with a {@spell remove curse} spell or similar magic. Only the most powerful fey contracts are hard to break\u2014ones woven by ancient hags, the queens of the Seelie and Unseelie Courts, and other powerful archfey. Such contracts usually require a {@spell wish} spell or an elaborate ritual to negate.",
+										"A creature can accidentally stumble into a fey contract in a number of ways. The one bit of good news for the novice Feywild explorer is that most fey contracts can be broken with a {@spell remove curse} spell or similar magic. Only the most powerful fey contracts are hard to break\u2014ones woven by ancient hags, the queens of the Seelie and Unseelie Courts, and other powerful archfey. Such contracts usually require a {@spell wish|MOD} spell or an elaborate ritual to negate.",
 										"Here are a few ways one might become unwittingly bound to a fey contract:",
 										{
 											"type": "list",
@@ -705,7 +705,7 @@
 									"type": "entries",
 									"name": "Breaking a Contract",
 									"entries": [
-										"The Feywild can punish a creature for breaking a fey contract, but the creature must be on the plane to be affected. The penalty imposed on a creature who breaks a lesser contract can be removed by any magic that ends a curse; a {@spell wish} spell is needed to remove the penalty for breaking a greater contract.",
+										"The Feywild can punish a creature for breaking a fey contract, but the creature must be on the plane to be affected. The penalty imposed on a creature who breaks a lesser contract can be removed by any magic that ends a curse; a {@spell wish|MOD} spell is needed to remove the penalty for breaking a greater contract.",
 										"The Breaking a Greater Contract and Breaking a Lesser Contract tables can be used to determine the magical penalty of breaking a fey contract.",
 										{
 											"type": "table",
@@ -847,7 +847,7 @@
 										]
 									]
 								},
-								"A {@spell remove curse} spell or similar magic is usually enough to end a Fey curse on a creature, but some Fey curses are tenacious and resistant to all magic except a {@spell wish} spell. A creature can also remove such a curse on itself by learning and performing a specific task or ritual, determined by rolling on the Ending the Curse table.",
+								"A {@spell remove curse} spell or similar magic is usually enough to end a Fey curse on a creature, but some Fey curses are tenacious and resistant to all magic except a {@spell wish|MOD} spell. A creature can also remove such a curse on itself by learning and performing a specific task or ritual, determined by rolling on the Ending the Curse table.",
 								{
 									"type": "table",
 									"caption": "Ending the Curse",
@@ -1353,7 +1353,7 @@
 										],
 										[
 											"6",
-											"{@b Resurrection.} The archfey offers one free casting of the {@spell true resurrection} spell, which they can cast as an action without material components once per century."
+											"{@b Resurrection.} The archfey offers one free casting of the {@spell true resurrection|MOD} spell, which they can cast as an action without material components once per century."
 										],
 										[
 											"7",
@@ -1547,7 +1547,7 @@
 					"type": "section",
 					"name": "Coming and Going",
 					"entries": [
-						"Travelers who don't have access to {@spell plane shift} spells or similar magic must rely on other means to travel to and from a Domain of Delight. Fey crossings are the most common means of transit between the Material Plane and the Feywild; more information about them can be found in the Dungeon Master's Guide.",
+						"Travelers who don't have access to {@spell plane shift|MOD} spells or similar magic must rely on other means to travel to and from a Domain of Delight. Fey crossings are the most common means of transit between the Material Plane and the Feywild; more information about them can be found in the Dungeon Master's Guide.",
 						"An archfey is usually aware of any Fey crossings that allow creatures to enter and leave the archfey's domain and may protect these Fey crossings or leave them unguarded. Some Fey crossings operate only at certain times or when certain conditions are met. The Fey Crossings table allows you to randomly determine the characteristics of a fey crossing that allows passage to and from a Domain of Delight. Your Domain of Delight can have as few or as many Fey crossings as you like, and they need not all be the same in appearance or function.",
 						"Geographical features on one side of a fey crossing tend to be similar to those on the other side, to the extent that some travelers might be unaware they've left one plane of existence and entered another. For example, if one stumbles upon a fey crossing in a cave, a similar cave might lie on the other side of that fey crossing, as if the caves were near-perfect reflections of each other.",
 						{
@@ -1771,7 +1771,7 @@
 								],
 								[
 									"3",
-									"Each character in the region gains the benefit of a {@spell barkskin} spell that lasts for 8 hours."
+									"Each character in the region gains the benefit of a {@spell barkskin|MOD} spell that lasts for 8 hours."
 								],
 								[
 									"4",
@@ -1799,7 +1799,7 @@
 							"type": "inset",
 							"name": "Awakened Beasts",
 							"entries": [
-								"Awakened Beasts (Beasts that have received the benefits of an {@spell awaken} spell) are common in the Feywild, where they often serve as spies and companions."
+								"Awakened Beasts (Beasts that have received the benefits of an {@spell awaken|MOD} spell) are common in the Feywild, where they often serve as spies and companions."
 							],
 							"page": 20,
 							"id": "034"

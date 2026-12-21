@@ -44,7 +44,7 @@
 								{
 									"type": "entries",
 									"entries": [
-										"This creature is an ordinary zurkhwood mushroom (see \"Fungi of the Underdark\" in chapter 2) given sentience and mobility. An awakened zurkhwood can be created by casting the {@spell awaken} spell on a normal zurkhwood mushroom. A myconid sovereign can create one by performing a lengthy ritual.",
+										"This creature is an ordinary zurkhwood mushroom (see \"Fungi of the Underdark\" in chapter 2) given sentience and mobility. An awakened zurkhwood can be created by casting the {@spell awaken|MOD} spell on a normal zurkhwood mushroom. A myconid sovereign can create one by performing a lengthy ritual.",
 										"An awakened zurkhwood has the same statistics as an awakened tree (see appendix A of the Monster Manual), with the following modifications:",
 										{
 											"type": "list",
@@ -906,7 +906,7 @@
 												"Cantrips (at will): guidance, thaumaturgy",
 												"1st Level (4 slots): charm person, create or destroy water",
 												"2nd Level (3 slots): hold person, silence",
-												"3rd Level (2 slots): {@spell dispel magic}, tongues"
+												"3rd Level (2 slots): {@spell dispel magic|MOD}, tongues"
 											]
 										}
 									]
@@ -967,7 +967,7 @@
 												"Cantrips (at will): guidance, thaumaturgy",
 												"1st Level (4 slots): charm person, create or destroy water",
 												"2nd Level (3 slots): hold person, silence",
-												"3rd Level (2 slots): {@spell dispel magic}, tongues"
+												"3rd Level (2 slots): {@spell dispel magic|MOD}, tongues"
 											]
 										}
 									]

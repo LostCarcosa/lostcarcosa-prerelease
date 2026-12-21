@@ -105,12 +105,12 @@
 						"The archon's innate spellcasting ability is Charisma (spell save {@dc 17}). The archon can innately cast the following spells, requiring only verbal components:"
 					],
 					"will": [
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell destructive wave}",
-							"{@spell geas}"
+							"{@spell geas|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -370,7 +370,7 @@
 						"The felidar's innate spellcasting ability is Charisma (spell save {@dc 14}). The felidar can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
+						"{@spell detect extraplanar beings|MOD}",
 						"{@spell light}",
 						"{@spell thaumaturgy}"
 					],

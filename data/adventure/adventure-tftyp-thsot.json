@@ -619,7 +619,7 @@
 											"name": "Unsafe Stonework",
 											"page": 61,
 											"entries": [
-												"In some places, the corbel arches that hold up the ceiling aren't structurally sound. As a result, some spells might have disastrous effects. A spell like {@spell fireball} (an explosion) or {@spell thunderwave} (an area of thunder damage) has a 25 percent chance to cause a ceiling collapse within the spell's area, dealing 16 ({@dice 3d10}) bludgeoning damage to creatures in the area. This collapse might block or bury objects or exits."
+												"In some places, the corbel arches that hold up the ceiling aren't structurally sound. As a result, some spells might have disastrous effects. A spell like {@spell fireball|MOD} (an explosion) or {@spell thunderwave|MOD} (an area of thunder damage) has a 25 percent chance to cause a ceiling collapse within the spell's area, dealing 16 ({@dice 3d10}) bludgeoning damage to creatures in the area. This collapse might block or bury objects or exits."
 											],
 											"id": "026"
 										},
@@ -3177,7 +3177,7 @@
 											"name": "Sleep Gas",
 											"page": 67,
 											"entries": [
-												"If the glass sphere breaks, it releases green, swirling sleep gas throughout the area. Each time a creature ends its turn in this chamber, the creature must succeed on a {@dc 10} Constitution saving throw or become {@condition poisoned} for 5,000 years. While {@condition poisoned} in this way, a creature is also {@condition unconscious}, and it is unaffected by the passage of time or by other poisons. If magic is used to cure the {@condition poisoned} condition, the recipient is immune to the poison for 1 hour. A casting of {@spell dispel magic} using a spell slot of 7th level or higher can also end the effect. The vapors linger for a month unless they are cleared away by a strong wind."
+												"If the glass sphere breaks, it releases green, swirling sleep gas throughout the area. Each time a creature ends its turn in this chamber, the creature must succeed on a {@dc 10} Constitution saving throw or become {@condition poisoned} for 5,000 years. While {@condition poisoned} in this way, a creature is also {@condition unconscious}, and it is unaffected by the passage of time or by other poisons. If magic is used to cure the {@condition poisoned} condition, the recipient is immune to the poison for 1 hour. A casting of {@spell dispel magic|MOD} using a spell slot of 7th level or higher can also end the effect. The vapors linger for a month unless they are cleared away by a strong wind."
 											],
 											"id": "056"
 										},
@@ -3197,7 +3197,7 @@
 												"The glyphs in the floor seal are written in Olman and translate as \"Ah, defilers! Now you shall join me in my eternal resting!\"",
 												"The monument is constructed from several parts. A great stone slab, 20 feet long by 10 feet wide, rests upon a 4-foot-thick monolith of rock of similar dimensions, and this, in turn, is supported by six huge blocks of dolomite. Every component has been covered with intricate carvings and glyphs. The top of the slab depicts a struggle between a dark-skinned man and a mighty, knotted serpent.",
 												"Engraved alongside this illustration are glyphs identical to those found on the door. Under these sigils are etched a series of four face-glyphs in a line. At the foot of the slab is a row of eleven of these symbols, all different in form.",
-												"The carved block is the resting place of {@creature Tloques-Popolocas|TftYP}, a servant of the shadow-loving Zotzilaha. The glyphs on the top of the slab give his name, and the date he died, 54\u20133\u20139, is written in the face-glyphs. One glyph is a {@spell glyph of warding} (save {@dc 17}), which casts {@spell bestow curse} on everyone in the tomb if the crypt is opened by those who don't serve the god Zotzilaha. The curse lasts until it is dispelled, and {@dice 4d10} days after this tomb has been broken into, every cursed violator receives a visit from either Tloques or some other agent of Zotzilaha seeking retribution.",
+												"The carved block is the resting place of {@creature Tloques-Popolocas|TftYP}, a servant of the shadow-loving Zotzilaha. The glyphs on the top of the slab give his name, and the date he died, 54\u20133\u20139, is written in the face-glyphs. One glyph is a {@spell glyph of warding|MOD} (save {@dc 17}), which casts {@spell bestow curse} on everyone in the tomb if the crypt is opened by those who don't serve the god Zotzilaha. The curse lasts until it is dispelled, and {@dice 4d10} days after this tomb has been broken into, every cursed violator receives a visit from either Tloques or some other agent of Zotzilaha seeking retribution.",
 												"The eleven face-glyphs at the foot of the block correspond to the numbers 0 through 10. The tomb is opened by pressing the glyphs that correspond to the numbers of the date carved on the top, in order. When the 9 glyph is depressed, a grating sound issues forth and the top slab slides back a bit. The tomb lid can then be opened the rest of the way by the combined effort of one or two characters with a total Strength of 20 or higher.",
 												{
 													"type": "insetReadaloud",
@@ -3670,7 +3670,7 @@
 									"name": "Creatures",
 									"page": 73,
 									"entries": [
-										"Once the lead character in the party reaches the midway point of the east\u2013west passage, fifteen {@creature Zombie||zombies} animate and attack. These corpses don't register as undead to a casting of {@spell detect evil and good} until after they animate."
+										"Once the lead character in the party reaches the midway point of the east\u2013west passage, fifteen {@creature Zombie||zombies} animate and attack. These corpses don't register as undead to a casting of {@spell detect extraplanar beings|MOD} until after they animate."
 									],
 									"id": "06a"
 								},
@@ -3719,7 +3719,7 @@
 									"page": 74,
 									"entries": [
 										"If the hinge in the floor isn't dismantled, a trap is triggered if more weight is placed on the floor of the alcove than on the space immediately in front of the step up. The floor inside the alcove sinks 10 feet. At the same time, the 15-foot slab of floor north of the alcove (as shown on the map) rises up, pivoting along its south edge. The northern side of the slab now seals off the passage to the north, while the southern side slopes down toward the alcove. Those who were on the slab when it pivoted fall {@condition prone} and roll to the bottom of the slope on the alcove floor, 13 feet below where the coffer sits on its pedestal. Each creature that falls in this way takes 3 ({@dice 1d6}) bludgeoning damage.",
-										"When the slab finishes moving, it locks into place, so the floor remains steeply sloped and the passage north remains blocked. The locking mechanism is hidden by the northern (elevated) edge of the floor, and it's in a very narrow space. The stone around it can be chipped away over several hours of tedious labor until the edge of the slab no longer holds in place. A {@spell knock} spell can also defeat the locking mechanism."
+										"When the slab finishes moving, it locks into place, so the floor remains steeply sloped and the passage north remains blocked. The locking mechanism is hidden by the northern (elevated) edge of the floor, and it's in a very narrow space. The stone around it can be chipped away over several hours of tedious labor until the edge of the slab no longer holds in place. A {@spell knock|MOD} spell can also defeat the locking mechanism."
 									],
 									"id": "070"
 								},
@@ -3859,7 +3859,7 @@
 									"name": "Poison Dust",
 									"page": 75,
 									"entries": [
-										"Mixing the silvery powder in the flask with any liquid will create a special potion. A creature that drinks it must succeed on a {@dc 20} Constitution saving throw or become {@condition poisoned} for 5,000 years. While {@condition poisoned} in this way, a creature is also {@condition unconscious} but semi-aware of its surroundings, and it is unaffected by the passage of time or other poisons. If magic is used to cure the {@condition poisoned} condition, the recipient becomes immune to the poison's effect for 1 hour. A casting of {@spell dispel magic} using a spell slot of 7th level or higher can also end the effect."
+										"Mixing the silvery powder in the flask with any liquid will create a special potion. A creature that drinks it must succeed on a {@dc 20} Constitution saving throw or become {@condition poisoned} for 5,000 years. While {@condition poisoned} in this way, a creature is also {@condition unconscious} but semi-aware of its surroundings, and it is unaffected by the passage of time or other poisons. If magic is used to cure the {@condition poisoned} condition, the recipient becomes immune to the poison's effect for 1 hour. A casting of {@spell dispel magic|MOD} using a spell slot of 7th level or higher can also end the effect."
 									],
 									"id": "07f"
 								},
@@ -4196,7 +4196,7 @@
 												"The characters win the game by propelling the ball into the goal above the pit while preventing the ball from reaching the northern end of the hall. If all the characters fail to hit the ball for 1 round, the faint sound of a drum dirge will be heard.",
 												"A character who attacks the ball successfully sends it flying south up to 15 feet. To knock the ball into the southern goal, the ball must be within 15 feet of the goal, and a player must declare that the character is trying to score. If the character's attack roll exceeds the ball's AC by 4 or more, the ball goes into the goal.",
 												"If the ball moves to within 5 feet of the northern wall, it can bounce itself into its own goal. To do so, the ball must make a successful attack roll against AC 15.",
-												"Once the ball is knocked into a goal, it sticks there for 1 round, impossible to remove without destroying it. If the ball enters the goal to the north, a number of {@spell Magic Missile||magic missiles} erupt from the goal equal to the number of conscious characters in the corridor. Each missile strikes a different character for 3 ({@dice 1d4 + 1}) force damage.",
+												"Once the ball is knocked into a goal, it sticks there for 1 round, impossible to remove without destroying it. If the ball enters the goal to the north, a number of {@spell Magic Missile|MOD|magic missiles} erupt from the goal equal to the number of conscious characters in the corridor. Each missile strikes a different character for 3 ({@dice 1d4 + 1}) force damage.",
 												"When the ball moves out of a goal, it flies to the center of the corridor and hovers, awaiting the start of another point. The game continues until the characters die or score a goal that puts them 2 points ahead of the ball."
 											],
 											"id": "0c5"
@@ -4359,7 +4359,7 @@
 											"name": "Southern Door",
 											"page": 80,
 											"entries": [
-												"The image on the southern door is the infinity symbol, representing the dual-god, the supreme god of creation. The door isn't latched, but it is stuck shut. A {@spell detect magic} spell cast on it reveals that an aura of conjuration magic emanates from beyond the door. It takes a successful {@dc 20} Strength ({@skill Athletics}) check to bash the door open. If a creature does so, the door gives way suddenly, dumping the gate-crasher into a narrow space ahead. Any creature that enters this space is teleported to the west end of {@adventure area 15|TftYP-THSoT|1|15. The Great Hall}, just outside the painted mural on the wall."
+												"The image on the southern door is the infinity symbol, representing the dual-god, the supreme god of creation. The door isn't latched, but it is stuck shut. A {@spell detect magic|MOD} spell cast on it reveals that an aura of conjuration magic emanates from beyond the door. It takes a successful {@dc 20} Strength ({@skill Athletics}) check to bash the door open. If a creature does so, the door gives way suddenly, dumping the gate-crasher into a narrow space ahead. Any creature that enters this space is teleported to the west end of {@adventure area 15|TftYP-THSoT|1|15. The Great Hall}, just outside the painted mural on the wall."
 											],
 											"id": "0d7"
 										},
@@ -4402,7 +4402,7 @@
 											"name": "Fire Trap",
 											"page": 81,
 											"entries": [
-												"On the floor just inside the doorway is a {@spell glyph of warding} (save {@dc 17}). The first character to step through the door and onto the glyph causes a {@spell wall of fire} spell to spring up in the doorway, with the damaging side facing away from the character who entered. The wall remains in place for 1 minute."
+												"On the floor just inside the doorway is a {@spell glyph of warding|MOD} (save {@dc 17}). The first character to step through the door and onto the glyph causes a {@spell wall of fire} spell to spring up in the doorway, with the damaging side facing away from the character who entered. The wall remains in place for 1 minute."
 											],
 											"id": "0dc"
 										},
@@ -4622,7 +4622,7 @@
 											"name": "Creature",
 											"page": 83,
 											"entries": [
-												"Beyond the hole in the ceiling is a chamber that measures 30 feet in each direction. It is the lair of Xipe, an {@creature oni}. Xipe can't cast {@spell cone of cold}, but he can cast {@spell sleet storm} and {@spell fear} once per day each. When he casts {@spell fear}, he unleashes a great bellow that shakes the room."
+												"Beyond the hole in the ceiling is a chamber that measures 30 feet in each direction. It is the lair of Xipe, an {@creature oni}. Xipe can't cast {@spell cone of cold}, but he can cast {@spell sleet storm|MOD} and {@spell fear} once per day each. When he casts {@spell fear}, he unleashes a great bellow that shakes the room."
 											],
 											"id": "0f4"
 										},
@@ -4631,7 +4631,7 @@
 											"name": "Treasure",
 											"page": 83,
 											"entries": [
-												"Xipe's treasure includes a wooden cylinder that holds a {@item spell scroll} of {@spell detect magic}. Also in his lair are piles of rich cat furs, eight of the furs worth 5 gp each. Two leather bags beneath the furs hold 1,000 sp each.",
+												"Xipe's treasure includes a wooden cylinder that holds a {@item spell scroll} of {@spell detect magic|MOD}. Also in his lair are piles of rich cat furs, eight of the furs worth 5 gp each. Two leather bags beneath the furs hold 1,000 sp each.",
 												"Lastly, an intricately carved ivory cube about 1 foot tall stands on an ornamental table. The cube (worth 100 gp) is a trick box. To open it, two plugs on either side of the cube must be pushed in, and then its center slides out of a frame formed by the other four sides. This inner box opens like a chest. Within it is a silver and aquamarine necklace (worth 125 gp) and a parchment packet that holds three pinches of {@item dust of disappearance}."
 											],
 											"id": "0f5"
@@ -4843,7 +4843,7 @@
 									"width": 833,
 									"height": 1000
 								},
-								"The second 10-foot square along these stairs is warded by magic like that of a {@spell glyph of warding} spell (save {@dc 17}). If the glyph is triggered, nothing happens until a creature moves onto the uppermost 5 feet of the stairs. When that occurs, a stone statue of a dragon, hidden in the secret room at the top of the stairs (see the \"Second Tier\" portion of the {@adventure map|TftYP-THSoT|1|Map 3.1: The Hidden Shrine of Tamoachan}), pops out and rolls forward to the head of the steps. The statue has the statistics, defenses, and traits of a {@creature stone golem}, but it has no action options. As soon as it stops after emerging, it opens its mouth and breathes a gust of steam 30 feet long and 10 feet wide. Those in the area must make a {@dc 15} Constitution saving throw, taking 7 ({@dice 2d4 + 2}) fire damage on a failed save, or half as much damage on a successful one.",
+								"The second 10-foot square along these stairs is warded by magic like that of a {@spell glyph of warding|MOD} spell (save {@dc 17}). If the glyph is triggered, nothing happens until a creature moves onto the uppermost 5 feet of the stairs. When that occurs, a stone statue of a dragon, hidden in the secret room at the top of the stairs (see the \"Second Tier\" portion of the {@adventure map|TftYP-THSoT|1|Map 3.1: The Hidden Shrine of Tamoachan}), pops out and rolls forward to the head of the steps. The statue has the statistics, defenses, and traits of a {@creature stone golem}, but it has no action options. As soon as it stops after emerging, it opens its mouth and breathes a gust of steam 30 feet long and 10 feet wide. Those in the area must make a {@dc 15} Constitution saving throw, taking 7 ({@dice 2d4 + 2}) fire damage on a failed save, or half as much damage on a successful one.",
 								"Thereafter, the statue breathes the next three times someone moves into or through the warded area. After four breaths, the statue retreats to its room and the door closes. (The statue's resting place is connected to a hot water geyser in the bedrock, through which it replenishes itself.)",
 								{
 									"type": "entries",
@@ -4980,7 +4980,7 @@
 											"name": "Trapped Treasure",
 											"page": 86,
 											"entries": [
-												"If any of the items on the shelves (worth a total of 450 gp) are touched, the exit door seals with an effect like that of an {@spell arcane lock} spell, requiring the use of magic or a successful {@dc 25} Strength ({@skill Athletics}) check to force the door open."
+												"If any of the items on the shelves (worth a total of 450 gp) are touched, the exit door seals with an effect like that of an {@spell arcane lock|MOD} spell, requiring the use of magic or a successful {@dc 25} Strength ({@skill Athletics}) check to force the door open."
 											],
 											"id": "11c"
 										},
@@ -5007,7 +5007,7 @@
 											"name": "Aura",
 											"page": 86,
 											"entries": [
-												"A {@spell detect magic} spell reveals an aura of evocation magic emanating from inside the crystal cylinder."
+												"A {@spell detect magic|MOD} spell reveals an aura of evocation magic emanating from inside the crystal cylinder."
 											],
 											"id": "11f"
 										},
@@ -5184,8 +5184,8 @@
 											"name": "Trapped Altar",
 											"page": 88,
 											"entries": [
-												"The altar radiates an aura of transmutation magic if {@spell detect magic} is cast on it. Any creature that touches the octopus figure sticks to the stone, becoming {@condition grappled} (escape {@dc 15}). Once a creature is stuck, the octopus-altar starts to spin, dragging the victim about the room. Within 1 round, the speed is too great for the victim to maintain footing, and the creature is dragged and bashed about, taking 3 ({@dice 1d6}) bludgeoning damage at the end of each of its turns. A creature that comes free while the altar is spinning tumbles away from it and takes another 2 ({@dice 1d4}) bludgeoning damage.",
-												"The gem in the center of the altar has AC 17 and 15 hit points. If it is destroyed, the altar stops spinning and the character is released. The gem is a cursed stone, but it appears to be a jewel of value, and it can be pried from the altar. If the gem comes in contact with a creature's flesh, that creature must succeed on a {@dc 16} Wisdom saving throw or be affected as if by an {@spell Otto's irresistible dance} spell, going into a spinning dance that lasts until the stone is released. To let go of the stone willingly, the creature must be the target of magic that removes a curse or breaks an enchantment.",
+												"The altar radiates an aura of transmutation magic if {@spell detect magic|MOD} is cast on it. Any creature that touches the octopus figure sticks to the stone, becoming {@condition grappled} (escape {@dc 15}). Once a creature is stuck, the octopus-altar starts to spin, dragging the victim about the room. Within 1 round, the speed is too great for the victim to maintain footing, and the creature is dragged and bashed about, taking 3 ({@dice 1d6}) bludgeoning damage at the end of each of its turns. A creature that comes free while the altar is spinning tumbles away from it and takes another 2 ({@dice 1d4}) bludgeoning damage.",
+												"The gem in the center of the altar has AC 17 and 15 hit points. If it is destroyed, the altar stops spinning and the character is released. The gem is a cursed stone, but it appears to be a jewel of value, and it can be pried from the altar. If the gem comes in contact with a creature's flesh, that creature must succeed on a {@dc 16} Wisdom saving throw or be affected as if by an {@spell Irresistible Dance|MOD} spell, going into a spinning dance that lasts until the stone is released. To let go of the stone willingly, the creature must be the target of magic that removes a curse or breaks an enchantment.",
 												"If the creature dances for a number of minutes equal to its Constitution score, it must succeed on a {@dc 10} Constitution saving throw or suffer one level of {@condition exhaustion}. The creature repeats the saving throw whenever the same number of minutes elapses again, suffering one more level of {@condition exhaustion} on a failed save."
 											],
 											"id": "132"
@@ -5219,7 +5219,7 @@
 									"id": "134"
 								},
 								"The light in the ceiling comes from the walls of a chute that glows in the dark. The chimney can be reached by someone who climbs on the shoulders of another character, but to enter it, the character must brace back and legs against opposite walls because there are no protuberances to hold onto. The steeply inclined passage beyond is full of cobwebs and leads eventually to {@adventure area 48|TftYP-THSoT|1|48. Hound of the Bat}.",
-								"Each section of the diorama in this room has a magical aspect that affects any creatures that walk into the region. If the effect isn't instantaneous and isn't related to a spell, it can be dispelled with {@spell dispel magic} cast as a 5th-level spell (or at a level stated in the effect). A creature on which a region's effect is dispelled is immune to the effect for 1 minute.",
+								"Each section of the diorama in this room has a magical aspect that affects any creatures that walk into the region. If the effect isn't instantaneous and isn't related to a spell, it can be dispelled with {@spell dispel magic|MOD} cast as a 5th-level spell (or at a level stated in the effect). A creature on which a region's effect is dispelled is immune to the effect for 1 minute.",
 								"The two paths are free of magical effects. If characters veer off the paths, either unwittingly or with the intent of exploring, apply the effects described below according to the areas they enter. Unless otherwise noted, creatures can leave an area whenever they desire, by either moving onto one of the paths or into an adjacent area.",
 								{
 									"type": "entries",
@@ -5283,7 +5283,7 @@
 											"name": "River",
 											"page": 89,
 											"entries": [
-												"Those who enter the river for the first time on a turn must succeed on a {@dc 15} Intelligence saving throw or forget how they came to be here and why they are here. A spellcaster also forgets how to cast one level of spells for each point by which the saving throw is failed, starting with the highest level the character knows. Forgotten spells can be prepared again. {@spell Dispel magic} doesn't remove this effect, but {@spell remove curse} or {@spell greater restoration} can."
+												"Those who enter the river for the first time on a turn must succeed on a {@dc 15} Intelligence saving throw or forget how they came to be here and why they are here. A spellcaster also forgets how to cast one level of spells for each point by which the saving throw is failed, starting with the highest level the character knows. Forgotten spells can be prepared again. {@spell Dispel magic|MOD} doesn't remove this effect, but {@spell remove curse} or {@spell greater restoration|MOD} can."
 											],
 											"id": "13c"
 										},
@@ -5342,7 +5342,7 @@
 											"page": 89,
 											"entries": [
 												"The flask contains a dried {@item potion of hill giant strength}. The stone cylinder is a {@item +1 rod of the pact keeper}.",
-												"The urn holds the dried heart of a mighty yuan-ti that radiates transmutation magic if {@spell detect magic} is used on it. Any character who eats the entire thing gains the permanent ability to understand the speech of snakes and yuan-ti."
+												"The urn holds the dried heart of a mighty yuan-ti that radiates transmutation magic if {@spell detect magic|MOD} is used on it. Any character who eats the entire thing gains the permanent ability to understand the speech of snakes and yuan-ti."
 											],
 											"id": "144"
 										}
@@ -5578,7 +5578,7 @@
 											"page": 91,
 											"entries": [
 												"The figure on the throne is a {@creature nahual|TftYP}, or alter-ego. It is essentially a {@creature doppelganger} of chaotic evil alignment that is also a fiend (demon). It possesses the memories of the {@condition petrified} character and tries to convince the party that it has just merged with the spirit of one of the character's earlier incarnations. Given a chance, the {@creature nahual|TftYP} leads the party to their deaths with false information gained from \"memories\" of its former life.",
-												"The {@creature nahual|TftYP} must be slain and the scepter touched to the {@creature nahual|TftYP}'s corpse to restore the {@condition petrified} character. A {@spell greater restoration} spell also works, before or after the {@creature nahual|TftYP} has been slain."
+												"The {@creature nahual|TftYP} must be slain and the scepter touched to the {@creature nahual|TftYP}'s corpse to restore the {@condition petrified} character. A {@spell greater restoration|MOD} spell also works, before or after the {@creature nahual|TftYP} has been slain."
 											],
 											"id": "15f"
 										}
@@ -5668,7 +5668,7 @@
 											"name": "Field of Rubble",
 											"page": 92,
 											"entries": [
-												"The temple area is filled with debris that offers no obvious passage to the interior. In the center of the south edge is an area where rubble is heaped over an opening that seems to lead down deeper into the debris. It is shaky and can be collapsed easily\u2014any force applied to the heap by a creature with Strength 15 or higher will bring the rocks down. This rubble can also be caused to collapse by hurting a weighty object at it or using a spell such as {@spell thunderwave} to create the needed force. Those within 10 feet of the collapse must succeed on a {@dc 10} Dexterity saving throw or take 5 ({@dice 2d4}) bludgeoning damage from falling debris.",
+												"The temple area is filled with debris that offers no obvious passage to the interior. In the center of the south edge is an area where rubble is heaped over an opening that seems to lead down deeper into the debris. It is shaky and can be collapsed easily\u2014any force applied to the heap by a creature with Strength 15 or higher will bring the rocks down. This rubble can also be caused to collapse by hurting a weighty object at it or using a spell such as {@spell thunderwave|MOD} to create the needed force. Those within 10 feet of the collapse must succeed on a {@dc 10} Dexterity saving throw or take 5 ({@dice 2d4}) bludgeoning damage from falling debris.",
 												"Climbing elsewhere on the debris causes a minor collapse, dealing 2 ({@dice 1d4}) bludgeoning damage to each climber. Each climber must also succeed on a {@dc 13} Dexterity saving throw or be buried by the debris, taking 7 ({@dice 3d4}) more bludgeoning damage. If the saving throw fails by 5 or more, the debris engulfs the digger completely, and the trapped character can't breathe until dug out. Struggling out on one's own requires a successful {@dc 15} Strength ({@skill Athletics}) check, and doing so takes 1 minute. Any of these sorts of collapses open no access to the inside."
 											],
 											"id": "16a"

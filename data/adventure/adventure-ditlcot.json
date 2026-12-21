@@ -6159,7 +6159,7 @@
 											"entries": [
 												"A 20-foot-wide section of the ceiling over the skeleton contains a crushing deadfall. A character who examines the ceiling and succeeds on a {@dc 17} Wisdom ({@skill Perception}) check notices bits of decayed flesh stuck to the ceiling, which is flat and made of stone.",
 												"Whenever a creature enters the area marked on the map, the trap magically triggers. That section of the ceiling rapidly drops, crushing anything in its path. Creatures in that area must make a {@dc 17} Dexterity saving throw. On a failed save, a creature takes 55 ({@dice 10d10}) bludgeoning damage and has the {@condition prone} condition. On a successful save, it takes half as much damage only and is pushed to the nearest unoccupied space outside the trap's area. Objects wedged under the trap are destroyed. The stone then retracts into the ceiling, and the trap resets.",
-												"A successful {@spell Dispel Magic} spell ({@dc 17}) suppresses the trap and its illusions for 24 hours."
+												"A successful {@spell Dispel Magic|MOD} spell ({@dc 17}) suppresses the trap and its illusions for 24 hours."
 											]
 										},
 										{
@@ -6362,7 +6362,7 @@
 											"name": "Treasure",
 											"id": "034",
 											"entries": [
-												"Stashed beneath the fomorians' beds are two ivory mammoth tusks (each is worth 600 gp and weighs 100 pounds), a {@item Spell Scroll} of {@spell Levitate}, and a beaten copper bowl with lapis lazuli handles, which is worth 750 gp."
+												"Stashed beneath the fomorians' beds are two ivory mammoth tusks (each is worth 600 gp and weighs 100 pounds), a {@item Spell Scroll} of {@spell Levitate|MOD}, and a beaten copper bowl with lapis lazuli handles, which is worth 750 gp."
 											]
 										}
 									]
@@ -6385,7 +6385,7 @@
 											"name": "Treasure",
 											"id": "037",
 											"entries": [
-												"The vessel is a {@item Folding Boat} created to traverse the lake and the rivers that branch from it. In addition to its usual properties, the boat has an extra command word that functions only while the boat is within the Lost Caverns. A character who knows this additional command word (\"Shrimpkin\")\u2014discovered by casting the {@spell Identify} spell on the boat or by examining clues in the boat's intricate designs and succeeding on a {@dc 16} Intelligence ({@skill Arcana}) check\u2014can command the boat to row itself in a particular direction at a speed of 30 feet or to hold its position in defiance of the water's swiftest currents."
+												"The vessel is a {@item Folding Boat} created to traverse the lake and the rivers that branch from it. In addition to its usual properties, the boat has an extra command word that functions only while the boat is within the Lost Caverns. A character who knows this additional command word (\"Shrimpkin\")\u2014discovered by casting the {@spell Identify|MOD} spell on the boat or by examining clues in the boat's intricate designs and succeeding on a {@dc 16} Intelligence ({@skill Arcana}) check\u2014can command the boat to row itself in a particular direction at a speed of 30 feet or to hold its position in defiance of the water's swiftest currents."
 											]
 										}
 									]
@@ -6693,7 +6693,7 @@
 													"items": [
 														"A creature native to the Plane of Earth\u2014such as one of the pechs in {@area area L5|020|x} or the xorn in area L19\u2014can easily break the cage as if it were made of fragile clay.",
 														"If the dust of a slain dao is scattered over the lake, the cage instantly rusts away.",
-														"A successful {@spell Dispel Magic} ({@dc 18}) spell cast on the cage causes it to crumble."
+														"A successful {@spell Dispel Magic|MOD} ({@dc 18}) spell cast on the cage causes it to crumble."
 													]
 												},
 												"Kasdu'ul has had many years to contemplate the cage's magical construction. She might propose one of these methods to the party from inside the cage."

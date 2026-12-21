@@ -119,7 +119,7 @@
 					"daily": {
 						"2e": [
 							"{@spell Cure Wounds} (as a 3rd-level spell; medic only)",
-							"{@spell Identify}",
+							"{@spell Identify|MOD}",
 							"{@spell Tongues} (diplomat only)"
 						]
 					},
@@ -240,7 +240,7 @@
 							],
 							"daily": {
 								"2e": [
-									"{@spell Identify}",
+									"{@spell Identify|MOD}",
 									"{@spell Tongues}"
 								]
 							},
@@ -320,7 +320,7 @@
 							"daily": {
 								"2e": [
 									"{@spell Cure Wounds} (as a 3rd-level spell)",
-									"{@spell Identify}"
+									"{@spell Identify|MOD}"
 								]
 							},
 							"ability": "int",
@@ -433,7 +433,7 @@
 				{
 					"name": "Lignify",
 					"entries": [
-						"The barkburr targets the creature it is attached to, and the target must make a {@dc 13} Constitution saving throw. On a failed save, the target has the {@condition petrified} condition until freed by the {@spell Greater Restoration} spell or another effect, except it turns into a tree instead of stone. Any equipment the target is wearing or carrying is absorbed into the tree's bark."
+						"The barkburr targets the creature it is attached to, and the target must make a {@dc 13} Constitution saving throw. On a failed save, the target has the {@condition petrified} condition until freed by the {@spell Greater Restoration|MOD} spell or another effect, except it turns into a tree instead of stone. Any equipment the target is wearing or carrying is absorbed into the tree's bark."
 					]
 				}
 			],
@@ -733,7 +733,7 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell Charm Person}",
+							"{@spell Charm Person|MOD}",
 							"{@spell Disguise Self}",
 							"{@spell Silent Image}"
 						],
@@ -1027,12 +1027,12 @@
 						"The derro casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 11}):"
 					],
 					"will": [
-						"{@spell Message}",
+						"{@spell Message|MOD}",
 						"{@spell Prestidigitation}"
 					],
 					"daily": {
 						"1": [
-							"{@spell Charm Person}"
+							"{@spell Charm Person|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -1225,7 +1225,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -1275,16 +1275,16 @@
 							"slots": 4,
 							"spells": [
 								"{@spell entangle}",
-								"{@spell longstrider}",
+								"{@spell longstrider|MOD}",
 								"{@spell speak with animals}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell animal messenger}",
-								"{@spell barkskin}"
+								"{@spell barkskin|MOD}"
 							]
 						}
 					},
@@ -2213,7 +2213,7 @@
 						],
 						"1e": [
 							"{@spell Fabricate} (as an action)",
-							"{@spell Mislead}"
+							"{@spell Mislead|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2361,7 +2361,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell Charm Person}",
+							"{@spell Charm Person|MOD}",
 							"{@spell Disguise Self}",
 							"{@spell Silent Image}"
 						]
@@ -2710,16 +2710,16 @@
 						"Nafas casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 21}):"
 					],
 					"will": [
-						"{@spell Detect Evil and Good}",
-						"{@spell Detect Magic}",
+						"{@spell Detect Extraplanar Beings|MOD}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Thaumaturgy}"
 					],
 					"daily": {
 						"3e": [
 							"{@spell Create Food and Water} (the food is always tasty)",
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Invisibility}",
-							"{@spell Legend Lore} (as an action)",
+							"{@spell Legend Lore|MOD} (as an action)",
 							"{@spell Tongues}",
 							"{@spell Wind Walk} (as an action)"
 						],
@@ -2727,7 +2727,7 @@
 							"{@spell Gaseous Form}",
 							"{@spell Major Image}",
 							"{@spell Teleport}",
-							"{@spell Wish}"
+							"{@spell Wish|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2764,7 +2764,7 @@
 				{
 					"name": "Noble Genie",
 					"entries": [
-						"Nafas doesn't suffer any of the penalties that normally follow casting the {@spell Wish} spell to produce an effect other than duplicating another spell."
+						"Nafas doesn't suffer any of the penalties that normally follow casting the {@spell Wish|MOD} spell to produce an effect other than duplicating another spell."
 					]
 				}
 			],
@@ -3148,12 +3148,12 @@
 					"name": "Communal Spellcasting (2/Day)",
 					"type": "spellcasting",
 					"headerEntries": [
-						"The pech works with three or more pechs to cast spells, requiring no spell components and using Wisdom as the spellcasting ability (save {@dc 12}). If at least three other pechs are within 30 feet of it, the pech can cast {@spell Wall of Stone}. If at least seven other pechs are within 30 feet of it, it can cast {@spell Greater Restoration}. Each other pech involved in casting the spell can't have the incapacitated condition and must have at least one use of Communal Spellcasting remaining, which it must immediately expend to participate (no action required)."
+						"The pech works with three or more pechs to cast spells, requiring no spell components and using Wisdom as the spellcasting ability (save {@dc 12}). If at least three other pechs are within 30 feet of it, the pech can cast {@spell Wall of Stone}. If at least seven other pechs are within 30 feet of it, it can cast {@spell Greater Restoration|MOD}. Each other pech involved in casting the spell can't have the incapacitated condition and must have at least one use of Communal Spellcasting remaining, which it must immediately expend to participate (no action required)."
 					],
 					"daily": {
 						"2": [
 							"{@spell Wall of Stone}",
-							"{@spell Greater Restoration}"
+							"{@spell Greater Restoration|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -3796,12 +3796,12 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell Awaken} (as an action)",
-							"{@spell Goodberry}",
+							"{@spell Awaken|MOD} (as an action)",
+							"{@spell Goodberry|MOD}",
 							"{@spell Plant Growth} (as an action only)"
 						],
 						"1e": [
-							"{@spell Heroes' Feast} (as an action)",
+							"{@spell Heroes' Feast|MOD} (as an action)",
 							"{@spell Teleport}"
 						]
 					},
@@ -4068,11 +4068,11 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell Arcane Lock}",
+							"{@spell Arcane Lock|MOD}",
 							"{@spell Burning Hands}",
-							"{@spell Comprehend Languages}",
-							"{@spell Detect Magic}",
-							"{@spell Levitate}",
+							"{@spell Comprehend Languages|MOD}",
+							"{@spell Detect Magic|MOD}",
+							"{@spell Levitate|MOD}",
 							"{@spell Mage Armor}"
 						]
 					},
@@ -4928,7 +4928,7 @@
 					"name": "Slime Wave {@recharge 5}",
 					"entries": [
 						"Zargon spews slime in a 60-foot cone. Each creature in that area that isn't an Aberration or Ooze must make a {@dc 19} Constitution saving throw. On a failed save, the creature takes 38 ({@damage 7d10}) acid damage and has the {@condition poisoned} condition for 1 minute. On a successful save, the creature takes half as much damage only. A {@condition poisoned} creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
-						"A creature reduced to 0 hit points by the acid damage dies and dissolves into a puddle of slime that rises as a gibbering mouther at the start of Zargon's next turn. The creature obeys Zargon's commands and takes its turn immediately after Zargon's. Only a {@spell Wish} spell can reverse this transformation and restore the creature to life."
+						"A creature reduced to 0 hit points by the acid damage dies and dissolves into a puddle of slime that rises as a gibbering mouther at the start of Zargon's next turn. The creature obeys Zargon's commands and takes its turn immediately after Zargon's. Only a {@spell Wish|MOD} spell can reverse this transformation and restore the creature to life."
 					]
 				}
 			],

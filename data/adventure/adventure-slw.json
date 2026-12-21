@@ -401,7 +401,7 @@
 							"name": "House of Thalivar",
 							"id": "021",
 							"entries": [
-								"This wizard's tower has been recently rebuilt as a garrison for the Neverwinter soldiery. Gallio Elibro is a brooding middle-aged male Rashemi with the {@creature mage} statistics (except that he has the {@spell legend lore} spell prepared instead of {@spell cone of cold}). He came to Neverwinter to find and unlock the secrets of the House of Thalivar. Gallio has found many coded journals inside the ruin, which he decrypted. He has now rebuilt the tower's planar beacon and is using it to study the creatures of the Ethereal Plane.",
+								"This wizard's tower has been recently rebuilt as a garrison for the Neverwinter soldiery. Gallio Elibro is a brooding middle-aged male Rashemi with the {@creature mage} statistics (except that he has the {@spell legend lore|MOD} spell prepared instead of {@spell cone of cold}). He came to Neverwinter to find and unlock the secrets of the House of Thalivar. Gallio has found many coded journals inside the ruin, which he decrypted. He has now rebuilt the tower's planar beacon and is using it to study the creatures of the Ethereal Plane.",
 								"Gallio does not talk much about his work with adventurers but is willing to cast spells in exchange for gold. The mage casts the {@i legend lore} spell for 400 gp."
 							]
 						},
@@ -1463,7 +1463,7 @@
 							"id": "083",
 							"entries": [
 								"The cultists of Talos are performing a ritual inside the Wayside Inn. The doors and windows to the building are locked but can be opened with a successful {@dc 15} Dexterity check using {@item thieves' tools|PHB}. Also, the doors and windows have an AC of 12 and break with 25 points of damage.",
-								"Magical runes, as per the {@spell glyph of warding} spell, protect the cloak room and barn doors. If the party opens the doors without first removing or disabling the runes, they take thunder damage as per the spell.",
+								"Magical runes, as per the {@spell glyph of warding|MOD} spell, protect the cloak room and barn doors. If the party opens the doors without first removing or disabling the runes, they take thunder damage as per the spell.",
 								"A window at the back of the inn on the second floor is open (see \"{@adventure The Upstairs|SLW|5|Upstairs. The cultists believe they cleared the rooms of all guests, using them as sacrifices to power their ritual. However, one sneaky individual avoided capture.}\" below). A successful {@dc 10} Strength ({@skill Athletics}) check to climb to the window gives characters access to the inn without having to go through the more dangerous front doors.",
 								{
 									"type": "entries",
@@ -2454,14 +2454,14 @@
 							"name": "Dealing with Gallio Elibro",
 							"id": "09a",
 							"entries": [
-								"Gallio Elibro is a short-tempered male Rashemi {@creature mage} (with the {@spell legend lore} spell prepared instead of {@spell cone of cold}). His relentless studies have pushed him to the brink of {@condition exhaustion} and his sleep is troubled (since he doesn't know that the ghost of Thalivar possesses him each night when he sleeps). Gallio wears an ink-stained robe and his curly black hair is tousled. His fingertips are stained with purple ink.",
+								"Gallio Elibro is a short-tempered male Rashemi {@creature mage} (with the {@spell legend lore|MOD} spell prepared instead of {@spell cone of cold}). His relentless studies have pushed him to the brink of {@condition exhaustion} and his sleep is troubled (since he doesn't know that the ghost of Thalivar possesses him each night when he sleeps). Gallio wears an ink-stained robe and his curly black hair is tousled. His fingertips are stained with purple ink.",
 								"Gallio is furious that his workers have abandoned their duties. He beseeches the group to rid the tower of any spectral presences so his people can return and finish the job. Gallio has not seen any spirits, but he doesn't doubt the word of his underlings. He remains in his study ({@area area H3|0a7|x}) while the characters explore. Gallio can recount the history of the tower to anyone who enquires.",
 								{
 									"type": "entries",
 									"name": "Gallio's Possession",
 									"id": "09b",
 									"entries": [
-										"Each night, Thalivar's {@creature ghost} emerges from the Ethereal Plane to possess Gallio while he's sleeping. Unlike normal ghostly possession, Gallio remains unaware that his body has been hijacked and placed under the effects of the {@spell spider climb} spell. He crawls around the tower in his night gown, peers worriedly at the pile of rubble at the top of the tower, and scribbles in Thalivar's old journal ({@area area H9|0af|x}). If confronted, he uses Horrifying Visage to scare away his enemies or tries to defeat them in combat (see \"{@area Confronting Thalivar's Ghost|09d|x}\" for information on how the ghost fights). Thalivar does not hesitate to abandon Gallio's body if he feels threatened."
+										"Each night, Thalivar's {@creature ghost} emerges from the Ethereal Plane to possess Gallio while he's sleeping. Unlike normal ghostly possession, Gallio remains unaware that his body has been hijacked and placed under the effects of the {@spell spider climb|MOD} spell. He crawls around the tower in his night gown, peers worriedly at the pile of rubble at the top of the tower, and scribbles in Thalivar's old journal ({@area area H9|0af|x}). If confronted, he uses Horrifying Visage to scare away his enemies or tries to defeat them in combat (see \"{@area Confronting Thalivar's Ghost|09d|x}\" for information on how the ghost fights). Thalivar does not hesitate to abandon Gallio's body if he feels threatened."
 									]
 								}
 							]
@@ -2630,7 +2630,7 @@
 									"id": "0ab",
 									"entries": [
 										"These ruined chambers contain high shelves stacked with Thalivar's moldering research notes. Each chamber houses a large statue of a peasant girl with her forefinger pressed to her lips in a hushing gesture. Characters who succeed on a {@dc 15} Intelligence ({@skill Religion} or {@skill Arcana}) check recognize her as Mystra, goddess of magic.",
-										"Thalivar's notes are written in pictographic code. Using magic, nothing short of a {@spell wish} spell can decipher them. Without such magic, Gallio must decrypt them himself using laborious trial and error. The task is highly taxing but Gallio is committed to seeing it through. At short notice, characters who examine the notes are unlikely to have any epiphanies.",
+										"Thalivar's notes are written in pictographic code. Using magic, nothing short of a {@spell wish|MOD} spell can decipher them. Without such magic, Gallio must decrypt them himself using laborious trial and error. The task is highly taxing but Gallio is committed to seeing it through. At short notice, characters who examine the notes are unlikely to have any epiphanies.",
 										{
 											"type": "entries",
 											"name": "Trapped Statues",
@@ -5768,7 +5768,7 @@
 							"entries": [
 								"The shoreline, where the water meets the sandy beach, crashes with the breaking waves. The echoes formed within the caves reverberate back, filling the air with a sound like the crashing of thunder.",
 								"The shore is lined with thin wire treated with a modified version of the {@spell alarm} spell. Water and other natural circumstances do not trigger the spell, but any humanoid creatures that trip the wires cause an alarm to sound within the caves, alerting the cultists that intruders are present.",
-								"The wires can be spotted with a successful {@dc 15} Wisdom ({@skill Perception}) check. Getting to shore without tripping the wires is practically impossible, but the wires can be disarmed with a {@dc 15} Dexterity ({@skill Sleight of Hand}) check, or the {@spell alarm} spell can be suppressed for an hour using {@spell dispel magic}."
+								"The wires can be spotted with a successful {@dc 15} Wisdom ({@skill Perception}) check. Getting to shore without tripping the wires is practically impossible, but the wires can be disarmed with a {@dc 15} Dexterity ({@skill Sleight of Hand}) check, or the {@spell alarm} spell can be suppressed for an hour using {@spell dispel magic|MOD}."
 							]
 						},
 						{
@@ -5897,7 +5897,7 @@
 									"entries": [
 										"In an alcove to the north of the room is a special feature that the occupants of the cave call \"the blowhole.\" This vertical shaft runs both beneath the water and up into the cave ceiling.",
 										"When Gadrille believes a cultist is lacking the proper amount of faith to be a true servant of Talos, the cultist is dragged here and tossed into the water of the blowhole to be judged. Sometimes they are pulled down into the bottom of the shaft, sometimes a geyser of water blows them up through the top of the shaft, and sometimes nothing happens. If nothing happens, Gadrille takes that as a sign Talos approves.",
-										"The truth is that the blowhole is a magical portal. When a living creature enters the blowhole, roll a {@dice d10}. On a 1-8, nothing happens. On a 9, the creature is pulled down into the shaft, through a portal, and appears moments later floating in Waterdeep Harbor, alive and well. On a 10, the creature is pushed up through the ceiling by the geyser. With a successful {@dc 10} Strength saving throw, a creature can grab onto the side of the shaft and avoid getting pushed through the portal. On a failure, the creature tumbles through a portal at the top of the shaft and ends up in the Elemental Plane of Water. (Perhaps a passing {@creature marid} takes pity on the creature and uses {@spell plane shift} to return it home\u2014for a price!)",
+										"The truth is that the blowhole is a magical portal. When a living creature enters the blowhole, roll a {@dice d10}. On a 1-8, nothing happens. On a 9, the creature is pulled down into the shaft, through a portal, and appears moments later floating in Waterdeep Harbor, alive and well. On a 10, the creature is pushed up through the ceiling by the geyser. With a successful {@dc 10} Strength saving throw, a creature can grab onto the side of the shaft and avoid getting pushed through the portal. On a failure, the creature tumbles through a portal at the top of the shaft and ends up in the Elemental Plane of Water. (Perhaps a passing {@creature marid} takes pity on the creature and uses {@spell plane shift|MOD} to return it home\u2014for a price!)",
 										"The party can learn about the magic of the blowhole in a number of ways:",
 										{
 											"type": "list",
@@ -5925,7 +5925,7 @@
 									"id": "0ec",
 									"entries": [
 										"Sovendahl fears that some of the cultists might be stealing from the stockpiles of goods for sale, so he placed a crate here that might be tempting to a thief.",
-										"The crate marked \"Gold\" is full of rocks, and there are tiny runes on the edge of the lid, which can be noticed with a {@dc 20} Intelligence ({@skill Investigation}) check. The runes can be deactivated with a {@spell dispel magic} spell, or carefully filed away with a {@dc 15} Dexterity ({@skill Sleight of Hand}) check.",
+										"The crate marked \"Gold\" is full of rocks, and there are tiny runes on the edge of the lid, which can be noticed with a {@dc 20} Intelligence ({@skill Investigation}) check. The runes can be deactivated with a {@spell dispel magic|MOD} spell, or carefully filed away with a {@dc 15} Dexterity ({@skill Sleight of Hand}) check.",
 										"If the crate is opened without deactivating the runes, it explodes. Any creature within 10 feet of the crate must succeed on a {@dc 15} Constitution saving throw, taking {@dice 8d8} thunder damage on a failed save, or half as much on a success. The creatures within the blast radius are also covered in green ink that only comes off with repeated scrubbing over the course of months.",
 										{
 											"type": "entries",
@@ -6753,7 +6753,7 @@
 												"type": "entries",
 												"name": "Ability Score Improvement",
 												"entries": [
-													"The spellcaster's Int. (mage) or Wis. (healer) score increases by 2, raising the modifier by 1, so increase the following numbers by 1: the Int. or Wis. saving throw bonus; Int. or Wis. based skill bonuses; and the bonuses to hit and to saving throw DCs with spells. Spellcasting. The caster gains one 4th-level spell slot and learns one new 4th-level spell: {@spell banishment} (healer) or {@spell polymorph} (mage)."
+													"The spellcaster's Int. (mage) or Wis. (healer) score increases by 2, raising the modifier by 1, so increase the following numbers by 1: the Int. or Wis. saving throw bonus; Int. or Wis. based skill bonuses; and the bonuses to hit and to saving throw DCs with spells. Spellcasting. The caster gains one 4th-level spell slot and learns one new 4th-level spell: {@spell banishment} (healer) or {@spell polymorph|MOD} (mage)."
 												],
 												"id": "0f8"
 											}
@@ -6765,7 +6765,7 @@
 												"type": "entries",
 												"name": "Spellcasting",
 												"entries": [
-													"The spellcaster gains one 4th-level and one 5th-level spell slot and learns one new 5th-level spell: {@spell greater restoration} (healer) or {@spell cone of cold} (mage)."
+													"The spellcaster gains one 4th-level and one 5th-level spell slot and learns one new 5th-level spell: {@spell greater restoration|MOD} (healer) or {@spell cone of cold} (mage)."
 												],
 												"id": "0f9"
 											}

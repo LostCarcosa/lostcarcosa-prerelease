@@ -1751,7 +1751,7 @@
 													"10,000 gp"
 												],
 												[
-													"{@item spell scroll (6th level)||Wizard scroll}\u2014{@spell True Seeing}",
+													"{@item spell scroll (6th level)||Wizard scroll}\u2014{@spell True Seeing|MOD}",
 													"10",
 													"10,000 gp"
 												],
@@ -2296,7 +2296,7 @@
 												],
 												[
 													"7",
-													"1 week after first obtaining the item, the new owner loses {@dice 4d4} from their hit point maximum until a {@spell greater restoration} spell is cast upon the item"
+													"1 week after first obtaining the item, the new owner loses {@dice 4d4} from their hit point maximum until a {@spell greater restoration|MOD} spell is cast upon the item"
 												],
 												[
 													"8",
@@ -5170,7 +5170,7 @@
 											"name": "Mouthpiece",
 											"page": 70,
 											"entries": [
-												"You speak directly for {@creature Jon Irenicus|MaBJoV}. You may use the {@spell sending} spell to communicate with him once per day.",
+												"You speak directly for {@creature Jon Irenicus|MaBJoV}. You may use the {@spell sending|MOD} spell to communicate with him once per day.",
 												{
 													"type": "list",
 													"items": [

@@ -215,20 +215,20 @@
 						"Skall casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage hand}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell animate dead} (as an action)",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell speak with dead}"
 						],
 						"1e": [
 							"{@spell finger of death}",
-							"{@spell plane shift} (self only)",
-							"{@spell project image}"
+							"{@spell plane shift|MOD} (self only)",
+							"{@spell project image|MOD}"
 						]
 					},
 					"ability": "int",
@@ -245,7 +245,7 @@
 				{
 					"name": "Cosmic Annihilation",
 					"entries": [
-						"A creature killed by Skall can be restored to life only by means of a true resurrection or {@spell wish} spell."
+						"A creature killed by Skall can be restored to life only by means of a true resurrection or {@spell wish|MOD} spell."
 					]
 				},
 				{
@@ -424,13 +424,13 @@
 						"The exorcist casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 14}, {@hit 6} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell detect evil and good}",
+						"{@spell detect extraplanar beings|MOD}",
 						"{@spell mage armor} (self only)",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell protection from evil and good}",
+							"{@spell protection from extraplanar beings|MOD}",
 							"{@spell remove curse}",
 							"{@spell speak with dead}"
 						],

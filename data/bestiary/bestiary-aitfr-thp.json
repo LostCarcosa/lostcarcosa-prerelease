@@ -214,15 +214,15 @@
 								"{@spell friends}",
 								"{@spell mage hand}",
 								"{@spell mending}",
-								"{@spell message}"
+								"{@spell message|MOD}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}*",
+								"{@spell charm person|MOD}*",
 								"{@spell mage armor}",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -230,13 +230,13 @@
 							"spells": [
 								"{@spell hold person}*",
 								"{@spell invisibility}",
-								"{@spell suggestion}*"
+								"{@spell suggestion|MOD}*"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
+								"{@spell fireball|MOD}",
 								"{@spell haste}",
 								"{@spell tongues}"
 							]

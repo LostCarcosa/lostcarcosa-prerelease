@@ -58,8 +58,8 @@
 					"daily": {
 						"1e": [
 							"{@spell calm emotions}",
-							"{@spell detect magic}",
-							"{@spell sending}"
+							"{@spell detect magic|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -195,7 +195,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell revivify}",
+							"{@spell revivify|MOD}",
 							"{@spell speak with plants}"
 						]
 					},
@@ -1165,8 +1165,8 @@
 					"daily": {
 						"1e": [
 							"{@spell fly}",
-							"{@spell mislead}",
-							"{@spell sending}"
+							"{@spell mislead|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "int",
@@ -1609,8 +1609,8 @@
 							"{@spell hold person}"
 						],
 						"1e": [
-							"{@spell divination}",
-							"{@spell sending}",
+							"{@spell divination|MOD}",
+							"{@spell sending|MOD}",
 							"{@spell word of recall}"
 						]
 					},
@@ -2138,7 +2138,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell compulsion}",
+							"{@spell compulsion|MOD}",
 							"{@spell fear}"
 						]
 					},
@@ -2178,7 +2178,7 @@
 				{
 					"name": "Psionic Shield (3/Day)",
 					"entries": [
-						"When the braxat would be hit by an attack roll or a {@spell magic missile} spell that originates from a source the braxat can see, the braxat can create an {@condition invisible} barrier of magical force around itself that lasts until the start of its next turn. This barrier gives the braxat a +5 bonus to AC, including against the triggering attack, and prevents {@spell magic missile} spells from damaging it."
+						"When the braxat would be hit by an attack roll or a {@spell magic missile|MOD} spell that originates from a source the braxat can see, the braxat can create an {@condition invisible} barrier of magical force around itself that lasts until the start of its next turn. This barrier gives the braxat a +5 bonus to AC, including against the triggering attack, and prevents {@spell magic missile|MOD} spells from damaging it."
 					]
 				}
 			],
@@ -2360,9 +2360,9 @@
 					],
 					"will": [
 						"{@spell druidcraft}",
-						"{@spell guidance}",
-						"{@spell pass without trace}",
-						"{@spell resistance}"
+						"{@spell guidance|MOD}",
+						"{@spell pass without trace|MOD}",
+						"{@spell resistance|MOD}"
 					],
 					"ability": "cha",
 					"displayAs": "action"
@@ -3641,7 +3641,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -3779,14 +3779,14 @@
 					],
 					"daily": {
 						"2e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell invisibility} (self only)",
 							"{@spell mage armor} (self only)",
 							"{@spell tongues}"
 						],
 						"1e": [
 							"{@spell contact other plane} (as an action)",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -3914,12 +3914,12 @@
 					"daily": {
 						"2e": [
 							"{@spell invisibility} (self only)",
-							"{@spell pass without trace} (self only)"
+							"{@spell pass without trace|MOD} (self only)"
 						],
 						"1e": [
-							"{@spell dominate monster}",
+							"{@spell dominate monster|MOD}",
 							"{@spell forcecage}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -4879,7 +4879,7 @@
 						"The mercane casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -5147,14 +5147,14 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell arms of Hadar} (1 brain)",
-							"{@spell detect magic} (2 brains)",
-							"{@spell magic missile} (3 brains)",
-							"{@spell Tenser's floating disk} (4 brains)",
+							"{@spell arms of Hadar|MOD} (1 brain)",
+							"{@spell detect magic|MOD} (2 brains)",
+							"{@spell magic missile|MOD} (3 brains)",
+							"{@spell Floating Disk|MOD} (4 brains)",
 							"{@spell darkness} (5 brains)",
 							"{@spell hold person} (6 brains)",
 							"{@spell invisibility} (7 brains)",
-							"{@spell spider climb} (8 brains)",
+							"{@spell spider climb|MOD} (8 brains)",
 							"{@spell fear} (9 brains)",
 							"{@spell hypnotic pattern} (10 brains)",
 							"{@spell major image} (11 brains)",
@@ -6136,7 +6136,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"2e": [
 							"{@spell disguise self}",
@@ -6283,7 +6283,7 @@
 						],
 						"1e": [
 							"{@spell dimension door}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int",
@@ -6433,7 +6433,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"2": [
 							"{@spell mage armor} (self only)"
@@ -6573,8 +6573,8 @@
 							"{@spell phantasmal force}"
 						],
 						"1e": [
-							"{@spell mass suggestion}",
-							"{@spell sending}"
+							"{@spell mass suggestion|MOD}",
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -6865,7 +6865,7 @@
 					"daily": {
 						"1e": [
 							"{@spell mirror image}",
-							"{@spell spider climb}"
+							"{@spell spider climb|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -8005,7 +8005,7 @@
 						"The thri-kreen casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability:"
 					],
 					"will": [
-						"{@spell levitate} (self only)",
+						"{@spell levitate|MOD} (self only)",
 						"{@spell mage hand} (the hand is invisible)"
 					],
 					"daily": {
@@ -8421,7 +8421,7 @@
 					],
 					"will": [
 						"{@spell mage hand}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -8966,11 +8966,11 @@
 					"name": "Wish",
 					"type": "spellcasting",
 					"headerEntries": [
-						"The zodar casts the {@spell wish} spell, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 17}). After casting this spell, the zodar turns to dust and is destroyed."
+						"The zodar casts the {@spell wish|MOD} spell, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 17}). After casting this spell, the zodar turns to dust and is destroyed."
 					],
 					"will": [
 						{
-							"entry": "{@spell wish}",
+							"entry": "{@spell wish|MOD}",
 							"hidden": true
 						}
 					],

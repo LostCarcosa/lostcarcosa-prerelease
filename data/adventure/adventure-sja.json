@@ -1422,7 +1422,7 @@
 												{
 													"type": "item",
 													"name": "Illusory Wards",
-													"entry": "Characters can't sense that they are in an illusion, nor can the illusion be dispelled. The {@spell detect magic} and {@spell dispel magic} spells don't register or disrupt the magic of the illusion, nor of the creatures or objects it creates."
+													"entry": "Characters can't sense that they are in an illusion, nor can the illusion be dispelled. The {@spell detect magic|MOD} and {@spell dispel magic|MOD} spells don't register or disrupt the magic of the illusion, nor of the creatures or objects it creates."
 												},
 												{
 													"type": "item",
@@ -1785,7 +1785,7 @@
 									"name": "Finding Clues",
 									"id": "081",
 									"entries": [
-										"Characters can help the training officers examine the simulation chambers for signs of sabotage. A character who succeeds on a {@dc 12} Intelligence ({@skill Investigation}) or Wisdom ({@skill Perception}) check notices an odd-shaped metallic plate crudely jammed into the walls of one of the chambers. A search of the other chamber reveals an identical object, with each bearing a jagged sigil carved into it. A {@spell detect magic} spell reveals powerful magic emanating from both objects. (If the characters don't find either plate, Mister Blip discovers one of them.)",
+										"Characters can help the training officers examine the simulation chambers for signs of sabotage. A character who succeeds on a {@dc 12} Intelligence ({@skill Investigation}) or Wisdom ({@skill Perception}) check notices an odd-shaped metallic plate crudely jammed into the walls of one of the chambers. A search of the other chamber reveals an identical object, with each bearing a jagged sigil carved into it. A {@spell detect magic|MOD} spell reveals powerful magic emanating from both objects. (If the characters don't find either plate, Mister Blip discovers one of them.)",
 										"Once Saerthe Abizin or Boatswain Tarto are informed, they examine the plate and deduce it to be the cause of the sabotage. In addition, examination of the sigil reveals something to the officers, which the characters can overhear:",
 										{
 											"type": "insetReadaloud",
@@ -2183,7 +2183,7 @@
 										"5 {@item Tankard|PHB|flasks} of cooking oil",
 										"2 {@item Chest|PHB|chests} containing fresh foodstuffs",
 										"{@item Chest|PHB} containing 150 {@item Rations (1 day)|PHB|days rations}",
-										"5 lanterns with {@spell continual flame} spells cast on them",
+										"5 lanterns with {@spell continual flame|MOD} spells cast on them",
 										"1/2 cord of precut firewood",
 										"10 {@item Potion of Healing||potions of healing} (each one in a metal flask)",
 										"{@item Sending Stones||Sending stone} (Boatswain Tarto has its mate)"
@@ -2491,7 +2491,7 @@
 									"name": "Elemental Meddling",
 									"id": "0b5",
 									"entries": [
-										"The chamber containing the galley is the source of the fire, which Miken set using two {@item Spell Scroll||spell scrolls} ({@spell glyph of warding} cast at 4th level and {@spell conjure minor elementals}). The {@spell glyph of warding} was triggered when Petty Officer Ryeback activated his portable cooking surface. The fire spread with the help of four magma mephits. The giff Petty Officer managed to slay one of the mephits before succumbing to fire damage and smoke inhalation.",
+										"The chamber containing the galley is the source of the fire, which Miken set using two {@item Spell Scroll||spell scrolls} ({@spell glyph of warding|MOD} cast at 4th level and {@spell conjure minor elementals}). The {@spell glyph of warding|MOD} was triggered when Petty Officer Ryeback activated his portable cooking surface. The fire spread with the help of four magma mephits. The giff Petty Officer managed to slay one of the mephits before succumbing to fire damage and smoke inhalation.",
 										"When the characters reach Petty Officer Ryeback's dead body, three {@creature Magma Mephit||magma mephits} attack them. Due to their elemental nature, the mephits aren't as hindered by the smoke. They can see clearly out to 20 feet, and creatures and objects beyond that range are only {@quickref Vision and Light|PHB|2||lightly obscured}."
 									]
 								},
@@ -3208,7 +3208,7 @@
 											"name": "Strange Sigil",
 											"id": "0ec",
 											"entries": [
-												"Characters who search Qitru or observe her closely notice a strange sigil tattooed on the back of her right hand. A {@spell detect magic} spell reveals an aura of transmutation magic around the tattoo. The tattoo is Vocath's sigil, worn by those who are closest to the mercane."
+												"Characters who search Qitru or observe her closely notice a strange sigil tattooed on the back of her right hand. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the tattoo. The tattoo is Vocath's sigil, worn by those who are closest to the mercane."
 											]
 										}
 									]
@@ -3248,7 +3248,7 @@
 								"After returning to Spelljammer Academy on the island of Nimbral, Tarto tells you to get some rest while she and Saerthe brief the senior staff. Tarto orders you to stay away from Miken and report for maintenance work in the morning."
 							]
 						},
-						"The characters aren't allowed to attend the senior staff briefing or see Miken, who is confined to his quarters. Two {@creature Veteran||veterans} stand guard outside Miken's room, the door to which has an {@spell arcane lock} spell cast on it.",
+						"The characters aren't allowed to attend the senior staff briefing or see Miken, who is confined to his quarters. Two {@creature Veteran||veterans} stand guard outside Miken's room, the door to which has an {@spell arcane lock|MOD} spell cast on it.",
 						{
 							"type": "entries",
 							"name": "Extraction Force",
@@ -3392,7 +3392,7 @@
 											"name": "Light",
 											"id": "0fd",
 											"entries": [
-												"This area is brightly lit by {@spell continual flame} spells cast on wall sconces."
+												"This area is brightly lit by {@spell continual flame|MOD} spells cast on wall sconces."
 											]
 										},
 										{
@@ -3487,7 +3487,7 @@
 									"name": "Strange Sigils",
 									"id": "106",
 									"entries": [
-										"Characters who defeat the githyanki and examine them closely notice a strange sigil tattooed on the back of each githyanki's right hand. A {@spell detect magic} spell reveals an aura of transmutation magic around the tattoo. The tattoo is Vocath's sigil, worn by those who are closest to the mercane. If the tattoos are brought to the attention of Saerthe or Tarto, they mention it to Mirt a few hours later. Mirt knows exactly what the symbol means, and eventually the characters are told as well. It is the mark of Vocath's personal retinue; only the mercane's most trusted operatives earn it."
+										"Characters who defeat the githyanki and examine them closely notice a strange sigil tattooed on the back of each githyanki's right hand. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the tattoo. The tattoo is Vocath's sigil, worn by those who are closest to the mercane. If the tattoos are brought to the attention of Saerthe or Tarto, they mention it to Mirt a few hours later. Mirt knows exactly what the symbol means, and eventually the characters are told as well. It is the mark of Vocath's personal retinue; only the mercane's most trusted operatives earn it."
 									]
 								},
 								{

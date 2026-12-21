@@ -924,7 +924,7 @@
 						],
 						[
 							"9th",
-							"{@spell summon elemental}, {@spell control winds|XGE}"
+							"{@spell summon elemental|TCE}, {@spell control winds|XGE}"
 						]
 					]
 				},
@@ -1134,7 +1134,7 @@
 						],
 						[
 							"9th",
-							"{@spell conjure volley|MOD}, {@spell scrying}"
+							"{@spell conjure volley|MOD}, {@spell scrying|MOD}"
 						]
 					]
 				},
@@ -1288,7 +1288,7 @@
 						],
 						[
 							"5th",
-							"{@spell clairvoyance}, {@spell speak with dead}"
+							"{@spell clairvoyance|MOD}, {@spell speak with dead}"
 						],
 						[
 							"7th",
@@ -1352,7 +1352,7 @@
 			"header": 2,
 			"entries": [
 				"Starting at 2nd level, you can use your Channel Divinity to assist you in investigating deaths.",
-				"By performing a minute-long ritual on the remains of a creature that has been dead for no more than 7 days and hasn't been targeted by this feature before, you can learn its cause of death. If the creature was killed by another creature, you can also learn details about the creature's killer by making a Wisdom ({@skill Insight}) check with a DC equal to the killer's passive Charisma ({@skill Deception}) score. You automatically fail this check if the killer is protected from divination magic, such as through the {@spell nondetection} spell. On a success, you learn the killer's creature type, and the distance and direction to its location as of the completion of the ritual. On a failed check, the killer knows that divination magic was attempted on it, but it doesn't know its source.",
+				"By performing a minute-long ritual on the remains of a creature that has been dead for no more than 7 days and hasn't been targeted by this feature before, you can learn its cause of death. If the creature was killed by another creature, you can also learn details about the creature's killer by making a Wisdom ({@skill Insight}) check with a DC equal to the killer's passive Charisma ({@skill Deception}) score. You automatically fail this check if the killer is protected from divination magic, such as through the {@spell nondetection|MOD} spell. On a success, you learn the killer's creature type, and the distance and direction to its location as of the completion of the ritual. On a failed check, the killer knows that divination magic was attempted on it, but it doesn't know its source.",
 				"The DM might allow you to use this feature to investigate events other than deaths. For example, scenes of a recent robbery or evidence of an assault might be viable targets for this Channel Divinity, at your DM's discretion. In these cases, you would discover information about the main perpetrator of that event, rather than a \"killer.\""
 			]
 		},
@@ -1437,7 +1437,7 @@
 			"level": 2,
 			"header": 1,
 			"entries": [
-				"When you choose this circle at 2nd level, you learn either the {@spell create bonfire} cantrip or the {@spell fire bolt} cantrip (your choice). The spell you choose is a druid spell for you."
+				"When you choose this circle at 2nd level, you learn either the {@spell create bonfire|XGE} cantrip or the {@spell fire bolt|MOD} cantrip (your choice). The spell you choose is a druid spell for you."
 			]
 		},
 		{
@@ -2175,11 +2175,11 @@
 						],
 						[
 							"5th",
-							"{@spell flaming sphere}, {@spell pyrotechnics|XGE}"
+							"{@spell flaming sphere}, {@spell pyrotechnics|MOD}"
 						],
 						[
 							"9th",
-							"{@spell fireball}, {@spell minute meteors|MOD}"
+							"{@spell fireball|MOD}, {@spell minute meteors|MOD}"
 						],
 						[
 							"13th",
@@ -2376,7 +2376,7 @@
 						],
 						[
 							"5th",
-							"{@spell moonbeam}, {@spell see invisibility}"
+							"{@spell moonbeam|MOD}, {@spell see invisibility}"
 						],
 						[
 							"9th",
@@ -2388,7 +2388,7 @@
 						],
 						[
 							"17th",
-							"{@spell dawn|XGE}, {@spell holy weapon|XGE}"
+							"{@spell dawn|MOD}, {@spell holy weapon|XGE}"
 						]
 					]
 				}
@@ -2673,7 +2673,7 @@
 			"level": 9,
 			"header": 2,
 			"entries": [
-				"At 9th level, your deity bestows divine magic upon you. You learn the {@spell guidance} and {@spell thaumaturgy} cantrips. Also, you can cast {@spell detect magic}, {@spell detect poison and disease}, and {@spell augury}, but only as rituals. Your spellcasting ability for these spells is Wisdom."
+				"At 9th level, your deity bestows divine magic upon you. You learn the {@spell guidance|MOD} and {@spell thaumaturgy} cantrips. Also, you can cast {@spell detect magic|MOD}, {@spell detect poison and disease}, and {@spell augury|MOD}, but only as rituals. Your spellcasting ability for these spells is Wisdom."
 			]
 		},
 		{
@@ -2797,7 +2797,7 @@
 			"level": 1,
 			"header": 1,
 			"entries": [
-				"Starting at 1st level, you can cause your magic to leave behind magical embers in its wake. Whenever you cast a spell of 1st level or higher, you can conjure a cloud of embers that fills a 10-foot radius extending out from your body. Alternatively, if the spell you cast deals fire damage and has an area of effect (such as {@spell burning hands} or {@spell fireball}), you can choose to have the cloud cover the area of the spell, rather than manifest around you. Either way, the cloud remains in the place it was conjured, and lasts for 1 minute or until a wind of moderate or greater speed (at least 10 miles per hour) disperses it. The area of the cloud is lightly obscured, and you gain the following benefits while you are within a cloud conjured by this feature:",
+				"Starting at 1st level, you can cause your magic to leave behind magical embers in its wake. Whenever you cast a spell of 1st level or higher, you can conjure a cloud of embers that fills a 10-foot radius extending out from your body. Alternatively, if the spell you cast deals fire damage and has an area of effect (such as {@spell burning hands} or {@spell fireball|MOD}), you can choose to have the cloud cover the area of the spell, rather than manifest around you. Either way, the cloud remains in the place it was conjured, and lasts for 1 minute or until a wind of moderate or greater speed (at least 10 miles per hour) disperses it. The area of the cloud is lightly obscured, and you gain the following benefits while you are within a cloud conjured by this feature:",
 				{
 					"type": "list",
 					"items": [
@@ -2929,12 +2929,12 @@
 						[
 							"9th",
 							"5th",
-							"{@spell legend lore}"
+							"{@spell legend lore|MOD}"
 						],
 						[
 							"11th",
 							"6th",
-							"{@spell Heroes' Feast}"
+							"{@spell Heroes' Feast|MOD}"
 						]
 					]
 				}
@@ -3104,11 +3104,11 @@
 						],
 						[
 							"2nd",
-							"{@spell lesser restoration}, {@spell pyrotechnics|xge}"
+							"{@spell lesser restoration}, {@spell pyrotechnics|MOD}"
 						],
 						[
 							"3rd",
-							"{@spell boil|BDPC}, {@spell fireball}"
+							"{@spell boil|BDPC}, {@spell fireball|MOD}"
 						],
 						[
 							"4th",
@@ -3116,7 +3116,7 @@
 						],
 						[
 							"5th",
-							"{@spell greater restoration}, {@spell immolation|xge}"
+							"{@spell greater restoration|MOD}, {@spell immolation|xge}"
 						]
 					]
 				}
@@ -3248,23 +3248,23 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell detect extraplanar beings|MOD}, {@spell detect magic}"
+							"{@spell detect extraplanar beings|MOD}, {@spell detect magic|MOD}"
 						],
 						[
 							"2nd",
-							"{@spell lesser restoration}, {@spell zone of truth}"
+							"{@spell lesser restoration}, {@spell zone of truth|MOD}"
 						],
 						[
 							"3rd",
-							"{@spell clairvoyance}, {@spell create food and water}"
+							"{@spell clairvoyance|MOD}, {@spell create food and water}"
 						],
 						[
 							"4th",
-							"{@spell divination}, {@spell freedom of movement}"
+							"{@spell divination|MOD}, {@spell freedom of movement}"
 						],
 						[
 							"5th",
-							"{@spell greater restoration}, {@spell legend lore}"
+							"{@spell greater restoration|MOD}, {@spell legend lore|MOD}"
 						]
 					]
 				}
@@ -3630,7 +3630,7 @@
 						],
 						[
 							"9th",
-							"{@spell fireball}, {@spell lightning bolt}"
+							"{@spell fireball|MOD}, {@spell lightning bolt}"
 						],
 						[
 							"13th",
@@ -3638,7 +3638,7 @@
 						],
 						[
 							"17th",
-							"{@spell dawn|XGE}, {@spell immolation|XGE}"
+							"{@spell dawn|MOD}, {@spell immolation|XGE}"
 						]
 					]
 				}
@@ -3795,7 +3795,7 @@
 			"level": 6,
 			"header": 2,
 			"entries": [
-				"Beginning at 6th level, you can cut a deal with a hostile creature as it falls\u2014sparing its life, in return for its cooperation. When a hostile creature within 60 feet of you that is capable of speaking a language is reduced to 0 hit points, you can use your reaction to speak with it telepathically in the moments before it passes on. The message you give it must be 25 words or less, you must share at least one language with the creature, and it must include some kind of deal that it can agree or disagree with, in exchange for its life. For example, if you were to use this feature on a mysterious assassin, you could state \"Tell me who hired you, and I will spare your life.\" If it disagrees with your terms or is unable to fulfill them, its death completes as normal. If it agrees with them, however, it is left unconscious at 0 hit points, yet stable. When it awakens, it is forced to comply with whatever it agreed to. This forced compliance ends after 30 days, when you choose to end it, or if {@spell wish} is cast on the target.",
+				"Beginning at 6th level, you can cut a deal with a hostile creature as it falls\u2014sparing its life, in return for its cooperation. When a hostile creature within 60 feet of you that is capable of speaking a language is reduced to 0 hit points, you can use your reaction to speak with it telepathically in the moments before it passes on. The message you give it must be 25 words or less, you must share at least one language with the creature, and it must include some kind of deal that it can agree or disagree with, in exchange for its life. For example, if you were to use this feature on a mysterious assassin, you could state \"Tell me who hired you, and I will spare your life.\" If it disagrees with your terms or is unable to fulfill them, its death completes as normal. If it agrees with them, however, it is left unconscious at 0 hit points, yet stable. When it awakens, it is forced to comply with whatever it agreed to. This forced compliance ends after 30 days, when you choose to end it, or if {@spell wish|MOD} is cast on the target.",
 				"For the next 45 days, you are also expected to hold up your end of the deal. If during this duration you or your companions damage or cast a harmful spell upon the creature without first being attacked by it, your maximum hit points are halved, you cannot use this feature again for 30 days, and the forced compliance ends.",
 				"As soon as the creature receives the message, it is granted all the information on this feature it would need to make an informed decision. Most importantly, it knows that it will be forced to comply if it accepts, and it knows that you will be negatively impacted if you don't hold up your end of the deal.",
 				"Once you use this feature, you can't use it again until you finish a short or long rest. You also can't use the feature if you already have another creature under forced compliance."
@@ -3891,7 +3891,7 @@
 						],
 						[
 							"5th",
-							"{@spell branding smite}, {@spell moonbeam}"
+							"{@spell branding smite}, {@spell moonbeam|MOD}"
 						],
 						[
 							"9th",
@@ -3903,7 +3903,7 @@
 						],
 						[
 							"17th",
-							"{@spell dawn|XGE}, {@spell wall of light|XGE}"
+							"{@spell dawn|MOD}, {@spell wall of light|XGE}"
 						]
 					]
 				}
@@ -4130,7 +4130,7 @@
 						],
 						[
 							"3rd",
-							"{@spell magic mouth}, {@spell enthrall|MOD}"
+							"{@spell magic mouth|MOD}, {@spell enthrall|MOD}"
 						],
 						[
 							"5th",
@@ -4359,7 +4359,7 @@
 			"level": 10,
 			"header": 2,
 			"entries": [
-				"At 10th level, you learn to form the radiance and fire of your soul into a separate entity\u2014a mighty steed. You can cast the {@spell phantom steed} spell at-will, without expending a spell slot. For you, this spell summons a semi-transparent steed made from light and fire. The steed sheds bright light in a 10-foot radius, and dim light 10 feet beyond that."
+				"At 10th level, you learn to form the radiance and fire of your soul into a separate entity\u2014a mighty steed. You can cast the {@spell phantom steed|MOD} spell at-will, without expending a spell slot. For you, this spell summons a semi-transparent steed made from light and fire. The steed sheds bright light in a 10-foot radius, and dim light 10 feet beyond that."
 			]
 		},
 		{
@@ -4474,7 +4474,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 10th level Celestial Avatar feature}",
-				"You can cast the {@spell divination} spell, but only as a ritual. The entity you are put in contact with for this spell is a being from the Celestial Tide."
+				"You can cast the {@spell divination|MOD} spell, but only as a ritual. The entity you are put in contact with for this spell is a being from the Celestial Tide."
 			]
 		},
 		{
@@ -4489,7 +4489,7 @@
 			"header": 2,
 			"entries": [
 				"{@i 10th level Celestial Avatar feature}",
-				"You now cast all the spells associated with your Avatar of Might feature at 2nd level, and you gain access to the following additional spells: {@spell silence}, {@spell spiritual weapon}, and {@spell warding bond}.",
+				"You now cast all the spells associated with your Avatar of Might feature at 2nd level, and you gain access to the following additional spells: {@spell silence}, {@spell spiritual weapon}, and {@spell warding bond|MOD}.",
 				"If you would cast a spell that doesn't benefit from being cast at a higher level, you gain 5 temporary hit points for each slot above the spell's base level. These temporary hit points disappear at the end of your rage."
 			]
 		},
@@ -4595,7 +4595,7 @@
 				}
 			],
 			"entries": [
-				"Whenever you cast a warlock spell that targets you or has a range of self, you can have the spell also target your familiar if it is within 100 feet of you. Additionally, you can cast {@spell warding bond} once on your familiar without expending a spell slot. You regain the ability to do so when you finish a long rest."
+				"Whenever you cast a warlock spell that targets you or has a range of self, you can have the spell also target your familiar if it is within 100 feet of you. Additionally, you can cast {@spell warding bond|MOD} once on your familiar without expending a spell slot. You regain the ability to do so when you finish a long rest."
 			],
 			"featureType": [
 				"EI"
@@ -4629,7 +4629,7 @@
 				}
 			],
 			"entries": [
-				"When you cast {@spell eldritch blast}, you can have the cantrip create one less beam to allow your familiar to make an attack using its reaction. Also, your familiar adds your proficiency bonus to its attack rolls, AC, and saving throws."
+				"When you cast {@spell eldritch blast|MOD}, you can have the cantrip create one less beam to allow your familiar to make an attack using its reaction. Also, your familiar adds your proficiency bonus to its attack rolls, AC, and saving throws."
 			],
 			"featureType": [
 				"EI"
@@ -4687,7 +4687,7 @@
 				}
 			],
 			"entries": [
-				"You can cast {@spell dominate person} at will, without expending a spell slot. You must finish a long rest before you can use this invocation on the same creature again."
+				"You can cast {@spell dominate person|MOD} at will, without expending a spell slot. You must finish a long rest before you can use this invocation on the same creature again."
 			],
 			"featureType": [
 				"EI"
@@ -7890,7 +7890,7 @@
 			],
 			"entries": [
 				"During the casting time, you and up to eight willing creatures who link hands in a circle take part in an oath to not harm the other oath-takers. For the duration, a creature affected by this spell is unable to directly harm or damage any other creature affected by this casting of the spell. Such a creature is unable to even attempt to perform such an act\u2014any harmful action it attempts against another oath-taker is stopped before it can be completed, causing the creature to waste its action. This spell does not protect against more indirect forms of harm, such as lying or leading others into a trap.",
-				"If this effect ends early on a creature, such as through the {@spell dispel magic} spell, all the other oath-takers immediately know that the effect has ended on that creature."
+				"If this effect ends early on a creature, such as through the {@spell dispel magic|MOD} spell, all the other oath-takers immediately know that the effect has ended on that creature."
 			],
 			"entriesHigherLevel": [
 				{
@@ -9018,8 +9018,8 @@
 				"When you cast the spell, you decide which creatures will be affected by it. There are no limitations on this decision\u2014it can be as specific or as broad as you'd like. You might have the spell affect creatures that are of a certain alignment or creature type, that follow a certain deity or leader, or that have done a specific crime or deed. These are just examples\u2014there are many more options that you could choose.",
 				"An affected creature that starts its turn within the bright light or enters it for the first time on a turn must make a Constitution saving throw. A creature takes {@damage 8d8} radiant damage on a failed save, or half as much damage on a successful one.",
 				"On each of your turns after you cast this spell, you can use your action to move the sphere up to 120 feet in a straight line in any direction. If you ram the sphere into a creature, that creature must make a Constitution saving throw, and the sphere stops moving this turn. The creature takes {@damage 5d8} bludgeoning damage plus {@damage 5d8} radiant damage on a failed save, or half as much damage on a successful one.",
-				"Whenever an affected creature dies while within the area of bright light, its essence is absorbed into the sphere. While the spell lasts, the creature can be restored to life only through the casting of {@spell wish}.",
-				"If you maintain your concentration on this spell for its whole duration, the absorbed creatures are relocated into the opal used as this spell's material component. Until the opal is destroyed or {@spell dispel magic} is cast upon it at 9th level, the creatures can be restored to life only through the casting of {@spell wish}."
+				"Whenever an affected creature dies while within the area of bright light, its essence is absorbed into the sphere. While the spell lasts, the creature can be restored to life only through the casting of {@spell wish|MOD}.",
+				"If you maintain your concentration on this spell for its whole duration, the absorbed creatures are relocated into the opal used as this spell's material component. Until the opal is destroyed or {@spell dispel magic|MOD} is cast upon it at 9th level, the creatures can be restored to life only through the casting of {@spell wish|MOD}."
 			],
 			"damageInflict": [
 				"bludgeoning",

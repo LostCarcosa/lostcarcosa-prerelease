@@ -931,9 +931,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell ray of frost}"
 							]
 						},
@@ -941,7 +941,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell burning hands}",
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell sleep}"
 							]
 						},
@@ -949,7 +949,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell invisibility}",
-								"{@spell spider climb}"
+								"{@spell spider climb|MOD}"
 							]
 						},
 						"3": {
@@ -1706,7 +1706,7 @@
 					],
 					"will": [
 						"{@spell friends}",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -1724,9 +1724,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
-								"{@spell sacred flame}"
+								"{@spell sacred flame|MOD}"
 							]
 						},
 						"1": {
@@ -2573,9 +2573,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -2585,14 +2585,14 @@
 								"{@spell cure wounds}",
 								"{@spell divine favor}",
 								"{@spell inflict wounds}",
-								"{@spell protection from evil and good}",
+								"{@spell protection from extraplanar beings|MOD}",
 								"{@spell shield of faith}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell continual flame}",
+								"{@spell continual flame|MOD}",
 								"{@spell hold person}",
 								"{@spell magic weapon}",
 								"{@spell spiritual weapon}"
@@ -2602,7 +2602,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell spirit guardians}"
 							]
 						}
@@ -3032,14 +3032,14 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell create or destroy water}"
 							]
 						},
@@ -3053,7 +3053,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell tongues}"
 							]
 						}
@@ -3778,7 +3778,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell eldritch blast}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell friends}",
 								"{@spell poison spray}"
 							]
@@ -3788,11 +3788,11 @@
 							"slots": 2,
 							"spells": [
 								"{@spell armor of Agathys}",
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell hex}",
 								"{@spell hold person}",
 								"{@spell ray of enfeeblement}",
-								"{@spell spider climb}"
+								"{@spell spider climb|MOD}"
 							]
 						}
 					},
@@ -4084,7 +4084,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -4865,7 +4865,7 @@
 						"The Pudding King's innate spellcasting ability is Intelligence (spell save {@dc 12}). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell nondetection} (self only)"
+						"{@spell nondetection|MOD} (self only)"
 					],
 					"daily": {
 						"1e": [
@@ -4885,7 +4885,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell poison spray}",
@@ -5402,14 +5402,14 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell create or destroy water}"
 							]
 						},
@@ -5423,7 +5423,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell tongues}"
 							]
 						}
@@ -5508,7 +5508,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell greater restoration}"
+							"{@spell greater restoration|MOD}"
 						]
 					}
 				}
@@ -5828,9 +5828,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell comprehend languages}",
-								"{@spell detect magic}",
-								"{@spell Tenser's floating disk}"
+								"{@spell comprehend languages|MOD}",
+								"{@spell detect magic|MOD}",
+								"{@spell Floating Disk|MOD}"
 							]
 						},
 						"2": {
@@ -5843,7 +5843,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell sending}"
+								"{@spell sending|MOD}"
 							]
 						}
 					},
@@ -6008,7 +6008,7 @@
 				{
 					"name": "Petrifying Gaze",
 					"entries": [
-						"If a creature starts its turn within 15 feet of the basilisk and the two of them can see each other, the basilisk can force the creature to make a {@dc 12} Constitution saving throw if the basilisk isn't {@condition incapacitated}. On a failed save, the creature magically begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration} spell or other magic.",
+						"If a creature starts its turn within 15 feet of the basilisk and the two of them can see each other, the basilisk can force the creature to make a {@dc 12} Constitution saving throw if the basilisk isn't {@condition incapacitated}. On a failed save, the creature magically begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration|MOD} spell or other magic.",
 						"A creature that isn't {@status surprised} can avert its eyes to avoid the saving throw at the start of its turn. If it does so, it can't see the basilisk until the start of its next turn, when it can avert its eyes again. If it looks at the basilisk in the meantime, it must immediately make the save.",
 						"If the basilisk sees its reflection within 30 feet of it in bright light, it mistakes itself for a rival and targets itself with its gaze."
 					]

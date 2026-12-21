@@ -34,7 +34,7 @@
 							"id": "003",
 							"entries": [
 								"In the course of dealing with {@creature Thavius Kreeg|BGDIA} and the Vanthampur family, characters are likely to acquire the {@item Shield of the Hidden Lord|BGDIA} as well as an {@item infernal puzzle box|BGDIA} that they can't open. They might also liberate a spy imprisoned in Duke Vanthampur's dungeon who works for {@creature Sylvira Savikas|BGDIA}, a tiefling expert on the Nine Hells. Determined to thwart devil worshipers in positions of power throughout the Western Heartlands, Sylvira operates out of the library of Candlekeep and has spent years monitoring devil activity in Baldur's Gate, Elturel, and the surrounding region. Her spies are after the puzzle box, which is believed to contain a copy of the fiendish contract Thavius signed to seal Elturel's doom.",
-								"If the characters wish to help Baldur's Gate further, they must journey to the Nine Hells and rescue {@creature Ulder Ravengard|BGDIA} from what's left of Elturel. The characters are urged to seek out {@creature Sylvira Savikas|BGDIA} in Candlekeep. Sylvira knows the secret to unlocking Thavius's puzzle box. She can also facilitate the characters' descent into Avernus and provide them with a map (albeit an unreliable one). Sylvira advises characters to leave the {@item Shield of the Hidden Lord|BGDIA} in her custody. However, there are benefits to taking the shield with them, for Gargauth can guide them through the Nine Hells in ways others cannot. With or without the shield, the characters depart Candlekeep and visit Sylvira's friend, {@creature Traxigor|BGDIA}, a wizard who can use the {@spell plane shift} spell to get them to Elturel. At this wizard's tower, they meet a {@creature hollyphant|BGDIA} named {@creature Lulu|BGDIA}."
+								"If the characters wish to help Baldur's Gate further, they must journey to the Nine Hells and rescue {@creature Ulder Ravengard|BGDIA} from what's left of Elturel. The characters are urged to seek out {@creature Sylvira Savikas|BGDIA} in Candlekeep. Sylvira knows the secret to unlocking Thavius's puzzle box. She can also facilitate the characters' descent into Avernus and provide them with a map (albeit an unreliable one). Sylvira advises characters to leave the {@item Shield of the Hidden Lord|BGDIA} in her custody. However, there are benefits to taking the shield with them, for Gargauth can guide them through the Nine Hells in ways others cannot. With or without the shield, the characters depart Candlekeep and visit Sylvira's friend, {@creature Traxigor|BGDIA}, a wizard who can use the {@spell plane shift|MOD} spell to get them to Elturel. At this wizard's tower, they meet a {@creature hollyphant|BGDIA} named {@creature Lulu|BGDIA}."
 							]
 						},
 						{
@@ -2636,9 +2636,9 @@
 											"id": "051",
 											"entries": [
 												"The necromites in area D10 hid three spellbooks beneath the dust and humanoid bones in the sarcophagus, having stolen the books from murder victims.",
-												"Spellbook 1 is bound in red leather and contains the following spells: {@spell burning hands}, {@spell detect magic}, {@spell disguise self}, {@spell fog cloud}, {@spell ray of sickness}, {@spell silent image}.",
-												"Spellbook 2 has the personal rune of its previous owner burned into its umber cover. This book contains the following spells: {@spell charm person}, {@spell find familiar}, {@spell identify}, {@spell magic missile}, {@spell sleep}.",
-												"Spellbook 3 is bound in scaly black reptile hide and contains the following spells: {@spell cloud of daggers}, {@spell darkvision}, {@spell detect magic}, {@spell feather fall}, {@spell mage armor}, {@spell magic missile}, {@spell Tasha's hideous laughter}."
+												"Spellbook 1 is bound in red leather and contains the following spells: {@spell burning hands}, {@spell detect magic|MOD}, {@spell disguise self}, {@spell fog cloud}, {@spell ray of sickness}, {@spell silent image}.",
+												"Spellbook 2 has the personal rune of its previous owner burned into its umber cover. This book contains the following spells: {@spell charm person|MOD}, {@spell find familiar|MOD}, {@spell identify|MOD}, {@spell magic missile|MOD}, {@spell sleep}.",
+												"Spellbook 3 is bound in scaly black reptile hide and contains the following spells: {@spell cloud of daggers}, {@spell darkvision|MOD}, {@spell detect magic|MOD}, {@spell feather fall}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell Tasha's hideous laughter}."
 											]
 										}
 									]
@@ -2717,7 +2717,7 @@
 									"page": 23,
 									"id": "059",
 									"entries": [
-										"Murky, foul-smelling water surrounds an open stone sarcophagus resting in the middle of this crypt, its stone lid lying broken in three pieces under the water north of it. A {@spell detect magic} spell reveals an aura of evocation magic around the sarcophagus. Characters who pull the lid fragments out of the water see that the lid was carved in the likeness of a screaming, axe-wielding barbarian.",
+										"Murky, foul-smelling water surrounds an open stone sarcophagus resting in the middle of this crypt, its stone lid lying broken in three pieces under the water north of it. A {@spell detect magic|MOD} spell reveals an aura of evocation magic around the sarcophagus. Characters who pull the lid fragments out of the water see that the lid was carved in the likeness of a screaming, axe-wielding barbarian.",
 										"Exposure to the dampness has rotted the bones in the sarcophagus, reducing them to black sludge.",
 										{
 											"type": "entries",
@@ -3747,7 +3747,7 @@
 											"page": 30,
 											"id": "08b",
 											"entries": [
-												"The chest contains a nice pair of boots, a bottle of fine wine (10 gp), a bundle of letters from an unnamed admirer, and Laraelra's spellbook, which contains all the spells she has prepared plus {@spell identify}, {@spell gust of wind}, {@spell magic weapon}, {@spell sending}, {@spell sleep}, and {@spell tongues}."
+												"The chest contains a nice pair of boots, a bottle of fine wine (10 gp), a bundle of letters from an unnamed admirer, and Laraelra's spellbook, which contains all the spells she has prepared plus {@spell identify|MOD}, {@spell gust of wind}, {@spell magic weapon}, {@spell sending|MOD}, {@spell sleep}, and {@spell tongues}."
 											]
 										}
 									]
@@ -4814,7 +4814,7 @@
 									"entries": [
 										"Drab curtains cover the windows of this plain room, which contains a bed, a padlocked iron chest, a claw-footed iron bathtub, and a fireplace. Standing in the middle of the room is {@creature Thurstwell Vanthampur|BGDIA}, a frail and hateful forty-two-year-old man clutching an {@item infernal puzzle box|BGDIA} (see \"Treasure\" below). If alerted to intruders, Thurstwell has locked the puzzle box in the iron chest and tucked the key into his robe pocket.",
 										"Thurstwell commands several imp spies who enter and leave his room through the chimney, but only one such creature is present when the characters arrive. This {@creature imp} is {@condition invisible}, lurks in the fireplace, and attacks anyone who threatens Thurstwell.",
-										"Thurstwell greets intruders in the most uncivil fashion\u2014by casting {@spell sacred flame} at the nearest one. On the same turn, he casts {@spell sanctuary} on himself as a bonus action and uses his movement to cower behind the bed while the imp defends him. If taken prisoner, he whines about the failure of his guards to protect him and bides his time, hoping his captors get in over their heads and afford him a chance to escape. If interrogated, he offers the following information in exchange for his release:",
+										"Thurstwell greets intruders in the most uncivil fashion\u2014by casting {@spell sacred flame|MOD} at the nearest one. On the same turn, he casts {@spell sanctuary} on himself as a bonus action and uses his movement to cower behind the bed while the imp defends him. If taken prisoner, he whines about the failure of his guards to protect him and bides his time, hoping his captors get in over their heads and afford him a chance to escape. If interrogated, he offers the following information in exchange for his release:",
 										{
 											"type": "list",
 											"items": [
@@ -4914,7 +4914,7 @@
 									"id": "0b9",
 									"entries": [
 										"An oak writing desk angled to face the middle of the room has a matching chair behind it and two black candlesticks atop it. Other furnishings include three bookcases and a freestanding suit of black plate armor topped with a bucket helm and equipped with a longsword and a shield. A wrought-iron spiral staircase leads up to {@area area V19|0bb|x}.",
-										"The suit of armor is a {@creature helmed horror} that was fashioned on Avernus. The construct understands Infernal but can't speak, and it is immune to the following spells: {@spell fire bolt}, {@spell sacred flame}, and {@spell shocking grasp}. The only creatures permitted in this area are Duke Vanthampur and her sons. If any other creature enters the room unescorted, a fiery orange light fills the helmed horror's hollow interior as it attacks. The helmed horror pursues intruders beyond the room, returning here only after the trespassers leave the villa or are hacked to pieces.",
+										"The suit of armor is a {@creature helmed horror} that was fashioned on Avernus. The construct understands Infernal but can't speak, and it is immune to the following spells: {@spell fire bolt|MOD}, {@spell sacred flame|MOD}, and {@spell shocking grasp}. The only creatures permitted in this area are Duke Vanthampur and her sons. If any other creature enters the room unescorted, a fiery orange light fills the helmed horror's hollow interior as it attacks. The helmed horror pursues intruders beyond the room, returning here only after the trespassers leave the villa or are hacked to pieces.",
 										{
 											"type": "entries",
 											"name": "Bookcases",
@@ -5759,7 +5759,7 @@
 												"This ten-foot-high vaulted chamber has a plaster ceiling painted with images of terrifying winged devils looking down on a symbol embedded in the room's floor: a circular disk of black stone inscribed with a nine-pointed gold star. Four wrought-iron candlesticks bristling with unlit, half-melted red candles surround the circle."
 											]
 										},
-										"The cultists use this chamber to perform diabolical rituals that duplicate the effect of a {@spell divination} spell, except that the spell's contact is a devil that manifests as a pillar of smoke above the symbol on the floor. The images on the ceiling are pit fiends, recognizable by any character who succeeds on a {@dc 15} Intelligence ({@skill Religion}) check."
+										"The cultists use this chamber to perform diabolical rituals that duplicate the effect of a {@spell divination|MOD} spell, except that the spell's contact is a devil that manifests as a pillar of smoke above the symbol on the floor. The images on the ceiling are pit fiends, recognizable by any character who succeeds on a {@dc 15} Intelligence ({@skill Religion}) check."
 									]
 								},
 								{
@@ -6179,12 +6179,12 @@
 					"page": 50,
 					"id": "104",
 					"entries": [
-						"Although Sylvira can prepare the {@spell plane shift} spell, there's no point, as magical wards placed on Candlekeep prevent creatures from using such means to go to or from the library. Instead, she presents an alternative plan for sending the characters to the Nine Hells:",
+						"Although Sylvira can prepare the {@spell plane shift|MOD} spell, there's no point, as magical wards placed on Candlekeep prevent creatures from using such means to go to or from the library. Instead, she presents an alternative plan for sending the characters to the Nine Hells:",
 						{
 							"type": "insetReadaloud",
 							"id": "105",
 							"entries": [
-								"\"A wizard named {@creature Traxigor|BGDIA} lives in a tower twenty miles from here. I've loaned him a spellbook or two, so he owes me a favor. I can have you delivered safely to his tower, and he can use a {@spell plane shift} spell to take you straight to Elturel. Even more importantly, {@creature Traxigor|BGDIA} is looking after an old friend of mine\u2014someone with a history of battling devils in the Nine Hells. I think you'll enjoy her company very much. Her name is {@creature Lulu|BGDIA}.\""
+								"\"A wizard named {@creature Traxigor|BGDIA} lives in a tower twenty miles from here. I've loaned him a spellbook or two, so he owes me a favor. I can have you delivered safely to his tower, and he can use a {@spell plane shift|MOD} spell to take you straight to Elturel. Even more importantly, {@creature Traxigor|BGDIA} is looking after an old friend of mine\u2014someone with a history of battling devils in the Nine Hells. I think you'll enjoy her company very much. Her name is {@creature Lulu|BGDIA}.\""
 							]
 						},
 						"Characters need not leave for {@creature Traxigor|BGDIA}'s tower at once. If they wish to remain in Candlekeep for a while, Sylvira is happy to accommodate them. However, Reya Mantlemorn becomes more impatient the longer they stay. Falaster Fisk parts company with the characters at this time, choosing to remain at Candlekeep for a few days before returning to Baldur's Gate.",
@@ -6217,11 +6217,11 @@
 									"type": "insetReadaloud",
 									"id": "109",
 									"entries": [
-										"One level down, you see a cluttered chamber illuminated by various objects upon which {@spell continual flame} spells have been cast. Scurrying around the room is an otter dressed in a tiny red cassock. The otter mumbles to itself in Common, mentioning something about a tuning fork. Suddenly, it takes notice of you and stands upright. \"{@creature Lulu|BGDIA}! Wake up! Our guests have arrived!\"",
+										"One level down, you see a cluttered chamber illuminated by various objects upon which {@spell continual flame|MOD} spells have been cast. Scurrying around the room is an otter dressed in a tiny red cassock. The otter mumbles to itself in Common, mentioning something about a tuning fork. Suddenly, it takes notice of you and stands upright. \"{@creature Lulu|BGDIA}! Wake up! Our guests have arrived!\"",
 										"At the sound of her name, a small elephant with golden fur appears from under a pile of blankets near a table strewn with alchemical equipment. The elephant takes to the air on feathery wings and lets out a pleasing trumpet sound."
 									]
 								},
-								"{@creature Traxigor|BGDIA} was polymorphed into an otter years ago, and decided he preferred the new form to his original one (that of a wizened old man). His otter form was made permanent by a {@spell wish} spell. He uses the {@creature archmage} stat block, but is a Tiny beast with a Strength of 3. His alignment is chaotic good, and he speaks Common, Draconic, Dwarvish, Gnomish, Halfling, and Troglodyte. He has the {@spell plane shift} spell prepared instead of {@spell teleport}, and is searching for the tuning fork he needs to cast the spell. What little he knows about the characters has been communicated to him by {@spell sending} spells, sent by {@creature Sylvira Savikas|BGDIA} in advance of their arrival.",
+								"{@creature Traxigor|BGDIA} was polymorphed into an otter years ago, and decided he preferred the new form to his original one (that of a wizened old man). His otter form was made permanent by a {@spell wish|MOD} spell. He uses the {@creature archmage} stat block, but is a Tiny beast with a Strength of 3. His alignment is chaotic good, and he speaks Common, Draconic, Dwarvish, Gnomish, Halfling, and Troglodyte. He has the {@spell plane shift|MOD} spell prepared instead of {@spell teleport}, and is searching for the tuning fork he needs to cast the spell. What little he knows about the characters has been communicated to him by {@spell sending|MOD} spells, sent by {@creature Sylvira Savikas|BGDIA} in advance of their arrival.",
 								"Characters can help {@creature Traxigor|BGDIA} search for his missing tuning fork, which is keyed to the Nine Hells. Whoever rolls the highest on a Wisdom ({@skill Perception}) check finds the tuning fork. Whoever rolls the lowest finds a random trinket, determined by rolling on the {@item Trinket|PHB|Trinkets table} in chapter 5 of the {@book Player's Handbook|PHB}. {@creature Traxigor|BGDIA} doesn't care if the character keeps the trinket or not, and doesn't remember how or when he acquired it."
 							]
 						},
@@ -6236,8 +6236,8 @@
 									"type": "list",
 									"items": [
 										"In {@adventure chapter 2|BGDIA|2}, {@creature Lulu|BGDIA} regains the at-will ability to cast {@spell light} when she arrives in Elturel for the first time.",
-										"In {@adventure chapter 4|BGDIA|7}, {@creature Lulu|BGDIA} regains her 2/day spells ({@spell bless}, {@spell cure wounds}, and {@spell protection from evil and good}) when she arrives at the Bleeding Citadel.",
-										"In {@adventure chapter 5|BGDIA|8}, {@creature Lulu|BGDIA} regains her 1/day spells ({@spell banishment}, {@spell heal}, {@spell raise dead}, {@spell shapechange}, and {@spell teleport}) once she helps reunite Zariel with her sword."
+										"In {@adventure chapter 4|BGDIA|7}, {@creature Lulu|BGDIA} regains her 2/day spells ({@spell bless}, {@spell cure wounds}, and {@spell protection from extraplanar beings|MOD}) when she arrives at the Bleeding Citadel.",
+										"In {@adventure chapter 5|BGDIA|8}, {@creature Lulu|BGDIA} regains her 1/day spells ({@spell banishment}, {@spell heal}, {@spell raise dead|MOD}, {@spell shapechange|MOD}, and {@spell teleport}) once she helps reunite Zariel with her sword."
 									]
 								},
 								{
@@ -6340,7 +6340,7 @@
 									"type": "insetReadaloud",
 									"id": "111",
 									"entries": [
-										"As you stand together in a circle, {@creature Traxigor|BGDIA} taps the tuning fork on the floor and casts his {@spell plane shift} spell."
+										"As you stand together in a circle, {@creature Traxigor|BGDIA} taps the tuning fork on the floor and casts his {@spell plane shift|MOD} spell."
 									]
 								}
 							]
@@ -6384,7 +6384,7 @@
 					"page": 52,
 					"id": "114",
 					"entries": [
-						"A {@spell plane shift} spell transports {@creature Traxigor|BGDIA} the wizard and up to eight other creatures to Elturel, including {@creature Hollyphant|BGDIA|Lulu the hollyphant} and Reya Mantlemorn if she's still with the party. When the group arrives in Elturel, read the following boxed text aloud to the players:",
+						"A {@spell plane shift|MOD} spell transports {@creature Traxigor|BGDIA} the wizard and up to eight other creatures to Elturel, including {@creature Hollyphant|BGDIA|Lulu the hollyphant} and Reya Mantlemorn if she's still with the party. When the group arrives in Elturel, read the following boxed text aloud to the players:",
 						{
 							"type": "insetReadaloud",
 							"id": "115",
@@ -6403,7 +6403,7 @@
 							"width": 713,
 							"height": 1142
 						},
-						"{@creature Traxigor|BGDIA} casts {@spell time stop}, giving him time to flee using his {@spell fly} spell. He's long gone before the {@spell time stop} ends and the characters can react. Any character who succeeds on a {@dc 19} Intelligence ({@skill Arcana}) check deduces how {@creature Traxigor|BGDIA} made his escape. The party doesn't encounter {@creature Traxigor|BGDIA} again unless you want him to reappear later in the adventure. {@creature Traxigor|BGDIA} has no interest in saving Elturel or picking sides in the Blood War. After finishing a long rest, he can cast {@spell plane shift} again and return to his tower on the Material Plane.",
+						"{@creature Traxigor|BGDIA} casts {@spell time stop|MOD}, giving him time to flee using his {@spell fly} spell. He's long gone before the {@spell time stop|MOD} ends and the characters can react. Any character who succeeds on a {@dc 19} Intelligence ({@skill Arcana}) check deduces how {@creature Traxigor|BGDIA} made his escape. The party doesn't encounter {@creature Traxigor|BGDIA} again unless you want him to reappear later in the adventure. {@creature Traxigor|BGDIA} has no interest in saving Elturel or picking sides in the Blood War. After finishing a long rest, he can cast {@spell plane shift|MOD} again and return to his tower on the Material Plane.",
 						"The characters and any remaining NPC companions have a few minutes to acclimate to their new surroundings before facing their first threat in the city (see \"{@area Unwelcome Party|116|x}\" below). See the \"{@area Elturel Hazards|123|x}\" sidebar for more information about the earthquakes and other dangers.",
 						"Upon her return to Avernus, {@creature Hollyphant|BGDIA|Lulu the hollyphant} regains her at-will innate spellcasting ability: {@spell light}. In terms of her memories, she can at first only recognize that the surroundings feel familiar, albeit in a terrible way. The sounds and scents of Avernus trigger memories of Zariel's fall and the angel's earliest days as a denizen of the Lower Planes. {@creature Lulu|BGDIA}'s time spent in Avernus and key interactions with specific NPCs slowly trigger the memories that help put the characters on a path to save the city.",
 						"Reya Mantlemorn is disheartened by what she sees around her\u2014Elturel in shambles\u2014and is more determined than ever to try to save her city from destruction. She offers to lead the characters to the High Hall cathedral, where she hopes to find someone in charge.",
@@ -6894,7 +6894,7 @@
 											"page": 60,
 											"id": "13a",
 											"entries": [
-												"Once decorated with beautiful paintings, statues, and other works that depicted the strength and valor of Elturel's people, the cathedral was magically transformed when Elturel was pulled into Avernus. Now its artwork is a testament to the devils' superiority and strength, showing scenes of mortals succumbing to temptation, dying at the hands of fiends, and suffering eternal torture. When viewed, those images shift and swirl unsettlingly. A {@spell detect magic} spell reveals that the frescoes, mosaics, paintings, and tapestries of the cathedral radiate auras of illusion magic. These effects end if Elturel is freed from the chains of Avernus."
+												"Once decorated with beautiful paintings, statues, and other works that depicted the strength and valor of Elturel's people, the cathedral was magically transformed when Elturel was pulled into Avernus. Now its artwork is a testament to the devils' superiority and strength, showing scenes of mortals succumbing to temptation, dying at the hands of fiends, and suffering eternal torture. When viewed, those images shift and swirl unsettlingly. A {@spell detect magic|MOD} spell reveals that the frescoes, mosaics, paintings, and tapestries of the cathedral radiate auras of illusion magic. These effects end if Elturel is freed from the chains of Avernus."
 											]
 										},
 										{
@@ -6921,7 +6921,7 @@
 											"page": 60,
 											"id": "13d",
 											"entries": [
-												"Areas within the cathedral are brightly lit by {@spell continual flame} spells cast on wall sconces."
+												"Areas within the cathedral are brightly lit by {@spell continual flame|MOD} spells cast on wall sconces."
 											]
 										},
 										{
@@ -7664,7 +7664,7 @@
 											"entries": [
 												"Seltern Obranch, a {@creature druid} dedicated to {@deity Silvanus|Faerûnian|SCAG}, was here when the attack took place. After being knocked down in the melee, he feigned his demise to trick his attackers. If the characters search the bodies, they notice Seltern open his eyes.",
 												"If the characters treat him kindly, Seltern tells of how forces of devils assaulted the cathedral. He knows nothing of the current state of the place, but can tell the characters that all in the cathedral knew to flee to the main crypts ({@area area H16|159|x}) in case of an attack.",
-												"Seltern has been using the {@spell goodberry} spell to help keep those in the cathedral alive. However, his connection to his beloved nature grows weaker by the day, and he fears he may soon be unable to cast spells at all. Though he is not truly in danger of losing this ability (his resolve is simply shaken), this can provide a roleplaying opportunity for the characters to boost his spirits and strengthen his faith."
+												"Seltern has been using the {@spell goodberry|MOD} spell to help keep those in the cathedral alive. However, his connection to his beloved nature grows weaker by the day, and he fears he may soon be unable to cast spells at all. Though he is not truly in danger of losing this ability (his resolve is simply shaken), this can provide a roleplaying opportunity for the characters to boost his spirits and strengthen his faith."
 											]
 										}
 									]
@@ -8164,7 +8164,7 @@
 												"Situated atop this balcony is a magnificent pipe organ. Its ivory keys practically glow, even as its ebony keys seem to absorb all light."
 											]
 										},
-										"The balcony looks out over {@area area H3|143|x}. Any character who sits down at the pipe organ can feel that it is enchanted with powerful magic, and a {@spell detect magic} spell reveals an aura of enchantment magic around it.",
+										"The balcony looks out over {@area area H3|143|x}. Any character who sits down at the pipe organ can feel that it is enchanted with powerful magic, and a {@spell detect magic|MOD} spell reveals an aura of enchantment magic around it.",
 										"A character who plays the organ and succeeds on a {@dc 15} Charisma ({@skill Performance}) check can play a powerful song that resonates throughout the cathedral. This song grants a bonus die, a {@dice d8}, to every other player character who can hear it. A character can only receive this benefit only once, and the {@dice d8} can be added to one attack roll, ability check, or saving throw made by the character in the next 24 hours.",
 										"If the Charisma ({@skill Performance}) check fails by 5 or more, a screeching, hellish tune erupts from the organ instead. Inspired by this cacophony, each devil the characters face in the next combat encounter in the cathedral has advantage on attack rolls during its first turn."
 									]
@@ -10632,7 +10632,7 @@
 							"entries": [
 								"The River Styx courses through the Lower Planes, frustrating every attempt to map it or predict its course. Getting lost while sailing the Styx isn't the only danger the river presents. Simply tasting or touching its waters can shatter a creature's intellect and personality, as well as strip away its memories. Certain fiends are immune to the river's effects, but most creatures have no defense against it.",
 								"Unless immune to the river's effects, a creature that drinks from the Styx or enters the river is targeted by a {@spell feeblemind} spell (save {@dc 20}). A creature must repeat the saving throw whenever it starts its turn in the river, until it fails the save. A feebleminded creature can drink from the Styx and swim in its waters without suffering any additional deleterious effects.",
-								"If a creature fails its saving throw and remains under the spell's effect for 30 consecutive days, the effect becomes permanent (no save) and the creature loses all its memories, becoming a near-mindless shell of its former self. At that point, nothing short of a {@spell wish} spell or divine intervention can undo the effect.",
+								"If a creature fails its saving throw and remains under the spell's effect for 30 consecutive days, the effect becomes permanent (no save) and the creature loses all its memories, becoming a near-mindless shell of its former self. At that point, nothing short of a {@spell wish|MOD} spell or divine intervention can undo the effect.",
 								"Water taken from the River Styx loses its potency after 24 hours, becoming a harmless, foul-tasting liquid. However, {@creature Arcanaloth||arcanaloths}, {@creature Night Hag||night hags}, and other fell creatures might know rituals that can prolong the water's potency, at your discretion."
 							]
 						},
@@ -10650,14 +10650,14 @@
 									"id": "1a5",
 									"entries": [
 										"At your discretion, a spell can be modified cosmetically to enhance the corrupting nature of Avernus. Here are some examples:",
-										"{@spell Bigby's Hand}. The conjured hand is a fiendish claw.",
-										"{@spell Find Familiar}. The familiar is an {@creature imp}.",
+										"{@spell Arcane Hand|MOD}. The conjured hand is a fiendish claw.",
+										"{@spell Find Familiar|MOD}. The familiar is an {@creature imp}.",
 										"{@spell Find Steed}. The steed is a {@creature nightmare}.",
-										"{@spell Find the Path}. An {@creature imp} appears and begrudgingly guides the caster to the desired location while complaining the whole time, disappearing when the destination is reached or the spell ends.",
+										"{@spell Find the Path|MOD}. An {@creature imp} appears and begrudgingly guides the caster to the desired location while complaining the whole time, disappearing when the destination is reached or the spell ends.",
 										"{@spell Fog Cloud}. Moaning faces appear and fade in the yellow fog that smells like sulfur.",
 										"{@spell Hellish Rebuke}. The cackling of imps accompanies the fire unleashed by this spell.",
 										"{@spell Mage Hand}. The summoned hand is shaped like a claw.",
-										"{@spell Rary's Telepathic Bond}. Characters linked together by the spell can hear vague, infernal whispering in the background, but can't make out what's being said."
+										"{@spell Telepathic Bond|MOD}. Characters linked together by the spell can hear vague, infernal whispering in the background, but can't make out what's being said."
 									]
 								},
 								{
@@ -10666,7 +10666,7 @@
 									"page": 77,
 									"id": "1a6",
 									"entries": [
-										"Archdevils can eavesdrop on communication spells such as {@spell message} and {@spell sending} sent from or within the Nine Hells. Because of this, those engaging in telepathic communication always have the feeling that they are being listened in on or watched by some infernal presence, even if an archdevil isn't eavesdropping on their communication.",
+										"Archdevils can eavesdrop on communication spells such as {@spell message|MOD} and {@spell sending|MOD} sent from or within the Nine Hells. Because of this, those engaging in telepathic communication always have the feeling that they are being listened in on or watched by some infernal presence, even if an archdevil isn't eavesdropping on their communication.",
 										"Telepathic communications via magic items such as {@item sending stones} or a {@item helm of telepathy} can be overheard by an archdevil as well. Communicating with a {@item Figurine of Wondrous Power, Serpentine Owl||serpentine owl}, an {@item orb of dragonkind}, or a sentient weapon also runs the risk of being overheard in Avernus. {@item Ring of Mind Shielding||Rings of mind shielding} work the same in Avernus as they do on any other plane and are highly valuable items in the Nine Hells, coveted by all fiends to avoid the prying minds of their masters.",
 										{
 											"type": "image",
@@ -10733,7 +10733,7 @@
 									"id": "1ad",
 									"entries": [
 										"Whenever a character fails a death save in the Nine Hells, an archdevil may contact that character telepathically and offer its assistance. The character must agree to perform a task for the archdevil afterward. The nature of the task is not revealed until the character agrees to these terms.",
-										"A character who agrees to the archdevil's terms automatically rolls a 20 on their next death save. At the same time, the character falls under the effect of a {@spell geas} spell (no saving throw allowed). If this spell ends prematurely, the character immediately drops to 0 hit points and is dying. The task that the character must complete is usually simple and straightforward, and always for the benefit of the archdevil who struck the deal. Sample tasks include delivering a {@item soul coin|BGDIA} to one of the archdevil's minions, refusing to help someone the character is fated to meet in the future, or destroying something the archdevil abhors (such as a holy symbol)."
+										"A character who agrees to the archdevil's terms automatically rolls a 20 on their next death save. At the same time, the character falls under the effect of a {@spell geas|MOD} spell (no saving throw allowed). If this spell ends prematurely, the character immediately drops to 0 hit points and is dying. The task that the character must complete is usually simple and straightforward, and always for the benefit of the archdevil who struck the deal. Sample tasks include delivering a {@item soul coin|BGDIA} to one of the archdevil's minions, refusing to help someone the character is fated to meet in the future, or destroying something the archdevil abhors (such as a holy symbol)."
 									]
 								},
 								{
@@ -11022,7 +11022,7 @@
 											"id": "1c2",
 											"entries": [
 												"One of the parts in the {@vehicle Demon Grinder|BGDIA}\u2014a spiky gear\u2014is disrupting the flow of infernal energy through the vehicle. The gear, comprised of spikes from a hezrou demon, surges with demonic energy to cause the malfunction. A successful {@dc 15} Intelligence ({@skill Arcana} or {@skill Investigation}) by a character who spends at least 10 minutes examining the vehicle reveals which part is to blame.",
-												"{@creature Chukka|BGDIA} and {@creature Clonk|BGDIA} appreciate the help in identifying the problem. Characters can further assist by finding a way to remove the demonic essence from the gear. Spells such as {@spell dispel magic} or {@spell protection from evil and good}, or other methods that the characters might imagine, could make the part usable. If the characters help the pair get the infernal machine running, the kenku express their pleasure to {@creature Mad Maggie|BGDIA}, who becomes even more likely to help the characters in their quest."
+												"{@creature Chukka|BGDIA} and {@creature Clonk|BGDIA} appreciate the help in identifying the problem. Characters can further assist by finding a way to remove the demonic essence from the gear. Spells such as {@spell dispel magic|MOD} or {@spell protection from extraplanar beings|MOD}, or other methods that the characters might imagine, could make the part usable. If the characters help the pair get the infernal machine running, the kenku express their pleasure to {@creature Mad Maggie|BGDIA}, who becomes even more likely to help the characters in their quest."
 											]
 										}
 									]
@@ -12238,7 +12238,7 @@
 							]
 						},
 						"Lakes of demonic ichor appear where demons are slaughtered in great numbers. Malformed trees grow on their shorelines, their branches laden with fleshy sacs. These eventually flop to the ground and wetly break open, each one releasing a fully grown {@creature abyssal chicken|BGDIA}. Abyssal chickens are carnivorous, temperamental, tasty bottom-feeders native to the Abyss. They beat their leathery wings to scare predators and to help them run faster, and they taste like fatty chicken.",
-						"With your permission, a character who casts the {@spell find familiar} spell can henceforth choose to conjure an abyssal chicken instead of a raven.",
+						"With your permission, a character who casts the {@spell find familiar|MOD} spell can henceforth choose to conjure an abyssal chicken instead of a raven.",
 						{
 							"type": "entries",
 							"name": "Devilish Work Crew",
@@ -12374,7 +12374,7 @@
 												],
 												[
 													"Divination",
-													"You gain the benefits of a {@spell true seeing} spell for the next hour."
+													"You gain the benefits of a {@spell true seeing|MOD} spell for the next hour."
 												],
 												[
 													"Enchantment",
@@ -12382,11 +12382,11 @@
 												],
 												[
 													"Evocation",
-													"The standing stone casts {@spell magic missile}, targeting you with five missiles."
+													"The standing stone casts {@spell magic missile|MOD}, targeting you with five missiles."
 												],
 												[
 													"Illusion",
-													"An illusory swarm of harmless bats or pigeons (DM's choice) flutters over your head for the next hour. A {@spell dispel magic} cast on the swarm ends the effect."
+													"An illusory swarm of harmless bats or pigeons (DM's choice) flutters over your head for the next hour. A {@spell dispel magic|MOD} cast on the swarm ends the effect."
 												],
 												[
 													"Necromancy",
@@ -12498,7 +12498,7 @@
 							"entries": [
 								"When the characters arrive here, they spot an {@creature ultroloth} imprisoned in the iron cage suspended over the chasm. The iron crane has a magically powered winch mechanism that repeatedly dunks the cage into the goo, nearly drowning the prisoner with each submersion. The ultroloth, Baazit, is bound by {@item dimensional shackles} that prevent it from teleporting away.",
 								"Baazit contacts the characters telepathically as soon as they're in range. The ultroloth was imprisoned by a pit fiend for stealing {@item Soul Coin|BGDIA|soul coins}. Baazit promises to show the characters how to form magical servants from the goo if they free it. Baazit can also direct the group to {@creature Bel|BGDIA}'s forge (see \"{@area Bel's Forge|251|x}\").",
-								"A character can jam the crane's winch with a crowbar or similar tool, preventing it from lowering or raising Baazit's cage. Once the cage stops moving, a character can try to use {@item thieves' tools|phb} to unlock the cage door, doing so with a successful {@dc 20} Dexterity check. A {@spell knock} spell or similar magic also unlocks the cage door.",
+								"A character can jam the crane's winch with a crowbar or similar tool, preventing it from lowering or raising Baazit's cage. Once the cage stops moving, a character can try to use {@item thieves' tools|phb} to unlock the cage door, doing so with a successful {@dc 20} Dexterity check. A {@spell knock|MOD} spell or similar magic also unlocks the cage door.",
 								{
 									"type": "entries",
 									"name": "Creating a Homunculus",
@@ -13092,7 +13092,7 @@
 												"Adorning the wall across from the steles is a carved relief showing a solemn, blindfolded angel on the back of a mammoth with feathered wings. The mammoth is reared up on its hind legs, and the angel holds her sword high. All around them are the broken bodies of fallen knights and devils."
 											]
 										},
-										"Characters who use {@spell detect magic} or similar magic to examine the steles discern a strong aura of necromantic magic emanating from the engraved names.",
+										"Characters who use {@spell detect magic|MOD} or similar magic to examine the steles discern a strong aura of necromantic magic emanating from the engraved names.",
 										"While the steles remain empowered, necrotic energy lashes out at anyone who touches them. A creature touching a stele must make a {@dc 15} Dexterity saving throw, taking 36 ({@dice 8d8}) necrotic damage on a failed save, or half as much damage on a successful one. If the soul-bound parchments in both ritual rooms (area C6) are destroyed, the steles deactivate. The characters can then free the warriors' souls by striking their names from the stone. As the names are removed, the knights' ghosts fade from view with gasps of relief. If all the names are struck from the stele, each character gains the benefit of a {@spell bless} spell that lasts for 24 hours."
 									]
 								},
@@ -13184,7 +13184,7 @@
 								"Two ornate, black arches dominate the scorched landscape for miles, each one rising two hundred feet into the stiflingly hot air. Every inch of stonework is engraved with images of devils waging war against demons."
 							]
 						},
-						"In forgotten times, archdevils used these twin arches to transport entire regiments to other planes of existence. The arches' magic has waned significantly, but there's still enough magic left in each one to transport creatures to another location in the Nine Hells. Characters who use a {@spell detect magic} spell or similar magic to examine the arches discern a powerful aura of conjuration magic around each one.",
+						"In forgotten times, archdevils used these twin arches to transport entire regiments to other planes of existence. The arches' magic has waned significantly, but there's still enough magic left in each one to transport creatures to another location in the Nine Hells. Characters who use a {@spell detect magic|MOD} spell or similar magic to examine the arches discern a powerful aura of conjuration magic around each one.",
 						"When a creature approaches within 100 feet of either arch, the stonework emits a loud, resonant hum that grows louder and higher in pitch as the creature draws closer. As a creature passes through an arch, a roaring sheet of flame fills the archway, teleporting the creature to another location in the Nine Hells. Any creature or object that passes through the arch while the portal is open is transported to the same destination. Each arch is wide enough to accommodate infernal war machines.",
 						"To travel to a specific destination, a creature must have visited it before or be able to point to its location on a map. Characters who point to {@creature Kostchtchie|BGDIA}'s Maw on their map as they pass through an arch are teleported to the top of the demon lord's prison-chasm.",
 						"If the characters fail to pick a destination, determine it randomly. Ask a player to roll a {@dice d20} on the poster map of Avernus. The location closest to where the die rests becomes the destination. If the die rolls off the map, the DM chooses a destination.",
@@ -14050,7 +14050,7 @@
 								"The dragonborn {@creature Arkhan the Cruel|BGDIA} is in the tent along with his {@creature manticore} companion, Chango, and {@creature Torogar Steelfist|BGDIA}, his savage minotaur bodyguard. Arkhan visits the monument to commune with his queen and report on his ongoing battle of wills to master the {@item Hand of Vecna}, which came into his possession during a brief excursion to the world of Exandria.",
 								"If the characters approach Arkhan's encampment, the twelve {@creature white abishai|MTF} at the camp rush forward to intercept them. Characters accompanied by {@creature Krull|BGDIA} the tortle (see \"{@area Arkhan's Tower|247|x}\") or who have something Arkhan might consider valuable are permitted to approach his camp.",
 								"Arkhan believes he can use the {@item Hand of Vecna} to unlock the means of freeing Tiamat from her prison in the Nine Hells, but only if the hand doesn't kill him first. The hand is slowly corrupting Arkhan's flesh and decomposing his body on one side. To stave off this decline, Arkhan needs to use the {@item Hand of Vecna} to snuff the life out of good-aligned creatures. If the characters try to cut a deal with Arkhan\u2014for a vial of Tiamat's blood or help contacting the dragon queen herself\u2014Arkhan demands the sacrifice of a good-aligned creature in exchange. {@creature Lulu|BGDIA} is an ideal candidate, as is the unicorn Mooncolor (see \"{@area Demon Zapper|230|x}\"). Sacrificing such a creature to Arkhan is an evil act.",
-								"In battle, Arkhan uses {@spell branding smite} to channel the radiant power of Tiamat into his weapon attacks. If a fight turns against him, he uses the {@spell teleport} power of the {@item Hand of Vecna} to return to his tower with as many allies as possible. Should one or more of his comrades fall in battle, Arkhan uses {@spell revivify} and {@spell raise dead} spells to bring them back to life as soon as possible.",
+								"In battle, Arkhan uses {@spell branding smite} to channel the radiant power of Tiamat into his weapon attacks. If a fight turns against him, he uses the {@spell teleport} power of the {@item Hand of Vecna} to return to his tower with as many allies as possible. Should one or more of his comrades fall in battle, Arkhan uses {@spell revivify|MOD} and {@spell raise dead|MOD} spells to bring them back to life as soon as possible.",
 								"If Arkhan finds himself overwhelmed with opposition, he orders the abishai to attack. Arkhan can also use a bonus action to call forth Asojano, a {@creature chimera} lairing in the depths of the colossal dragon skull. This evil monster in the service of Tiamat considers Arkhan a friend and ally.",
 								{
 									"type": "entries",
@@ -14058,7 +14058,7 @@
 									"page": 113,
 									"id": "250",
 									"entries": [
-										"The characters most likely come here to bargain with Arkhan for a vial of Tiamat's blood in his possession. If they acquire this reliquary, they can return Tiamat's blood to Uldrak and use it to break his curse. Uldrak excitedly splashes the vial's hissing contents onto the ground at his feet. Moments later, he sheds his fiendish skin and grows back into his true form, that of a lawful evil {@creature empyrean}. Laughing gleefully, Uldrak yanks his sword from the ground and gladly provides the characters with a gallon of his blood so they can break the curse on Ralzala. When this is done, he casts {@spell plane shift} to return to the realm of his deity, Surtur.",
+										"The characters most likely come here to bargain with Arkhan for a vial of Tiamat's blood in his possession. If they acquire this reliquary, they can return Tiamat's blood to Uldrak and use it to break his curse. Uldrak excitedly splashes the vial's hissing contents onto the ground at his feet. Moments later, he sheds his fiendish skin and grows back into his true form, that of a lawful evil {@creature empyrean}. Laughing gleefully, Uldrak yanks his sword from the ground and gladly provides the characters with a gallon of his blood so they can break the curse on Ralzala. When this is done, he casts {@spell plane shift|MOD} to return to the realm of his deity, Surtur.",
 										"Returning to the demon zapper, the characters find that Ralzala also honors her word. After gulping down the empyrean's blood to free herself from her pact, she etches her letter of introduction to {@creature Bel|BGDIA} onto a basalt tablet and directs the characters to his volcanic lair. The adventure continues in {@creature Bel|BGDIA}'s Forge."
 									]
 								}
@@ -14390,7 +14390,7 @@
 									"height": 492
 								},
 								"If the characters become belligerent or demanding, {@creature Bel|BGDIA} sighs and snaps his fingers, causing the infernal chains to fall off the fire giants. He promises freedom to any fire giant that kills an intruder, prompting the giants to attack the characters without mercy. {@creature Bel|BGDIA} then steeples his fingers and watches the battle unfold. In battle, the fire giants hurl buckets, tools, and heavy chains instead of boulders. They also try to shove enemies into channels of molten lava.",
-								"If the characters defeat the fire giants, {@creature Bel|BGDIA} commends their victory and offers them the same deal as before. If the characters refuse him a second time, {@creature Bel|BGDIA} smiles and says, \"A pity. All those poor people in Elturel were counting on you.\" He then offers to teleport them out of his fortress, so they can be on their way. Gracious host that {@creature Bel|BGDIA} is, he won't attack the characters directly unless they attack him first, in which case he casts {@spell imprisonment} on a party member ({@creature Lulu|BGDIA} being his first choice). If the spell works, {@creature Bel|BGDIA} vows to release his prisoner once the nine adamantine rods are found and returned to him, no questions asked.",
+								"If the characters defeat the fire giants, {@creature Bel|BGDIA} commends their victory and offers them the same deal as before. If the characters refuse him a second time, {@creature Bel|BGDIA} smiles and says, \"A pity. All those poor people in Elturel were counting on you.\" He then offers to teleport them out of his fortress, so they can be on their way. Gracious host that {@creature Bel|BGDIA} is, he won't attack the characters directly unless they attack him first, in which case he casts {@spell imprisonment|MOD} on a party member ({@creature Lulu|BGDIA} being his first choice). If the spell works, {@creature Bel|BGDIA} vows to release his prisoner once the nine adamantine rods are found and returned to him, no questions asked.",
 								{
 									"type": "entries",
 									"name": "Development",
@@ -14521,7 +14521,7 @@
 						"\u2014The Cartographer",
 						"To reach the wrecked flying fortress, characters must cross a hot, windswept plain wracked by magical fire storms. Flying characters and fast-moving infernal war machines can easily avoid these fire storms.",
 						"Characters traveling on foot must succeed on a {@dc 20} group Wisdom ({@skill Survival}) check as they cross the fireswept plain. On a failed check, a fire storm filling a 60-foot cube sweeps across the ground and engulfs as many party members as it can. The storm then attaches itself to one randomly determined party member, staying centered on that creature for 1 minute. At the end of the duration, the storm detaches from that creature and moves off in a random direction. The storm must remain in contact with the ground at all times. If it becomes separated from the creature to which it has attached itself, the storm moves off in a random direction and ceases to endanger the party.",
-						"Any character that enters a fire storm for the first time on a turn or starts its turn there must succeed on a {@dc 20} Dexterity saving throw, taking 44 ({@dice 8d10}) fire damage on a failed save, or half as much damage on a successful one. The fire storm ignites flammable objects that aren't being worn or held. A successful {@spell dispel magic} ({@dc 18}) cast on the storm causes it to flame out and disappear.",
+						"Any character that enters a fire storm for the first time on a turn or starts its turn there must succeed on a {@dc 20} Dexterity saving throw, taking 44 ({@dice 8d10}) fire damage on a failed save, or half as much damage on a successful one. The fire storm ignites flammable objects that aren't being worn or held. A successful {@spell dispel magic|MOD} ({@dc 18}) cast on the storm causes it to flame out and disappear.",
 						{
 							"type": "entries",
 							"name": "Arrival at the Wreck",
@@ -15114,7 +15114,7 @@
 											"id": "278",
 											"entries": [
 												"{@i Melee Weapon Attack}: +9 to hit, reach 5 ft., one creature. {@i Hit}: 8 ({@dice 1d6 + 5}) piercing damage.",
-												"Casting {@spell greater restoration}, {@spell heal}, or similar magic on the hapless creature restores its mental faculties, whereupon the slaad assumes its true form and attacks. As a creature of pure chaos and extreme malice, it delights in wanton destruction."
+												"Casting {@spell greater restoration|MOD}, {@spell heal}, or similar magic on the hapless creature restores its mental faculties, whereupon the slaad assumes its true form and attacks. As a creature of pure chaos and extreme malice, it delights in wanton destruction."
 											]
 										},
 										{
@@ -15150,7 +15150,7 @@
 												"This dark room contains a metal console that has torn free of the wall to your right. Pinned between the console and another wall is a small, desiccated, winged devil that looks like it was crushed to death. In another corner stands a 3-foot block of infernal iron\u2014a locked safe with clawed feet and a three-dial mechanism built into its thick door. Each dial bears numerals written in Infernal."
 											]
 										},
-										"The safe is stuck to the floor with {@item sovereign glue} and can't be moved. It's also airtight, watertight, and impervious to damage and {@item thieves' tools|phb}. To unlock it, the characters need the three-digit combination. When the dials are set to {@b 6 - 6 - 6} (\"6-6-6\" in Infernal), the safe door unlocks. Three {@spell knock} spells are needed to force it open, as the safe has three separate locking mechanisms.",
+										"The safe is stuck to the floor with {@item sovereign glue} and can't be moved. It's also airtight, watertight, and impervious to damage and {@item thieves' tools|phb}. To unlock it, the characters need the three-digit combination. When the dials are set to {@b 6 - 6 - 6} (\"6-6-6\" in Infernal), the safe door unlocks. Three {@spell knock|MOD} spells are needed to force it open, as the safe has three separate locking mechanisms.",
 										"After three unsuccessful attempts to open the safe with the wrong combination, an alarm klaxon sounds throughout the command deck. The alarm is loud enough to startle any vrocks still circling above the wreck, but the alarm attracts no one. The alarm stops after 1 minute.",
 										"The safe contains nine adamantine rods, each one weighing 3 pounds and engraved with runes that spell out the words \"Solar Insidiator Lock\" in Infernal, followed by a number from 1 to 9. These are the rods that the characters are searching for. Characters familiar with {@creature Thavius Kreeg|BGDIA}'s infernal contract recall that \"Solar Insidiator\" is another name for the Companion. Armed with this knowledge, a character who succeeds on a {@dc 10} Intelligence ({@skill Arcana}) check can conclude that the rods were designed to unlock the Companion, suggesting that it might contain something.",
 										{
@@ -15179,7 +15179,7 @@
 											]
 										},
 										"Each crate contains twenty iron flasks of demon ichor (see \"{@area Demon Ichor|1a7|x}\").",
-										"A {@spell detect magic} spell reveals an aura of transmutation magic around the bell-shaped contraption. Any character who examines the bell and succeeds on a {@dc 20} Intelligence ({@skill Arcana}) check can ascertain its purpose: it kept the fortress aloft and level with the ground. The noise it makes is a rhythmic malfunction caused by the fact that the fortress is leaning to one side."
+										"A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the bell-shaped contraption. Any character who examines the bell and succeeds on a {@dc 20} Intelligence ({@skill Arcana}) check can ascertain its purpose: it kept the fortress aloft and level with the ground. The noise it makes is a rhythmic malfunction caused by the fact that the fortress is leaning to one side."
 									]
 								},
 								{
@@ -15656,7 +15656,7 @@
 									"id": "29a",
 									"entries": [
 										"Outwardly, Mahadi presents himself as a charismatic and gracious host. He makes each guest of Infernal Rapture feel as though they're the most important person in all the planes of existence, catering to their every whim and desire. While he is equally cordial to all guests of the Wandering Emporium, those entering his establishment fall under a special contract and therefore rank most highly in his esteem.",
-										"Of course, guests leaving Infernal Rapture are expected to pay their bills in full prior to departure. If a guest cannot pay for whatever reason, the contract they signed on entry clearly stipulates their soul is forfeit. They're required to pay off their debt through service. All such individuals fall under the effect of a {@spell geas} cast as a 9th-level spell, which cannot be willingly broken by the affected individual until their debt is paid in full. What Mahadi does with such defaulters depends on their capabilities. Some become indentured servants, working at Infernal Rapture. If they possess a talent for sales, they might eventually obtain a business to run within the Wandering Emporium.",
+										"Of course, guests leaving Infernal Rapture are expected to pay their bills in full prior to departure. If a guest cannot pay for whatever reason, the contract they signed on entry clearly stipulates their soul is forfeit. They're required to pay off their debt through service. All such individuals fall under the effect of a {@spell geas|MOD} cast as a 9th-level spell, which cannot be willingly broken by the affected individual until their debt is paid in full. What Mahadi does with such defaulters depends on their capabilities. Some become indentured servants, working at Infernal Rapture. If they possess a talent for sales, they might eventually obtain a business to run within the Wandering Emporium.",
 										"If adventurers inform Mahadi (and by extension Asmodeus) about Arkhan's possession of the {@item Hand of Vecna}, Mahadi does everything he can to strike a deal with them, offering any of the gifts listed under \"{@area Mahadi's Deals|29b|x}\" in exchange for the artifact. This is in lieu of the terms normally offered by Asmodeus.",
 										{
 											"type": "image",
@@ -15678,7 +15678,7 @@
 										"Mahadi has the power to make deals at the direction and with the authority of Asmodeus as if he were an archdevil (see {@adventure appendix A|BGDIA|10}). All such deals must be presented to the other party without alteration, and they are not negotiable. In all such agreements, Asmodeus wants one thing only: a character signing one of these contracts gives up their soul forever. After the signing character reaches 17th level, if at any point they die, their death is permanent, with no chance to return from the grave. Asmodeus takes their soul and makes them a {@creature pit fiend}, in his service for eternity.",
 										"Mahadi can offer the following gifts in exchange for a soul contract:",
 										"{@b Magic Item}. Asmodeus gifts the adventurer with a {@item rod of lordly might}, to which only the recipient and its direct descendants can attune.",
-										"{@b Resurrection}. Asmodeus sends one of his loyal priest followers to cast {@spell true resurrection} on a deceased character.",
+										"{@b Resurrection}. Asmodeus sends one of his loyal priest followers to cast {@spell true resurrection|MOD} on a deceased character.",
 										"{@b Tiefling Transformation}. Asmodeus transforms the character into a {@race tiefling} with a direct infernal bloodline to him. Substitute the character's racial traits with {@race tiefling} racial traits."
 									]
 								},
@@ -15739,7 +15739,7 @@
 									"id": "2a1",
 									"entries": [
 										"As the owner and host of Infernal Rapture, Mahadi takes his responsibilities very seriously. Every patron that enters the demiplane that houses his establishment must sign an infernal contract. It presents a very simple arrangement stipulating that patrons must pay for everything consumed and all services used before they leave.",
-										"Mahadi employs many servants, each of them under the effect of a {@spell geas} spell to provide the best service they possibly can and appear happy while they work. Most of these individuals are former patrons.",
+										"Mahadi employs many servants, each of them under the effect of a {@spell geas|MOD} spell to provide the best service they possibly can and appear happy while they work. Most of these individuals are former patrons.",
 										"Upon entry into Infernal Rapture, guests are escorted to a private chamber where they may lounge on pillows, cushions, and divans as they place orders for extravagant dishes from across the planes of existence and enjoy a variety of spa services that range from the simple and mundane to the exotic and bizarre.",
 										"Since Infernal Rapture exists in a demiplane, it doesn't technically reside in the Nine Hells. If someone wanted to meet with creatures unable or unwilling to travel to the Nine Hells (or even just Avernus), this establishment provides a possible meeting location. Of course, entrance to the demiplane must be negotiated with Mahadi, with the promise of appropriate payment.",
 										"Each chamber that exists inside Infernal Rapture is created for a specific purpose. When that purpose ends and the occupants of the chamber leave, that room ceases to exist unless Mahadi deems otherwise.",
@@ -15750,7 +15750,7 @@
 											"id": "2a2",
 											"entries": [
 												"The dining menu at Infernal Rapture changes daily, providing a fixed-price selection. Sample menus are provided as player handouts in {@adventure appendix E|BGDIA|14}. A full meal costs one {@item soul coin|BGDIA}. Unlike food consumed elsewhere in Avernus, which is uniformly terrible, the food at Infernal Rapture tastes delicious.",
-												"Special food requests can be filled, but they must be made weeks in advance and can be costly. Mahadi charges from five to ten {@item Soul Coin|BGDIA|soul coins} for an exotic request, depending on the difficulty involved in fulfilling it. Consuming a meal at Infernal Rapture has the same benefits as a {@spell heroes' feast} spell, with the added effect that those who eat the food have disadvantage on Wisdom ({@skill Insight}) checks made against Mahadi."
+												"Special food requests can be filled, but they must be made weeks in advance and can be costly. Mahadi charges from five to ten {@item Soul Coin|BGDIA|soul coins} for an exotic request, depending on the difficulty involved in fulfilling it. Consuming a meal at Infernal Rapture has the same benefits as a {@spell heroes' feast|MOD} spell, with the added effect that those who eat the food have disadvantage on Wisdom ({@skill Insight}) checks made against Mahadi."
 											]
 										},
 										{
@@ -15809,7 +15809,7 @@
 												"Unless Burney decided otherwise, once any creature less powerful than a deity has taken three steps from her, they can no longer remember her or having interacted with her specifically.",
 												"Burney is under the effect of a permanent {@spell mind blank} spell, and cannot be detected by magical or mundane means unless she wishes it. In exchange for this blessing, Burney can take no direct action against the denizens of the Nine Hells, though she can certainly enlist the help of those who can.",
 												"Burney always knows the location of the Wandering Emporium and can transport herself there as though by a {@spell word of recall} spell. This explains why Burney simply seems to appear amid the fully deployed marketplace each morning it is active to provide service and tell stories.",
-												"Once each day, when Burney so desires, she can instantly transport herself to the court of Bahamut via a powerful blessing akin to the {@spell plane shift} spell."
+												"Once each day, when Burney so desires, she can instantly transport herself to the court of Bahamut via a powerful blessing akin to the {@spell plane shift|MOD} spell."
 											]
 										},
 										{
@@ -15886,7 +15886,7 @@
 									"entries": [
 										"Z'neth is a bitter, old {@creature hobgoblin warlord} who buys and sells {@creature Larva|DMG|larvae} (see {@book chapter 2|DMG|2|Hades} of the {@book Dungeon Master's Guide|DMG} for statistics). Mahadi facilitated Z'neth's rise to power, helping him destroy entire kingdoms on the Material Plane. Z'neth's conquests eventually caught the eye of the mighty god Maglubiyet, who offered Z'neth a command on the battlefields of Gehenna. Before he could wrack up his first victory on that plane, however, Mahadi collected on Z'neth's debt and bore him away to Avernus, where he languishes in obscurity, far from the planar battlefield he had hoped to die on.",
 										"Z'neth procures larvae from yugoloths and sells them at marked-up prices to hags and other interested buyers, giving half his proceeds to Mahadi in exchange for food and other necessities. Z'neth's wares are of little interest to adventurers. However, Z'neth is fond of using his profits to hire assassins to kill Mahadi, which the rakshasa finds endlessly amusing.",
-										"If the characters pay his establishment a visit, Z'neth offers them nine {@item Soul Coin|BGDIA|soul coins} (all he has) for Mahadi's head. A {@spell geas} spell prevents the hobgoblin from divulging Mahadi's true form. Mahadi greets Z'neth's would-be assassins with a smile and is more than happy to accept Z'neth's {@item Soul Coin|BGDIA|soul coins} as payment for goods and services at his fine restaurant.",
+										"If the characters pay his establishment a visit, Z'neth offers them nine {@item Soul Coin|BGDIA|soul coins} (all he has) for Mahadi's head. A {@spell geas|MOD} spell prevents the hobgoblin from divulging Mahadi's true form. Mahadi greets Z'neth's would-be assassins with a smile and is more than happy to accept Z'neth's {@item Soul Coin|BGDIA|soul coins} as payment for goods and services at his fine restaurant.",
 										{
 											"type": "entries",
 											"name": "Larvae",
@@ -16197,7 +16197,7 @@
 												"The scab on one side of this narrow passage is stripped away, partially revealing one of the citadel's stained glass windows. The opaque blue and yellow panes depict the contemplative face of a beautiful angel."
 											]
 										},
-										"A {@spell detect magic} spell reveals that the window radiates an aura of abjuration magic. The window is unbreakable, and no one can enter the citadel from here. Any creature of good alignment that touches the window gains 20 temporary hit points. A creature affected by the window's magic cannot be affected by the window again for 24 hours."
+										"A {@spell detect magic|MOD} spell reveals that the window radiates an aura of abjuration magic. The window is unbreakable, and no one can enter the citadel from here. Any creature of good alignment that touches the window gains 20 temporary hit points. A creature affected by the window's magic cannot be affected by the window again for 24 hours."
 									]
 								},
 								{
@@ -17991,7 +17991,7 @@
 											"page": 137,
 											"id": "2da",
 											"entries": [
-												"A {@spell detect magic} spell reveals six magic items in the niches, including a black sack made of stitched flesh, a lustrous black gem shaped like a human baby's fist, an {@item iron flask} containing a berserk {@creature fiendish flesh golem|BGDIA} that can't be controlled, and three {@item Soul Coin|BGDIA|soul coins}. The sack is Yiggleblight's {@i soul bag}, which is of no use to the characters. The black gem is the night hag's {@i heartstone}. (For more information on these two magic items, see the \"{@creature Night Hag}\" entry in the {@book Monster Manual|MM}.)",
+												"A {@spell detect magic|MOD} spell reveals six magic items in the niches, including a black sack made of stitched flesh, a lustrous black gem shaped like a human baby's fist, an {@item iron flask} containing a berserk {@creature fiendish flesh golem|BGDIA} that can't be controlled, and three {@item Soul Coin|BGDIA|soul coins}. The sack is Yiggleblight's {@i soul bag}, which is of no use to the characters. The black gem is the night hag's {@i heartstone}. (For more information on these two magic items, see the \"{@creature Night Hag}\" entry in the {@book Monster Manual|MM}.)",
 												"Yiggleblight also kept a collection of poisons in six small, stoppered tubes made from human finger bones. Each flask holds a single dose of a different kind of poison: {@item Burnt Othur Fumes}, {@item Carrion Crawler Mucus}, {@item Essence of Ether}, {@item Malice}, {@item Oil of Taggit}, and {@item Torpor} (see \"{@book Poisons|DMG|8|Poisons}\" in chapter 8 of the {@book Dungeon Master's Guide|DMG} for the effects of each). A character with a {@item poisoner's kit|PHB} can use it to take tiny samples of each poison for analysis. After spending 1 minute analyzing a poison, the character can identify it and its effects with a successful {@dc 15} Intelligence ({@skill Nature}) check. The character's proficiency bonus applies to the check if the character is proficient with the {@item poisoner's kit|PHB}.",
 												"The only other valuable items are three 3-pound orbs of polished obsidian (100 gp each) that can be used as arcane focuses for spellcasting.",
 												"Other curios include an empty casket sized for a human infant, a copper cowbell, a rope noose, a nothic's shriveled claw on the end of a black cord, a soot-stained wooden coffer containing three teeth from a red dragon wyrmling, a dead tomato plant in a ceramic pot adorned with images of dancing cherubs, and nine gnoll skulls."
@@ -18044,7 +18044,7 @@
 											]
 										},
 										"Three {@creature Vrock||vrocks} and six {@creature Gnoll||gnolls} dance around the statue, reveling in their evil madness. The vrocks are quick to use their spores, even if it means infecting their gnoll allies. The demons and gnolls fight to the death.",
-										"The statue is carved out of hardened scab. A {@spell detect magic} spell reveals that it radiates an aura of evocation magic. Any demon or gnoll with at least 1 hit point remaining that starts its turn within 30 feet of the statue regains 10 hit points.",
+										"The statue is carved out of hardened scab. A {@spell detect magic|MOD} spell reveals that it radiates an aura of evocation magic. Any demon or gnoll with at least 1 hit point remaining that starts its turn within 30 feet of the statue regains 10 hit points.",
 										"If {@creature Lulu|BGDIA} is with the characters, she recognizes that the statue is a crude likeness of Yeenoghu and encourages the characters to destroy it.",
 										"The statue is a Large object with AC 17, 60 hit points, and immunity to poison and psychic damage. If the statue is destroyed, it explodes. Each creature within 30 feet of the exploding statue must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 4d10}) piercing damage on a failed save, or half as much damage on a successful one."
 									]
@@ -18108,7 +18108,7 @@
 											"id": "2e6",
 											"entries": [
 												"The doors, like the citadel itself, are indestructible. The runes around them say, in Celestial: \"Against evil, we stand united. Only the pure of heart can part these holy gates.\"",
-												"A {@spell detect magic} spell reveals an aura of abjuration magic around the double door, which can be opened only by a creature of good alignment while {@creature Lulu|BGDIA} is within 60 feet of the door. {@creature Lulu|BGDIA} herself can open the doors, if need be. If {@creature Lulu|BGDIA} is alive but not present when the characters try to enter the citadel, the doors remain locked. The characters receive a telepathic message from an unfamiliar female voice, saying, \"Bring {@creature Lulu|BGDIA} here, and I'll let you inside.\" Only when the characters return with {@creature Lulu|BGDIA} can the doors be opened. If {@creature Lulu|BGDIA} died earlier in the adventure, she's waiting for them inside the citadel, just beyond the doors.",
+												"A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around the double door, which can be opened only by a creature of good alignment while {@creature Lulu|BGDIA} is within 60 feet of the door. {@creature Lulu|BGDIA} herself can open the doors, if need be. If {@creature Lulu|BGDIA} is alive but not present when the characters try to enter the citadel, the doors remain locked. The characters receive a telepathic message from an unfamiliar female voice, saying, \"Bring {@creature Lulu|BGDIA} here, and I'll let you inside.\" Only when the characters return with {@creature Lulu|BGDIA} can the doors be opened. If {@creature Lulu|BGDIA} died earlier in the adventure, she's waiting for them inside the citadel, just beyond the doors.",
 												"When the doors open, a bright white light pours out, filling area S14. Any fiend or undead that enters or starts its turn in the light must succeed on a {@dc 22} Constitution saving throw, taking 44 ({@dice 8d10}) radiant damage on a failed save, or half as much damage on a successful one. Fiends and undead can't pass through the doorway of the citadel even while the doors are open."
 											]
 										},
@@ -18161,7 +18161,7 @@
 							]
 						},
 						"{@creature Lulu|BGDIA} has all her hit points if she's restored to life by the citadel's magic. However, she has no memories between the time the characters last saw her and now.",
-						"The holy power of the citadel restores the characters, and they gain the benefits of a long rest. If a creature gained a flaw from a blood pool or similar effect, the flaw is removed. Casting {@spell detect magic} in the Bleeding Citadel reveals that the whole structure radiates auras of abjuration and evocation magic.",
+						"The holy power of the citadel restores the characters, and they gain the benefits of a long rest. If a creature gained a flaw from a blood pool or similar effect, the flaw is removed. Casting {@spell detect magic|MOD} in the Bleeding Citadel reveals that the whole structure radiates auras of abjuration and evocation magic.",
 						"The interior of the citadel is one large alabaster chamber brightly lit by magically created sunlight shining through windows. The sword atop the dais is the {@item Sword of Zariel|BGDIA} (see {@adventure Appendix C|BGDIA|12}). The carvings on the dais read, in Celestial, \"The hero who becomes one with this blade exists no longer.\"",
 						"The characters can't claim the sword until they complete the Idyllglen memory (see \"{@area Idyllglen|2ed|x}\" below).",
 						{
@@ -18401,9 +18401,9 @@
 									"id": "2f7",
 									"entries": [
 										"This 30-foot-tall, white marble statue stands atop a 2-foot-high raised dais and depicts an armored, blindfolded angel in a calm, protective stance, with her sword drawn and wings unfurled. The dais is carved with the following words, in Common: \"Zariel, guardian of Idyllglen. Offer prayers to Lathander, and his light will shield thee.\"",
-										"This statue of Zariel is a Gargantuan object with AC 17, 300 hit points, a damage threshold of 15, and immunity to poison, psychic, and radiant damage. A {@spell detect magic} spell reveals that the statue radiates an aura of abjuration magic.",
+										"This statue of Zariel is a Gargantuan object with AC 17, 300 hit points, a damage threshold of 15, and immunity to poison, psychic, and radiant damage. A {@spell detect magic|MOD} spell reveals that the statue radiates an aura of abjuration magic.",
 										"Any fiend that starts its turn within 15 feet of the statue causes it to flare with radiant energy. Each time the statue flares, every fiend within 30 feet of it must make a {@dc 15} Constitution saving throw, taking 18 ({@dice 4d8}) radiant damage on a failed save, or half as much damage on a successful one.",
-										"Any character who touches the statue and uses an action to offer a prayer to Lathander gains the benefit of a {@spell protection from evil and good} spell for 1 hour. A character can gain this benefit only once while in the memory."
+										"Any character who touches the statue and uses an action to offer a prayer to Lathander gains the benefit of a {@spell protection from extraplanar beings|MOD} spell for 1 hour. A character can gain this benefit only once while in the memory."
 									]
 								},
 								{
@@ -18547,7 +18547,7 @@
 										},
 										"The five human {@creature Guard||guards} are named Caladra Telmaster, Esselyn Xharn, Jai Wen, Tal Hannefar, and Yaerklos Summerlast. Their armor is covered in the ichor of Yeenoghu's demons. The ichor has driven the guards mad, making them hunger for humanoid flesh. When they notice the characters, the guards attack.",
 										"If a character kills a guard, {@creature Lulu|BGDIA}'s mind attempts to punish the character. That character must succeed on a {@dc 15} Wisdom saving throw or gain 1 level of {@condition exhaustion} as {@creature Lulu|BGDIA}'s mind saps the character's energy.",
-										"A guard's madness can be cured with a {@spell dispel evil and good}, {@spell greater restoration}, or {@spell remove curse} spell. Guards who are cured of their madness thank the characters and explain that they were battling demons in the fields when they suddenly felt an overwhelming desire to consume humanoid flesh. These guards are eager to return to the battle in the fields, disappearing as they pass through the hazy border.",
+										"A guard's madness can be cured with a {@spell dispel evil and good}, {@spell greater restoration|MOD}, or {@spell remove curse} spell. Guards who are cured of their madness thank the characters and explain that they were battling demons in the fields when they suddenly felt an overwhelming desire to consume humanoid flesh. These guards are eager to return to the battle in the fields, disappearing as they pass through the hazy border.",
 										{
 											"type": "entries",
 											"name": "Next Event",
@@ -18671,7 +18671,7 @@
 											]
 										},
 										"The angel is Zariel (use the {@creature solar} stat block), and the winged mammoth is {@creature Lulu|BGDIA} the {@creature hollyphant|BGDIA} in shapechanged form. After ridding Idyllglen of Yeenoghu, {@creature Lulu|BGDIA} and Zariel introduce themselves to the characters, healing them as best they can. While these introductions happen, the original Hellriders ({@creature Knight||knights}) appear on {@creature Warhorse||warhorses} and kill any remaining demons and gnolls. One of these Hellriders, a woman in her thirties with a fresh, deep cut on her cheek, thanks the characters and introduces herself as Yael. She gives a wink before lining up to join the rest of the battalion. The characters might also recognize Olanthius, Haruman, and other original Hellriders they have come across during their travels in Avernus.",
-										"Zariel can cast the {@spell resurrection} spell up to three times. She uses this magic to resurrect as many dead characters as she can.",
+										"Zariel can cast the {@spell resurrection|MOD} spell up to three times. She uses this magic to resurrect as many dead characters as she can.",
 										"As Zariel prepares to lead her forces through the portal into Avernus, all other creatures except for her, {@creature Lulu|BGDIA}, and the characters stop moving and responding as if frozen in time. Zariel turns to the characters and says, \"Yeenoghu slaughtered those I swore to protect. I can stop him and others like him. I might have to give up all I stand for, but I could stem the tide of chaos and save many lives from the demonic terrors of the Abyss. Were you in my place, would you risk it all to save others?\"",
 										"Zariel lets each character answer her question in turn. She thanks them for their responses, then utters a blessing to Lathander over the characters. Characters who answered that they would risk it all as Zariel did each gain a {@reward charm of vitality}. Characters who answered that they would not risk it all to stop the demon lords each gain a {@reward charm of restoration}. (See \"{@book Charms|DMG|7|Charms}\" in chapter 7 of the {@book Dungeon Master's Guide|DMG} for the benefits of these supernatural gifts.) Characters who can't or won't answer the question receive nothing.",
 										"Once Zariel bestows her supernatural charms, {@creature Lulu|BGDIA}'s Idyllglen memory ends. A flash of light brings all the characters (including dead ones) back to the Bleeding Citadel so that one of them might finally claim the {@item Sword of Zariel|BGDIA}.",
@@ -18929,7 +18929,7 @@
 									"page": 149,
 									"id": "325",
 									"entries": [
-										"For Zariel to fall beyond redemption is the worst outcome for {@creature Lulu|BGDIA}. This unimaginable tragedy shatters the hollyphant's mind, leaving {@creature Lulu|BGDIA} insane. Roll or choose the specific effects of her madness from the {@table long-term madness||Long-Term Madness table} in {@book chapter 8|DMG|8} of the {@book Dungeon Master's Guide|DMG}, but this madness can be overcome only by a {@spell greater restoration} spell or similar magic."
+										"For Zariel to fall beyond redemption is the worst outcome for {@creature Lulu|BGDIA}. This unimaginable tragedy shatters the hollyphant's mind, leaving {@creature Lulu|BGDIA} insane. Roll or choose the specific effects of her madness from the {@table long-term madness||Long-Term Madness table} in {@book chapter 8|DMG|8} of the {@book Dungeon Master's Guide|DMG}, but this madness can be overcome only by a {@spell greater restoration|MOD} spell or similar magic."
 									]
 								}
 							]
@@ -21017,7 +21017,7 @@
 										"This four-story stone structure constantly streams smoke of unusual colors from various vents and chimneys. From the elaborate showroom spanning the bottom two floors, alchemist Avery Sonshal (neutral male human {@creature mage}) maintains his family's longstanding monopoly on {@item smokepowder|WDH} production in Baldur's Gate.",
 										"While {@item smokepowder|WDH} is reserved for the Council of Four and Gond's High House of Wonders, the shop sells a variety of lesser alchemical items to the public, from torches with colored flames to smoke grenades and fireworks, some of them enhanced with harmless illusions. While the windowless workshop filling the building's upper two stories is strictly off-limits, its stairwell blocked by a massive iron vault door and a {@creature thug} hired from the Bannerless Legion, the mutton-chopped Avery is usually happy to chat with customers and other alchemical enthusiasts on the lower floors.",
 										"At the moment, however, Avery is visibly troubled. Recently, someone managed to break into the upper workshop while he was sleeping and steal four kegs of {@item smokepowder|WDH}. In their place, he found a drawing of a phoenix. Avery is terrified of what the thieves might do with the powder\u2014he's all too aware that someone with that much {@item smokepowder|WDH} could blow up a portion of the High Hall, Wyrm's Rock, or any number of other fortifications. Yet as horrifying as he finds those possibilities, he seems more concerned about himself: {@item smokepowder|WDH} security is his responsibility, and he can't tell the city government about the theft without getting punished for negligence. Yet if he keeps quiet and the thieves use the powder, he'll obviously be implicated. The only solution is to hire someone discreet and trustworthy to track down and recover the missing kegs of {@item smokepowder|WDH} before it's too late.",
-										"If {@item smokepowder|WDH} is set on fire, dropped, or otherwise handled roughly, it explodes and deals fire damage to each creature or object within 20 feet of it: {@dice 1d6} for a handful, {@dice 9d6} for a keg. A successful {@dc 12} Dexterity saving throw halves the damage. Casting {@spell dispel magic} on {@item smokepowder|WDH} renders it permanently inert."
+										"If {@item smokepowder|WDH} is set on fire, dropped, or otherwise handled roughly, it explodes and deals fire damage to each creature or object within 20 feet of it: {@dice 1d6} for a handful, {@dice 9d6} for a keg. A successful {@dc 12} Dexterity saving throw halves the damage. Casting {@spell dispel magic|MOD} on {@item smokepowder|WDH} renders it permanently inert."
 									]
 								},
 								{
@@ -22786,7 +22786,7 @@
 										"A valuable piece of information that can't be acquired by any other means",
 										"A single task that the archdevil or one of its minions can complete within the next nine days",
 										"A supernatural gift manifesting as a charm (see \"{@book Supernatural Gifts|DMG|7|Supernatural Gifts}\" in chapter 7 of the {@book Dungeon Master's Guide|DMG} and \"{@area Archdevil Charms|414|x}\")",
-										"The benefit of a {@spell wish} spell (with no {@condition exhaustion} for using an effect other than duplicating another spell)"
+										"The benefit of a {@spell wish|MOD} spell (with no {@condition exhaustion} for using an effect other than duplicating another spell)"
 									]
 								}
 							]
@@ -22813,7 +22813,7 @@
 									"items": [
 										"The character's soul is forfeit when the character dies (that is, the character is reborn in the Nine Hells as a lemure).",
 										"The character loses all monetary wealth and property, or a powerful magic item (determined by the DM), to the devil.",
-										"The character grows horns, a tail, or some other devilish features that can't be removed by any means short of divine intervention (though illusions or disguises can conceal them). As long as these marks persist, the character detects as a fiend when subjected to {@spell detect evil and good} spells or similar magic.",
+										"The character grows horns, a tail, or some other devilish features that can't be removed by any means short of divine intervention (though illusions or disguises can conceal them). As long as these marks persist, the character detects as a fiend when subjected to {@spell detect extraplanar beings|MOD} spells or similar magic.",
 										"The character gains a new flaw. A character who exhibits behavior inconsistent with this flaw has disadvantage on all attack rolls, ability checks, and saving throws until the behavior changes to match the flaw."
 									]
 								}
@@ -22931,7 +22931,7 @@
 									"id": "412",
 									"entries": [
 										"The devil produces sheet music with the deal written on it. To enter the contract, the devil and the character making the deal must sing or play the discordant song, which remains stuck in their heads until the deal is fulfilled.",
-										"Soaking the sheet music in holy water destroys and voids the contract, and causes the character and the devil to lose the ability to speak. A {@spell greater restoration} spell or similar magic ends the effect on its recipient."
+										"Soaking the sheet music in holy water destroys and voids the contract, and causes the character and the devil to lose the ability to speak. A {@spell greater restoration|MOD} spell or similar magic ends the effect on its recipient."
 									]
 								},
 								{

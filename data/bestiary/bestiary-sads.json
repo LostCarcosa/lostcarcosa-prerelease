@@ -74,9 +74,9 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell scrying}",
+							"{@spell scrying|MOD}",
 							"{@spell telekinesis}",
-							"{@spell teleportation circle}"
+							"{@spell teleportation circle|MOD}"
 						]
 					},
 					"ability": "int"

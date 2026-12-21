@@ -628,7 +628,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -7514,8 +7514,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -7523,21 +7523,21 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell detect evil and good}",
-								"{@spell detect magic}"
+								"{@spell detect extraplanar beings|MOD}",
+								"{@spell detect magic|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell lesser restoration}",
-								"{@spell zone of truth}"
+								"{@spell zone of truth|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell tongues}"
 							]
 						},
@@ -7552,13 +7552,13 @@
 							"slots": 2,
 							"spells": [
 								"{@spell flame strike}",
-								"{@spell greater restoration}"
+								"{@spell greater restoration|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell heroes' feast}"
+								"{@spell heroes' feast|MOD}"
 							]
 						}
 					},
@@ -7839,7 +7839,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The armor is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the armor must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The armor is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the armor must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -8323,7 +8323,7 @@
 						"{@spell darkness}",
 						"{@spell heat metal}",
 						"{@spell invisibility} (self only)",
-						"{@spell magic missile}"
+						"{@spell magic missile|MOD}"
 					],
 					"ability": "cha"
 				},
@@ -8336,7 +8336,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}"
@@ -8345,10 +8345,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell identify}",
+								"{@spell detect magic|MOD}",
+								"{@spell identify|MOD}",
 								"{@spell shield}",
-								"{@spell Tenser's floating disk}"
+								"{@spell Floating Disk|MOD}"
 							]
 						},
 						"2": {
@@ -8357,15 +8357,15 @@
 								"{@spell detect thoughts}",
 								"{@spell mirror image}",
 								"{@spell phantasmal force}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fear}",
-								"{@spell fireball}"
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -8676,7 +8676,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}",
@@ -8686,10 +8686,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell identify}",
+								"{@spell detect magic|MOD}",
+								"{@spell identify|MOD}",
 								"{@spell mage armor}*",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -8703,7 +8703,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
+								"{@spell counterspell|MOD}",
 								"{@spell fly}",
 								"{@spell lightning bolt}"
 							]
@@ -8713,14 +8713,14 @@
 							"spells": [
 								"{@spell banishment}",
 								"{@spell fire shield}",
-								"{@spell stoneskin}*"
+								"{@spell stoneskin|MOD}*"
 							]
 						},
 						"5": {
 							"slots": 3,
 							"spells": [
 								"{@spell cone of cold}",
-								"{@spell scrying}",
+								"{@spell scrying|MOD}",
 								"{@spell wall of force}"
 							]
 						},
@@ -8745,7 +8745,7 @@
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -8779,7 +8779,7 @@
 					"type": "variant",
 					"name": "Familiars",
 					"entries": [
-						"Any spellcaster that can cast the {@spell find familiar} spell (such as an archmage or mage) is likely to have a familiar. The familiar can be one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit}."
+						"Any spellcaster that can cast the {@spell find familiar|MOD} spell (such as an archmage or mage) is likely to have a familiar. The familiar can be one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit}."
 					]
 				}
 			],
@@ -8836,7 +8836,7 @@
 							"spells": {
 								"1": {
 									"spells": [
-										"{@spell find familiar} (one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit})"
+										"{@spell find familiar|MOD} (one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit})"
 									]
 								}
 							}
@@ -11038,7 +11038,7 @@
 				{
 					"name": "Petrifying Gaze",
 					"entries": [
-						"If a creature starts its turn within 30 feet of the basilisk and the two of them can see each other, the basilisk can force the creature to make a {@dc 12} Constitution saving throw if the basilisk isn't {@condition incapacitated}. On a failed save, the creature magically begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration} spell or other magic.",
+						"If a creature starts its turn within 30 feet of the basilisk and the two of them can see each other, the basilisk can force the creature to make a {@dc 12} Constitution saving throw if the basilisk isn't {@condition incapacitated}. On a failed save, the creature magically begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration|MOD} spell or other magic.",
 						"A creature that isn't {@status surprised} can avert its eyes to avoid the saving throw at the start of its turn. If it does so, it can't see the basilisk until the start of its next turn, when it can avert its eyes again. If it looks at the basilisk in the meantime, it must immediately make the save.",
 						"If the basilisk sees its reflection within 30 feet of it in bright light, it mistakes itself for a rival and targets itself with its gaze."
 					]
@@ -11753,7 +11753,7 @@
 								{
 									"type": "itemSub",
 									"name": "8. Petrification Ray",
-									"entry": "The targeted creature must make a {@dc 16} Dexterity saving throw. On a failed save, the creature begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration} spell or other magic."
+									"entry": "The targeted creature must make a {@dc 16} Dexterity saving throw. On a failed save, the creature begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration|MOD} spell or other magic."
 								},
 								{
 									"type": "itemSub",
@@ -11813,7 +11813,7 @@
 								{
 									"type": "item",
 									"name": "Death Ray:",
-									"entry": "{@spell circle of death} (10-foot-radius sphere; 4d6 necrotic damage to all creatures in the area), {@spell feeblemind}"
+									"entry": "{@spell circle of death|MOD} (10-foot-radius sphere; 4d6 necrotic damage to all creatures in the area), {@spell feeblemind}"
 								},
 								{
 									"type": "item",
@@ -11823,12 +11823,12 @@
 								{
 									"type": "item",
 									"name": "Enervation Ray:",
-									"entry": "{@spell create undead} (usable regardless of the time of day), {@spell polymorph} (1 minute)"
+									"entry": "{@spell create undead|MOD} (usable regardless of the time of day), {@spell polymorph|MOD} (1 minute)"
 								},
 								{
 									"type": "item",
 									"name": "Fear Ray:",
-									"entry": "{@spell gaseous form} (self or willing creature only), {@spell moonbeam}"
+									"entry": "{@spell gaseous form} (self or willing creature only), {@spell moonbeam|MOD}"
 								},
 								{
 									"type": "item",
@@ -11838,7 +11838,7 @@
 								{
 									"type": "item",
 									"name": "Petrification Ray:",
-									"entry": "{@spell Otto's irresistible dance} (1 minute), {@spell wall of ice} (1 minute; one 10-foot-square panel)"
+									"entry": "{@spell Irresistible Dance|MOD} (1 minute), {@spell wall of ice|MOD} (1 minute; one 10-foot-square panel)"
 								},
 								{
 									"type": "item",
@@ -11848,12 +11848,12 @@
 								{
 									"type": "item",
 									"name": "Slowing Ray:",
-									"entry": "{@spell bestow curse} (1 minute), {@spell sleet storm} (one 10-foot-cube)"
+									"entry": "{@spell bestow curse} (1 minute), {@spell sleet storm|MOD} (one 10-foot-cube)"
 								},
 								{
 									"type": "item",
 									"name": "Telekinesis Ray:",
-									"entry": "{@spell geas} (1 hour), {@spell wall of force} (1 minute; one 10-foot-square panel)"
+									"entry": "{@spell geas|MOD} (1 hour), {@spell wall of force} (1 minute; one 10-foot-square panel)"
 								}
 							]
 						}
@@ -13295,7 +13295,7 @@
 				{
 					"name": "Claw",
 					"entries": [
-						"{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}12 ({@damage 2d6 + 5}) slashing damage. If the target is a humanoid, it must succeed on a {@dc 15} Constitution saving throw or be infected with a disease called chaos phage. While infected, the target can't regain hit points, and its hit point maximum is reduced by 10 ({@dice 3d6}) every 24 hours. If the disease reduces the target's hit point maximum to 0, the target instantly transforms into a {@creature red slaad} or, if it has the ability to cast spells of 3rd level or higher, a {@creature green slaad}. Only a {@spell wish} spell can reverse the transformation."
+						"{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}12 ({@damage 2d6 + 5}) slashing damage. If the target is a humanoid, it must succeed on a {@dc 15} Constitution saving throw or be infected with a disease called chaos phage. While infected, the target can't regain hit points, and its hit point maximum is reduced by 10 ({@dice 3d6}) every 24 hours. If the disease reduces the target's hit point maximum to 0, the target instantly transforms into a {@creature red slaad} or, if it has the ability to cast spells of 3rd level or higher, a {@creature green slaad}. Only a {@spell wish|MOD} spell can reverse the transformation."
 					]
 				}
 			],
@@ -13305,8 +13305,8 @@
 					"name": "Control Gem",
 					"entries": [
 						"Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being {@condition charmed} while so controlled.",
-						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
-						"A {@spell greater restoration} spell cast on the slaad destroys the gem without harming the slaad.",
+						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment|MOD}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish|MOD} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
+						"A {@spell greater restoration|MOD} spell cast on the slaad destroys the gem without harming the slaad.",
 						"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) psychic damage to the slaad."
 					],
 					"_version": {
@@ -13773,7 +13773,7 @@
 						"0": {
 							"spells": [
 								"{@spell mending}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -13932,7 +13932,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell sleep}"
 							]
 						},
@@ -15298,12 +15298,12 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"3e": [
 							"{@spell alter self}",
 							"{@spell command}",
-							"{@spell detect magic}"
+							"{@spell detect magic|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -16393,7 +16393,7 @@
 				{
 					"name": "Proboscis",
 					"entries": [
-						"{@atk mw} {@hit 5} to hit, reach 5 ft., one creature. {@h}16 ({@damage 4d6 + 2}) piercing damage plus 24 ({@damage 7d6}) necrotic damage, and the target's hit point maximum is reduced by an amount equal to the necrotic damage taken. If this effect reduces a creature's hit point maximum to 0, the creature dies. This reduction to a creature's hit point maximum lasts until the creature finishes a long rest or until it is affected by a spell like  {@spell greater restoration}."
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one creature. {@h}16 ({@damage 4d6 + 2}) piercing damage plus 24 ({@damage 7d6}) necrotic damage, and the target's hit point maximum is reduced by an amount equal to the necrotic damage taken. If this effect reduces a creature's hit point maximum to 0, the creature dies. This reduction to a creature's hit point maximum lasts until the creature finishes a long rest or until it is affected by a spell like  {@spell greater restoration|MOD}."
 					]
 				}
 			],
@@ -16698,7 +16698,7 @@
 				{
 					"name": "Sense Magic",
 					"entries": [
-						"The chuul senses magic within 120 feet of it at will. This trait otherwise works like the {@spell detect magic} spell but isn't itself magical."
+						"The chuul senses magic within 120 feet of it at will. This trait otherwise works like the {@spell detect magic|MOD} spell but isn't itself magical."
 					]
 				}
 			],
@@ -16908,7 +16908,7 @@
 				{
 					"name": "Slam",
 					"entries": [
-						"{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}16 ({@damage 2d10 + 5}) bludgeoning damage. If the target is a creature, it must succeed on a {@dc 15} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the  {@spell greater restoration} spell or other magic."
+						"{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}16 ({@damage 2d10 + 5}) bludgeoning damage. If the target is a creature, it must succeed on a {@dc 15} Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The target dies if this attack reduces its hit point maximum to 0. The reduction lasts until removed by the  {@spell greater restoration|MOD} spell or other magic."
 					]
 				},
 				{
@@ -17240,7 +17240,7 @@
 						"The giant's innate spellcasting ability is Charisma. It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}"
 					],
@@ -18087,8 +18087,8 @@
 						"The couatl's spellcasting ability is Charisma (spell save {@dc 14}). It can innately cast the following spells, requiring only verbal components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}"
 					],
 					"daily": {
@@ -18103,8 +18103,8 @@
 						],
 						"1e": [
 							"{@spell dream}",
-							"{@spell greater restoration}",
-							"{@spell scrying}"
+							"{@spell greater restoration|MOD}",
+							"{@spell scrying|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -18728,7 +18728,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -19261,8 +19261,8 @@
 						"The dao's innate spellcasting ability is Charisma (spell save {@dc 14}, {@hit 6} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell stone shape}"
 					],
 					"daily": {
@@ -19276,7 +19276,7 @@
 							"{@spell gaseous form}",
 							"{@spell invisibility}",
 							"{@spell phantasmal killer}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell wall of stone}"
 						]
 					},
@@ -19341,7 +19341,7 @@
 							"name": "Wishes",
 							"entries": [
 								"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 							]
 						}
 					]
@@ -19430,7 +19430,7 @@
 							"mode": "addSpells",
 							"yearly": {
 								"1e": [
-									"{@spell wish} (see Wishes)"
+									"{@spell wish|MOD} (see Wishes)"
 								]
 							}
 						},
@@ -19440,7 +19440,7 @@
 								"name": "Wishes",
 								"entries": [
 									"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 								]
 							}
 						}
@@ -19802,7 +19802,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell command}",
-								"{@spell compelled duel}",
+								"{@spell compelled duel|MOD}",
 								"{@spell searing smite}"
 							]
 						},
@@ -19816,8 +19816,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
-								"{@spell elemental weapon}"
+								"{@spell dispel magic|MOD}",
+								"{@spell elemental weapon|MOD}"
 							]
 						},
 						"4": {
@@ -20048,7 +20048,7 @@
 						"The slaad's innate spellcasting ability is Charisma (spell save {@dc 15}, {@hit 7} to hit with spell attacks). The slaad can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell invisibility} (self only)",
 						"{@spell mage hand}",
@@ -20057,13 +20057,13 @@
 					"daily": {
 						"2e": [
 							"{@spell fear}",
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell fly}",
 							"{@spell tongues}"
 						],
 						"1e": [
 							"{@spell cloudkill}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -20127,8 +20127,8 @@
 					"name": "Control Gem",
 					"entries": [
 						"Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being {@condition charmed} while so controlled.",
-						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
-						"A {@spell greater restoration} spell cast on the slaad destroys the gem without harming the slaad.",
+						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment|MOD}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish|MOD} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
+						"A {@spell greater restoration|MOD} spell cast on the slaad destroys the gem without harming the slaad.",
 						"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) psychic damage to the slaad."
 					],
 					"_version": {
@@ -20354,7 +20354,7 @@
 								{
 									"type": "itemSub",
 									"name": "8. Petrification Ray",
-									"entry": "The targeted creature must make a {@dc 17} Dexterity saving throw. On a failed save, the creature begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration} spell or other magic."
+									"entry": "The targeted creature must make a {@dc 17} Dexterity saving throw. On a failed save, the creature begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the  {@spell greater restoration|MOD} spell or other magic."
 								},
 								{
 									"type": "itemSub",
@@ -20515,7 +20515,7 @@
 						"The gnome's innate spellcasting ability is Intelligence (spell save {@dc 11}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell nondetection} (self only)"
+						"{@spell nondetection|MOD} (self only)"
 					],
 					"daily": {
 						"1e": [
@@ -20842,7 +20842,7 @@
 				{
 					"name": "Energy Drain (Costs 2 Actions)",
 					"entries": [
-						"Each creature with in 30 feet of the demilich must make a {@dc 15} Constitution saving throw. On a failed save, the creature's hit point maximum is magically reduced by 10 ({@dice 3d6}). If a creature's hit point maximum is reduced to 0 by this effect, the creature dies. A creature's hit point maximum can be restored with the  {@spell greater restoration} spell or similar magic."
+						"Each creature with in 30 feet of the demilich must make a {@dc 15} Constitution saving throw. On a failed save, the creature's hit point maximum is magically reduced by 10 ({@dice 3d6}). If a creature's hit point maximum is reduced to 0 by this effect, the creature dies. A creature's hit point maximum can be restored with the  {@spell greater restoration|MOD} spell or similar magic."
 					]
 				},
 				{
@@ -21066,12 +21066,12 @@
 						"The deva's spellcasting ability is Charisma (spell save {@dc 17}). The deva can innately cast the following spells, requiring only verbal components:"
 					],
 					"will": [
-						"{@spell detect evil and good}"
+						"{@spell detect extraplanar beings|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell commune}",
-							"{@spell raise dead}"
+							"{@spell raise dead|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21503,9 +21503,9 @@
 						"The djinni's innate spellcasting ability is Charisma (spell save {@dc 17}, {@hit 9} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
-						"{@spell thunderwave}"
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
+						"{@spell thunderwave|MOD}"
 					],
 					"daily": {
 						"3e": [
@@ -21519,7 +21519,7 @@
 							"{@spell gaseous form}",
 							"{@spell invisibility}",
 							"{@spell major image}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -21572,7 +21572,7 @@
 							"name": "Wishes",
 							"entries": [
 								"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 							]
 						}
 					]
@@ -21666,7 +21666,7 @@
 							"mode": "addSpells",
 							"yearly": {
 								"1e": [
-									"{@spell wish} (see Wishes)"
+									"{@spell wish|MOD} (see Wishes)"
 								]
 							}
 						},
@@ -21676,7 +21676,7 @@
 								"name": "Wishes",
 								"entries": [
 									"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 								]
 							}
 						}
@@ -22433,10 +22433,10 @@
 							"style": "list-hang-notitle",
 							"items": [
 								"Cantrips (at will): {@spell poison spray}, {@spell thaumaturgy}",
-								"1st level (4 slots): {@spell bane}, {@spell detect magic}, {@spell sanctuary}",
+								"1st level (4 slots): {@spell bane}, {@spell detect magic|MOD}, {@spell sanctuary}",
 								"2nd level (3 slots): {@spell hold person}, {@spell silence}",
-								"3rd level (3 slots): {@spell clairvoyance}, {@spell dispel magic}",
-								"4th level (2 slots): {@spell divination}, {@spell freedom of movement}"
+								"3rd level (3 slots): {@spell clairvoyance|MOD}, {@spell dispel magic|MOD}",
+								"4th level (2 slots): {@spell divination|MOD}, {@spell freedom of movement}"
 							]
 						}
 					]
@@ -22511,7 +22511,7 @@
 									"slots": 4,
 									"spells": [
 										"{@spell bane}",
-										"{@spell detect magic}",
+										"{@spell detect magic|MOD}",
 										"{@spell sanctuary}"
 									]
 								},
@@ -22525,14 +22525,14 @@
 								"3": {
 									"slots": 3,
 									"spells": [
-										"{@spell clairvoyance}",
-										"{@spell dispel magic}"
+										"{@spell clairvoyance|MOD}",
+										"{@spell dispel magic|MOD}"
 									]
 								},
 								"4": {
 									"slots": 2,
 									"spells": [
-										"{@spell divination}",
+										"{@spell divination|MOD}",
 										"{@spell freedom of movement}"
 									]
 								}
@@ -22900,7 +22900,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -23172,7 +23172,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -23196,9 +23196,9 @@
 							"slots": 4,
 							"spells": [
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -23206,7 +23206,7 @@
 							"spells": [
 								"{@spell alter self}",
 								"{@spell misty step}",
-								"{@spell web}"
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
@@ -23219,7 +23219,7 @@
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell Evard's black tentacles}",
+								"{@spell Black Tentacles|MOD}",
 								"{@spell greater invisibility}"
 							]
 						},
@@ -23405,7 +23405,7 @@
 						"1e": [
 							"{@spell darkness}",
 							"{@spell faerie fire}",
-							"{@spell levitate} (self only)"
+							"{@spell levitate|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -23419,10 +23419,10 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell poison spray}",
-								"{@spell resistance}",
-								"{@spell spare the dying}",
+								"{@spell resistance|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -23440,20 +23440,20 @@
 							"spells": [
 								"{@spell lesser restoration}",
 								"{@spell protection from poison}",
-								"{@spell web}"
+								"{@spell web|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell conjure animals} (2 {@creature giant spider|mm|giant spiders})",
-								"{@spell dispel magic}"
+								"{@spell dispel magic|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell divination}",
+								"{@spell divination|MOD}",
 								"{@spell freedom of movement}"
 							]
 						},
@@ -23705,7 +23705,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -23751,16 +23751,16 @@
 							"slots": 4,
 							"spells": [
 								"{@spell entangle}",
-								"{@spell longstrider}",
+								"{@spell longstrider|MOD}",
 								"{@spell speak with animals}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell animal messenger}",
-								"{@spell barkskin}"
+								"{@spell barkskin|MOD}"
 							]
 						}
 					},
@@ -23904,7 +23904,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -23947,11 +23947,11 @@
 					"daily": {
 						"3e": [
 							"{@spell entangle}",
-							"{@spell goodberry}"
+							"{@spell goodberry|MOD}"
 						],
 						"1e": [
-							"{@spell barkskin}",
-							"{@spell pass without trace}",
+							"{@spell barkskin|MOD}",
+							"{@spell pass without trace|MOD}",
 							"{@spell shillelagh}"
 						]
 					},
@@ -24909,7 +24909,7 @@
 						"The efreeti's innate spellcasting ability is Charisma (spell save {@dc 15}, {@hit 7} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"3e": [
@@ -24921,7 +24921,7 @@
 							"{@spell gaseous form}",
 							"{@spell invisibility}",
 							"{@spell major image}",
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell wall of fire}"
 						]
 					},
@@ -24974,7 +24974,7 @@
 							"name": "Wishes",
 							"entries": [
 								"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 							]
 						}
 					]
@@ -25057,7 +25057,7 @@
 							"mode": "addSpells",
 							"yearly": {
 								"1e": [
-									"{@spell wish} (see Wishes)"
+									"{@spell wish|MOD} (see Wishes)"
 								]
 							}
 						},
@@ -25067,7 +25067,7 @@
 								"name": "Wishes",
 								"entries": [
 									"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 								]
 							}
 						}
@@ -25396,8 +25396,8 @@
 						"The empyrean's innate spellcasting ability is Charisma (spell save {@dc 23}, {@hit 15} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell greater restoration}",
-						"{@spell pass without trace}",
+						"{@spell greater restoration|MOD}",
+						"{@spell pass without trace|MOD}",
 						"{@spell water breathing}",
 						"{@spell water walk}"
 					],
@@ -25406,8 +25406,8 @@
 							"{@spell commune}",
 							"{@spell dispel evil and good}",
 							"{@spell earthquake}",
-							"{@spell fire storm}",
-							"{@spell plane shift} (self only)"
+							"{@spell fire storm|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "cha"
@@ -26154,7 +26154,7 @@
 							"{@spell major image}",
 							"{@spell minor illusion}",
 							"{@spell mirror image}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -26327,7 +26327,7 @@
 							"{@spell mage hand}",
 							"{@spell minor illusion}",
 							"{@spell mirror image}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -26497,7 +26497,7 @@
 							"{@spell major image}",
 							"{@spell minor illusion}",
 							"{@spell mirror image}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -27005,8 +27005,8 @@
 							"{@spell major image}",
 							"{@spell minor illusion}",
 							"{@spell mirror image}",
-							"{@spell polymorph}",
-							"{@spell suggestion}"
+							"{@spell polymorph|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -27936,7 +27936,7 @@
 						"1": {
 							"slots": 3,
 							"spells": [
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -27950,7 +27950,7 @@
 						"3": {
 							"slots": 1,
 							"spells": [
-								"{@spell fireball}"
+								"{@spell fireball|MOD}"
 							]
 						}
 					},
@@ -27973,7 +27973,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"If the flameskull is destroyed, it regains all its hit points in 1 hour unless holy water is sprinkled on its remains or a {@spell dispel magic} or {@spell remove curse} spell is cast on them."
+						"If the flameskull is destroyed, it regains all its hit points in 1 hour unless holy water is sprinkled on its remains or a {@spell dispel magic|MOD} or {@spell remove curse} spell is cast on them."
 					]
 				}
 			],
@@ -28603,7 +28603,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The sword is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The sword is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -30047,7 +30047,7 @@
 				{
 					"name": "Horrifying Visage",
 					"entries": [
-						"Each non-undead creature within 60 feet of the ghost that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a  {@spell greater restoration} spell, but only within 24 hours of it occurring."
+						"Each non-undead creature within 60 feet of the ghost that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a  {@spell greater restoration|MOD} spell, but only within 24 hours of it occurring."
 					]
 				},
 				{
@@ -33959,11 +33959,11 @@
 						"3e": [
 							"{@spell jump}",
 							"{@spell misty step}",
-							"{@spell nondetection} (self only)",
+							"{@spell nondetection|MOD} (self only)",
 							"{@spell tongues}"
 						],
 						"1e": [
-							"{@spell plane shift}",
+							"{@spell plane shift|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -34104,7 +34104,7 @@
 						"3e": [
 							"{@spell jump}",
 							"{@spell misty step}",
-							"{@spell nondetection} (self only)"
+							"{@spell nondetection|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -34359,7 +34359,7 @@
 						],
 						"1e": [
 							"{@spell phantasmal killer}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -34537,8 +34537,8 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}"
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -36095,7 +36095,7 @@
 				{
 					"name": "Petrifying Breath {@recharge 5}",
 					"entries": [
-						"The gorgon exhales petrifying gas in a 30-foot cone. Each creature in that area must succeed on a {@dc 13} Constitution saving throw. On a failed save, a target begins to turn to stone and is {@condition restrained}. The {@condition restrained} target must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is {@condition petrified} until freed by the  {@spell greater restoration} spell or other magic."
+						"The gorgon exhales petrifying gas in a 30-foot cone. Each creature in that area must succeed on a {@dc 13} Constitution saving throw. On a failed save, a target begins to turn to stone and is {@condition restrained}. The {@condition restrained} target must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is {@condition petrified} until freed by the  {@spell greater restoration|MOD} spell or other magic."
 					]
 				}
 			],
@@ -36603,7 +36603,7 @@
 						"The slaad's innate spellcasting ability is Charisma (spell save {@dc 14}). The slaad can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell invisibility} (self only)",
 						"{@spell mage hand}",
@@ -36611,12 +36611,12 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"2e": [
 							"{@spell fear}",
 							"{@spell fly}",
-							"{@spell fireball}",
+							"{@spell fireball|MOD}",
 							"{@spell tongues}"
 						]
 					},
@@ -36681,8 +36681,8 @@
 					"name": "Control Gem",
 					"entries": [
 						"Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being {@condition charmed} while so controlled.",
-						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
-						"A {@spell greater restoration} spell cast on the slaad destroys the gem without harming the slaad.",
+						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment|MOD}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish|MOD} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
+						"A {@spell greater restoration|MOD} spell cast on the slaad destroys the gem without harming the slaad.",
 						"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) psychic damage to the slaad."
 					],
 					"_version": {
@@ -37059,7 +37059,7 @@
 					"will": [
 						"{@spell dancing lights}",
 						"{@spell minor illusion}",
-						"{@spell vicious mockery}"
+						"{@spell vicious mockery|MOD}"
 					],
 					"ability": "cha"
 				}
@@ -37120,7 +37120,7 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell identify}",
+										"{@spell identify|MOD}",
 										"{@spell ray of sickness}"
 									]
 								},
@@ -37135,7 +37135,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell bestow curse}",
-										"{@spell counterspell}",
+										"{@spell counterspell|MOD}",
 										"{@spell lightning bolt}"
 									]
 								},
@@ -37143,14 +37143,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell phantasmal killer}",
-										"{@spell polymorph}"
+										"{@spell polymorph|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
 										"{@spell contact other plane}",
-										"{@spell scrying}"
+										"{@spell scrying|MOD}"
 									]
 								},
 								"6": {
@@ -37241,7 +37241,7 @@
 									"1": {
 										"slots": 4,
 										"spells": [
-											"{@spell identify}",
+											"{@spell identify|MOD}",
 											"{@spell ray of sickness}"
 										]
 									},
@@ -37256,7 +37256,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell bestow curse}",
-											"{@spell counterspell}",
+											"{@spell counterspell|MOD}",
 											"{@spell lightning bolt}"
 										]
 									},
@@ -37264,14 +37264,14 @@
 										"slots": 3,
 										"spells": [
 											"{@spell phantasmal killer}",
-											"{@spell polymorph}"
+											"{@spell polymorph|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
 											"{@spell contact other plane}",
-											"{@spell scrying}"
+											"{@spell scrying|MOD}"
 										]
 									},
 									"6": {
@@ -37392,13 +37392,13 @@
 						"The slaad's innate spellcasting ability is Charisma (spell save {@dc 12}). The slaad can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"1": [
-							"{@spell fireball}"
+							"{@spell fireball|MOD}"
 						],
 						"2e": [
 							"{@spell fear}",
@@ -37466,8 +37466,8 @@
 					"name": "Control Gem",
 					"entries": [
 						"Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being {@condition charmed} while so controlled.",
-						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
-						"A {@spell greater restoration} spell cast on the slaad destroys the gem without harming the slaad.",
+						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment|MOD}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish|MOD} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
+						"A {@spell greater restoration|MOD} spell cast on the slaad destroys the gem without harming the slaad.",
 						"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) psychic damage to the slaad."
 					],
 					"_version": {
@@ -38518,7 +38518,7 @@
 						"0": {
 							"spells": [
 								"{@spell mending}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -38541,7 +38541,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell bestow curse}",
-								"{@spell clairvoyance}"
+								"{@spell clairvoyance|MOD}"
 							]
 						},
 						"4": {
@@ -38555,13 +38555,13 @@
 							"slots": 2,
 							"spells": [
 								"{@spell flame strike}",
-								"{@spell geas}"
+								"{@spell geas|MOD}"
 							]
 						},
 						"6": {
 							"slots": 1,
 							"spells": [
-								"{@spell true seeing}"
+								"{@spell true seeing|MOD}"
 							]
 						}
 					},
@@ -38572,7 +38572,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"If it dies, the naga returns to life in {@dice 1d6} days and regains all its hit points. Only a {@spell wish} spell can prevent this trait from functioning."
+						"If it dies, the naga returns to life in {@dice 1d6} days and regains all its hit points. Only a {@spell wish|MOD} spell can prevent this trait from functioning."
 					]
 				}
 			],
@@ -38750,8 +38750,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell identify}",
+								"{@spell detect magic|MOD}",
+								"{@spell identify|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -38760,13 +38760,13 @@
 							"spells": [
 								"{@spell darkness}",
 								"{@spell locate object}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell remove curse}",
 								"{@spell tongues}"
 							]
@@ -38781,7 +38781,7 @@
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell legend lore}"
+								"{@spell legend lore|MOD}"
 							]
 						}
 					},
@@ -39702,7 +39702,7 @@
 				{
 					"name": "Spell Immunity",
 					"entries": [
-						"The helmed horror is immune to three spells chosen by its creator. Typical immunities include {@spell fireball}, {@spell heat metal}, and {@spell lightning bolt}."
+						"The helmed horror is immune to three spells chosen by its creator. Typical immunities include {@spell fireball|MOD}, {@spell heat metal}, and {@spell lightning bolt}."
 					]
 				}
 			],
@@ -42429,8 +42429,8 @@
 				{
 					"name": "Body Thief",
 					"entries": [
-						"The intellect devourer initiates an Intelligence contest with an {@condition incapacitated} humanoid within 5 feet of it that isn't protected by {@spell protection from evil and good}. If it wins the contest, the intellect devourer magically consumes the target's brain, teleports into the target's skull, and takes control of the target's body. While inside a creature, the intellect devourer has {@quickref Cover||3||total cover} against attacks and other effects originating outside its host. The intellect devourer retains its Intelligence, Wisdom, and Charisma scores, as well as its understanding of Deep Speech, its telepathy, and its traits. It otherwise adopts the target's statistics. It knows everything the creature knew, including spells and languages.",
-						"If the host body dies, the intellect devourer must leave it. A {@spell protection from evil and good} spell cast on the body drives the intellect devourer out. The intellect devourer is also forced out if the target regains its devoured brain by means of a {@spell wish}. By spending 5 feet of its movement, the intellect devourer can voluntarily leave the body, teleporting to the nearest unoccupied space within 5 feet of it. The body then dies, unless its brain is restored within 1 round."
+						"The intellect devourer initiates an Intelligence contest with an {@condition incapacitated} humanoid within 5 feet of it that isn't protected by {@spell protection from extraplanar beings|MOD}. If it wins the contest, the intellect devourer magically consumes the target's brain, teleports into the target's skull, and takes control of the target's body. While inside a creature, the intellect devourer has {@quickref Cover||3||total cover} against attacks and other effects originating outside its host. The intellect devourer retains its Intelligence, Wisdom, and Charisma scores, as well as its understanding of Deep Speech, its telepathy, and its traits. It otherwise adopts the target's statistics. It knows everything the creature knew, including spells and languages.",
+						"If the host body dies, the intellect devourer must leave it. A {@spell protection from extraplanar beings|MOD} spell cast on the body drives the intellect devourer out. The intellect devourer is also forced out if the target regains its devoured brain by means of a {@spell wish|MOD}. By spending 5 feet of its movement, the intellect devourer can voluntarily leave the body, teleporting to the nearest unoccupied space within 5 feet of it. The body then dies, unless its brain is restored within 1 round."
 					]
 				}
 			],
@@ -44241,15 +44241,15 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell sanctuary}",
 								"{@spell shield of faith}"
 							]
@@ -44272,14 +44272,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell control water}",
-								"{@spell divination}"
+								"{@spell divination|MOD}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
 								"{@spell mass cure wounds}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						}
 					},
@@ -44614,7 +44614,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -44800,13 +44800,13 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell geas}"
+							"{@spell geas|MOD}"
 						],
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell mirror image}",
-							"{@spell scrying}",
-							"{@spell suggestion}"
+							"{@spell scrying|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -45147,10 +45147,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -45166,9 +45166,9 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -45182,7 +45182,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -45196,13 +45196,13 @@
 							"slots": 1,
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate monster}",
+								"{@spell dominate monster|MOD}",
 								"{@spell power word stun}"
 							]
 						},
@@ -46372,7 +46372,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -46381,9 +46381,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -46391,14 +46391,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell misty step}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -46432,7 +46432,7 @@
 					"type": "variant",
 					"name": "Familiars",
 					"entries": [
-						"Any spellcaster that can cast the {@spell find familiar} spell (such as an archmage or mage) is likely to have a familiar. The familiar can be one of the creatures described in the spell (see the Player's Handbook) or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit}."
+						"Any spellcaster that can cast the {@spell find familiar|MOD} spell (such as an archmage or mage) is likely to have a familiar. The familiar can be one of the creatures described in the spell (see the Player's Handbook) or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit}."
 					]
 				}
 			],
@@ -46484,7 +46484,7 @@
 							"spells": {
 								"1": {
 									"spells": [
-										"{@spell find familiar} (one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit})"
+										"{@spell find familiar|MOD} (one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit})"
 									]
 								}
 							}
@@ -47300,8 +47300,8 @@
 					],
 					"will": [
 						"{@spell create or destroy water}",
-						"{@spell detect evil and good}",
-						"{@spell detect magic}",
+						"{@spell detect extraplanar beings|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell purify food and drink}"
 					],
@@ -47316,7 +47316,7 @@
 							"{@spell control water}",
 							"{@spell gaseous form}",
 							"{@spell invisibility}",
-							"{@spell plane shift}"
+							"{@spell plane shift|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -47374,7 +47374,7 @@
 							"name": "Wishes",
 							"entries": [
 								"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+								"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 							]
 						}
 					]
@@ -47473,7 +47473,7 @@
 							"mode": "addSpells",
 							"yearly": {
 								"1e": [
-									"{@spell wish} (see Wishes)"
+									"{@spell wish|MOD} (see Wishes)"
 								]
 							}
 						},
@@ -47483,7 +47483,7 @@
 								"name": "Wishes",
 								"entries": [
 									"The genie power to grant wishes is legendary among mortals. Only the most potent genies, such as those among the nobility, can do so. A particular genie that has this power can grant one to three wishes to a creature that isn't a genie. Once a genie has granted its limit of wishes, it can't grant wishes again for some amount of time (usually 1 year), and cosmic law dictates that the same genie can expend its limit of wishes on a specific creature only once in that creature's existence.",
-									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
+									"To be granted a wish, a creature within 60 feet of the genie states a desired effect to it. The genie can then cast the {@spell wish|MOD} spell on the creature's behalf to bring about the effect. Depending on the genie's nature, the genie might try to pervert the intent of the wish by exploiting the wish's poor wording. The perversion of the wording is usually crafted to be to the genie's benefit."
 								]
 							}
 						}
@@ -47917,7 +47917,7 @@
 				{
 					"name": "Petrifying Gaze",
 					"entries": [
-						"When a creature that can see the medusa's eyes starts its turn within 30 feet of the medusa, the medusa can force it to make a {@dc 14} Constitution saving throw if the medusa isn't {@condition incapacitated} and can see the creature. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, a creature that fails the save begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the  {@spell greater restoration} spell or other magic.",
+						"When a creature that can see the medusa's eyes starts its turn within 30 feet of the medusa, the medusa can force it to make a {@dc 14} Constitution saving throw if the medusa isn't {@condition incapacitated} and can see the creature. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, a creature that fails the save begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the  {@spell greater restoration|MOD} spell or other magic.",
 						"Unless {@status surprised}, a creature can avert its eyes to avoid the saving throw at the start of its turn. If the creature does so, it can't see the medusa until the start of its next turn, when it can avert its eyes again. If the creature looks at the medusa in the meantime, it must immediately make the save.",
 						"If the medusa sees itself reflected on a polished surface within 30 feet of it and in an area of bright light, the medusa is, due to its curse, affected by its own gaze."
 					]
@@ -48365,7 +48365,7 @@
 						],
 						"2e": [
 							"{@spell darkness}",
-							"{@spell dispel magic}"
+							"{@spell dispel magic|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -48800,12 +48800,12 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -48973,12 +48973,12 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell levitate}"
+						"{@spell levitate|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell dominate monster}",
-							"{@spell plane shift} (self only)"
+							"{@spell dominate monster|MOD}",
+							"{@spell plane shift|MOD} (self only)"
 						]
 					},
 					"ability": "int"
@@ -49001,7 +49001,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell disguise self}",
 								"{@spell shield}",
 								"{@spell sleep}"
@@ -49018,9 +49018,9 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell clairvoyance}",
+								"{@spell clairvoyance|MOD}",
 								"{@spell lightning bolt}",
-								"{@spell sending}"
+								"{@spell sending|MOD}"
 							]
 						},
 						"4": {
@@ -50166,7 +50166,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -50190,20 +50190,20 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell dispel magic}"
+								"{@spell dispel magic|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell divination}",
+								"{@spell divination|MOD}",
 								"{@spell guardian of faith}"
 							]
 						},
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell contagion}",
+								"{@spell contagion|MOD}",
 								"{@spell insect plague}"
 							]
 						},
@@ -51267,12 +51267,12 @@
 						"The hag's innate spellcasting ability is Charisma (spell save {@dc 14}, {@hit 6} to hit with spell attacks). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell magic missile}"
+						"{@spell detect magic|MOD}",
+						"{@spell magic missile|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell plane shift} (self only)",
+							"{@spell plane shift|MOD} (self only)",
 							"{@spell ray of enfeeblement}",
 							"{@spell sleep}"
 						]
@@ -51318,7 +51318,7 @@
 				{
 					"name": "Nightmare Haunting (1/Day)",
 					"entries": [
-						"While on the Ethereal Plane, the hag magically touches a sleeping humanoid on the Material Plane. A {@spell protection from evil and good} spell cast on the target prevents this contact, as does a magic circle. As long as the contact persists, the target has dreadful visions. If these visions last for at least 1 hour, the target gains no benefit from its rest, and its hit point maximum is reduced by 5 ({@dice 1d10}). If this effect reduces the target's hit point maximum to 0, the target dies, and if the target was evil, its soul is trapped in the hag's soul bag. The reduction to the target's hit point maximum lasts until removed by the  {@spell greater restoration} spell or similar magic."
+						"While on the Ethereal Plane, the hag magically touches a sleeping humanoid on the Material Plane. A {@spell protection from extraplanar beings|MOD} spell cast on the target prevents this contact, as does a magic circle. As long as the contact persists, the target has dreadful visions. If these visions last for at least 1 hour, the target gains no benefit from its rest, and its hit point maximum is reduced by 5 ({@dice 1d10}). If this effect reduces the target's hit point maximum to 0, the target dies, and if the target was evil, its soul is trapped in the hag's soul bag. The reduction to the target's hit point maximum lasts until removed by the  {@spell greater restoration|MOD} spell or similar magic."
 					]
 				}
 			],
@@ -51343,7 +51343,7 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell identify}",
+										"{@spell identify|MOD}",
 										"{@spell ray of sickness}"
 									]
 								},
@@ -51358,7 +51358,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell bestow curse}",
-										"{@spell counterspell}",
+										"{@spell counterspell|MOD}",
 										"{@spell lightning bolt}"
 									]
 								},
@@ -51366,14 +51366,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell phantasmal killer}",
-										"{@spell polymorph}"
+										"{@spell polymorph|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
 										"{@spell contact other plane}",
-										"{@spell scrying}"
+										"{@spell scrying|MOD}"
 									]
 								},
 								"6": {
@@ -51465,7 +51465,7 @@
 									"1": {
 										"slots": 4,
 										"spells": [
-											"{@spell identify}",
+											"{@spell identify|MOD}",
 											"{@spell ray of sickness}"
 										]
 									},
@@ -51480,7 +51480,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell bestow curse}",
-											"{@spell counterspell}",
+											"{@spell counterspell|MOD}",
 											"{@spell lightning bolt}"
 										]
 									},
@@ -51488,14 +51488,14 @@
 										"slots": 3,
 										"spells": [
 											"{@spell phantasmal killer}",
-											"{@spell polymorph}"
+											"{@spell polymorph|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
 											"{@spell contact other plane}",
-											"{@spell scrying}"
+											"{@spell scrying|MOD}"
 										]
 									},
 									"6": {
@@ -52143,8 +52143,8 @@
 					],
 					"will": [
 						"{@spell darkness}",
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)",
 						"{@spell mirror image}"
 					],
@@ -52977,7 +52977,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell cone of cold}",
 							"{@spell gaseous form}",
 							"{@spell sleep}"
@@ -53333,8 +53333,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
-								"{@spell resistance}",
+								"{@spell guidance|MOD}",
+								"{@spell resistance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -53348,7 +53348,7 @@
 						"2": {
 							"slots": 2,
 							"spells": [
-								"{@spell augury}",
+								"{@spell augury|MOD}",
 								"{@spell spiritual weapon} (spear)"
 							]
 						}
@@ -55083,8 +55083,8 @@
 						"The pit fiend's spellcasting ability is Charisma (spell save {@dc 21}). The pit fiend can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell fireball}"
+						"{@spell detect magic|MOD}",
+						"{@spell fireball|MOD}"
 					],
 					"daily": {
 						"3e": [
@@ -55307,13 +55307,13 @@
 						"1e": [
 							"{@spell confusion}",
 							"{@spell dancing lights}",
-							"{@spell detect evil and good}",
+							"{@spell detect extraplanar beings|MOD}",
 							"{@spell detect thoughts}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell entangle}",
 							"{@spell fly}",
 							"{@spell phantasmal force}",
-							"{@spell polymorph}",
+							"{@spell polymorph|MOD}",
 							"{@spell sleep}"
 						]
 					},
@@ -55477,7 +55477,7 @@
 						"The planetar's spellcasting ability is Charisma (spell save {@dc 20}). The planetar can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
+						"{@spell detect extraplanar beings|MOD}",
 						"{@spell invisibility} (self only)"
 					],
 					"daily": {
@@ -55485,7 +55485,7 @@
 							"{@spell blade barrier}",
 							"{@spell dispel evil and good}",
 							"{@spell flame strike}",
-							"{@spell raise dead}"
+							"{@spell raise dead|MOD}"
 						],
 						"1e": [
 							"{@spell commune}",
@@ -56314,7 +56314,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -56336,7 +56336,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell spirit guardians}"
 							]
 						}
@@ -57787,17 +57787,17 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
-							"{@spell detect magic}",
+							"{@spell charm person|MOD}",
+							"{@spell detect magic|MOD}",
 							"{@spell invisibility}",
 							"{@spell major image}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						],
 						"1e": [
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell fly}",
-							"{@spell plane shift}",
-							"{@spell true seeing}"
+							"{@spell plane shift|MOD}",
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -58415,8 +58415,8 @@
 					"name": "Control Gem",
 					"entries": [
 						"Implanted in the slaad's brain is a magic control gem. The slaad must obey whoever possesses the gem and is immune to being {@condition charmed} while so controlled.",
-						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
-						"A {@spell greater restoration} spell cast on the slaad destroys the gem without harming the slaad.",
+						"Certain spells can be used to acquire the gem. If the slaad fails its saving throw against {@spell imprisonment|MOD}, the spell can transfer the gem to the spellcaster's open hand, instead of imprisoning the slaad. A {@spell wish|MOD} spell, if cast in the slaad's presence, can be worded to acquire the gem.",
+						"A {@spell greater restoration|MOD} spell cast on the slaad destroys the gem without harming the slaad.",
 						"Someone who is proficient in Wisdom ({@skill Medicine}) can remove the gem from an {@condition incapacitated} slaad. Each try requires 1 minute of uninterrupted work and a successful {@dc 20} Wisdom ({@skill Medicine}) check. Each failed attempt deals 22 ({@damage 4d10}) psychic damage to the slaad."
 					],
 					"_version": {
@@ -58826,7 +58826,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"When the revenant's body is destroyed, its soul lingers. After 24 hours, the soul inhabits and animates another humanoid corpse on the same plane of existence and regains all its hit points. While the soul is bodiless, a {@spell wish} spell can be used to force the soul to go to the afterlife and not return."
+						"When the revenant's body is destroyed, its soul lingers. After 24 hours, the soul inhabits and animates another humanoid corpse on the same plane of existence and regains all its hit points. While the soul is bodiless, a {@spell wish|MOD} spell can be used to force the soul to go to the afterlife and not return."
 					]
 				},
 				{
@@ -59532,7 +59532,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The rug is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the rug must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
+						"The rug is {@condition incapacitated} while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the rug must succeed on a Constitution saving throw against the caster's spell save DC or fall {@condition unconscious} for 1 minute."
 					]
 				},
 				{
@@ -60224,7 +60224,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -60232,7 +60232,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell bless}",
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell guiding bolt}"
 							]
 						},
@@ -61299,7 +61299,7 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell identify}",
+										"{@spell identify|MOD}",
 										"{@spell ray of sickness}"
 									]
 								},
@@ -61314,7 +61314,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell bestow curse}",
-										"{@spell counterspell}",
+										"{@spell counterspell|MOD}",
 										"{@spell lightning bolt}"
 									]
 								},
@@ -61322,14 +61322,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell phantasmal killer}",
-										"{@spell polymorph}"
+										"{@spell polymorph|MOD}"
 									]
 								},
 								"5": {
 									"slots": 2,
 									"spells": [
 										"{@spell contact other plane}",
-										"{@spell scrying}"
+										"{@spell scrying|MOD}"
 									]
 								},
 								"6": {
@@ -61414,7 +61414,7 @@
 									"1": {
 										"slots": 4,
 										"spells": [
-											"{@spell identify}",
+											"{@spell identify|MOD}",
 											"{@spell ray of sickness}"
 										]
 									},
@@ -61429,7 +61429,7 @@
 										"slots": 3,
 										"spells": [
 											"{@spell bestow curse}",
-											"{@spell counterspell}",
+											"{@spell counterspell|MOD}",
 											"{@spell lightning bolt}"
 										]
 									},
@@ -61437,14 +61437,14 @@
 										"slots": 3,
 										"spells": [
 											"{@spell phantasmal killer}",
-											"{@spell polymorph}"
+											"{@spell polymorph|MOD}"
 										]
 									},
 									"5": {
 										"slots": 2,
 										"spells": [
 											"{@spell contact other plane}",
-											"{@spell scrying}"
+											"{@spell scrying|MOD}"
 										]
 									},
 									"6": {
@@ -63222,14 +63222,14 @@
 						"The solar's spellcasting ability is Charisma (spell save {@dc 25}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
+						"{@spell detect extraplanar beings|MOD}",
 						"{@spell invisibility} (self only)"
 					],
 					"daily": {
 						"3e": [
 							"{@spell blade barrier}",
 							"{@spell dispel evil and good}",
-							"{@spell resurrection}"
+							"{@spell resurrection|MOD}"
 						],
 						"1e": [
 							"{@spell commune}",
@@ -64192,8 +64192,8 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
-								"{@spell detect magic}",
+								"{@spell charm person|MOD}",
+								"{@spell detect magic|MOD}",
 								"{@spell sleep}"
 							]
 						},
@@ -64221,7 +64221,7 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell dominate person}"
+								"{@spell dominate person|MOD}"
 							]
 						}
 					},
@@ -64232,7 +64232,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"If it dies, the naga returns to life in {@dice 1d6} days and regains all its hit points. Only a {@spell wish} spell can prevent this trait from functioning."
+						"If it dies, the naga returns to life in {@dice 1d6} days and regains all its hit points. Only a {@spell wish|MOD} spell can prevent this trait from functioning."
 					]
 				}
 			],
@@ -65468,9 +65468,9 @@
 						"The giant's innate spellcasting ability is Charisma (spell save {@dc 17}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell feather fall}",
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -67234,7 +67234,7 @@
 				{
 					"name": "Reflective Carapace",
 					"entries": [
-						"Any time the tarrasque is targeted by a {@spell magic missile} spell, a line spell, or a spell that requires a ranged attack roll, roll a {@dice d6}. On a 1 to 5, the tarrasque is unaffected. On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the tarrasque, turning the caster into the target."
+						"Any time the tarrasque is targeted by a {@spell magic missile|MOD} spell, a line spell, or a spell that requires a ranged attack roll, roll a {@dice d6}. On a 1 to 5, the tarrasque is unaffected. On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the tarrasque, turning the caster into the target."
 					]
 				},
 				{
@@ -69347,13 +69347,13 @@
 					],
 					"will": [
 						"{@spell alter self}",
-						"{@spell clairvoyance}",
+						"{@spell clairvoyance|MOD}",
 						"{@spell darkness}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell dispel magic}",
+						"{@spell dispel magic|MOD}",
 						"{@spell invisibility} (self only)",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"3e": [
@@ -69362,8 +69362,8 @@
 							"{@spell wall of fire}"
 						],
 						"1e": [
-							"{@spell fire storm}",
-							"{@spell mass suggestion}"
+							"{@spell fire storm|MOD}",
+							"{@spell mass suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -69738,9 +69738,9 @@
 						"The unicorn's innate spellcasting ability is Charisma (spell save {@dc 14}). The unicorn can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell detect evil and good}",
+						"{@spell detect extraplanar beings|MOD}",
 						"{@spell druidcraft}",
-						"{@spell pass without trace}"
+						"{@spell pass without trace|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -70482,7 +70482,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell comprehend languages}",
+								"{@spell comprehend languages|MOD}",
 								"{@spell fog cloud}",
 								"{@spell sleep}"
 							]
@@ -70500,7 +70500,7 @@
 							"spells": [
 								"{@spell animate dead}",
 								"{@spell bestow curse}",
-								"{@spell nondetection}"
+								"{@spell nondetection|MOD}"
 							]
 						},
 						"4": {
@@ -70513,7 +70513,7 @@
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate person}"
+								"{@spell dominate person|MOD}"
 							]
 						}
 					},
@@ -75536,11 +75536,11 @@
 					],
 					"will": [
 						"{@spell detect thoughts}",
-						"{@spell web}"
+						"{@spell web|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell dominate person}"
+							"{@spell dominate person|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -78577,7 +78577,7 @@
 							"{@spell fear}"
 						],
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -78775,7 +78775,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -78981,7 +78981,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -79173,7 +79173,7 @@
 					],
 					"daily": {
 						"3": [
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -79406,7 +79406,7 @@
 					"daily": {
 						"3e": [
 							"{@spell poison spray}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"

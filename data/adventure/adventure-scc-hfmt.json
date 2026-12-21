@@ -1411,7 +1411,7 @@
 					"id": "27d",
 					"entries": [
 						"During their second year at Strixhaven, the characters are enrolled together in a course called Scrivening and Symbology, which is held in a lecture hall in the Biblioplex (one of the areas marked {@adventure B7|SCC-CK|0|B7. Lecture Hall} on {@adventure map 3.1|SCC-CK|0|Map 3.1: the biblioplex} in {@adventure chapter 3|SCC-CK|0}). The course covers the basics of recognizing, deciphering, and understanding the magic behind arcane scripts and symbols. Over the course of the term, students learn how to tell scribbles and doodles from magically imbued symbols, and they study popular accounts of adventurers who've come across magic-based writing in their travels. They also learn about common spells that incorporate writing and symbology in their casting. The course's professor is Brenneth Blackstone (chaotic good dhampir {@creature Silverquill professor of shadow|SCC}; see {@book chapter 7|SCC|8|Silverquill Professor of Shadow}), a rising star in scriptology whose dynamic lectures are practically performance art.",
-						"This course's first Exam takes place a short while after the events of the \"{@adventure Mascots Everywhere!|SCC-HfMT|0|Mascots Everywhere!}\" section and tests students on their knowledge of scrivening and symbology, as expressed in {@spell glyph of warding} spells. For more information about the rules used for Exams, see {@book chapter 3|SCC|3|Exams}.",
+						"This course's first Exam takes place a short while after the events of the \"{@adventure Mascots Everywhere!|SCC-HfMT|0|Mascots Everywhere!}\" section and tests students on their knowledge of scrivening and symbology, as expressed in {@spell glyph of warding|MOD} spells. For more information about the rules used for Exams, see {@book chapter 3|SCC|3|Exams}.",
 						{
 							"type": "image",
 							"href": {
@@ -1447,12 +1447,12 @@
 										{
 											"type": "item",
 											"name": "Glyph of Warding Shapes",
-											"entry": "Identifying the shapes commonly used when a mage casts a {@spell glyph of warding} requires a successful {@dc 15} Intelligence ({@skill Investigation}) check."
+											"entry": "Identifying the shapes commonly used when a mage casts a {@spell glyph of warding|MOD} requires a successful {@dc 15} Intelligence ({@skill Investigation}) check."
 										},
 										{
 											"type": "item",
 											"name": "Common Glyph Effects",
-											"entry": "Writing an essay on common magical effects and triggers associated with {@spell glyph of warding} spells requires a successful {@dc 15} Intelligence ({@skill Arcana}) check."
+											"entry": "Writing an essay on common magical effects and triggers associated with {@spell glyph of warding|MOD} spells requires a successful {@dc 15} Intelligence ({@skill Arcana}) check."
 										}
 									]
 								},
@@ -2366,8 +2366,8 @@
 							"page": 113,
 							"id": "2a4",
 							"entries": [
-								"The characters' second Exam in Scrivening and Symbology takes place a short while after their practice scrimmage at Aerojaunt Field. Students are tested on their knowledge of scrivening and symbology as expressed in the {@spell symbol} spell.",
-								"The multiple choice portion of the Exam focuses on identifying common surfaces used for inscribing {@spell symbol} glyphs. The essay portion then requires students to reason out how best to avoid the effects of a {@spell symbol} spell.",
+								"The characters' second Exam in Scrivening and Symbology takes place a short while after their practice scrimmage at Aerojaunt Field. Students are tested on their knowledge of scrivening and symbology as expressed in the {@spell symbol|MOD} spell.",
+								"The multiple choice portion of the Exam focuses on identifying common surfaces used for inscribing {@spell symbol|MOD} glyphs. The essay portion then requires students to reason out how best to avoid the effects of a {@spell symbol|MOD} spell.",
 								{
 									"type": "entries",
 									"name": "Studying Phase",
@@ -2392,7 +2392,7 @@
 												{
 													"type": "item",
 													"name": "Symbol Surfaces",
-													"entry": "Identifying the most suitable surfaces to scribe a {@spell symbol} on requires a successful {@dc 16} Intelligence ({@skill Investigation}) check."
+													"entry": "Identifying the most suitable surfaces to scribe a {@spell symbol|MOD} on requires a successful {@dc 16} Intelligence ({@skill Investigation}) check."
 												},
 												{
 													"type": "item",
@@ -2634,7 +2634,7 @@
 												{
 													"type": "item",
 													"name": "Door",
-													"entry": "Only one door leads in and out of the collections. It's unlocked during the day while the Biblioplex is open. At night, the door is closed, locked, and further sealed with an {@spell arcane lock} spell. A character using thieves' tools can open the door with a successful {@dc 25} Dexterity check ({@dc 35} while the {@spell arcane lock} spell is in effect)."
+													"entry": "Only one door leads in and out of the collections. It's unlocked during the day while the Biblioplex is open. At night, the door is closed, locked, and further sealed with an {@spell arcane lock|MOD} spell. A character using thieves' tools can open the door with a successful {@dc 25} Dexterity check ({@dc 35} while the {@spell arcane lock|MOD} spell is in effect)."
 												},
 												{
 													"type": "item",
@@ -2728,7 +2728,7 @@
 							"page": 118,
 							"id": "2be",
 							"entries": [
-								"The characters' third Exam in Scrivening and Symbology takes place a couple of weeks after the incidents in the Scriptoria Collections. It tests students on their knowledge of divining strategies and techniques tied to the {@spell augury} spell, as well as methods of interpreting the spell's opaque results.",
+								"The characters' third Exam in Scrivening and Symbology takes place a couple of weeks after the incidents in the Scriptoria Collections. It tests students on their knowledge of divining strategies and techniques tied to the {@spell augury|MOD} spell, as well as methods of interpreting the spell's opaque results.",
 								{
 									"type": "entries",
 									"name": "Studying Phase",
@@ -2753,7 +2753,7 @@
 												{
 													"type": "item",
 													"name": "Augury Tools and Methods",
-													"entry": "Choosing the most effective tools and methods for casting {@spell augury} requires a successful {@dc 17} Intelligence ({@skill History}) check."
+													"entry": "Choosing the most effective tools and methods for casting {@spell augury|MOD} requires a successful {@dc 17} Intelligence ({@skill History}) check."
 												},
 												{
 													"type": "item",

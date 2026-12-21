@@ -3056,7 +3056,7 @@
 								"This steep-sided fissure is 5 to 10 feet wide and 20 feet deep. Its rough walls are easily climbed without an ability check. A creature that falls into the crevasse takes {@damage 2d6} bludgeoning damage and lands {@condition prone} in a jumble of rubble that is {@quickref difficult terrain||3} (see \"Difficult Terrain\" in the rulebook)."
 							]
 						},
-						"The bottom of the crevasse feels unnaturally cold. When viewed with a {@spell detect magic} spell, the area emanates a faint necromantic aura. The magic causes all organic matter in the crevasse to age and decompose at half the normal rate.",
+						"The bottom of the crevasse feels unnaturally cold. When viewed with a {@spell detect magic|MOD} spell, the area emanates a faint necromantic aura. The magic causes all organic matter in the crevasse to age and decompose at half the normal rate.",
 						"Currently heaped at the bottom among broken and well-gnawed bones is the half-eaten body of Thel Dendrar, the woodcarver of Phandalin who was murdered by the Redbrands. The outlaws left his corpse here for the nothic to feed on.",
 						{
 							"type": "entries",
@@ -5609,7 +5609,7 @@
 							"id": "12d",
 							"entries": [
 								"The stone brazier contains a mound of coal, buried under which is a gold statuette of a sun elf (100 gp) wrapped in crimson cloth. A goblin hid the figurine here, hoping his fellow goblins wouldn't steal it from him.",
-								"A {@spell detect magic} spell reveals that the statuette is imbued with divination magic. Any non-evil creature grasping the statue can ask it a question and receive a telepathic response, as though it had cast {@spell augury} (see the rulebook for a description of this spell). Once a creature has asked its question and received a response, it can never activate the statuette again."
+								"A {@spell detect magic|MOD} spell reveals that the statuette is imbued with divination magic. Any non-evil creature grasping the statue can ask it a question and receive a telepathic response, as though it had cast {@spell augury|MOD} (see the rulebook for a description of this spell). Once a creature has asked its question and received a response, it can never activate the statuette again."
 							]
 						},
 						{
@@ -5760,7 +5760,7 @@
 							"page": 40,
 							"id": "13e",
 							"entries": [
-								"All that remains of the tower's second floor is a jagged ledge, upon which sits a battered wooden chest. The chest is hard to see from the floor, requiring a successful {@dc 15} Wisdom ({@skill Perception}) check to notice. The chest is unlocked and contains 90 ep, 120 gp, a {@item potion of healing}, a {@item Spell Scroll (2nd level)||scroll of} {@spell silence}, and a {@item Spell Scroll (3rd level)||scroll of} {@spell revivify}."
+								"All that remains of the tower's second floor is a jagged ledge, upon which sits a battered wooden chest. The chest is hard to see from the floor, requiring a successful {@dc 15} Wisdom ({@skill Perception}) check to notice. The chest is unlocked and contains 90 ep, 120 gp, a {@item potion of healing}, a {@item Spell Scroll (2nd level)||scroll of} {@spell silence}, and a {@item Spell Scroll (3rd level)||scroll of} {@spell revivify|MOD}."
 							]
 						},
 						{
@@ -7410,7 +7410,7 @@
 							]
 						},
 						"The damaged buildings are described in areas 14 and 15. Minerals in the ceiling are pretty, but they are neither magical nor valuable.",
-						"Any character proficient in {@skill Arcana} can sense a subtle aura of magic in this cavern. (A {@spell detect magic} spell reveals the same.) The aura becomes stronger as one approaches the northern building ({@area 15|17d})."
+						"Any character proficient in {@skill Arcana} can sense a subtle aura of magic in this cavern. (A {@spell detect magic|MOD} spell reveals the same.) The aura becomes stronger as one approaches the northern building ({@area 15|17d})."
 					]
 				},
 				{
@@ -7610,7 +7610,7 @@
 							"page": 49,
 							"id": "18e",
 							"entries": [
-								"The statue depicts Dumathoin, the dwarven god of mining. Any character who has proficiency in {@skill Religion} recognizes the deity. The statue is beautifully carved, and its emerald eyes appear extremely valuable. However, the jewels are clever fakes made of worthless glass, as close inspection and a successful {@dc 15} Intelligence ({@skill Investigation}) check reveals. Nevertheless, a powerful spell protects them, and a {@spell detect magic} spell reveals a strong aura of abjuration magic surrounding the statue."
+								"The statue depicts Dumathoin, the dwarven god of mining. Any character who has proficiency in {@skill Religion} recognizes the deity. The statue is beautifully carved, and its emerald eyes appear extremely valuable. However, the jewels are clever fakes made of worthless glass, as close inspection and a successful {@dc 15} Intelligence ({@skill Investigation}) check reveals. Nevertheless, a powerful spell protects them, and a {@spell detect magic|MOD} spell reveals a strong aura of abjuration magic surrounding the statue."
 							]
 						},
 						"A character can climb the statue easily and pry a jewel loose with a successful {@dc 10} Strength check. However, if either eye is removed, the pillars that line the walls crack, triggering a ceiling collapse. Each creature in the room must make a {@dc 15} Dexterity saving throw, taking {@damage 4d10} bludgeoning damage from falling rubble and falling {@condition prone} on a failure, or taking only half the damage on a success.",
@@ -7727,7 +7727,7 @@
 					"page": 52,
 					"id": "19a",
 					"entries": [
-						"A magic item's description explains how the item works. Handling a magic item is enough to give a character a sense that something is extraordinary about the item. Casting the {@spell identify} spell on the item then reveals its properties. Alternatively, a character can concentrate on the item during a short rest, while being in physical contact with the item. At the end of the rest, the character learns the item's properties. Potions are an exception; a little taste is enough to tell the taster what the potion does.",
+						"A magic item's description explains how the item works. Handling a magic item is enough to give a character a sense that something is extraordinary about the item. Casting the {@spell identify|MOD} spell on the item then reveals its properties. Alternatively, a character can concentrate on the item during a short rest, while being in physical contact with the item. At the end of the rest, the character learns the item's properties. Potions are an exception; a little taste is enough to tell the taster what the potion does.",
 						"Certain magic items require a user to {@b attune} to them before their magical properties can be used. Attuning to a magic item requires that you spend a short rest concentrating on it (this can't be the same short rest used to learn an item's properties). Depending on the nature of the item, this concentration can take the form of prayers, weapon practice, or meditation. In any case, the concentration period must be uninterrupted. Once you are attuned to an item, you can use its magical properties.",
 						"An item can be attuned to only one creature at a time. A creature can be attuned to no more than three magic items at any given time, and you can attune yourself to only one item during a short rest.",
 						"Your attunement to an item ends when the item has been more than 100 feet away from you for 24 hours and when you die. You can also voluntarily end your attunement to an item with another short rest."

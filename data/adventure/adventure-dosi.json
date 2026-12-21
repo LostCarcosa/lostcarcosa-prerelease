@@ -489,7 +489,7 @@
 											"page": 7,
 											"id": "017",
 											"entries": [
-												"The zombies' Undead Fortitude trait reflects how hard it is to kill these walking corpses. When this trait prevents a zombie from dying, give the players a hint about what happened. You might say, \"That should have finished the creature off, but it refuses to stop moving!\" On the flip side, any time a zombie takes radiant damage (such as from the cleric's {@spell sacred flame} cantrip), you might describe the creature howling in agony. This can help the players realize that radiant damage is a way to get around Undead Fortitude. If the players ask whether their characters know anything about fighting zombies, have them make {@dc 10} Intelligence checks. Those who succeed might recall that a particularly powerful blow (a {@book critical hit|PHB|9|Critical Hits}) or radiant damage can help finish off a zombie."
+												"The zombies' Undead Fortitude trait reflects how hard it is to kill these walking corpses. When this trait prevents a zombie from dying, give the players a hint about what happened. You might say, \"That should have finished the creature off, but it refuses to stop moving!\" On the flip side, any time a zombie takes radiant damage (such as from the cleric's {@spell sacred flame|MOD} cantrip), you might describe the creature howling in agony. This can help the players realize that radiant damage is a way to get around Undead Fortitude. If the players ask whether their characters know anything about fighting zombies, have them make {@dc 10} Intelligence checks. Those who succeed might recall that a particularly powerful blow (a {@book critical hit|PHB|9|Critical Hits}) or radiant damage can help finish off a zombie."
 											]
 										},
 										{
@@ -1749,7 +1749,7 @@
 										},
 										"The temple is very simple, with the statue (represented by the star-in-a-circle symbol on the map) as its only furnishing. The statue depicts Bahamut, the Platinum Dragon, in mortal disguise, surrounded by seven canaries that represent gold dragons who accompany him on his travels. A character who examines the statue and succeeds on a {@dc 10} Intelligence ({@skill Religion}) check recognizes Bahamut, and any resident of Dragon's Rest identifies the god if asked.",
 										"Depressions in the statue's pedestal at the four cardinal directions hold offerings of incense made to Bahamut. {@creature Runara|DoSI} spends about half her time here, tending and maintaining the temple, offering prayers and incense, or in quiet contemplation. Other residents of the cloister help her, most often {@creature Varnoth|DoSI} and the kobold Rix.",
-										"The feeling of serenity that pervades the temple is the result of protective magic. A non-evil creature who makes a {@book saving throw|PHB|7|Saving Throws} within the temple can roll a {@dice d4} and add the number rolled to the saving throw. If a character casts {@spell detect magic} in the temple, the spell reveals a faint aura around the statue. {@creature Runara|DoSI} is the only inhabitant of Dragon's Rest who knows that this is a lingering effect of the death of a dragon on this site\u2014her father, Astalagan.",
+										"The feeling of serenity that pervades the temple is the result of protective magic. A non-evil creature who makes a {@book saving throw|PHB|7|Saving Throws} within the temple can roll a {@dice d4} and add the number rolled to the saving throw. If a character casts {@spell detect magic|MOD} in the temple, the spell reveals a faint aura around the statue. {@creature Runara|DoSI} is the only inhabitant of Dragon's Rest who knows that this is a lingering effect of the death of a dragon on this site\u2014her father, Astalagan.",
 										{
 											"type": "entries",
 											"name": "About Bahamut",
@@ -5898,7 +5898,7 @@
 														"Already I feel a creeping chill overtaking my body. I am securing her talisman with this book in my chest, in the hope that someone who comes after us may end this nightmare by bringing Aleitha's talisman to her husband."
 													]
 												},
-												"The talisman is formed from long locks of hair\u2014some blonde, some black\u2014braided together and knotted around two small finger bones. If a character casts {@spell detect magic}, the talisman is revealed to carry magic of the school of necromancy. See \"{@area Ending This Chapter|09e|x}\" for more about the talisman.",
+												"The talisman is formed from long locks of hair\u2014some blonde, some black\u2014braided together and knotted around two small finger bones. If a character casts {@spell detect magic|MOD}, the talisman is revealed to carry magic of the school of necromancy. See \"{@area Ending This Chapter|09e|x}\" for more about the talisman.",
 												"Tarsakh is a month in the calendar of the Forgotten Realms, roughly corresponding to April. No year is specified in the log."
 											]
 										},
@@ -6868,7 +6868,7 @@
 											"page": 32,
 											"id": "0b6",
 											"entries": [
-												"Though most of the books have fallen apart, one tome\u2014a small black journal with an ornate lock\u2014remains intact. A character who examines the book and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check notices a small arcane rune engraved above the keyhole on the journal's lock. A character who casts the {@spell detect magic} spell also sees a faint aura around the keyhole.",
+												"Though most of the books have fallen apart, one tome\u2014a small black journal with an ornate lock\u2014remains intact. A character who examines the book and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check notices a small arcane rune engraved above the keyhole on the journal's lock. A character who casts the {@spell detect magic|MOD} spell also sees a faint aura around the keyhole.",
 												"This rune is a magical trap that triggers if the journal is opened without the use of its original key, which is long lost. A character who makes a successful {@dc 11} Intelligence ({@skill Arcana}) check can determine how to disarm the trap: by carefully scratching over the rune with a dagger, a sharp piece of wire, or a similar implement. Once this is done, the journal can safely be opened either by picking the lock with thieves' tools and making a successful {@dc 10} Dexterity check, or by breaking the lock with a successful {@dc 12} Strength check. If the lock is opened without first disarming the trap, the magic trap spews out noxious green gas, and the character who opened the lock takes 3 ({@dice 1d6}) poison damage.",
 												"Inside, the journal contains star maps and notes on experiments with magic. One passage is underlined near the start of the journal. It reads, in an archaic dialect of Common, \"To ye four scholars: point your eyes toward the Dragon's light, for it guides your descent into knowledge.\" This passage is a clue to unlocking the hidden entrance in the observatory tower (area {@dice D5}).",
 												{
@@ -6999,7 +6999,7 @@
 											"page": 34,
 											"id": "0c1",
 											"entries": [
-												"This library was once a repository of magical knowledge and items of power, though most of its contents are too weathered to read. However, a character who searches through the room and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check finds a {@item +1 battleaxe} or a {@item Spell Scroll (2nd Level)||spell scroll} of {@spell hold person} ({@item +1 Weapon||+1 weapons} and {@item Spell Scroll||spell scrolls} are both described in {@adventure appendix A|DoSI|5}). A {@spell detect magic} spell reveals the location of both of these items without requiring an ability check. Aidron has also cataloged the contents of the room and can direct the characters to these valuable items."
+												"This library was once a repository of magical knowledge and items of power, though most of its contents are too weathered to read. However, a character who searches through the room and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check finds a {@item +1 battleaxe} or a {@item Spell Scroll (2nd Level)||spell scroll} of {@spell hold person} ({@item +1 Weapon||+1 weapons} and {@item Spell Scroll||spell scrolls} are both described in {@adventure appendix A|DoSI|5}). A {@spell detect magic|MOD} spell reveals the location of both of these items without requiring an ability check. Aidron has also cataloged the contents of the room and can direct the characters to these valuable items."
 											]
 										}
 									]

@@ -68,7 +68,7 @@
 				{
 					"name": "Simulacra",
 					"entries": [
-						"When a simulacrum drops to 0 hit points or is subjected to a successful {@spell dispel magic} spell ({@dc 17}), it reverts to ice and snow and is destroyed."
+						"When a simulacrum drops to 0 hit points or is subjected to a successful {@spell dispel magic|MOD} spell ({@dc 17}), it reverts to ice and snow and is destroyed."
 					]
 				}
 			],
@@ -688,7 +688,7 @@
 						"Claugiyliamatar casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell druidcraft}",
 						"{@spell speak with animals}"
 					],
@@ -696,17 +696,17 @@
 						"2e": [
 							"{@spell animal messenger}",
 							"{@spell cure wounds}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell entangle}",
 							"{@spell invisibility}"
 						],
 						"1e": [
 							"{@spell blight}",
-							"{@spell legend lore} (cast as 1 action)",
-							"{@spell locate creature}",
-							"{@spell pass without trace}",
+							"{@spell legend lore|MOD} (cast as 1 action)",
+							"{@spell locate creature|MOD}",
+							"{@spell pass without trace|MOD}",
 							"{@spell protection from energy}",
-							"{@spell true seeing}"
+							"{@spell true seeing|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -816,14 +816,14 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell entangle}",
-										"{@spell thunderwave}"
+										"{@spell thunderwave|MOD}"
 									]
 								},
 								"2": {
 									"slots": 3,
 									"spells": [
 										"{@spell animal messenger}",
-										"{@spell barkskin}",
+										"{@spell barkskin|MOD}",
 										"{@spell gust of wind}"
 									]
 								},
@@ -839,7 +839,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell freedom of movement}",
-										"{@spell grasping vine}"
+										"{@spell grasping vine|MOD}"
 									]
 								},
 								"5": {
@@ -867,7 +867,7 @@
 				},
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -917,16 +917,16 @@
 								],
 								"will": [
 									"{@spell mage hand}",
-									"{@spell message}",
+									"{@spell message|MOD}",
 									"{@spell prestidigitation}",
 									"{@spell ray of frost}"
 								],
 								"daily": {
 									"2e": [
-										"{@spell arcane lock}",
+										"{@spell arcane lock|MOD}",
 										"{@spell gust of wind}",
 										"{@spell invisibility}",
-										"{@spell magic missile}",
+										"{@spell magic missile|MOD}",
 										"{@spell unseen servant}"
 									],
 									"1e": [
@@ -1411,8 +1411,8 @@
 							"{@spell stone shape}"
 						],
 						"1e": [
-							"{@spell stoneskin}",
-							"{@spell time stop}"
+							"{@spell stoneskin|MOD}",
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -1808,7 +1808,7 @@
 						"0": {
 							"spells": [
 								"{@spell light}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -1830,7 +1830,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell create food and water}"
 							]
 						}
@@ -2589,8 +2589,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell detect magic}",
-							"{@spell dispel magic}",
+							"{@spell detect magic|MOD}",
+							"{@spell dispel magic|MOD}",
 							"{@spell ice storm}",
 							"{@spell stone shape}",
 							"{@spell teleport}"
@@ -3133,9 +3133,9 @@
 						"The giant's innate spellcasting ability is Charisma (spell save {@dc 17}). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell feather fall}",
-						"{@spell levitate}",
+						"{@spell levitate|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -3295,8 +3295,8 @@
 						"Klauth casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 22}):"
 					],
 					"will": [
-						"{@spell comprehend languages}",
-						"{@spell detect magic}",
+						"{@spell comprehend languages|MOD}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage hand}",
 						"{@spell minor illusion}",
 						"{@spell prestidigitation}"
@@ -3312,11 +3312,11 @@
 							"{@spell cloudkill}",
 							"{@spell disintegrate}",
 							"{@spell etherealness}",
-							"{@spell find the path} (cast as 1 action)",
+							"{@spell find the path|MOD} (cast as 1 action)",
 							"{@spell greater invisibility}",
 							"{@spell haste}",
 							"{@spell locate object}",
-							"{@spell mass suggestion}",
+							"{@spell mass suggestion|MOD}",
 							"{@spell mirage arcane} (cast as 1 action)",
 							"{@spell prismatic spray}"
 						]
@@ -3716,7 +3716,7 @@
 					"name": "Spellcasting",
 					"type": "spellcasting",
 					"headerEntries": [
-						"Maegera casts {@spell fireball} (spell save {@dc 19}), requiring no material components and using Charisma as the spellcasting ability."
+						"Maegera casts {@spell fireball|MOD} (spell save {@dc 19}), requiring no material components and using Charisma as the spellcasting ability."
 					],
 					"ability": "cha",
 					"displayAs": "action"
@@ -4306,15 +4306,15 @@
 						"Naxene casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 13}; {@hit 5} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell fire bolt} ({@damage 1d10} fire damage)",
+						"{@spell fire bolt|MOD} ({@damage 1d10} fire damage)",
 						"{@spell light}",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell mage armor}",
-							"{@spell magic missile}",
-							"{@spell suggestion}"
+							"{@spell magic missile|MOD}",
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4414,8 +4414,8 @@
 						"The giant casts one of the following spells, requiring no material spell components and using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -4700,8 +4700,8 @@
 						"The giant casts one of the following spells, requiring no material spell components and using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -4835,14 +4835,14 @@
 						"Othovir casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 13}; {@hit 5} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell fire bolt} ({@damage 1d10} fire damage)",
+						"{@spell fire bolt|MOD} ({@damage 1d10} fire damage)",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell mage armor}",
-							"{@spell thunderwave}",
-							"{@spell witch bolt}"
+							"{@spell thunderwave|MOD}",
+							"{@spell witch bolt|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -4982,7 +4982,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -4991,9 +4991,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -5001,14 +5001,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell detect thoughts}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -5328,8 +5328,8 @@
 						"The giant casts one of the following spells, requiring no material spell components and using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -5961,9 +5961,9 @@
 						"Slarkrethel casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 22}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell sending}"
+						"{@spell sending|MOD}"
 					],
 					"daily": {
 						"2e": [
@@ -5976,12 +5976,12 @@
 							"{@spell chain lightning}",
 							"{@spell feeblemind}",
 							"{@spell foresight}",
-							"{@spell locate creature}",
-							"{@spell mass suggestion}",
-							"{@spell nondetection}",
+							"{@spell locate creature|MOD}",
+							"{@spell mass suggestion|MOD}",
+							"{@spell nondetection|MOD}",
 							"{@spell power word kill}",
-							"{@spell scrying} (cast as 1 action)",
-							"{@spell sequester}",
+							"{@spell scrying|MOD} (cast as 1 action)",
+							"{@spell sequester|MOD}",
 							"{@spell telekinesis}",
 							"{@spell teleport}"
 						]
@@ -6332,8 +6332,8 @@
 							"{@spell stone shape}"
 						],
 						"1e": [
-							"{@spell stoneskin}",
-							"{@spell time stop}"
+							"{@spell stoneskin|MOD}",
+							"{@spell time stop|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -6687,7 +6687,7 @@
 				{
 					"name": "Familiar",
 					"entries": [
-						"With the DM's permission, a person who casts the {@spell find familiar} spell can choose to conjure a tressym instead of a normal cat."
+						"With the DM's permission, a person who casts the {@spell find familiar|MOD} spell can choose to conjure a tressym instead of a normal cat."
 					]
 				}
 			],
@@ -6770,18 +6770,18 @@
 					],
 					"will": [
 						"{@spell druidcraft}",
-						"{@spell guidance}",
-						"{@spell resistance}",
+						"{@spell guidance|MOD}",
+						"{@spell resistance|MOD}",
 						"{@spell speak with plants}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell animal messenger}",
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell entangle}",
-							"{@spell goodberry}",
+							"{@spell goodberry|MOD}",
 							"{@spell gust of wind}",
-							"{@spell pass without trace}",
+							"{@spell pass without trace|MOD}",
 							"{@spell speak with animals}"
 						],
 						"1e": [
@@ -7037,15 +7037,15 @@
 					"will": [
 						"{@spell dancing lights}",
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell augury} (cast as 1 action)",
+							"{@spell augury|MOD} (cast as 1 action)",
 							"{@spell bestow curse}",
-							"{@spell cordon of arrows}",
-							"{@spell detect magic}",
+							"{@spell cordon of arrows|MOD}",
+							"{@spell detect magic|MOD}",
 							"{@spell speak with dead}",
 							"{@spell spirit guardians}"
 						]
@@ -7110,9 +7110,9 @@
 							"mode": "addSpells",
 							"daily": {
 								"1e": [
-									"{@spell chill touch}",
+									"{@spell grave assault|MOD}",
 									"{@spell feign death}",
-									"{@spell revivify}"
+									"{@spell revivify|MOD}"
 								]
 							}
 						}
@@ -7127,7 +7127,7 @@
 							"daily": {
 								"1e": [
 									"{@spell animal messenger} (raven only)",
-									"{@spell polymorph} (self only; into a raven only)"
+									"{@spell polymorph|MOD} (self only; into a raven only)"
 								]
 							}
 						}
@@ -7172,7 +7172,7 @@
 							"daily": {
 								"1e": [
 									"{@spell beast sense} (wolf or dire wolf only)",
-									"{@spell moonbeam}",
+									"{@spell moonbeam|MOD}",
 									"{@spell speak with animals} (wolf or dire wolf only)"
 								]
 							}
@@ -7233,7 +7233,7 @@
 							"daily": {
 								"1e": [
 									"{@spell gust of wind}",
-									"{@spell witch bolt}"
+									"{@spell witch bolt|MOD}"
 								]
 							}
 						}
@@ -7248,7 +7248,7 @@
 							"daily": {
 								"1e": [
 									"{@spell enhance ability} (bull's strength only)",
-									"{@spell pass without trace}"
+									"{@spell pass without trace|MOD}"
 								]
 							}
 						}
@@ -7262,7 +7262,7 @@
 							"mode": "addSpells",
 							"daily": {
 								"1e": [
-									"{@spell barkskin}",
+									"{@spell barkskin|MOD}",
 									"{@spell speak with plants}"
 								]
 							}
@@ -7338,8 +7338,8 @@
 						"The giant casts one of the following spells, requiring no material spell components and using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell light}"
 					],
 					"daily": {
@@ -7541,7 +7541,7 @@
 							"spells": [
 								"{@spell light}",
 								"{@spell mending}",
-								"{@spell sacred flame}",
+								"{@spell sacred flame|MOD}",
 								"{@spell thaumaturgy}"
 							]
 						},
@@ -7557,7 +7557,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell augury}",
+								"{@spell augury|MOD}",
 								"{@spell hold person}",
 								"{@spell spiritual weapon}"
 							]
@@ -7567,7 +7567,7 @@
 							"spells": [
 								"{@spell bestow curse}",
 								"{@spell protection from energy}",
-								"{@spell sending}"
+								"{@spell sending|MOD}"
 							]
 						},
 						"4": {
@@ -7918,7 +7918,7 @@
 						"Zephyros's innate spellcasting ability is Charisma. He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell fog cloud}",
 						"{@spell light}"
 					],
@@ -7943,23 +7943,23 @@
 						"Zephyros casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 17}, {@hit 11} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}",
 						"{@spell ray of frost}"
 					],
 					"daily": {
 						"2e": [
 							"{@spell gust of wind}",
-							"{@spell levitate}",
-							"{@spell magic missile}"
+							"{@spell levitate|MOD}",
+							"{@spell magic missile|MOD}"
 						],
 						"1e": [
 							"{@spell cone of cold}",
 							"{@spell contact other plane} (cast as 1 action)",
 							"{@spell greater invisibility}",
-							"{@spell mass suggestion}",
-							"{@spell nondetection}",
-							"{@spell Otiluke's resilient sphere}",
+							"{@spell mass suggestion|MOD}",
+							"{@spell nondetection|MOD}",
+							"{@spell Resilient Sphere|MOD}",
 							"{@spell protection from energy}",
 							"{@spell tongues}"
 						]

@@ -2644,7 +2644,7 @@
 												"Behind you, the door you entered through vanishes. On the opposite side of the room, an identical, closed door appears."
 											]
 										},
-										"The room is 100 feet in diameter, with a door on the wall opposite the characters and the pedestal at the center. The door is locked and can be opened only by the key at the center of the rotunda or by casting the {@spell knock} spell on the door.",
+										"The room is 100 feet in diameter, with a door on the wall opposite the characters and the pedestal at the center. The door is locked and can be opened only by the key at the center of the rotunda or by casting the {@spell knock|MOD} spell on the door.",
 										{
 											"type": "entries",
 											"name": "Invisible Maze",
@@ -2652,7 +2652,7 @@
 											"id": "0c7",
 											"entries": [
 												"If the characters move more than 5 feet toward the pedestal, they run into an invisible wall. The wall extends to the ceiling and is part of an invisible, shifting maze that the characters must traverse to reach the key at the center. The maze is 90 feet in diameter, leaving a 5-foot gap between it and the rotunda's walls.",
-												"A character who casts {@spell detect magic} sees the walls of the maze glow with auras of illusion and transmutation magic. Other spells that reveal invisibility, such as {@spell faerie fire} or {@spell see invisibility}, also reveal the walls. Characters who can see the walls can easily navigate to the maze's center. Characters who can't see the walls can still complete the test, but doing so takes an hour and requires a successful {@dc 14} Intelligence ({@skill Investigation}) check. Characters can attempt this check again after an additional hour of effort."
+												"A character who casts {@spell detect magic|MOD} sees the walls of the maze glow with auras of illusion and transmutation magic. Other spells that reveal invisibility, such as {@spell faerie fire} or {@spell see invisibility}, also reveal the walls. Characters who can see the walls can easily navigate to the maze's center. Characters who can't see the walls can still complete the test, but doing so takes an hour and requires a successful {@dc 14} Intelligence ({@skill Investigation}) check. Characters can attempt this check again after an additional hour of effort."
 											]
 										},
 										{
@@ -2661,7 +2661,7 @@
 											"page": 47,
 											"id": "0c8",
 											"entries": [
-												"The carvings on the wall around the rotunda are magical runes. A character who examines the carvings learns their meaning by succeeding on a {@dc 14} Intelligence ({@skill Arcana}) check or by spending an hour studying them. The runes are an arcane cipher for the {@spell knock} spell. Reading the spell from the wall allows a character to cast the spell as if they were casting it from a {@item spell scroll} of {@spell knock}, except the spell on the wall isn't consumed. The characters can use this spell to open the door and complete the test."
+												"The carvings on the wall around the rotunda are magical runes. A character who examines the carvings learns their meaning by succeeding on a {@dc 14} Intelligence ({@skill Arcana}) check or by spending an hour studying them. The runes are an arcane cipher for the {@spell knock|MOD} spell. Reading the spell from the wall allows a character to cast the spell as if they were casting it from a {@item spell scroll} of {@spell knock|MOD}, except the spell on the wall isn't consumed. The characters can use this spell to open the door and complete the test."
 											]
 										},
 										{
@@ -2779,7 +2779,7 @@
 											"page": 49,
 											"id": "0d1",
 											"entries": [
-												"By the time the characters arrive, the three soldiers who hired Rhys have been killed. They are beyond the aid of a {@spell revivify} spell. A character who examines the dead soldiers' armor and succeeds on a {@dc 12} Intelligence ({@skill History}) check recognizes them as Knights of Solamnia.",
+												"By the time the characters arrive, the three soldiers who hired Rhys have been killed. They are beyond the aid of a {@spell revivify|MOD} spell. A character who examines the dead soldiers' armor and succeeds on a {@dc 12} Intelligence ({@skill History}) check recognizes them as Knights of Solamnia.",
 												"If the characters search the remains, they find correspondence that states the knights were investigating reports of nearby farmsteads being raided by strange creatures that match the draconians' descriptions."
 											]
 										},
@@ -8404,7 +8404,7 @@
 										"Next to the governor's body, a man in Solamnic armor rocks back in a chair. He props his booted feet on the table as he balances a scroll on one finger."
 									]
 								},
-								"The governor, all of Kalaman's council members, and six castle guards lie dead here. They are beyond the aid of a {@spell revivify} spell.",
+								"The governor, all of Kalaman's council members, and six castle guards lie dead here. They are beyond the aid of a {@spell revivify|MOD} spell.",
 								"The man here is {@creature Caradoc|DSotDQ} (see {@adventure appendix B|DSotDQ|9}), an Undead spirit who has been possessing a Knight of Solamnia (use the {@creature knight} stat block) for over a week. Charming but utterly amoral, {@creature Caradoc|DSotDQ} is Lord Loren Soth's seneschal. He served as the mouthpiece of {@creature Lord Soth|DSotDQ} and his Undead troops, gaining them access to Kalaman's rulers under the guise of being helpful Knights of Solamnia. During their audience with the city's rulers, {@creature Lord Soth|DSotDQ}, {@creature Caradoc|DSotDQ}, and their Undead knights murdered the city's leaders. Soth then went on to his actual objective in the catacombs beneath the castle, while {@creature Caradoc|DSotDQ} remained behind to prevent any interference.",
 								{
 									"type": "entries",
@@ -10496,7 +10496,7 @@
 											"page": 103,
 											"id": "22a",
 											"entries": [
-												"Inside {@creature Sarlamir|DSotDQ}'s tomb is the distinctive head of a rusty spear\u2014all that remains of his {@item dragonlance|FTD}. A {@spell detect magic} spell reveals an aura of evocation magic, though the spearhead has no obvious properties. A character who tries to attune to the item and succeeds on a {@dc 12} Intelligence ({@skill Arcana} or {@skill Religion}) check discovers that the spearhead is magical but that divine power has rendered its magic inert. The other tombs in this room are empty except for bones and rusty armor."
+												"Inside {@creature Sarlamir|DSotDQ}'s tomb is the distinctive head of a rusty spear\u2014all that remains of his {@item dragonlance|FTD}. A {@spell detect magic|MOD} spell reveals an aura of evocation magic, though the spearhead has no obvious properties. A character who tries to attune to the item and succeeds on a {@dc 12} Intelligence ({@skill Arcana} or {@skill Religion}) check discovers that the spearhead is magical but that divine power has rendered its magic inert. The other tombs in this room are empty except for bones and rusty armor."
 											]
 										}
 									]
@@ -10941,7 +10941,7 @@
 											"page": 110,
 											"id": "246",
 											"entries": [
-												"Characters can learn the sigil sequence on the gate so they can teleport to it with the {@spell teleportation circle} spell."
+												"Characters can learn the sigil sequence on the gate so they can teleport to it with the {@spell teleportation circle|MOD} spell."
 											]
 										}
 									]
@@ -11794,7 +11794,7 @@
 												{
 													"type": "item",
 													"name": "Light",
-													"entry": "All areas of the shrine are brightly lit by blue {@spell continual flame} spells cast on seashells and other objects embedded in the walls."
+													"entry": "All areas of the shrine are brightly lit by blue {@spell continual flame|MOD} spells cast on seashells and other objects embedded in the walls."
 												},
 												{
 													"type": "item",
@@ -12180,7 +12180,7 @@
 											"page": 115,
 											"id": "272",
 											"entries": [
-												"{@creature Ishvern|DSotDQ} explains Yearkal opened this door by saying a specific prayer, but he doesn't know it. If a character says the name \"Habbakuk\" within 10 feet of the door, it swings open magically. Casting the {@spell knock} spell also opens the door.",
+												"{@creature Ishvern|DSotDQ} explains Yearkal opened this door by saying a specific prayer, but he doesn't know it. If a character says the name \"Habbakuk\" within 10 feet of the door, it swings open magically. Casting the {@spell knock|MOD} spell also opens the door.",
 												"The door is a Large object with AC 17, 40 hit points, and immunity to poison and psychic damage."
 											]
 										}
@@ -12270,8 +12270,8 @@
 											"page": 115,
 											"id": "27c",
 											"entries": [
-												"This crypt is seemingly a dead end. A character who has a passive Wisdom ({@skill Perception}) score of 20 or higher notices the secret door if they come within 5 feet of it. The {@spell detect magic} spell also reveals the secret door.",
-												"The secret door magically opens if a character obeys the inscription on door in area C4 and prays or makes an offering at either sarcophagus. Casting the {@spell dispel magic} or {@spell knock} spell also makes it easy to push the door open. The door is a Large object with AC 17, 40 hit points, and immunity to poison and psychic damage."
+												"This crypt is seemingly a dead end. A character who has a passive Wisdom ({@skill Perception}) score of 20 or higher notices the secret door if they come within 5 feet of it. The {@spell detect magic|MOD} spell also reveals the secret door.",
+												"The secret door magically opens if a character obeys the inscription on door in area C4 and prays or makes an offering at either sarcophagus. Casting the {@spell dispel magic|MOD} or {@spell knock|MOD} spell also makes it easy to push the door open. The door is a Large object with AC 17, 40 hit points, and immunity to poison and psychic damage."
 											]
 										}
 									]
@@ -13389,8 +13389,8 @@
 											"page": 119,
 											"id": "2a4",
 											"entries": [
-												"This enormous orange gem weighs over a ton and sheds dim light for 10 feet. A {@spell detect magic} spell reveals it emanates an aura of transmutation magic. A character who inspects the Spawning Shard and succeeds on a {@dc 18} Intelligence ({@skill Arcana}) check determines the gem's magic can corrupt creatures and turn them into slaadi.",
-												"A creature that touches the gem must succeed on a {@dc 15} Constitution saving throw or become infected with a disease called chaos phage. While infected, the target can't regain hit points, and its hit point maximum is reduced by 10 ({@dice 3d6}) every 24 hours unless the target is cured by magic such as the {@spell lesser restoration} spell. If the disease reduces the target's hit point maximum to 0, the target instantly transforms into a {@creature red slaad} or, if it has the ability to cast spells of 3rd level or higher, a {@creature green slaad}. Only a {@spell wish} spell can reverse the transformation."
+												"This enormous orange gem weighs over a ton and sheds dim light for 10 feet. A {@spell detect magic|MOD} spell reveals it emanates an aura of transmutation magic. A character who inspects the Spawning Shard and succeeds on a {@dc 18} Intelligence ({@skill Arcana}) check determines the gem's magic can corrupt creatures and turn them into slaadi.",
+												"A creature that touches the gem must succeed on a {@dc 15} Constitution saving throw or become infected with a disease called chaos phage. While infected, the target can't regain hit points, and its hit point maximum is reduced by 10 ({@dice 3d6}) every 24 hours unless the target is cured by magic such as the {@spell lesser restoration} spell. If the disease reduces the target's hit point maximum to 0, the target instantly transforms into a {@creature red slaad} or, if it has the ability to cast spells of 3rd level or higher, a {@creature green slaad}. Only a {@spell wish|MOD} spell can reverse the transformation."
 											]
 										},
 										{
@@ -13947,7 +13947,7 @@
 												{
 													"type": "item",
 													"name": "Lighting",
-													"entry": "{@area Areas E1|2ad|x} and {@area E2|2b2|x} are brightly lit by {@spell continual flame} spells cast on wall sconces. In {@area areas E3|2b6|x} and {@area E4|2bb|x}, these glowing sconces are affected by Shadowfell magic that causes them to produce only {@quickref Vision and Light|PHB|2||dim light} and shine with an eerie green glow. {@area Area E5|2be|x} is dimly lit by a gloomy gray sky."
+													"entry": "{@area Areas E1|2ad|x} and {@area E2|2b2|x} are brightly lit by {@spell continual flame|MOD} spells cast on wall sconces. In {@area areas E3|2b6|x} and {@area E4|2bb|x}, these glowing sconces are affected by Shadowfell magic that causes them to produce only {@quickref Vision and Light|PHB|2||dim light} and shine with an eerie green glow. {@area Area E5|2be|x} is dimly lit by a gloomy gray sky."
 												}
 											]
 										}
@@ -16154,7 +16154,7 @@
 											"page": 131,
 											"id": "311",
 											"entries": [
-												"Once the anhkolox is destroyed, a character who searches the cave finds the source of the fog: a rounded piece of broken black glass. The fog ceases if the glass is touched, and it clears a minute later. A {@spell detect magic} spell reveals the shard emanates an aura of enchantment magic. A character who succeeds on a {@dc 20} Intelligence ({@skill Arcana}) check realizes the glass is a remnant of a destroyed {@item Orb of Dragonkind} (detailed in the {@book Dungeon Master's Guide|DMG}). The shattered, incomplete artifact has no properties in its current state.",
+												"Once the anhkolox is destroyed, a character who searches the cave finds the source of the fog: a rounded piece of broken black glass. The fog ceases if the glass is touched, and it clears a minute later. A {@spell detect magic|MOD} spell reveals the shard emanates an aura of enchantment magic. A character who succeeds on a {@dc 20} Intelligence ({@skill Arcana}) check realizes the glass is a remnant of a destroyed {@item Orb of Dragonkind} (detailed in the {@book Dungeon Master's Guide|DMG}). The shattered, incomplete artifact has no properties in its current state.",
 												"{@creature Dalamar|DSotDQ} recognizes the shard immediately but pretends not to. He hasn't decided whether he wants it to aid his people or for his own studies. A character who succeeds on a {@dc 17} Wisdom ({@skill Insight}) check realizes {@creature Dalamar|DSotDQ} recognizes the shard. If pressed, {@creature Dalamar|DSotDQ} reveals the shard's nature and his intention to have it. {@creature Dalamar|DSotDQ} won't attack the characters for the shard, but he will bargain for it now or concoct a way to steal it later. {@creature Dalamar|DSotDQ}'s schemes don't have ramifications for the rest of the adventure, and you can develop them as you please.",
 												"After discovering the shard, {@creature Dalamar|DSotDQ} parts ways with the characters, returning to the elven encampment to plan his next move."
 											]
@@ -18240,7 +18240,7 @@
 												"This worked stone room is full of laboratory equipment: vials of colorful liquids, glass lenses, and live mice in cages. Books crowd shelves and overflow into the floor."
 											]
 										},
-										"{@creature Demelin|DSotDQ} (currently in area M9) uses this chamber as a laboratory. Many of the books contain rare lore predating the Cataclysm. If a character spends 1 hour investigating the books here, they find references to a flying city called Onyari and learn all the information from the \"{@area History of the City|321|x}\" section. Additionally, they find a {@item spell scroll} of {@spell arcane gate} and a book containing rituals for the {@spell divination} and {@spell phantom steed} spells."
+										"{@creature Demelin|DSotDQ} (currently in area M9) uses this chamber as a laboratory. Many of the books contain rare lore predating the Cataclysm. If a character spends 1 hour investigating the books here, they find references to a flying city called Onyari and learn all the information from the \"{@area History of the City|321|x}\" section. Additionally, they find a {@item spell scroll} of {@spell arcane gate} and a book containing rituals for the {@spell divination|MOD} and {@spell phantom steed|MOD} spells."
 									]
 								},
 								{
@@ -18257,7 +18257,7 @@
 												"A hooded, crimson-robed figure steps through a door from the east and gives you a calm nod. From behind a bleached skull mask speaks a smooth voice: \"Ah, welcome. Let's get to the assessment, then.\" The figure holds out a blue gem, which then shatters."
 											]
 										},
-										"The robed figure is {@creature Demelin|DSotDQ}, high wizard of Onyari (detailed in the \"{@creature Demelin|DSotDQ}\" section). Members of the Mages of High Sorcery recognize her robes as those of the Order of Red Robes. {@creature Demelin|DSotDQ} has been using the {@spell scrying} spell to monitor the characters and has judged they might be useful in ridding the ruins of the Dragon Army invaders.",
+										"The robed figure is {@creature Demelin|DSotDQ}, high wizard of Onyari (detailed in the \"{@creature Demelin|DSotDQ}\" section). Members of the Mages of High Sorcery recognize her robes as those of the Order of Red Robes. {@creature Demelin|DSotDQ} has been using the {@spell scrying|MOD} spell to monitor the characters and has judged they might be useful in ridding the ruins of the Dragon Army invaders.",
 										"The gem {@creature Demelin|DSotDQ} breaks is an {@item elemental gem}. An instant later, an {@creature air elemental} with an outline resembling a dragon appears and attacks the characters. {@creature Demelin|DSotDQ} stands back and watches, taking the {@action Dodge} action until the elemental is defeated. Afterward, she holds up a hand and says the following:",
 										{
 											"type": "insetReadaloud",
@@ -19578,7 +19578,7 @@
 											"page": 148,
 											"id": "382",
 											"entries": [
-												"The metal chest, which belongs to the Dragon Army commander {@creature Belephaion|DSotDQ}, bears a magical trap that can be detected by a character who casts {@spell detect magic} or who searches the chest and succeeds on a {@dc 16} Intelligence ({@skill Arcana} or {@skill Investigation}) check. The trap can be disabled by the {@spell dispel magic} spell. A character who tries to open the chest while the trap is active must make a {@dc 18} Dexterity saving throw, taking 27 ({@dice 5d10}) lightning damage on a failed save, or half as much damage on a successful one. The chest can be unlocked by a character who spends 1 minute and succeeds on a {@dc 20} Dexterity check using thieves' tools."
+												"The metal chest, which belongs to the Dragon Army commander {@creature Belephaion|DSotDQ}, bears a magical trap that can be detected by a character who casts {@spell detect magic|MOD} or who searches the chest and succeeds on a {@dc 16} Intelligence ({@skill Arcana} or {@skill Investigation}) check. The trap can be disabled by the {@spell dispel magic|MOD} spell. A character who tries to open the chest while the trap is active must make a {@dc 18} Dexterity saving throw, taking 27 ({@dice 5d10}) lightning damage on a failed save, or half as much damage on a successful one. The chest can be unlocked by a character who spends 1 minute and succeeds on a {@dc 20} Dexterity check using thieves' tools."
 											]
 										},
 										{
@@ -20768,7 +20768,7 @@
 												"Inside the ring of trees, the ground lowers, creating a flooded bowl. Here, a roughly triangular temple rises from the water, its north side largely crumbled and its belfry leaning. The temple's doors, half covered with water, have begun succumbing to rot, but their platinum inlays of dragons still shine."
 											]
 										},
-										"A hostile {@creature marid} named Jamir has taken up residence in this area. Once bound by the kingpriest's wizards to power the city's plumbing, Jamir has taken great delight in Onyari's destruction and seeks to punish any who would reclaim the city. If alerted to the party's presence by noise from area P2, he conjures a {@creature water elemental} and hides underwater, prepared to ambush the characters. Characters with a passive Wisdom ({@skill Perception}) score of 16 or higher aren't {@quickref surprised|PHB|3|0|surprised} when Jamir attacks. If reduced to 20 hit points or fewer, he uses {@spell plane shift} to escape at the first opportunity.",
+										"A hostile {@creature marid} named Jamir has taken up residence in this area. Once bound by the kingpriest's wizards to power the city's plumbing, Jamir has taken great delight in Onyari's destruction and seeks to punish any who would reclaim the city. If alerted to the party's presence by noise from area P2, he conjures a {@creature water elemental} and hides underwater, prepared to ambush the characters. Characters with a passive Wisdom ({@skill Perception}) score of 16 or higher aren't {@quickref surprised|PHB|3|0|surprised} when Jamir attacks. If reduced to 20 hit points or fewer, he uses {@spell plane shift|MOD} to escape at the first opportunity.",
 										{
 											"type": "entries",
 											"name": "Doors",
@@ -20834,7 +20834,7 @@
 											"page": 151,
 											"id": "3a2",
 											"entries": [
-												"A character who searches the shelves and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check finds three intact {@item Spell Scroll||spell scrolls} of {@spell gentle repose}."
+												"A character who searches the shelves and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check finds three intact {@item Spell Scroll||spell scrolls} of {@spell gentle repose|MOD}."
 											]
 										}
 									]
@@ -20907,7 +20907,7 @@
 													]
 												},
 												"Any character with the {@feat Divinely Favored|DSotDQ|Divinely Favored feat} (from chapter 1) knows this is the voice of the god Paladine.",
-												"A moment later, a wave of light sweeps through the temple, healing each creature present as if by the {@spell heal} spell. If any characters died during this chapter, they immediately come back to life as if by the {@spell true resurrection} spell, their bodies appearing in the chancel if they're not already present. The light then vanishes."
+												"A moment later, a wave of light sweeps through the temple, healing each creature present as if by the {@spell heal} spell. If any characters died during this chapter, they immediately come back to life as if by the {@spell true resurrection|MOD} spell, their bodies appearing in the chancel if they're not already present. The light then vanishes."
 											]
 										}
 									]
@@ -21897,7 +21897,7 @@
 									"page": 159,
 									"id": "3e1",
 									"entries": [
-										"A patrol of three {@creature Kapak Draconian|DSotDQ|kapak draconians} and one {@creature sivak draconian|DSotDQ} (see {@adventure appendix B|DSotDQ|9} for both stat blocks) spots the characters and attacks. At the end of the first round of combat, roll a die. If you roll an even number, a random draconian is affected as if by the {@spell levitate} spell (save {@dc 15}) for 1 minute. If you roll an odd number, a boulder falls on a random draconian, dealing 33 ({@dice 6d10}) bludgeoning damage to it."
+										"A patrol of three {@creature Kapak Draconian|DSotDQ|kapak draconians} and one {@creature sivak draconian|DSotDQ} (see {@adventure appendix B|DSotDQ|9} for both stat blocks) spots the characters and attacks. At the end of the first round of combat, roll a die. If you roll an even number, a random draconian is affected as if by the {@spell levitate|MOD} spell (save {@dc 15}) for 1 minute. If you roll an odd number, a boulder falls on a random draconian, dealing 33 ({@dice 6d10}) bludgeoning damage to it."
 									]
 								}
 							]
@@ -22140,7 +22140,7 @@
 										"Marshal Vendri sees you and stands, surprise clear on her face."
 									]
 								},
-								"Vendri calls for silence and welcomes the characters. Unless they recently contacted her via the {@spell sending} spell or similar magic, she had thought they were lost. She's eager to hear their private report on what happened in the Northern Wastes.",
+								"Vendri calls for silence and welcomes the characters. Unless they recently contacted her via the {@spell sending|MOD} spell or similar magic, she had thought they were lost. She's eager to hear their private report on what happened in the Northern Wastes.",
 								"Before Vendri can leave with the characters, though, Lord Bakaris demands the entire council hear whatever news they bring. Governor Thren hesitantly agrees, and Vendri reluctantly gestures for the characters to report. As the characters tell their story, consider interjecting criticism from Lord Bakaris or support from Marshal Vendri.",
 								"Any mention of the flying citadel captures the room's attention. Vendri, Thren, and others in the room pose the following questions:",
 								{
@@ -24959,14 +24959,14 @@
 												"In the center of the crypt, a dais bears a statue of a robed figure with a grim skull for a face. Before the statue, a pair of skeletons kneel, holding an altar of polished black stone between them."
 											]
 										},
-										"This shrine is under the effect of a {@spell hallow} spell, with the additional effect that creatures other than Undead that attempt to ascend the dais are subject to the spell's fear effect (save {@dc 16}).",
+										"This shrine is under the effect of a {@spell hallow|MOD} spell, with the additional effect that creatures other than Undead that attempt to ascend the dais are subject to the spell's fear effect (save {@dc 16}).",
 										{
 											"type": "entries",
 											"name": "Chemosh's Blessing",
 											"page": 174,
 											"id": "438",
 											"entries": [
-												"The first character who succeeds on the saving throw against the {@spell hallow} spell and approaches the skull on the shrine hears the voice of Chemosh in their mind:",
+												"The first character who succeeds on the saving throw against the {@spell hallow|MOD} spell and approaches the skull on the shrine hears the voice of Chemosh in their mind:",
 												{
 													"type": "insetReadaloud",
 													"id": "439",
@@ -24983,7 +24983,7 @@
 											"page": 174,
 											"id": "43a",
 											"entries": [
-												"A {@spell detect magic} spell reveals an aura of necromancy around the altar. The altar can be used to commune with the dead. If a corpse's skull is placed on the altar, a creature wearing or holding a holy symbol of Chemosh can ask the skull five questions, as if by the {@spell speak with dead} spell. Each skull can be questioned only once in this way.",
+												"A {@spell detect magic|MOD} spell reveals an aura of necromancy around the altar. The altar can be used to commune with the dead. If a corpse's skull is placed on the altar, a creature wearing or holding a holy symbol of Chemosh can ask the skull five questions, as if by the {@spell speak with dead} spell. Each skull can be questioned only once in this way.",
 												"If the characters question a skull from area S3, it can answer little beyond general questions about the temple's layout. If asked about the treasure vault's location, one of the skulls answers, \"Treasure is found when Takhisis turns her ire south.\"",
 												"If the skulls from {@area areas S8|442|x} and {@area S9|446|x} are questioned, they provide the facts detailed in those sections."
 											]
@@ -25063,7 +25063,7 @@
 												"A long, gray marble slab lies in the center of this chamber. Scattered around it are the skeletal remains of an elf. An inset in the ceiling above the slab holds a mirror the same size as the slab."
 											]
 										},
-										"A {@spell detect magic} spell reveals the mirror on the ceiling radiates an aura of necromancy. If the characters return Cithcillion's bones to the slab, the reflection in the mirror is of him as he was in life. His reflected image opens its eyes and speaks:",
+										"A {@spell detect magic|MOD} spell reveals the mirror on the ceiling radiates an aura of necromancy. If the characters return Cithcillion's bones to the slab, the reflection in the mirror is of him as he was in life. His reflected image opens its eyes and speaks:",
 										{
 											"type": "image",
 											"href": {
@@ -25378,7 +25378,7 @@
 												"Ancient shelves have collapsed into heaps along the walls. Old books with deteriorated bindings spill their pages onto the dusty floor."
 											]
 										},
-										"The books here are rotted and worthless, but a character who spends five minutes searching the library finds a {@item spell scroll} of {@spell polymorph}."
+										"The books here are rotted and worthless, but a character who spends five minutes searching the library finds a {@item spell scroll} of {@spell polymorph|MOD}."
 									]
 								},
 								{

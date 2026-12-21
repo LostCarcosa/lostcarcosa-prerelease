@@ -153,7 +153,7 @@
 												[
 													"{@adventure Zikran's Zephyrean Tome|CM|12}",
 													"10",
-													"A djinni trapped in a book offers a {@spell wish} spell to adventurers who find a way to release him."
+													"A djinni trapped in a book offers a {@spell wish|MOD} spell to adventurers who find a way to release him."
 												],
 												[
 													"{@adventure The Curious Tale of Wisteria Vale|CM|13}",
@@ -772,7 +772,7 @@
 									"page": 13,
 									"id": "033",
 									"entries": [
-										"The Emerald Door\u2014the main point of access to the Inner Ward\u2014stands at the western end of the Court of Air. It is fifteen feet tall and made of a translucent dark green stone that glows with an inner light. An {@spell arcane lock} spell seals the door, which is further warded against all damage. Here, a Keeper of the Emerald Door (a {@creature mage}) stands at all times to welcome newly arrived seekers. The Keeper uses runners to help seekers secure lodgings at the House of Rest and places to study in the Pillars of Pedagogy.",
+										"The Emerald Door\u2014the main point of access to the Inner Ward\u2014stands at the western end of the Court of Air. It is fifteen feet tall and made of a translucent dark green stone that glows with an inner light. An {@spell arcane lock|MOD} spell seals the door, which is further warded against all damage. Here, a Keeper of the Emerald Door (a {@creature mage}) stands at all times to welcome newly arrived seekers. The Keeper uses runners to help seekers secure lodgings at the House of Rest and places to study in the Pillars of Pedagogy.",
 										"Keepers of the Emerald Door politely dispel any mistaken notions seekers might have about passing through the Emerald Door and exploring the Great Library beyond. The Inner Ward is off limits to seekers without special dispensation, which must come from the Keeper of Tomes, the First Reader, or one of the eight Great Readers. When permission to enter the Inner Ward is granted by such an individual, it's customary for the beneficiary of this consent to receive a signed and sealed letter of admittance. The wax seal must be intact and unbroken when the letter is presented to the Keeper of the Emerald Door. The Keeper determines the letter's authenticity by opening and reading it. If the letter passes muster, the Keeper returns it, opens the Emerald Door, and allows the letter's owner to enter the Inner Ward. Unless a shorter or longer duration is specified in the letter, permission to occupy the Inner Ward lasts for a tenday, during which time the letter's recipient can come and go as they please.",
 										"A Keeper can spot a forged letter of admittance with a successful Wisdom ({@skill Insight}) check contested by the forger's Dexterity ({@skill Deception}) check. Anyone caught presenting a forged letter is denied access to the Inner Ward indefinitely.",
 										"A seeker who is denied entry to the Inner Ward can still enjoy the bulk of Candlekeep's collected works. The seeker need only ask an Avowed adjutant to fetch the desired works and deliver them to the seeker's preferred place of study in Candlekeep (usually a chamber in the Pillars of Pedagogy). Not all books in the collection can be checked out in this manner, however; the rarest and most dangerous tomes can be accessed only by creatures who are granted passage through the Emerald Door.",
@@ -817,7 +817,7 @@
 									"entries": [
 										"The Avowed transported the towers of the Great Library piecemeal from other locations and painstakingly reassembled them, creating a skyline of bristling spires in a panoply of architectural styles. Among the stone structures are a few towers made of stranger materials, such as infernal iron and the bones of a long-dead colossal red dragon.",
 										"Non-Avowed rarely enter the Great Library, but senior staff members occasionally bestow letters of admittance upon individuals of remarkable talent and impeccable reputation (including adventurers). These visitors may peruse the contents within, with an Avowed adjutant (a {@creature commoner}) serving as their guide. Visitors are required to stay with their guide, since those unfamiliar with the library might become lost in its labyrinthine halls and extradimensional spaces.",
-										"The oldest of the library's buildings are soaring stone affairs with floors crafted from lustrous dark wood and floor-to-ceiling shelves. Ceiling heights vary, ranging from as low as ten feet to as high as one hundred feet in the tallest towers. The Avowed use floating disks, each one large enough to hold three Medium creatures, to reach the highest shelves. {@spell Continual flame} spells light the well-traveled areas, and the Avowed employ {@item Driftglobe||driftglobes} when visiting remote sections. An intricate arrangement of mounted mirrors lights the upper reaches of the tallest chambers, reflecting sunlight by day or a {@spell continual flame} spell on cloudy days or at nights.",
+										"The oldest of the library's buildings are soaring stone affairs with floors crafted from lustrous dark wood and floor-to-ceiling shelves. Ceiling heights vary, ranging from as low as ten feet to as high as one hundred feet in the tallest towers. The Avowed use floating disks, each one large enough to hold three Medium creatures, to reach the highest shelves. {@spell Continual flame|MOD} spells light the well-traveled areas, and the Avowed employ {@item Driftglobe||driftglobes} when visiting remote sections. An intricate arrangement of mounted mirrors lights the upper reaches of the tallest chambers, reflecting sunlight by day or a {@spell continual flame|MOD} spell on cloudy days or at nights.",
 										{
 											"type": "entries",
 											"name": "Modrons",
@@ -889,7 +889,7 @@
 									"page": 16,
 									"id": "03c",
 									"entries": [
-										"Deep beneath Candlekeep, past {@creature Miirym|CM} and the echoes, is a rough-hewn chamber lit by {@spell continual flame} spells. Here, one can gain the power to contact the spirits of long-dead sages that are willing to share their insights and knowledge. High-ranking members of the Avowed make use of this chamber, but few seekers know of it.",
+										"Deep beneath Candlekeep, past {@creature Miirym|CM} and the echoes, is a rough-hewn chamber lit by {@spell continual flame|MOD} spells. Here, one can gain the power to contact the spirits of long-dead sages that are willing to share their insights and knowledge. High-ranking members of the Avowed make use of this chamber, but few seekers know of it.",
 										"Any creature that has an Intelligence of 8 or higher that spends 1 hour meditating in the chamber gains the ability to cast the {@spell contact other plane} spell once, allowing the creature to commune with a spirit. The spell doesn't need to be cast right away, nor does it need to be cast in the chamber. If the spell is not cast within 24 hours, however, it is lost."
 									]
 								}
@@ -927,7 +927,7 @@
 					]
 				},
 				"{@i The Joy of Extradimensional Spaces} was donated to Candlekeep with the rest of the library of the mage Fistandia, following her untimely disappearance. In her will, Fistandia bequeathed her collection to Candlekeep in appreciation for the many years she spent in its hallowed halls. This book is a treatise on extradimensional spaces similar to those created by the {@spell Mordenkainen's magnificent mansion} spell. This information alone would make it worthy of note, but Fistandia's additions in the margins are even more interesting. In arcane shorthand, she details how she created a permanent {@spell Mordenkainen's magnificent mansion} spell and records the command word to open the mansion's doorway.",
-				"Many researchers perused this book over the years it spent in Candlekeep, but knowledge of the command word was useless without the location of the gateway to the mansion\u2014until a chance discovery by the sage Matreous, an expert in the application and removal of curses. Upon arriving at Candlekeep to further his expertise, Matreous cast {@spell detect magic}, as was his habit. The spell revealed a gateway in the very study room he had been assigned!",
+				"Many researchers perused this book over the years it spent in Candlekeep, but knowledge of the command word was useless without the location of the gateway to the mansion\u2014until a chance discovery by the sage Matreous, an expert in the application and removal of curses. Upon arriving at Candlekeep to further his expertise, Matreous cast {@spell detect magic|MOD}, as was his habit. The spell revealed a gateway in the very study room he had been assigned!",
 				"Forgetting about his earlier purpose, Matreous asked for any knowledge of who might have created such a gateway. Research by the Avowed revealed that Fistandia requested this room each time she visited the keep. They also turned up mysterious reports that she rarely left the room for weeks at a time. Rumors said that she was not even seen to eat or sleep during her visits. She would, however, go missing for hours at a time. Matreous concluded that she must have gone through the gateway during those absences. By searching through the books Fistandia donated to the library, he found the command word to open the portal and stepped inside.",
 				{
 					"type": "section",
@@ -2262,7 +2262,7 @@
 					"entries": [
 						"The gingwatzim that attacks the characters was created by a jackalwere named Korvala, using a ritual taught to her by a now-deceased lamia named Nidalia. Korvala is the leader of the Amberdune Pack, a gang of jackalweres that sells books and scrolls in the markets of Baldur's Gate. Korvala commanded the gingwatzim to take the form of {@i Mazfroth's Mighty Digressions}, one of the more valuable books in her collection. This ruse enabled her to sell a copy of the book without giving up the genuine item, which Korvala is loath to part with.",
 						"The Amberdune Pack remains fiercely loyal to Nidalia, even though she has been dead for months. Rather than corrupting individuals and acquiring slaves, Nidalia preferred to collect books and scrolls. Though she was peaceful and compassionate, she was nonetheless killed by a group of adventurers. The jackalweres that survived fled with Nidalia's heart and what books and scrolls they could carry.",
-						"With Korvala as their new leader, the pack began working on a way to resurrect Nidalia. It soon became clear that wouldn't be a simple task. After all, the {@spell resurrection} spell requires both a diamond worth at least 1,000 gp and the services of a sufficiently powerful spellcaster.",
+						"With Korvala as their new leader, the pack began working on a way to resurrect Nidalia. It soon became clear that wouldn't be a simple task. After all, the {@spell resurrection|MOD} spell requires both a diamond worth at least 1,000 gp and the services of a sufficiently powerful spellcaster.",
 						"The pack's plan to sell books and scrolls, as well as gingwatzims disguised as books and scrolls, proved to be more challenging than they expected. Most of their profits are spent to help them survive in a city with more than its fair share of bribery and corruption. They've pinned their hopes on raising enough money to resurrect Nidalia before someone discovers their ruse, but they didn't account for the possibility that some of their gingwatzims would end up in Candlekeep."
 					]
 				},
@@ -2402,7 +2402,7 @@
 										"Coppers to Crowns, an \"antiques\" shop selling a miscellany of trinkets and oddities (roll {@dice 2d4} times on the {@item trinket|phb|Trinkets table} in the {@book Player's Handbook|PHB}). Each trinket costs {@dice 2d10} cp.",
 										"Gems for All, a shop with a variety of gemstones, all worth 50 gp or less.",
 										"Heath's Hot Drinks, a stall offering cups of mulled wine, hot cider, and strong teas for 2 sp each. In the summer, the sign is repainted to read \"Heath's Cool Drinks\" and the stall serves chilled fruit juice and iced tea.",
-										"Wizards of the Wide, a tent bursting with dozens of arcane foci and {@item Spell Scroll||spell scrolls}, including scrolls of {@spell comprehend languages}, {@spell detect magic}, {@spell feather fall}, {@spell find familiar}, {@spell mage armor}, {@spell magic missile}, {@spell shield}, and {@spell unseen servant} (25 gp each)."
+										"Wizards of the Wide, a tent bursting with dozens of arcane foci and {@item Spell Scroll||spell scrolls}, including scrolls of {@spell comprehend languages|MOD}, {@spell detect magic|MOD}, {@spell feather fall}, {@spell find familiar|MOD}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell shield}, and {@spell unseen servant} (25 gp each)."
 									]
 								}
 							]
@@ -2492,7 +2492,7 @@
 									"id": "09b",
 									"entries": [
 										"Korvala is a 32-year-old {@creature jackalwere}. A tall and imposing figure, she has been the leader of the pack since Nidalia died. She has an authoritative air that instills confidence in her allies and fear in her enemies. Though normally calm and composed, Korvala becomes angry and combative when recalling the struggles she and her pack have experienced, including Nidalia's death. Though she is a capable leader in her own right, the burden of taking over from Nidalia is a heavy one.",
-										"While she was alive, Nidalia taught Korvala the ritual to create gingwatzims. The other members of the pack know of the ritual but are never present when Korvala performs it. Nidalia's {@spell geas} spell forced Korvala to keep the ritual a secret, and although she's no longer under the spell's effect, Korvala refuses to divulge information about the ritual.",
+										"While she was alive, Nidalia taught Korvala the ritual to create gingwatzims. The other members of the pack know of the ritual but are never present when Korvala performs it. Nidalia's {@spell geas|MOD} spell forced Korvala to keep the ritual a secret, and although she's no longer under the spell's effect, Korvala refuses to divulge information about the ritual.",
 										{
 											"type": "entries",
 											"name": "Personality Trait",
@@ -2979,7 +2979,7 @@
 												{
 													"type": "list",
 													"items": [
-														"Using a ritual taught to her by Nidalia, Korvala can create creatures known as gingwatzims. (Korvala claims to be under the effect of a {@spell geas} spell cast by Nidalia that prevents her from sharing this knowledge. This is a lie. Regardless, Korvala will not divulge the ritual.)",
+														"Using a ritual taught to her by Nidalia, Korvala can create creatures known as gingwatzims. (Korvala claims to be under the effect of a {@spell geas|MOD} spell cast by Nidalia that prevents her from sharing this knowledge. This is a lie. Regardless, Korvala will not divulge the ritual.)",
 														"Korvala can empower a newly formed gingwatzim to assume two other forms, allowing it to duplicate a specific object and a tiny beast. As an object, a gingwatzim can hide in plain sight. As a common beast, it can move about without attracting too much attention.",
 														"A gingwatzim isn't particularly bright, but it obeys the orders of its creator. The ones Korvala creates are instructed to remain in book form, but a gingwatzim must occasionally feed on the energy of the living to survive.",
 														"Korvala has created eight gingwatzims so far, six disguised as books and two more to guard her office.",
@@ -3543,7 +3543,7 @@
 										"Characters who aren't wereravens but who meet the other criteria for membership must find a patron in the Scarlet Sash or some other wereraven willing to turn them into lycanthropes. Any member of the Scarlet Sash who bestows the \"gift\" of wereraven lycanthropy on a character becomes responsible for that character's conduct in the eyes of the other members of the kindness; therefore, the decision to bestow the gift is not made lightly.",
 										"Getting the endorsement of Scarlet Sash members isn't as simple as succeeding on an ability check. Earning the trust and friendship of the wereravens should require good roleplaying, and it could take days, weeks, or months for members of the Scarlet Sash to trust any characters enough to welcome them into their tight-knit circle.",
 										"Members of the Scarlet Sash have no obligations other than to support the group's goal of keeping evil items out of evil hands. Madrina asks only that members visit Chalet Brantifax on occasion and keep her apprised of their efforts in this regard.",
-										"A character who joins the Scarlet Sash can leave the kindness at any time without fear of reprisal. If subjected to a {@spell greater restoration} spell, a {@spell remove curse} spell, or any other magic that ends a curse, that character is no longer afflicted with wereraven lycanthropy but can choose to remain a member of the Scarlet Sash."
+										"A character who joins the Scarlet Sash can leave the kindness at any time without fear of reprisal. If subjected to a {@spell greater restoration|MOD} spell, a {@spell remove curse} spell, or any other magic that ends a curse, that character is no longer afflicted with wereraven lycanthropy but can choose to remain a member of the Scarlet Sash."
 									]
 								}
 							]
@@ -5100,7 +5100,7 @@
 													"id": "107",
 													"entries": [
 														"Vinique the wereraven stole this {@item Orcus Figurine|cm|six-inch-tall} sculpture from an evil merchant before it could be sold at auction in a major city. Carved from an ogre's petrified heart, the gray figurine depicts the Demon Prince of Undeath in ghastly detail, clutching his skull-topped wand in one hand and three severed heads by the hair in the other. The figurine smells like decaying flesh, and this scent is detectable out to a range of 5 feet.",
-														"The figurine is a Tiny object with AC 17, 3 hit points, and immunity to all types of damage except radiant damage. A {@spell detect evil and good} spell or similar magic reveals that the figurine has been desecrated. As long as it has at least 1 hit point, the figurine has the following magical properties:",
+														"The figurine is a Tiny object with AC 17, 3 hit points, and immunity to all types of damage except radiant damage. A {@spell detect extraplanar beings|MOD} spell or similar magic reveals that the figurine has been desecrated. As long as it has at least 1 hit point, the figurine has the following magical properties:",
 														{
 															"type": "list",
 															"items": [
@@ -8274,7 +8274,7 @@
 												"Thick, velvety black moss covers every surface of this eight-foot-high chamber. Set into the far wall is a deep alcove."
 											]
 										},
-										"Whenever a creature that isn't a meenlock enters the alcove or starts its turn there, tentacles of black moss sprout from the alcove's walls, forcing the creature to succeed on a {@dc 14} Dexterity saving throw to avoid being {@condition grappled} by them (escape {@dc 14}). The tentacles are an otherwise harmless magical effect and can't be harmed, though a {@spell dispel magic} spell causes them to disappear.",
+										"Whenever a creature that isn't a meenlock enters the alcove or starts its turn there, tentacles of black moss sprout from the alcove's walls, forcing the creature to succeed on a {@dc 14} Dexterity saving throw to avoid being {@condition grappled} by them (escape {@dc 14}). The tentacles are an otherwise harmless magical effect and can't be harmed, though a {@spell dispel magic|MOD} spell causes them to disappear.",
 										{
 											"type": "entries",
 											"name": "Development",
@@ -8437,7 +8437,7 @@
 													"page": 60,
 													"id": "17d",
 													"entries": [
-														"Up to four meenlocks can telepathically torment one {@condition incapacitated} creature, filling its mind with disturbing sounds and dreadful imagery. Participating meenlocks can't use their telepathy for any other purpose during this time, though they can move about and take actions and reactions as normal. This torment has no effect on a creature that is immune to the {@condition frightened} condition. If the creature is susceptible and remains {@condition incapacitated} for 1 hour, the creature must make a Wisdom saving throw, taking 10 ({@dice 3d6}) psychic damage on a failed save, or half as much damage on a successful one. The save DC is equal to 10 + the number of meenlocks participating in the torment, considering only those that remain within sight of the victim for the entire hour and aren't {@condition incapacitated} during it. The process can be repeated. A humanoid that drops to 0 hit points as a result of this damage instantly transforms into a meenlock at full health and under the DM's control. Only a {@spell wish} spell or divine intervention can restore a transformed creature to its former state."
+														"Up to four meenlocks can telepathically torment one {@condition incapacitated} creature, filling its mind with disturbing sounds and dreadful imagery. Participating meenlocks can't use their telepathy for any other purpose during this time, though they can move about and take actions and reactions as normal. This torment has no effect on a creature that is immune to the {@condition frightened} condition. If the creature is susceptible and remains {@condition incapacitated} for 1 hour, the creature must make a Wisdom saving throw, taking 10 ({@dice 3d6}) psychic damage on a failed save, or half as much damage on a successful one. The save DC is equal to 10 + the number of meenlocks participating in the torment, considering only those that remain within sight of the victim for the entire hour and aren't {@condition incapacitated} during it. The process can be repeated. A humanoid that drops to 0 hit points as a result of this damage instantly transforms into a meenlock at full health and under the DM's control. Only a {@spell wish|MOD} spell or divine intervention can restore a transformed creature to its former state."
 													]
 												}
 											]
@@ -9041,7 +9041,7 @@
 									"page": 66,
 									"id": "1b5",
 									"entries": [
-										"The hatch has been targeted by an {@spell arcane lock} spell, which can be dispelled by using the key in {@creature Varnyr|CM}'s possession. The hatch has AC 21, 60 hit points, and immunity to poison and psychic damage. A character with thieves' tools can bypass the spell and unlock the hatch with a successful {@dc 25} Dexterity check, but each attempt to bypass the spell takes 1 minute. Alternatively, a character can force open the hatch with a successful {@dc 25} Strength ({@skill Athletics}) check. A {@spell knock} spell or similar magic suppresses the hatch's {@spell arcane lock} spell for 10 minutes.",
+										"The hatch has been targeted by an {@spell arcane lock|MOD} spell, which can be dispelled by using the key in {@creature Varnyr|CM}'s possession. The hatch has AC 21, 60 hit points, and immunity to poison and psychic damage. A character with thieves' tools can bypass the spell and unlock the hatch with a successful {@dc 25} Dexterity check, but each attempt to bypass the spell takes 1 minute. Alternatively, a character can force open the hatch with a successful {@dc 25} Strength ({@skill Athletics}) check. A {@spell knock|MOD} spell or similar magic suppresses the hatch's {@spell arcane lock|MOD} spell for 10 minutes.",
 										{
 											"type": "table",
 											"caption": "Shemshime's Influence",
@@ -9170,7 +9170,7 @@
 									]
 								},
 								"Crinkle and Gailby flee to Crinkle's room (area F11) when this event begins.",
-								"Choose half of the remaining characters, including NPCs (other than Gailby and Crinkle). Those who are not under the effect of a {@spell protection from evil and good} spell or similar magic must succeed on a {@dc 15} Charisma saving throw or be {@condition charmed} by {@creature Shemshime|CM} for 1 minute. While {@condition charmed} in this way, the creature is under {@creature Shemshime|CM}'s control and is compelled to sing {@creature Shemshime|CM}'s rhyme repeatedly while trying to cause physical harm to others.",
+								"Choose half of the remaining characters, including NPCs (other than Gailby and Crinkle). Those who are not under the effect of a {@spell protection from extraplanar beings|MOD} spell or similar magic must succeed on a {@dc 15} Charisma saving throw or be {@condition charmed} by {@creature Shemshime|CM} for 1 minute. While {@condition charmed} in this way, the creature is under {@creature Shemshime|CM}'s control and is compelled to sing {@creature Shemshime|CM}'s rhyme repeatedly while trying to cause physical harm to others.",
 								"Creatures whose actions and movements are being controlled by {@creature Shemshime|CM} remain aware of what's going on around them, but they are powerless to stop themselves from causing harm in accordance with {@creature Shemshime|CM}'s wishes.",
 								"{@creature Shemshime|CM}'s control over a creature is broken by the break enchantment effect of a {@spell dispel evil and good} spell (magic that is probably beyond the characters' ability to cast) or by reducing the creature to 0 hit points. A {@condition charmed} creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature succeeds on the saving throw or the effect ends on it, {@creature Shemshime|CM} can't take control of that creature again for 24 hours.",
 								{
@@ -10848,12 +10848,12 @@
 													"id": "206",
 													"entries": [
 														"Each member of {@creature Hag of the Fetid Gaze|CM|the Fetid Gaze} has access to coven spells, as described in the \"Hag Covens\" sidebar in the {@book Monster Manual|MM}. The green hags use the following list of spells for their Shared Spellcasting trait, replacing the suggested spells:",
-														"1st level (4 slots): {@spell charm person}, {@spell witch bolt}",
-														"2nd level (3 slots): {@spell alter self}, {@spell suggestion}",
-														"3rd level (3 slots): {@spell dispel magic}, {@spell glyph of warding}, {@spell slow}",
-														"4th level (3 slots): {@spell blight}, {@spell polymorph}",
-														"5th level (2 slots): {@spell dominate person}, {@spell seeming}",
-														"6th level (1 slot): {@spell Otto's irresistible dance}"
+														"1st level (4 slots): {@spell charm person|MOD}, {@spell witch bolt|MOD}",
+														"2nd level (3 slots): {@spell alter self}, {@spell suggestion|MOD}",
+														"3rd level (3 slots): {@spell dispel magic|MOD}, {@spell glyph of warding|MOD}, {@spell slow|MOD}",
+														"4th level (3 slots): {@spell blight}, {@spell polymorph|MOD}",
+														"5th level (2 slots): {@spell dominate person|MOD}, {@spell seeming}",
+														"6th level (1 slot): {@spell Irresistible Dance|MOD}"
 													]
 												}
 											]
@@ -10886,7 +10886,7 @@
 									"id": "208",
 									"entries": [
 										"The hags use Sylvarie's tower as their personal lair, but they spend their days in the bathhouse, maintaining their disguises. There, they meet with visitors and seek out potential new clients to manipulate. At night, they retreat to the tower and torment their current victims before resting.",
-										"If any guests become suspicious of the hags or their minions, the hags try to use {@spell suggestion} or {@spell dominate person} to isolate those characters so they can be captured or killed discreetly.",
+										"If any guests become suspicious of the hags or their minions, the hags try to use {@spell suggestion|MOD} or {@spell dominate person|MOD} to isolate those characters so they can be captured or killed discreetly.",
 										"Once the hags become aware that the adventurers aren't at the temple for its services, they try to distract them by beseeching the characters for aid, in exchange for one of their special rituals. The hags first try to recruit the characters to destroy Cyrena, the {@creature naiad|CM} who is bound to the baths ({@area area T5|21d|x}), claiming that a \"capricious elemental spirit\" has been attacking guests and trying to claim the bathhouse as its home. If the characters appear particularly capable or dangerous, the hags might also try to trick them into destroying Sylvarie in the sacred pool below the abandoned shrine ({@area area T12|234|x}), hoping that the cursed elf-turned-medusa petrifies one or more of them in the process.",
 										"The coven's greatest weakness is the hags' contempt for one another. Each yearns to learn the others' secrets for creating the cursed paintings so that they can replace their rivals with their own daughters one day. Characters who learn these secrets can thus gain considerable leverage over the hags."
 									]
@@ -11849,7 +11849,7 @@
 											"page": 84,
 											"id": "21f",
 											"entries": [
-												"A creature that spends at least 1 hour in the bath gains the benefit of a {@spell greater restoration} spell (the creature decides which of the spell's effects is bestowed on it). A creature can benefit from this property of the pool only once per month. Beyond the effect of the spell, the water causes a creature's skin to appear healthier and younger, tones down the appearance of scars and burns, and helps to regrow lost hair.",
+												"A creature that spends at least 1 hour in the bath gains the benefit of a {@spell greater restoration|MOD} spell (the creature decides which of the spell's effects is bestowed on it). A creature can benefit from this property of the pool only once per month. Beyond the effect of the spell, the water causes a creature's skin to appear healthier and younger, tones down the appearance of scars and burns, and helps to regrow lost hair.",
 												"A fey creature called a {@creature naiad|MOT} (see the accompanying stat block) is bound to this spring in the same way that a dryad maintains a connection to a tree. The {@creature naiad|CM}, Cyrena, came to an understanding with Sylvarie when the elf founded the temple: the {@creature naiad|CM} was allowed access to the pool and its magic in exchange for swearing to protect the waters.",
 												"Cyrena can cause the water to harm creatures of her choice as though it were an equivalent volume of acid. Currently, she has made the water harmful to the hags and their minions, and she can make it harmful to characters who offend or threaten her. Any such creature that enters the pool or starts its turn immersed in it takes 11 ({@dice 2d10}) acid damage.",
 												"Cyrena knows the hags and their minions for what they truly are. Because the water of the pool is harmful to them, they have been forced to leave the {@creature naiad|CM} alone, even as they plot to destroy her.",
@@ -11927,7 +11927,7 @@
 											"page": 85,
 											"id": "226",
 											"entries": [
-												"Ilmar keeps a silvered {@item shortsword|PHB}, a {@item hand crossbow|PHB} with twenty {@item Crossbow Bolts (20)|PHB|bolts}, and a {@item spell scroll} of {@spell greater restoration} hidden underneath the massage bed in the south treatment room. These can be discovered by any character who searches the room. He keeps a vial of {@item oil of slipperiness} hidden among the massage lotions and oils on the shelf in the north treatment room. It can be spotted with a successful {@dc 14} Wisdom ({@skill Perception}) check."
+												"Ilmar keeps a silvered {@item shortsword|PHB}, a {@item hand crossbow|PHB} with twenty {@item Crossbow Bolts (20)|PHB|bolts}, and a {@item spell scroll} of {@spell greater restoration|MOD} hidden underneath the massage bed in the south treatment room. These can be discovered by any character who searches the room. He keeps a vial of {@item oil of slipperiness} hidden among the massage lotions and oils on the shelf in the north treatment room. It can be spotted with a successful {@dc 14} Wisdom ({@skill Perception}) check."
 											]
 										}
 									]
@@ -12728,7 +12728,7 @@
 											"page": 90,
 											"id": "249",
 											"entries": [
-												"Scratched into the floor at the top of the stairs is a glyph created by a {@spell glyph of warding} spell. The hags use this glyph to eliminate intruders. It can be detected with a successful {@dc 13} Intelligence ({@skill Investigation}) check and triggers when any creature except the hags or their minions passes over it. When triggered, the glyph splashes acid in a 20-foot-radius sphere centered on it\u2014big enough to splatter the whole room and the central staircase, top to bottom. This sphere spreads around corners. Each creature in the area must make a {@dc 13} Dexterity saving throw, taking 22 ({@dice 5d8}) acid damage on a failed save, or half as much damage on a successful one."
+												"Scratched into the floor at the top of the stairs is a glyph created by a {@spell glyph of warding|MOD} spell. The hags use this glyph to eliminate intruders. It can be detected with a successful {@dc 13} Intelligence ({@skill Investigation}) check and triggers when any creature except the hags or their minions passes over it. When triggered, the glyph splashes acid in a 20-foot-radius sphere centered on it\u2014big enough to splatter the whole room and the central staircase, top to bottom. This sphere spreads around corners. Each creature in the area must make a {@dc 13} Dexterity saving throw, taking 22 ({@dice 5d8}) acid damage on a failed save, or half as much damage on a successful one."
 											]
 										},
 										{
@@ -12746,7 +12746,7 @@
 											"page": 90,
 											"id": "24b",
 											"entries": [
-												"Most of the hags' mementos are worthless, but a search of the room turns up a {@item spell scroll} of {@spell clairvoyance} in a leather scroll case that has so far escaped destruction."
+												"Most of the hags' mementos are worthless, but a search of the room turns up a {@item spell scroll} of {@spell clairvoyance|MOD} in a leather scroll case that has so far escaped destruction."
 											]
 										}
 									]
@@ -13578,7 +13578,7 @@
 									"id": "286",
 									"entries": [
 										"Arnulf knows the history of the house well, including the public details of the horrific murders. Though he expresses honest sadness for the fate of the Yellowcrest family and their servants, a successful {@dc 10} Wisdom ({@skill Insight}) check made while speaking to the butler confirms that he finds the tale exciting for the dark reputation it gives the manor.",
-										"If the characters make it clear that they mean no trouble for the Falgarst family, effective roleplaying or a successful {@dc 14} Charisma ({@skill Persuasion}) check inspires the butler to share what he knows. Offering Arnulf any alcoholic beverage grants advantage on the check, and magic such as a {@spell charm person} spell guarantees an automatic success.",
+										"If the characters make it clear that they mean no trouble for the Falgarst family, effective roleplaying or a successful {@dc 14} Charisma ({@skill Persuasion}) check inspires the butler to share what he knows. Offering Arnulf any alcoholic beverage grants advantage on the check, and magic such as a {@spell charm person|MOD} spell guarantees an automatic success.",
 										"Arnulf can reveal any of the following details:",
 										{
 											"type": "list",
@@ -13674,7 +13674,7 @@
 									"id": "28d",
 									"entries": [
 										"As long as the characters approach in a nonthreatening way, {@creature Faerl|CM} is willing to talk to them, though his bodyguards stand close by. {@creature Faerl|CM} pretends to take an interest in any talk of the characters looking into the Yellowcrest murders, calling the fact that no one was ever charged with the crime \"a terrible injustice.\" If asked about Lord Viallis, {@creature Faerl|CM} describes him as \"broken by the tragedy.\" He denies that his employer could have had anything to do with those terrible events if any character suggests it.",
-										"{@creature Faerl|CM}'s loyalty to the Burnt Tongue Cult and Lord Viallis is absolute, making him impervious to bribery and intimidation attempts. If magic such as a {@spell charm person} spell is used to influence his attitude toward one or more characters, {@creature Faerl|CM} refuses to mention the cult, even to characters to whom he is friendly, so as not to incriminate himself. He calls the City Watch if the party gives him trouble.",
+										"{@creature Faerl|CM}'s loyalty to the Burnt Tongue Cult and Lord Viallis is absolute, making him impervious to bribery and intimidation attempts. If magic such as a {@spell charm person|MOD} spell is used to influence his attitude toward one or more characters, {@creature Faerl|CM} refuses to mention the cult, even to characters to whom he is friendly, so as not to incriminate himself. He calls the City Watch if the party gives him trouble.",
 										"If the characters express their intention to question Lord Viallis, {@creature Faerl|CM} orders his bodyguards to attack while he climbs back in the coach and tries to leave. If he gets away, he returns to Greenfast, where the characters might encounter him again."
 									]
 								},
@@ -14930,7 +14930,7 @@
 											"page": 108,
 											"id": "2a9",
 											"entries": [
-												"The fountain holds crystal-clear water and has a silver cup sitting on its edge. A {@spell detect magic} spell reveals an aura of divination magic in the water, one sip of which bestows the effect of the {@spell guidance} cantrip. A creature that gains this benefit can't do so again until the next dawn. Water taken from the fountain loses its magic after 10 minutes."
+												"The fountain holds crystal-clear water and has a silver cup sitting on its edge. A {@spell detect magic|MOD} spell reveals an aura of divination magic in the water, one sip of which bestows the effect of the {@spell guidance|MOD} cantrip. A creature that gains this benefit can't do so again until the next dawn. Water taken from the fountain loses its magic after 10 minutes."
 											]
 										},
 										{
@@ -14967,7 +14967,7 @@
 											]
 										},
 										"Lord Viallis studies magic in this room, which is off limits to his cultists. The papers are covered with formulas and schematics, recognizable as related to arcane magic by anyone who has proficiency in the {@skill Arcana} skill.",
-										"The book {@i Retribution of the Ancients} sits on the table. In addition to describing various dark rituals, this tome serves as Lord Viallis's spellbook and contains the following spells: {@spell cone of cold}, {@spell contact other plane}, {@spell counterspell}, {@spell darkness}, {@spell detect magic}, {@spell fear}, {@spell fireball}, {@spell greater invisibility}, {@spell fly}, {@spell ice storm}, {@spell mage armor}, {@spell magic missile}, {@spell misty step}, {@spell polymorph}, {@spell ray of sickness}, {@spell shield}, and {@spell suggestion}.",
+										"The book {@i Retribution of the Ancients} sits on the table. In addition to describing various dark rituals, this tome serves as Lord Viallis's spellbook and contains the following spells: {@spell cone of cold}, {@spell contact other plane}, {@spell counterspell|MOD}, {@spell darkness}, {@spell detect magic|MOD}, {@spell fear}, {@spell fireball|MOD}, {@spell greater invisibility}, {@spell fly}, {@spell ice storm}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell misty step}, {@spell polymorph|MOD}, {@spell ray of sickness}, {@spell shield}, and {@spell suggestion|MOD}.",
 										{
 											"type": "entries",
 											"name": "Pitfall Trap",
@@ -15232,7 +15232,7 @@
 											]
 										},
 										"The books and scrolls contain arcane formulas, alchemical recipes, ritual instructions, and lore about the Outer Planes, half of which is written in Deep Speech. Interspersed among the older books are several newer journals written by Lord Viallis.",
-										"Characters who spend a few minutes reading through the lore here learn any information they might have missed about the murders at Yellowcrest Manor. Additionally, one journal reveals that Viallis placed the cremated remains of his wife and three children in a golden urn that he sometimes uses as a focus for his dark rituals. The golden urn mentioned in this journal is the same one that rests on the table. The urn is engraved with arcane sigils relating to the Outer Planes. It holds ashes\u2014the remains of Lady Maria and her children\u2014and radiates an aura of necromancy magic to a {@spell detect magic} spell."
+										"Characters who spend a few minutes reading through the lore here learn any information they might have missed about the murders at Yellowcrest Manor. Additionally, one journal reveals that Viallis placed the cremated remains of his wife and three children in a golden urn that he sometimes uses as a focus for his dark rituals. The golden urn mentioned in this journal is the same one that rests on the table. The urn is engraved with arcane sigils relating to the Outer Planes. It holds ashes\u2014the remains of Lady Maria and her children\u2014and radiates an aura of necromancy magic to a {@spell detect magic|MOD} spell."
 									]
 								}
 							]
@@ -15310,7 +15310,7 @@
 											"page": 113,
 											"id": "2d3",
 											"entries": [
-												"A search of the scrolls on the floor turns up a {@item spell scroll} of {@spell counterspell}."
+												"A search of the scrolls on the floor turns up a {@item spell scroll} of {@spell counterspell|MOD}."
 											]
 										}
 									]
@@ -15461,7 +15461,7 @@
 								"\"When you are ready to proceed, turn the page.\""
 							]
 						},
-						"When the reader turns the page, the book glows briefly, as a delayed-action {@spell gate} spell is activated. Any creature within 10 feet of the book is pulled into the portal and transported to a demiplane along with any equipment it is wearing or carrying (see the \"{@book Other Planes|DMG|2|Other Planes}\" section in the {@book Dungeon Master's Guide|DMG} for more information on demiplanes). If other player characters are not in the vicinity when the gate is activated, they are free to move to and through the passage to join their comrades.",
+						"When the reader turns the page, the book glows briefly, as a delayed-action {@spell gate|MOD} spell is activated. Any creature within 10 feet of the book is pulled into the portal and transported to a demiplane along with any equipment it is wearing or carrying (see the \"{@book Other Planes|DMG|2|Other Planes}\" section in the {@book Dungeon Master's Guide|DMG} for more information on demiplanes). If other player characters are not in the vicinity when the gate is activated, they are free to move to and through the passage to join their comrades.",
 						"After the characters open and \"enter\" the book, their literal path through the demiplane is dictated by the story that Ecamane Truesilver penned long ago. The characters begin a short distance south of where a meadow meets the edge of a forest. If anyone tries to move away from the forest, they are halted by an impassable barrier of force that disallows any other route.",
 						"The story takes the characters generally northward through several noteworthy locations, each one equivalent to a major section in the book. No map is necessary for the adventurers to get from one place to the next; if they try to deviate from the direction the story takes them, the same barrier of force prevents them from making any progress.",
 						{
@@ -15811,7 +15811,7 @@
 												"The inside of the shack is in a terrible state of disrepair. The only contents of note are a ramshackle bed, a scratched-up table, a warped wooden shelf with several containers on it, and a fireplace with wooden spoons and ladles hanging from hooks above it. To your left, two figures are bound and gagged on the floor while a blue-skinned hag looms over them. The captives appear to be dryads."
 											]
 										},
-										"The night hag is focused on tormenting her captives and can be taken by surprise if the characters succeed on a {@dc 15} Dexterity ({@skill Stealth}) group check. Lanedrie begins by using her claws and spells to teach the interlopers a lesson, but if the characters don't dispose of her promptly, she does not hesitate to cut her losses and uses a {@spell plane shift} spell to leave their company.",
+										"The night hag is focused on tormenting her captives and can be taken by surprise if the characters succeed on a {@dc 15} Dexterity ({@skill Stealth}) group check. Lanedrie begins by using her claws and spells to teach the interlopers a lesson, but if the characters don't dispose of her promptly, she does not hesitate to cut her losses and uses a {@spell plane shift|MOD} spell to leave their company.",
 										"The two {@creature Dryad||dryads} are named Trekaila and Argentia. If the characters free them from their bonds, the dryads are appropriately grateful. If the characters ask how they got here, they sheepishly explain that the hag caught the two of them and a third dryad named Hanah unawares while they were paying little attention to their surroundings. Trekaila and Argentia are quick to disclose that Hanah was taken away by the hag several hours ago, and they fear that the worst might have happened to her. The dryads tell the characters about seeing the hag return from someplace that lies to the east of the shack and urge them to investigate.",
 										{
 											"type": "entries",
@@ -15848,7 +15848,7 @@
 												"Curled up on the floor is a dryad. Her arms and legs are bound, and she appears to be unconscious."
 											]
 										},
-										"This {@condition unconscious} {@creature dryad} is Hanah. If Trekaila and Argentia are present, they try to rush to Hanah's side and minister to her. Hanah has been reduced to 0 hit points from the hag's rough treatment, but she is stable. If the characters don't administer healing of their own, one of the other dryads casts a {@spell goodberry} spell and force-feeds the berries to Hanah. If she regains even 1 hit point, Hanah becomes conscious.",
+										"This {@condition unconscious} {@creature dryad} is Hanah. If Trekaila and Argentia are present, they try to rush to Hanah's side and minister to her. Hanah has been reduced to 0 hit points from the hag's rough treatment, but she is stable. If the characters don't administer healing of their own, one of the other dryads casts a {@spell goodberry|MOD} spell and force-feeds the berries to Hanah. If she regains even 1 hit point, Hanah becomes conscious.",
 										"After she gets her bearings, Hanah says she's able to travel. She wants nothing more than to leave this place. Trekaila and Argentia, of course, are in complete agreement. The dryads part company with the characters, heading back toward Polvarth Plateau after wishing the adventurers success in whatever they are trying to do."
 									]
 								}
@@ -16083,7 +16083,7 @@
 								"You are approached by a decrepit, gray-bearded dwarf in a custodial uniform carrying a heavy, square tome bound in black leather. The weight of the book causes the old dwarf to wheeze, squint, and clench his teeth. Before he can utter a word, his knees buckle and he collapses with the book pressed underneath him."
 							]
 						},
-						"The dwarf, Buron Sternmettle, is dead\u2014the victim of a sudden heart attack. Because his soul doesn't want to return, spells such as {@spell revivify} and {@spell raise dead} can't restore him to life.",
+						"The dwarf, Buron Sternmettle, is dead\u2014the victim of a sudden heart attack. Because his soul doesn't want to return, spells such as {@spell revivify|MOD} and {@spell raise dead|MOD} can't restore him to life.",
 						"Buron Sternmettle was a quiet Avowed acolyte who also belonged to a secret cult called the Livestock. In the cult, Buron was known by the alias Rooster Muffin (see \"{@area Stonky's Cult|312|x}\" later in the adventure). A search of Buron's body yields nothing of value except the book he was carrying.",
 						{
 							"type": "entries",
@@ -16192,7 +16192,7 @@
 							"id": "310",
 							"entries": [
 								"Among the folk gathered in the Court of Air is Bookwyrm the dragonborn, who was having a drink in the Hearth when the earthquake struck. Bookwyrm is the First Reader of Candlekeep (see the \"{@area Candlekeep|01c|x}\" section earlier in this book) and has the authority to grant access to the library's Inner Ward.",
-								"If the characters make the case that the Barn Door should be investigated at once, Bookwyrm listens to what they have to say, then puts them in charge of the investigation, escorts them through the Emerald Door, and gives them directions to the tower. Along the way, the First Reader explains that the Barn Door was condemned years ago when sages concluded it was no longer safe for occupancy. Bookwyrm knows nothing about the Barn Door's true nature, having never read {@i Kandlekeep Dekonstruktion} or entered the tower. He does, however, know the command word to bypass the {@spell arcane lock} spell on the tower's front door (\"jeopardy\"), which he shares with the party.",
+								"If the characters make the case that the Barn Door should be investigated at once, Bookwyrm listens to what they have to say, then puts them in charge of the investigation, escorts them through the Emerald Door, and gives them directions to the tower. Along the way, the First Reader explains that the Barn Door was condemned years ago when sages concluded it was no longer safe for occupancy. Bookwyrm knows nothing about the Barn Door's true nature, having never read {@i Kandlekeep Dekonstruktion} or entered the tower. He does, however, know the command word to bypass the {@spell arcane lock|MOD} spell on the tower's front door (\"jeopardy\"), which he shares with the party.",
 								"If asked about Stonky Noptopper, the First Reader knows that the rock gnome oversees the custodial staff assigned to clean and maintain the towers of the Inner Ward. Bookwyrm believes that Stonky would never do anything to endanger Candlekeep.",
 								{
 									"type": "entries",
@@ -16973,7 +16973,7 @@
 									"page": 127,
 									"id": "319",
 									"entries": [
-										"The tower's front door is sealed with an {@spell arcane lock} spell, the password for which is \"jeopardy.\" Stonky and his cultists know the password. The door can also be opened with a {@spell knock} spell or similar magic, or broken down with a successful {@dc 30} Strength ({@skill Athletics}) check.",
+										"The tower's front door is sealed with an {@spell arcane lock|MOD} spell, the password for which is \"jeopardy.\" Stonky and his cultists know the password. The door can also be opened with a {@spell knock|MOD} spell or similar magic, or broken down with a successful {@dc 30} Strength ({@skill Athletics}) check.",
 										{
 											"type": "insetReadaloud",
 											"id": "31a",
@@ -17064,7 +17064,7 @@
 									"page": 128,
 									"id": "322",
 									"entries": [
-										"This smaller tower is attached to the main tower's second level. The door to this area is sealed with an {@spell arcane lock} spell that only Stonky can bypass. The door can be opened with a {@spell knock} spell or similar magic, or broken down with a successful {@dc 30} Strength ({@skill Athletics}) check.",
+										"This smaller tower is attached to the main tower's second level. The door to this area is sealed with an {@spell arcane lock|MOD} spell that only Stonky can bypass. The door can be opened with a {@spell knock|MOD} spell or similar magic, or broken down with a successful {@dc 30} Strength ({@skill Athletics}) check.",
 										{
 											"type": "insetReadaloud",
 											"id": "323",
@@ -17096,8 +17096,8 @@
 											"id": "325",
 											"entries": [
 												"One or more of the other books described in this adventure anthology might be found here at your discretion, having been purloined by Stonky. The remaining books are mostly dull treatises with titles that tickled the gnome's fancy. The books are arranged by color rather than some more useful system, but characters who make a quick survey of the shelves discover three tomes that warrant further examination:",
-												"{@i Heroes' Feast: A Cookbook}. This richly illustrated book of recipes was written by a trio of culinary enthusiasts named Wyk Nenmael, Nojen Eptros, and Imrit Welachwe. Any creature that spends a short rest poring over the book's recipes gains a supernatural charm called the {@reward charm of the heroes' feast|CM}. This charm allows you to cast the {@spell heroes' feast} spell as an action, no components required. Once used, this charm goes away. See \"{@book Supernatural Gifts|DMG|7|Supernatural Gifts}\" in the {@book Dungeon Master's Guide|DMG} for more information on how charms work. The book teleports to a secret vault in Candlekeep after bestowing its charm on a creature.",
-												"{@i Stonky Noptopper's Spells o' Plenty}. Stonky's fat little spellbook contains the following wizard spells: {@spell alarm}, {@spell animate objects}, {@spell arcane lock}, {@spell banishment}, {@spell chain lightning}, {@spell clairvoyance}, {@spell detect magic}, {@spell dispel magic}, {@spell fabricate}, {@spell fireball}, {@spell flesh to stone}, {@spell fly}, {@spell globe of invulnerability}, {@spell glyph of warding}, {@spell grease}, {@spell knock}, {@spell legend lore}, {@spell levitate}, {@spell locate creature}, {@spell locate object}, {@spell mage armor}, {@spell planar binding}, {@spell polymorph}, {@spell programmed illusion}, {@spell protection from evil and good}, {@spell scrying}, {@spell see invisibility}, {@spell sending}, {@spell shield}, {@spell telekinesis}, and {@spell true seeing}.",
+												"{@i Heroes' Feast: A Cookbook}. This richly illustrated book of recipes was written by a trio of culinary enthusiasts named Wyk Nenmael, Nojen Eptros, and Imrit Welachwe. Any creature that spends a short rest poring over the book's recipes gains a supernatural charm called the {@reward charm of the heroes' feast|CM}. This charm allows you to cast the {@spell heroes' feast|MOD} spell as an action, no components required. Once used, this charm goes away. See \"{@book Supernatural Gifts|DMG|7|Supernatural Gifts}\" in the {@book Dungeon Master's Guide|DMG} for more information on how charms work. The book teleports to a secret vault in Candlekeep after bestowing its charm on a creature.",
+												"{@i Stonky Noptopper's Spells o' Plenty}. Stonky's fat little spellbook contains the following wizard spells: {@spell alarm}, {@spell animate objects|MOD}, {@spell arcane lock|MOD}, {@spell banishment}, {@spell chain lightning}, {@spell clairvoyance|MOD}, {@spell detect magic|MOD}, {@spell dispel magic|MOD}, {@spell fabricate}, {@spell fireball|MOD}, {@spell flesh to stone}, {@spell fly}, {@spell globe of invulnerability}, {@spell glyph of warding|MOD}, {@spell grease}, {@spell knock|MOD}, {@spell legend lore|MOD}, {@spell levitate|MOD}, {@spell locate creature|MOD}, {@spell locate object}, {@spell mage armor}, {@spell planar binding|MOD}, {@spell polymorph|MOD}, {@spell programmed illusion|MOD}, {@spell protection from extraplanar beings|MOD}, {@spell scrying|MOD}, {@spell see invisibility}, {@spell sending|MOD}, {@spell shield}, {@spell telekinesis}, and {@spell true seeing|MOD}.",
 												"{@i Trobriand's Machinations, Vol. X}. This hefty tome, written by the mad wizard Trobriand of Undermountain, describes the processes by which he creates animated metal constructs. The book is filled with the wizard's ravings and drawings of his contraptions. Characters who compare those drawings with Stonky's skitterwidgets can tell where the gnome got the inspiration for his mechanical creations."
 											]
 										},
@@ -17137,7 +17137,7 @@
 											"page": 129,
 											"id": "329",
 											"entries": [
-												"Stonky has placed a {@spell glyph of warding} spell on the red ruby atop the lever. Any character who inspects the lever and succeeds on a {@dc 16} Intelligence ({@skill Investigation}) check spots the tiny, nearly invisible glyph. If any creature other than Stonky moves the lever, the glyph activates to fill the room with magical lightning. Each creature in the room must succeed on a {@dc 16} Dexterity saving throw, taking 36 ({@dice 8d8}) lightning damage on a failed save, or half as much damage on a successful one. The glyph disappears once the spell is triggered, rendering the lever safe to use.",
+												"Stonky has placed a {@spell glyph of warding|MOD} spell on the red ruby atop the lever. Any character who inspects the lever and succeeds on a {@dc 16} Intelligence ({@skill Investigation}) check spots the tiny, nearly invisible glyph. If any creature other than Stonky moves the lever, the glyph activates to fill the room with magical lightning. Each creature in the room must succeed on a {@dc 16} Dexterity saving throw, taking 36 ({@dice 8d8}) lightning damage on a failed save, or half as much damage on a successful one. The glyph disappears once the spell is triggered, rendering the lever safe to use.",
 												"The lever can be moved to fit into one of three slots, which are labeled Coop, Shed, and Stable, all in Common. The lever is currently in the notch labeled Stable. When the countdown timer in {@area area U7|34b|x} reaches zero, the rocket reacts according to the lever's position:",
 												{
 													"type": "list",
@@ -17877,7 +17877,7 @@
 												"Beyond the double door is a dark, twenty-foot-wide hallway with three iron doors leading off it: two on the right side of the hall and one on the left."
 											]
 										},
-										"Stonky has reprogrammed the illusion magic that protects this hallway, which functions similarly to a {@spell programmed illusion} spell. The magic triggers when any creature except a member of the Livestock enters through the double door, creating the illusion of a giant silverfish at the east end of the hall, beyond the range of most characters' {@sense darkvision}. As one or more characters enter the hall, the monster scuttles toward them threateningly:",
+										"Stonky has reprogrammed the illusion magic that protects this hallway, which functions similarly to a {@spell programmed illusion|MOD} spell. The magic triggers when any creature except a member of the Livestock enters through the double door, creating the illusion of a giant silverfish at the east end of the hall, beyond the range of most characters' {@sense darkvision}. As one or more characters enter the hall, the monster scuttles toward them threateningly:",
 										{
 											"type": "insetReadaloud",
 											"id": "339",
@@ -18044,7 +18044,7 @@
 									"page": 133,
 									"id": "34b",
 									"entries": [
-										"The door to this room is sealed by an {@spell arcane lock} spell that members of the Livestock can bypass. The door can be opened with a {@spell knock} spell or similar magic, or broken down with a successful {@dc 30} Strength ({@skill Athletics}) check.",
+										"The door to this room is sealed by an {@spell arcane lock|MOD} spell that members of the Livestock can bypass. The door can be opened with a {@spell knock|MOD} spell or similar magic, or broken down with a successful {@dc 30} Strength ({@skill Athletics}) check.",
 										{
 											"type": "insetReadaloud",
 											"id": "34c",
@@ -18072,7 +18072,7 @@
 											"id": "34e",
 											"entries": [
 												"The blinking red button indicates that the Barn Door is on a countdown to launch. If the timer on the console reaches zero, the tower blasts off. Pushing the button has no effect while the countdown is in progress. If the characters delay the launch by using the lever in area B4, the countdown timer pauses. If the launch is aborted, the timer resets and the red button stops blinking.",
-												"The wire-frame windows mounted above the console are magic projection screens that act as security cameras, showing the interior of the tower (areas {@area B1|319|x}, {@area B2|320|x}, {@area B3|322|x}, and {@area B4|327|x}, respectively). Stonky has been too busy searching for his ring to pay any attention to them. Casting a {@spell dispel magic} spell on the console causes these projected images to vanish, as does destroying the console.",
+												"The wire-frame windows mounted above the console are magic projection screens that act as security cameras, showing the interior of the tower (areas {@area B1|319|x}, {@area B2|320|x}, {@area B3|322|x}, and {@area B4|327|x}, respectively). Stonky has been too busy searching for his ring to pay any attention to them. Casting a {@spell dispel magic|MOD} spell on the console causes these projected images to vanish, as does destroying the console.",
 												"The console is a Large object with AC 19, 27 hit points, and immunity to poison and psychic damage. Destroying the console doesn't stop a launch in progress."
 											]
 										},
@@ -18082,7 +18082,7 @@
 											"page": 133,
 											"id": "34f",
 											"entries": [
-												"The iron safe is empty. It sports a combination lock with a dial that displays tiny images of farm animals in place of numerals\u2014bull, cat, cow, dog, donkey, falcon, goat, hen, horse, llama, ox, pig, pigeon, rabbit, rooster, sheep, and turtle. Only Stonky knows the safe's combination: pig, goat, llama, hen, rooster. The safe's door locks automatically when it closes and can't be opened from the inside except by a {@spell knock} spell or similar magic. A character outside the safe can spend 1 minute trying to find the combination with a successful {@dc 25} Dexterity ({@skill Perception}) check. Thieves' tools are of no benefit in opening the combination lock, since its mechanisms are inaccessible; what's needed here is a delicate touch and a keen ear.",
+												"The iron safe is empty. It sports a combination lock with a dial that displays tiny images of farm animals in place of numerals\u2014bull, cat, cow, dog, donkey, falcon, goat, hen, horse, llama, ox, pig, pigeon, rabbit, rooster, sheep, and turtle. Only Stonky knows the safe's combination: pig, goat, llama, hen, rooster. The safe's door locks automatically when it closes and can't be opened from the inside except by a {@spell knock|MOD} spell or similar magic. A character outside the safe can spend 1 minute trying to find the combination with a successful {@dc 25} Dexterity ({@skill Perception}) check. Thieves' tools are of no benefit in opening the combination lock, since its mechanisms are inaccessible; what's needed here is a delicate touch and a keen ear.",
 												"See the \"{@book Variant: Skills with Different Abilities|PHB|7|Variant: Skills with Different Abilities}\" section in the {@book Player's Handbook|PHB} for guidance on how one makes a Dexterity ({@skill Perception}) check."
 											]
 										},
@@ -18139,7 +18139,7 @@
 								"The characters can use the lever in {@area area B4|327|x} to abort or delay the launch. If they fail to do that, you must determine when the launch occurs based on your estimation of how much time has elapsed since the earthquake. If the characters take a short rest or otherwise waste time, the Barn Door launches at the end of the 60-minute countdown. When that happens, the entire tower flies into the sky, soaring along its preset trajectory. It leaves behind a cloud of smoke large enough to engulf the entire Inner Ward of Candlekeep (treat the area as heavily obscured for 1 minute). Any creature in {@area area U1|32e|x} or {@area area U2|331|x} takes 132 ({@dice 24d10}) fire damage from the rocket engines as the tower lifts off.",
 								"Any creatures clinging to the outside of the tower when it launches are shaken off, while those inside are borne upward at phenomenal speed. Creatures in the tower that are not tied down when it launches are thrown about, taking 10 ({@dice 3d6}) bludgeoning damage and falling {@condition prone} at the start of each of their turns until they find some way to secure themselves.",
 								"If the Barn Door's trajectory is altered enough to prevent it from reaching outer space, it crashes and explodes in a remote location of your choosing, dealing 88 ({@dice 16d10}) bludgeoning damage plus 56 ({@dice 16d6}) fire damage to each creature aboard. If it reaches space, the tower begins to orbit the planet, as magical wards kick in to provide occupants with artificial gravity and a continuous supply of air and heat.",
-								"If the characters were inside the Barn Door for the launch and have come along for the ride, you can decide what measures might allow them to return to the world, from reprogramming the tower's controls and the rocket engines, to having a {@item spell scroll} of {@spell teleportation circle} found amid Stonky's books. If Stonky and his cultists take off alone, the tower's supply of rations keeps them fed for a year, after which they turn to cannibalism."
+								"If the characters were inside the Barn Door for the launch and have come along for the ride, you can decide what measures might allow them to return to the world, from reprogramming the tower's controls and the rocket engines, to having a {@item spell scroll} of {@spell teleportation circle|MOD} found amid Stonky's books. If Stonky and his cultists take off alone, the tower's supply of rations keeps them fed for a year, after which they turn to cannibalism."
 							]
 						},
 						{
@@ -18333,7 +18333,7 @@
 					"id": "363",
 					"entries": [
 						"Gazre-Azam has been trapped in the book for many years. When the book is opened, it releases small, wispy clouds that form into the shape of Gazre-Azam's head. The {@creature djinni} speaks to any character willing to listen and asks for their aid.",
-						"Gazre-Azam was summoned by {@creature Zikran|CM}, a water genasi wizard, and bound to the book. {@creature Zikran|CM} wanted the djinni to teach him how to make elemental devices, with the ultimate goal of building a floating castle fortress. For some time, the djinni served the wizard. Hoping to earn his freedom, Gazre-Azam shared much of his knowledge, but the wizard would not release him. When Gazre-Azam changed tactics and became less helpful, {@creature Zikran|CM} cast a complicated and near-permanent spell to keep Gazre-Azam from escaping. The djinni reveals that the only way to free him is for {@creature Zikran|CM} to end the enchantment willingly or for {@creature Zikran|CM} to be killed. Repeatedly and desperately, yet still with a noble manner, Gazre-Azam asks for the characters' aid. In exchange, he offers the characters one free casting of a {@spell wish} spell.",
+						"Gazre-Azam was summoned by {@creature Zikran|CM}, a water genasi wizard, and bound to the book. {@creature Zikran|CM} wanted the djinni to teach him how to make elemental devices, with the ultimate goal of building a floating castle fortress. For some time, the djinni served the wizard. Hoping to earn his freedom, Gazre-Azam shared much of his knowledge, but the wizard would not release him. When Gazre-Azam changed tactics and became less helpful, {@creature Zikran|CM} cast a complicated and near-permanent spell to keep Gazre-Azam from escaping. The djinni reveals that the only way to free him is for {@creature Zikran|CM} to end the enchantment willingly or for {@creature Zikran|CM} to be killed. Repeatedly and desperately, yet still with a noble manner, Gazre-Azam asks for the characters' aid. In exchange, he offers the characters one free casting of a {@spell wish|MOD} spell.",
 						"If the characters agree to Gazre-Azam's request, he asks that they take him along. While bound to the book, Gazre-Azam can't use his magical abilities, but he can speak freely to the party and provide valuable information. Once members of the Avowed learn that a creature is trapped in the tome, they will allow the characters to leave Candlekeep with it, on the condition that the book is returned to them once the djinni is freed. (The Avowed are in no rush to get the book back.)",
 						{
 							"type": "entries",
@@ -20623,7 +20623,7 @@
 											]
 										},
 										"Genasi have strong ties to the Inner Planes and the blood of genies flowing through their veins. Like the marids of the Elemental Plane of Water, {@creature Zikran|CM} is turbulent and unpredictable.",
-										"{@creature Zikran|CM} was alerted to the characters' presence when they fought the elementals and mephits on the stairs. Now ready for action, he has cast {@spell mage armor}, {@spell stoneskin}, and {@spell mind blank} on himself. He carries a handheld magic device that controls the elemental cannon. This device, shown in the accompanying illustration, looks like a metal rod with a tip shaped like a bird's head. The {@creature air elemental} and the {@creature water elemental} obey {@creature Zikran|CM}'s orders.",
+										"{@creature Zikran|CM} was alerted to the characters' presence when they fought the elementals and mephits on the stairs. Now ready for action, he has cast {@spell mage armor}, {@spell stoneskin|MOD}, and {@spell mind blank} on himself. He carries a handheld magic device that controls the elemental cannon. This device, shown in the accompanying illustration, looks like a metal rod with a tip shaped like a bird's head. The {@creature air elemental} and the {@creature water elemental} obey {@creature Zikran|CM}'s orders.",
 										"Given a chance, {@creature Zikran|CM} brags about his plans to restore the cloud giants' keep to its original glory, turning it into a flying fortress that he can ride into battle. If a character is carrying {@i Zikran's Zephyrean Tome} openly, {@creature Zikran|CM} offers the characters a chance to surrender and give up the book in exchange for their lives. If the party refuses this offer or if {@creature Zikran|CM} is unaware that the characters have the book, the genasi archmage and his elementals attack.",
 										{
 											"type": "entries",
@@ -20676,8 +20676,8 @@
 					"page": 146,
 					"id": "39a",
 					"entries": [
-						"Once freed, Gazre-Azam offers to cast a {@spell wish} spell on the characters' behalf. Unless he was treated terribly by the characters, he is unlikely to twist the wording of the party's wish. If he wasn't brought along, he teleports to the party now that he has free access to all his abilities.",
-						"If the party brought the {@creature djinni} along and treated him well, he suggests an alternative to the {@spell wish} spell: Gazre-Azam can imbue {@i Zikran's Zephyrean Tome} with the properties of a {@item censer of controlling air elementals}, except it summons only Gazre-Azam. Altering the book in this way deprives Gazre-Azam of the ability to cast a {@spell wish} spell for one year. The characters must weigh their decision against any promise they made to return {@i Zikran's Zephyrean Tome} to Candlekeep."
+						"Once freed, Gazre-Azam offers to cast a {@spell wish|MOD} spell on the characters' behalf. Unless he was treated terribly by the characters, he is unlikely to twist the wording of the party's wish. If he wasn't brought along, he teleports to the party now that he has free access to all his abilities.",
+						"If the party brought the {@creature djinni} along and treated him well, he suggests an alternative to the {@spell wish|MOD} spell: Gazre-Azam can imbue {@i Zikran's Zephyrean Tome} with the properties of a {@item censer of controlling air elementals}, except it summons only Gazre-Azam. Altering the book in this way deprives Gazre-Azam of the ability to cast a {@spell wish|MOD} spell for one year. The characters must weigh their decision against any promise they made to return {@i Zikran's Zephyrean Tome} to Candlekeep."
 					]
 				}
 			]
@@ -20830,7 +20830,7 @@
 							"page": 149,
 							"id": "3a8",
 							"entries": [
-								"To populate the demiplane without endangering any innocents, the Harpers created constructs out of wooden mannequins to act as villagers (see the accompanying stat block). Magic makes them look like flesh-and-blood people, and the constructs conduct themselves as convincingly real humanoids who are simply living their lives in Wisteria Vale. {@spell Detect magic} spells do not reveal their true nature, as each construct is shielded by a spell that makes it seem nonmagical.",
+								"To populate the demiplane without endangering any innocents, the Harpers created constructs out of wooden mannequins to act as villagers (see the accompanying stat block). Magic makes them look like flesh-and-blood people, and the constructs conduct themselves as convincingly real humanoids who are simply living their lives in Wisteria Vale. {@spell Detect magic|MOD} spells do not reveal their true nature, as each construct is shielded by a spell that makes it seem nonmagical.",
 								"Though these constructed villagers can physically interact with the environment around them and hold lengthy conversations, a few clues to their true nature exist. A character who observes one or more of the commoners closely and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check notices a faint clicking sound whenever a villager touches a hard surface. The villagers are also cold to the touch, which can be ascertained only through physical contact. A character who succeeds on a {@dc 15} Wisdom ({@skill Insight}) check notices that if the villagers are asked about anything outside Wisteria Vale or their individual talents, they quickly change subjects to small talk about the weather or gossip, and always in Common regardless of their apparent origin.",
 								"Constructed commoners don't bleed or feel pain like flesh-and-blood humanoids. If a villager's hit points drop to 0, its true form is revealed: that of a lifeless wooden mannequin. Overnight, the mannequin disappears, and a replacement villager is generated by the demiplane to take over the \"slain\" villager's place and role in the village a few days later. If the mannequin is disintegrated or reduced to ashes, it is not replaced and the population of the village permanently decreases by one.",
 								{
@@ -21419,7 +21419,7 @@
 											"page": 152,
 											"id": "3b5",
 											"entries": [
-												"Renekor the {@creature beholder} has imprisoned {@creature Arrant Quill|CM} in a magic painting. Furthermore, the beholder has used its reality-altering dreams to create a twin of Quill that feels real to the touch. A {@spell detect magic} spell reveals an aura of illusion magic around the fake Quill, which otherwise looks and behaves exactly like the real Quill. The fake Quill can't do anything except move and talk, and it is dispelled if it takes damage from a spell or a magic weapon. No other magic or damage affects it."
+												"Renekor the {@creature beholder} has imprisoned {@creature Arrant Quill|CM} in a magic painting. Furthermore, the beholder has used its reality-altering dreams to create a twin of Quill that feels real to the touch. A {@spell detect magic|MOD} spell reveals an aura of illusion magic around the fake Quill, which otherwise looks and behaves exactly like the real Quill. The fake Quill can't do anything except move and talk, and it is dispelled if it takes damage from a spell or a magic weapon. No other magic or damage affects it."
 											]
 										}
 									]
@@ -22292,7 +22292,7 @@
 							"id": "3de",
 							"entries": [
 								"At first glance, this book of moderate thickness appears to be one of the many insignificant tomes that fill the shelves of the Great Library. Upon closer inspection, this volume reveals itself to be of exceptional quality. Except for minor damage to the corners, its olive-green covers are in perfect condition. Sewn into the binding with silk threads are sacred texts and medical illustrations. Text is recorded on paper pages, and illustrations are drawn on silk sheets. The paper pages appear to have aged, but the silk illustrations have stood the test of time, appearing as they did when the original artist first laid a brush upon the pages.",
-								"Composed in the language of the lands to the east of Faerûn, the text of {@i The Book of Inner Alchemy} is written in columns that are read from top to bottom, right to left. The {@spell comprehend languages} spell can be used to understand the text. Alternatively, many of the Avowed can translate the text for a small fee (no more than 100 gp). The Avowed will not make copies of the book because it contains dangerous knowledge."
+								"Composed in the language of the lands to the east of Faerûn, the text of {@i The Book of Inner Alchemy} is written in columns that are read from top to bottom, right to left. The {@spell comprehend languages|MOD} spell can be used to understand the text. Alternatively, many of the Avowed can translate the text for a small fee (no more than 100 gp). The Avowed will not make copies of the book because it contains dangerous knowledge."
 							]
 						},
 						{
@@ -22583,7 +22583,7 @@
 								},
 								"Two {@creature Black Pudding||black puddings} reside within the hollow, petrified tree. {@creature Bak Mei|CM} uses these oozes to dispose of initiates who can't handle the rigors of training, spies who meddle in his affairs, and lost travelers who accidentally discover his temple.",
 								"The white-robed figures are two {@creature Immortal Lotus Monk|CM|Immortal Lotus monks} (see their stat block {@area later in the adventure|40f|x}). Their wheelbarrow contains four bodies\u2014the remains of two adult humans (monks) who were killed in training exercises, and the remains of two forest gnomes who were caught stealing from the temple's garden. If the characters do nothing but watch, the monks dump the bodies within 5 feet of the tree trunk. As the bodies tumble out of the wheelbarrow, the puddings seep out of the tree and begin consuming the remains. Each black pudding can devour one gnome corpse in 2 rounds or one human corpse in 4 rounds. The puddings ignore creatures that leave them alone.",
-								"The monks don't stick around to watch the puddings' feast; they guide the wheelbarrow back to the temple, about 500 yards east of the dump site. If the characters make their presence known, the monks abandon the wheelbarrow and take cover behind trees, hoping to draw the characters into melee range. Perhaps foolishly, they stay and fight\u2014eager to put their new training to the test. If they are captured, the monks remain tight-lipped and won't divulge information willingly. A {@spell suggestion} spell or similar magic, however, can force them to share information about the temple's location, configuration, defenses, and leaders.",
+								"The monks don't stick around to watch the puddings' feast; they guide the wheelbarrow back to the temple, about 500 yards east of the dump site. If the characters make their presence known, the monks abandon the wheelbarrow and take cover behind trees, hoping to draw the characters into melee range. Perhaps foolishly, they stay and fight\u2014eager to put their new training to the test. If they are captured, the monks remain tight-lipped and won't divulge information willingly. A {@spell suggestion|MOD} spell or similar magic, however, can force them to share information about the temple's location, configuration, defenses, and leaders.",
 								"No ability check is needed to follow the monks' tracks back the way they came, since the wheelbarrow leaves a deep furrow in the earth. Characters who follow these tracks arrive at {@area area L1|402|x}.",
 								{
 									"type": "entries",
@@ -23482,7 +23482,7 @@
 					"id": "42f",
 					"entries": [
 						"A'lai Aivenmore asks the characters to travel to the city of Tashluta in Tashalar, find Mayastan Sadaar at the House of the All-Seeing Orb, and bring her back. The First Reader has no proof that Mayastan is in danger, but the implications of her name appearing in {@i The Canopic Being} are alarming. A'lai expects that the characters have their own reasons to investigate, having seen their names in the book. If they need further incentive, she offers the party 5,000 gp or the future services of Candlekeep to undertake the mission.",
-						"Mages at Candlekeep can set up the characters' journey by casting the {@spell teleportation circle} spell to reach a permanent teleportation circle at the House of the All-Seeing Orb. This is the same destination to which Mayastan Sadaar traveled the previous day.",
+						"Mages at Candlekeep can set up the characters' journey by casting the {@spell teleportation circle|MOD} spell to reach a permanent teleportation circle at the House of the All-Seeing Orb. This is the same destination to which Mayastan Sadaar traveled the previous day.",
 						{
 							"type": "image",
 							"href": {
@@ -23589,7 +23589,7 @@
 							"page": 174,
 							"id": "438",
 							"entries": [
-								"If a creature dies after one of its vital organs is replaced by Valin's organs, it can be returned to life by a {@spell wish} spell or in one of the ways described below.",
+								"If a creature dies after one of its vital organs is replaced by Valin's organs, it can be returned to life by a {@spell wish|MOD} spell or in one of the ways described below.",
 								{
 									"type": "entries",
 									"name": "Rite of Reclamation",
@@ -23605,7 +23605,7 @@
 									"page": 174,
 									"id": "43a",
 									"entries": [
-										"A more direct restoration can be undertaken if the creature imbued with one of Valin's organs has been killed and the characters have access to the creature's original organ. Removing Valin's organ from the creature's body reveals it to be shriveled, glassy, and pulsing with unnatural life. If the creature's original organ is replaced within 1 hour of its death at the same time Valin's organ is destroyed, the creature returns to life immediately as if targeted by a {@spell resurrection} spell. A character who removes one of Valin's organs from a dead host creature and succeeds on a {@dc 17} Wisdom ({@skill Medicine}) check intuits how this process works."
+										"A more direct restoration can be undertaken if the creature imbued with one of Valin's organs has been killed and the characters have access to the creature's original organ. Removing Valin's organ from the creature's body reveals it to be shriveled, glassy, and pulsing with unnatural life. If the creature's original organ is replaced within 1 hour of its death at the same time Valin's organ is destroyed, the creature returns to life immediately as if targeted by a {@spell resurrection|MOD} spell. A character who removes one of Valin's organs from a dead host creature and succeeds on a {@dc 17} Wisdom ({@skill Medicine}) check intuits how this process works."
 									]
 								}
 							]
@@ -24278,7 +24278,7 @@
 											"page": 177,
 											"id": "444",
 											"entries": [
-												"This magic cupboard radiates an aura of conjuration to a {@spell detect magic} spell. It generates food and drink for Alessia and any visitors to the tomb. It currently contains empty glass flasks, half a loaf of bread, and three peaches.",
+												"This magic cupboard radiates an aura of conjuration to a {@spell detect magic|MOD} spell. It generates food and drink for Alessia and any visitors to the tomb. It currently contains empty glass flasks, half a loaf of bread, and three peaches.",
 												"If the cabinet door is closed, a bell rings. When the door is reopened, the previous contents are gone and the cabinet's shelves are filled with foodstuffs\u2014fresh bread, dried meat, flasks of clear water, fruit, sweet cakes, and more. Once used, this property of the cabinet cannot be used again for 24 hours."
 											]
 										},
@@ -24432,7 +24432,7 @@
 									"page": 178,
 									"id": "454",
 									"entries": [
-										"This chamber was once used to conduct scrying training and rituals, but it has been desecrated by Valin's corruption, as can be confirmed by a {@spell detect evil and good} spell or similar magic.",
+										"This chamber was once used to conduct scrying training and rituals, but it has been desecrated by Valin's corruption, as can be confirmed by a {@spell detect extraplanar beings|MOD} spell or similar magic.",
 										{
 											"type": "insetReadaloud",
 											"id": "455",
@@ -24570,7 +24570,7 @@
 													]
 												},
 												"Valin placed her sarcophagus at the bottom of the pit not for security, but as a deadly trap. The sarcophagus is presently empty. Valin returns to it only if she is slain and re-forms, and uses the {@spell dimension door} spell to leave it afterward.",
-												"The sarcophagus radiates auras of abjuration and evocation magic to a {@spell detect magic} spell. Its first ward triggers when any creature that is not a construct or an undead moves within 20 feet of it, filling the area of the well to a height of 30 feet above the floor with a noxious gray fog equivalent to the effect of a {@spell stinking cloud} spell. The vapors vanish after 1 minute, and this ward resets after 1 hour.",
+												"The sarcophagus radiates auras of abjuration and evocation magic to a {@spell detect magic|MOD} spell. Its first ward triggers when any creature that is not a construct or an undead moves within 20 feet of it, filling the area of the well to a height of 30 feet above the floor with a noxious gray fog equivalent to the effect of a {@spell stinking cloud} spell. The vapors vanish after 1 minute, and this ward resets after 1 hour.",
 												"The sarcophagus's lid weighs 550 pounds. When opened, the sarcophagus vents a blast of stale air and triggers its second magical warding. Each creature within 5 feet of the sarcophagus that is not a construct or an undead must make a {@dc 17} Charisma saving throw, taking 27 ({@dice 6d8}) necrotic damage on a failed save, or half as much damage on a successful one. This ward resets when the lid of the sarcophagus is closed again."
 											]
 										},
@@ -24688,7 +24688,7 @@
 														{
 															"type": "list",
 															"items": [
-																"She has the {@spell clairvoyance}, {@spell dimension door}, and {@spell scrying} spells prepared instead of {@spell animate dead}, {@spell guardian of faith}, and {@spell insect plague}.",
+																"She has the {@spell clairvoyance|MOD}, {@spell dimension door}, and {@spell scrying|MOD} spells prepared instead of {@spell animate dead}, {@spell guardian of faith}, and {@spell insect plague}.",
 																"While her heart remains in Alessia's body, Valin's Rejuvenation trait causes her to re-form inside the sarcophagus in {@area area T6|45a|x}.",
 																"Valin can use her lair actions in any area of the tomb."
 															]
@@ -24785,7 +24785,7 @@
 									"page": 182,
 									"id": "474",
 									"entries": [
-										"The door to this room is locked and can be opened with the key in Valin's possession (see area T9). A {@spell glyph of warding} cast on the door triggers if the door is opened any other way. A character who searches the door for traps spots the tiny glyph with a successful {@dc 17} Intelligence ({@skill Investigation}) check. When triggered, the glyph erupts with magical energy in a 20-foot-radius sphere centered on it. The sphere spreads around corners. Each creature in the area must make a {@dc 17} Dexterity saving throw, taking (31) {@dice 7d8} thunder damage on a failed save, or half as much damage on a successful one.",
+										"The door to this room is locked and can be opened with the key in Valin's possession (see area T9). A {@spell glyph of warding|MOD} cast on the door triggers if the door is opened any other way. A character who searches the door for traps spots the tiny glyph with a successful {@dc 17} Intelligence ({@skill Investigation}) check. When triggered, the glyph erupts with magical energy in a 20-foot-radius sphere centered on it. The sphere spreads around corners. Each creature in the area must make a {@dc 17} Dexterity saving throw, taking (31) {@dice 7d8} thunder damage on a failed save, or half as much damage on a successful one.",
 										{
 											"type": "insetReadaloud",
 											"id": "475",
@@ -24799,7 +24799,7 @@
 											"page": 182,
 											"id": "476",
 											"entries": [
-												"Though most of the crystals piled in the corner are of no value, a 10-minute search of the pile yields ten fine gemstones worth 500 gp each. One of these crystals radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic} spell. If this crystal is crushed (destroying it), its powdered remains magically coalesce into a {@item ring of spell storing} that holds the spells {@spell bless} and {@spell revivify}.",
+												"Though most of the crystals piled in the corner are of no value, a 10-minute search of the pile yields ten fine gemstones worth 500 gp each. One of these crystals radiates an aura of transmutation magic under the scrutiny of a {@spell detect magic|MOD} spell. If this crystal is crushed (destroying it), its powdered remains magically coalesce into a {@item ring of spell storing} that holds the spells {@spell bless} and {@spell revivify|MOD}.",
 												"The objects hovering in the middle of the room cease to float as soon as they are grasped. The blue rhomboid is an {@item Ioun Stone, Awareness||Ioun stone (awareness)}. The crystal staff is a {@item staff of fate|CM}, and the embossed steel helm is a {@item watchful helm|CM} (see the \"{@area New Magic Items|47a|x}\" section for descriptions of these two items)."
 											]
 										}
@@ -24826,7 +24826,7 @@
 											"id": "479",
 											"entries": [
 												"The images that begin to flow and ebb along the spherical wall of the chamber are random at first\u2014creatures and places unfamiliar to the characters. But any creature that remains in this area for 1 minute feels their mind open up as the room establishes a connection with them.",
-												"As an action, a character can use the room to replay up to 10 minutes of any past event they are aware of, whether personal or historical. The event plays back in perfect detail along the wall of the chamber for all to see and hear. When the vision ends, the character must make a {@dc 20} Intelligence saving throw. On a failed save, the character gains the following flaw, which lasts until removed with a {@spell greater restoration} spell or similar magic: \"I obsess about the past, and I'm constantly trying to go back to undo my mistakes.\""
+												"As an action, a character can use the room to replay up to 10 minutes of any past event they are aware of, whether personal or historical. The event plays back in perfect detail along the wall of the chamber for all to see and hear. When the vision ends, the character must make a {@dc 20} Intelligence saving throw. On a failed save, the character gains the following flaw, which lasts until removed with a {@spell greater restoration|MOD} spell or similar magic: \"I obsess about the past, and I'm constantly trying to go back to undo my mistakes.\""
 											]
 										}
 									]
@@ -24864,7 +24864,7 @@
 							"page": 183,
 							"id": "47f",
 							"entries": [
-								"{@creature Valin Sarnaster|CM|Valin} is permanently destroyed only if the characters reduce her to 0 hit points and also destroy her heart before she re-forms. Once Valin is destroyed, the priests of the House of the All-Seeing Orb can convert the tomb back into the temple it once was. If the characters can't find Valin's heart, spells such as {@spell commune} or {@spell divination} can lead them to the truth about Alessia Baseer."
+								"{@creature Valin Sarnaster|CM|Valin} is permanently destroyed only if the characters reduce her to 0 hit points and also destroy her heart before she re-forms. Once Valin is destroyed, the priests of the House of the All-Seeing Orb can convert the tomb back into the temple it once was. If the characters can't find Valin's heart, spells such as {@spell commune} or {@spell divination|MOD} can lead them to the truth about Alessia Baseer."
 							]
 						},
 						{
@@ -24883,7 +24883,7 @@
 							"page": 183,
 							"id": "481",
 							"entries": [
-								"Word of Mayastan Sadaar's death hits the scholars of Candlekeep hard. At your discretion, the characters can return the scholar's body to Candlekeep so that she can be returned to life (perhaps with the characters performing the rites). Alternatively, you might decide that the nature of Valin's ritual prevents Mayastan from being restored to life even with a {@spell resurrection} spell. The characters might thus be charged with a side quest to learn more about the ritual, with the knowledge they gain eventually allowing the sage to be resurrected."
+								"Word of Mayastan Sadaar's death hits the scholars of Candlekeep hard. At your discretion, the characters can return the scholar's body to Candlekeep so that she can be returned to life (perhaps with the characters performing the rites). Alternatively, you might decide that the nature of Valin's ritual prevents Mayastan from being restored to life even with a {@spell resurrection|MOD} spell. The characters might thus be charged with a side quest to learn more about the ritual, with the knowledge they gain eventually allowing the sage to be resurrected."
 							]
 						},
 						{
@@ -24943,7 +24943,7 @@
 							"id": "485",
 							"entries": [
 								"{@i The Scrivener's Tale} is bound in soft brown leather, its title embossed on the book's cover and spine. It is seven inches tall and five inches wide. Its pages appear to be ancient, delicate parchment, but any attempt to damage the book fails, confirming that it is indestructible.",
-								"The writing, in Sylvan, on each of the book's seventy-two pages is in a fine, spidery hand, using black ink flecked with silver. A {@spell detect magic} spell reveals that the book gives off auras of illusion and transmutation magic, but an {@spell identify} spell does not reveal the magical mark it bestows."
+								"The writing, in Sylvan, on each of the book's seventy-two pages is in a fine, spidery hand, using black ink flecked with silver. A {@spell detect magic|MOD} spell reveals that the book gives off auras of illusion and transmutation magic, but an {@spell identify|MOD} spell does not reveal the magical mark it bestows."
 							]
 						},
 						{
@@ -24965,11 +24965,11 @@
 					"page": 185,
 					"id": "487",
 					"entries": [
-						"Machil Rillyn ordered {@i The Scrivener's Tale} hidden away by the scholars of Candlekeep because he understood the potency of its magic, having borne the scrivener's mark until he paid to have a {@spell wish} spell cast to end its effect on him.",
+						"Machil Rillyn ordered {@i The Scrivener's Tale} hidden away by the scholars of Candlekeep because he understood the potency of its magic, having borne the scrivener's mark until he paid to have a {@spell wish|MOD} spell cast to end its effect on him.",
 						"When a character reads even a small part of {@i The Scrivener's Tale} for the first time, all the characters feel the magic of the book wash over them. After finishing a short or long rest, each character discovers that 20 percent of their skin is covered in writing that matches portions of {@i The Scrivener's Tale}. The text starts at the character's fingertips and winds around one arm to the shoulder, chest, and back. The lettering in the Elvish script is tiny but precise and legible. Each character also gains the level 1 benefit and drawback of the mark, as noted in the Scrivener's Mark Effects table. Any character marked in this way must make a {@dc 20} Charisma saving throw every third dawn thereafter. On a failed save, the level of that character's mark increases by 1. Each additional level of the mark covers another 20 percent of the character's skin with writing until 80 percent of the character's body is covered; the character also gains a new benefit (up to level 4) and a new drawback, in addition to retaining the ones from lower levels. A character can choose to fail the saving throw, and a character instantly becomes aware of any new benefits and drawbacks.",
 						"This progression means that the adventure might end after 12 days as a character succumbs to the highest level of the mark's effect, assuming that character fails every saving throw.",
 						"You can adjust the progression of the mark as you see fit. If you want to run lengthy side adventures while the characters travel overland to Baldur's Gate, you might lower the DC of the Charisma saving throw or call for the save at longer intervals. Conversely, if the characters have access to enough magic that they're likely to finish the adventure quickly, the effects of the mark might increase by one level every day at dawn with no saving throw allowed.",
-						"The mark can't be removed from any character except by a {@spell wish} spell or by destroying the Princess of the Shadow Glass, either of which ends the mark on all the characters. If a character dies and returns to life, the scrivener's mark remains in place.",
+						"The mark can't be removed from any character except by a {@spell wish|MOD} spell or by destroying the Princess of the Shadow Glass, either of which ends the mark on all the characters. If a character dies and returns to life, the scrivener's mark remains in place.",
 						{
 							"type": "table",
 							"caption": "Scrivener's Mark Effects",
@@ -24988,7 +24988,7 @@
 								],
 								[
 									"2",
-									"Benefit: You can cast the {@spell message} cantrip at will, no components required. Drawback: Magic potions no longer affect you."
+									"Benefit: You can cast the {@spell message|MOD} cantrip at will, no components required. Drawback: Magic potions no longer affect you."
 								],
 								[
 									"3",
@@ -25014,7 +25014,7 @@
 								{
 									"type": "list",
 									"items": [
-										"Any character who has proficiency in the {@skill Arcana} skill and inspects the writing confirms that spells such as {@spell dispel magic}, {@spell greater restoration}, and {@spell remove curse} aren't powerful enough to remove it.",
+										"Any character who has proficiency in the {@skill Arcana} skill and inspects the writing confirms that spells such as {@spell dispel magic|MOD}, {@spell greater restoration|MOD}, and {@spell remove curse} aren't powerful enough to remove it.",
 										"With a successful {@dc 18} Intelligence ({@skill Arcana}) check, a character determines that the affliction is progressive but double-edged, granting benefits as well as negative effects. (The characters would be correct to assume that the drawbacks outweigh the benefits, but there's no way to know until the benefits and drawbacks are bestowed.)"
 									]
 								}
@@ -25035,14 +25035,14 @@
 									"page": 186,
 									"id": "48a",
 									"entries": [
-										"As they try to learn more about the affliction that has befallen them, the characters might use magic such as {@spell commune}, {@spell divination}, or {@spell legend lore} spells. The Princess of the Shadow Glass has the ability to misdirect such inquiries.",
+										"As they try to learn more about the affliction that has befallen them, the characters might use magic such as {@spell commune}, {@spell divination|MOD}, or {@spell legend lore|MOD} spells. The Princess of the Shadow Glass has the ability to misdirect such inquiries.",
 										{
 											"type": "entries",
 											"name": "The Scrivener's Tale",
 											"page": 186,
 											"id": "48b",
 											"entries": [
-												"Questions asked about the book with {@spell commune} or {@spell divination} spells yield only the information given earlier in the adventure. The {@spell legend lore} spell returns only the following response: \"The shackle that is the key, the prison built by a prisoner.\" That cryptic clue refers to the manner in which the book binds the Princess of the Shadow Glass, even as it allows her to magically mark the book's readers and others near and dear to them."
+												"Questions asked about the book with {@spell commune} or {@spell divination|MOD} spells yield only the information given earlier in the adventure. The {@spell legend lore|MOD} spell returns only the following response: \"The shackle that is the key, the prison built by a prisoner.\" That cryptic clue refers to the manner in which the book binds the Princess of the Shadow Glass, even as it allows her to magically mark the book's readers and others near and dear to them."
 											]
 										},
 										{
@@ -25051,8 +25051,8 @@
 											"page": 186,
 											"id": "48c",
 											"entries": [
-												"{@spell Commune} and {@spell divination} spells reveal nothing about the Princess of the Shadow Glass, who has magically hidden her history under other names. If the characters learn the names \"{@creature Nintra Siotta|CM}\" or \"Lady of Dread Omens\" later in the adventure and use those names in their inquiries, such magic returns the hoped-for results.",
-												"The {@spell legend lore} spell returns an especially cryptic result for the princess: \"Glass omens, dread crowns, three princesses, shadow lady, deathless is the seeker.\" The response alludes to each of {@creature Nintra Siotta|CM}'s known titles\u2014Princess of the Shadow Glass, Lady of Dread Omens, and Seeker of the Three Crowns."
+												"{@spell Commune} and {@spell divination|MOD} spells reveal nothing about the Princess of the Shadow Glass, who has magically hidden her history under other names. If the characters learn the names \"{@creature Nintra Siotta|CM}\" or \"Lady of Dread Omens\" later in the adventure and use those names in their inquiries, such magic returns the hoped-for results.",
+												"The {@spell legend lore|MOD} spell returns an especially cryptic result for the princess: \"Glass omens, dread crowns, three princesses, shadow lady, deathless is the seeker.\" The response alludes to each of {@creature Nintra Siotta|CM}'s known titles\u2014Princess of the Shadow Glass, Lady of Dread Omens, and Seeker of the Three Crowns."
 											]
 										},
 										{
@@ -25061,7 +25061,7 @@
 											"page": 186,
 											"id": "48d",
 											"entries": [
-												"When the characters learn the name of the ancient library beneath the fallen city of Delimbiyran, {@spell commune} and {@spell divination} return no information regarding the site, because it is warded against divination magic as a side effect of the scrivener's binding ritual. {@spell Legend lore} returns the following: \"Where once was a dream of kinship and valor, disparate kin under three crowns, wisdom was preserved in deep places. In that depth was a great deed done, the quill named, and the scrivener showed his cunning.\""
+												"When the characters learn the name of the ancient library beneath the fallen city of Delimbiyran, {@spell commune} and {@spell divination|MOD} return no information regarding the site, because it is warded against divination magic as a side effect of the scrivener's binding ritual. {@spell Legend lore|MOD} returns the following: \"Where once was a dream of kinship and valor, disparate kin under three crowns, wisdom was preserved in deep places. In that depth was a great deed done, the quill named, and the scrivener showed his cunning.\""
 											]
 										}
 									]
@@ -25074,7 +25074,7 @@
 									"entries": [
 										"Teles Ahvoste (a human {@creature archmage}) is Candlekeep's foremost expert on the subject of curses. Born and raised in the magocracy of Halruaa, Teles has always been comfortable around magic but also understands its inherent dangers.",
 										"If the characters are still seeking any of the information in the \"{@area Assessing the Mark|488|x}\" section, Ahvoste can provide it. Teles can also reveal that {@i The Scrivener's Tale} was brought to Candlekeep by Machil Rillyn, an adventurer from a noble family in Baldur's Gate. Teles doesn't know what became of Rillyn, but if the characters don't automatically think about traveling to Baldur's Gate to question the noble, Teles suggests they do so.",
-										"At your discretion, Teles might offer to stay in touch with the characters once they leave Candlekeep, providing support and answering their questions by way of {@spell sending} spells.",
+										"At your discretion, Teles might offer to stay in touch with the characters once they leave Candlekeep, providing support and answering their questions by way of {@spell sending|MOD} spells.",
 										{
 											"type": "entries",
 											"name": "Personality Trait",
@@ -25143,7 +25143,7 @@
 					"page": 187,
 					"id": "495",
 					"entries": [
-						"Whether the characters travel overland or teleport to Baldur's Gate, they come under attack by forces serving the Queen of Air and Darkness, who yearns to possess {@i The Scrivener's Tale} in order to control the Princess of the Shadow Glass. Because the Queen of Air and Darkness banished the princess, the ritual of the scrivener that bound the princess established a connection between the queen and the book, as well as between her and creatures marked by the book. That connection was lost when Machil Rillyn used a {@spell wish} spell to break the mark. When the characters became marked by the book, that connection activated once more. The Queen of Air and Darkness assumes the marked characters must have the book in their possession\u2014and she wants it back.",
+						"Whether the characters travel overland or teleport to Baldur's Gate, they come under attack by forces serving the Queen of Air and Darkness, who yearns to possess {@i The Scrivener's Tale} in order to control the Princess of the Shadow Glass. Because the Queen of Air and Darkness banished the princess, the ritual of the scrivener that bound the princess established a connection between the queen and the book, as well as between her and creatures marked by the book. That connection was lost when Machil Rillyn used a {@spell wish|MOD} spell to break the mark. When the characters became marked by the book, that connection activated once more. The Queen of Air and Darkness assumes the marked characters must have the book in their possession\u2014and she wants it back.",
 						{
 							"type": "entries",
 							"name": "Marked for Death",
@@ -25279,7 +25279,7 @@
 									"id": "4a2",
 									"entries": [
 										"Yvandre works to conceal her anger as she talks about how her uncle, Machil, squandered the Rillyn fortune. Instead of establishing a legacy and serving the needs of Baldur's Gate with the riches earned during his adventuring career, he continued his mercenary explorations, seeking glory and plunder across the Sword Coast. Machil found less glory over time, though, and even less wealth.",
-										"Yvandre knows that Machil discovered {@i The Scrivener's Tale} in a vault deep beneath the ruins of Delimbiyran. That capital city of the lost kingdom of the same name once stood near where the town of Daggerford is now. Yvandre knows also that her uncle suffered briefly from a magical malady that produced strange writing on his skin, and which he finally overcame only by spending the last of the family fortune on a {@spell wish} spell.",
+										"Yvandre knows that Machil discovered {@i The Scrivener's Tale} in a vault deep beneath the ruins of Delimbiyran. That capital city of the lost kingdom of the same name once stood near where the town of Daggerford is now. Yvandre knows also that her uncle suffered briefly from a magical malady that produced strange writing on his skin, and which he finally overcame only by spending the last of the family fortune on a {@spell wish|MOD} spell.",
 										"Deep in debt and clearly shaken by his experience, Machil was killed by unknown assailants a month later\u2014no doubt someone calling in a debt, Yvandre assumes. (In truth, Machil was murdered by agents of the Queen of Air and Darkness, who were looking for the book.) Those who accompanied Machil on his final expedition were mercenaries, and Yvandre doesn't know who they were or where they might be found.",
 										"With suitable roleplaying or a successful {@dc 15} Charisma ({@skill Persuasion}) check, Yvandre informs the characters that Machil's possessions have been stored away since his death. Anything of value was sold off years ago, but a few \"worthless journals and letters\" remain. She offers to let the characters look through her uncle's possessions in return for an equal share of the wealth they might earn as a result of information found in his old notes.",
 										"Characters who want to take a stealthier approach to gaining information at the estate (or who anger Yvandre) can try to approach Taresson or other servants. With a bribe of at least 100 gp in addition to suitable roleplaying or a successful {@dc 15} Charisma ({@skill Intimidation} or {@skill Persuasion}) check, Taresson can be convinced to grant the characters access to Machil's possessions."
@@ -25320,7 +25320,7 @@
 									"page": 190,
 									"id": "4a5",
 									"entries": [
-										"If the characters commit murder or other crimes in House Rillyn, they are tracked down {@dice 4d12} hours later by one of Yvandre's allies, an {@creature adult copper dragon} named Hastarglyrr, who demands gold from them to pay for damages and for {@spell raise dead} spells.",
+										"If the characters commit murder or other crimes in House Rillyn, they are tracked down {@dice 4d12} hours later by one of Yvandre's allies, an {@creature adult copper dragon} named Hastarglyrr, who demands gold from them to pay for damages and for {@spell raise dead|MOD} spells.",
 										{
 											"type": "image",
 											"href": {
@@ -25400,7 +25400,7 @@
 										{
 											"type": "item",
 											"name": "Golems and Mummies",
-											"entry": "Each section of wall marked \"G\" or \"M\" on the map indicates the location of a hidden stone golem (G) or mummy (M) in stasis. A {@spell detect magic} spell reveals an aura of conjuration magic emanating from that section of wall. When called for in the text, the golems and mummies phase out of the walls and materialize in the dungeon. Until then, they are hidden and can't be harmed."
+											"entry": "Each section of wall marked \"G\" or \"M\" on the map indicates the location of a hidden stone golem (G) or mummy (M) in stasis. A {@spell detect magic|MOD} spell reveals an aura of conjuration magic emanating from that section of wall. When called for in the text, the golems and mummies phase out of the walls and materialize in the dungeon. Until then, they are hidden and can't be harmed."
 										}
 									]
 								}
@@ -26216,7 +26216,7 @@
 											"page": 192,
 											"id": "4b5",
 											"entries": [
-												"The door in the center of the concave wall opens by sliding into the wall, but it's sealed by powerful magic. The door is airtight and imbued with a dimensional lock that prevents characters from teleporting through it. It is impervious to damage, and its magic cannot be dispelled or dismissed by anything short of a {@spell wish} spell. Opening the door requires fitting the three key runes carried by the haven's stone golems (see below) into the three indentations on the door. Any character who has proficiency in the {@skill Arcana} skill recognizes that the indentations have the shape of arcane glyphs. Any inspection of the indentations suggests that each is meant to have an object of the same shape pressed into it.",
+												"The door in the center of the concave wall opens by sliding into the wall, but it's sealed by powerful magic. The door is airtight and imbued with a dimensional lock that prevents characters from teleporting through it. It is impervious to damage, and its magic cannot be dispelled or dismissed by anything short of a {@spell wish|MOD} spell. Opening the door requires fitting the three key runes carried by the haven's stone golems (see below) into the three indentations on the door. Any character who has proficiency in the {@skill Arcana} skill recognizes that the indentations have the shape of arcane glyphs. Any inspection of the indentations suggests that each is meant to have an object of the same shape pressed into it.",
 												"The first time a character tries to damage the sealed door or open it with an ability check or magic, or if a character touches any of the indentations, the ghostly figure of an elf steps through the door. (If the characters try to break through the door by dealing damage to it with a spell, go to \"Opening the Door\" below. The fight that immediately ensues will have the characters taking on the haven's guardians without knowing what's going on, but the ghost of Zyrian the scrivener can fill them in during the battle.)",
 												"The spectral elf initially ignores the characters and wanders around the room, nodding and moving his mouth as if speaking to unseen people. If the characters interact with the ghost, or after a few minutes of this one-sided silent conversation, it finally takes notice of them."
 											]
@@ -26280,7 +26280,7 @@
 											]
 										},
 										"The floor of this room is so covered with detritus that the whole room is {@quickref difficult terrain||3}. Any inspection of the debris spots fragments of well-gnawed bone, which can be recognized as humanoid with a successful {@dc 15} Wisdom ({@skill Medicine}) check. These are the decades-old bones of unknown adventurers who were killed by the guardians of the haven.",
-										"A {@spell detect magic} spell reveals three magical auras in this room. Two of these auras\u2014one of divination magic and one of conjuration magic\u2014emanate from a pair of magic items hidden beneath a loose flagstone in the middle of the floor (see \"Treasure\" below). The third aura is one of transmutation magic, and it comes from an iron wand embedded in the north wall (see \"Fresco\" below).",
+										"A {@spell detect magic|MOD} spell reveals three magical auras in this room. Two of these auras\u2014one of divination magic and one of conjuration magic\u2014emanate from a pair of magic items hidden beneath a loose flagstone in the middle of the floor (see \"Treasure\" below). The third aura is one of transmutation magic, and it comes from an iron wand embedded in the north wall (see \"Fresco\" below).",
 										{
 											"type": "entries",
 											"name": "Fresco",
@@ -26384,7 +26384,7 @@
 											"page": 195,
 											"id": "4c6",
 											"entries": [
-												"{@creature Nintra Siotta|CM|Nintra} screams in ecstasy when she is finally released from The Scrivener's Tale, then attacks at once. (During the fight, you can have Teles use {@spell sending} to contact the characters in a panic, telling them that The Scrivener's Tale flared with light just moments before, releasing a shadowy form within.) Even if the characters have played the part of Nintra's helpers thus far, her link to them through the book makes her aware of any intention to destroy her, and she tells the characters that their betrayal will be their undoing.",
+												"{@creature Nintra Siotta|CM|Nintra} screams in ecstasy when she is finally released from The Scrivener's Tale, then attacks at once. (During the fight, you can have Teles use {@spell sending|MOD} to contact the characters in a panic, telling them that The Scrivener's Tale flared with light just moments before, releasing a shadowy form within.) Even if the characters have played the part of Nintra's helpers thus far, her link to them through the book makes her aware of any intention to destroy her, and she tells the characters that their betrayal will be their undoing.",
 												"As a bonus action in the first round of combat, Nintra summons six shadow glass warriors. Each one steps out of one of the wall-mounted panes of glass around the room and resembles an elf made of smoky gray glass. Use the {@creature gladiator} stat block to represent the glass warriors. When one is reduced to 0 hit points, it shatters like glass, and the scattered shards melt away to vapor in 1 round.",
 												"{@creature Nintra Siotta|CM|Nintra} treats the library as her lair for the purpose of using her lair actions, but she cannot use those actions elsewhere in the Haven of the Red Quill."
 											]
@@ -26414,7 +26414,7 @@
 											"page": 196,
 											"id": "4c9",
 											"entries": [
-												"Any character who succeeds on a {@dc 18} Wisdom ({@skill Perception}) check while searching through or collecting shards of shadow glass, or who checks the shards with a {@spell detect magic} spell, notes an aura of abjuration magic around one small piece of shadow glass. That shard functions as an {@item Ioun Stone, Awareness||Ioun stone (awareness)}.",
+												"Any character who succeeds on a {@dc 18} Wisdom ({@skill Perception}) check while searching through or collecting shards of shadow glass, or who checks the shards with a {@spell detect magic|MOD} spell, notes an aura of abjuration magic around one small piece of shadow glass. That shard functions as an {@item Ioun Stone, Awareness||Ioun stone (awareness)}.",
 												"The books in the library amount to nearly ten thousand volumes and cover a host of subjects including arcana, history, and nature. If the characters want to sell the collection, you can decide what it might be worth, but the characters should earn at least 50,000 gp for the lot (see also \"A Little Light Reading\" below). Such a reward might take the form of one or two very rare magic items, a small keep, a large parcel of land, or a seaworthy galley with a full crew."
 											]
 										}
@@ -26807,7 +26807,7 @@
 											"type": "list",
 											"items": [
 												"It is indestructible until the golem completes its mission.",
-												"The sapphire has 3 charges. As an action, the golem can expend 1 charge to cast {@spell dispel magic} (as a 9th-level spell) from the sapphire using Constitution as its spellcasting ability. The sapphire ceases to glow if all its charges are expended, but it regains {@dice 1d3} expended charges daily at dawn and glows again once it has 1 or more charges.",
+												"The sapphire has 3 charges. As an action, the golem can expend 1 charge to cast {@spell dispel magic|MOD} (as a 9th-level spell) from the sapphire using Constitution as its spellcasting ability. The sapphire ceases to glow if all its charges are expended, but it regains {@dice 1d3} expended charges daily at dawn and glows again once it has 1 or more charges.",
 												"The golem attacks anyone who tries to remove the sapphire, which is worth 25,000 gp."
 											]
 										}
@@ -27664,7 +27664,7 @@
 									]
 								},
 								"The wizards who escaped {@creature Zikzokrishka|CM}'s wrath used this cave as a scriptorium and hall of records. They recorded what they knew and continued their work. What remains are benches, wooden desks, and scaffolding gnawed by beetle larva and ravaged by time. Evidence of a cooking fire and tools lie at the far end of the cave, partially covered by the rubble from a purple worm's passage.",
-								"The brightly colored murals are intact, and {@spell detect magic} or similar magic causes the magic ink that preserves the work to glow.",
+								"The brightly colored murals are intact, and {@spell detect magic|MOD} or similar magic causes the magic ink that preserves the work to glow.",
 								"Any Bedine with the party display amazement on seeing the murals, since the works prove that their legends about a city that was destroyed by a dragon are true. Shamir says that he knows of a cursed place in the desert that looks like the ruined city depicted in {@area mural F|501|x}. He is willing to guide the party there.",
 								"If the golem sees the murals, it looks confused or reacts with vague recognition as it tries to recall images from its fractured memory.",
 								"Each mural measures 10 feet by 10 feet and has a caption below it written in Draconic. The images are described below.",
@@ -27809,8 +27809,8 @@
 											]
 										},
 										"{@creature Ogruhl|CM} has been trapped here for millennia, {@condition restrained} by magic chains. Ogruhl was the prisoner of a cruel Netherese wizard. When the city around the tortoise was abandoned, Ogruhl was left to die. A band of chwingas found the tortoise and brought it food and water little by little to keep it alive. Over time, the chwingas and Ogruhl developed a symbiotic relationship\u2014it defended them and provided a home for them, and they helped it to survive.",
-										"{@b Helping Ogruhl}. A successful {@dc 20} Intelligence ({@skill Arcana}) check determines that the chains that bind Ogruhl can be broken with a successful {@spell dispel magic} spell ({@dc 19}).",
-										"If commanded to do so, the {@creature Sapphire Sentinel|CM|golem} uses its sapphire heart to cast {@spell dispel magic} with a flash of blue light. If the players don't realize that the golem can dispel magic, you can have the golem do this automatically and the players learn about it that way.",
+										"{@b Helping Ogruhl}. A successful {@dc 20} Intelligence ({@skill Arcana}) check determines that the chains that bind Ogruhl can be broken with a successful {@spell dispel magic|MOD} spell ({@dc 19}).",
+										"If commanded to do so, the {@creature Sapphire Sentinel|CM|golem} uses its sapphire heart to cast {@spell dispel magic|MOD} with a flash of blue light. If the players don't realize that the golem can dispel magic, you can have the golem do this automatically and the players learn about it that way.",
 										"If freed, Ogruhl expresses its immense gratitude and eagerly wants to reclaim its ancestral territory. The bravest chwingas come out to bestow a charm on each of the characters."
 									]
 								}
@@ -27890,7 +27890,7 @@
 										"Creatures in the sandstorm are {@condition blinded}."
 									]
 								},
-								"The {@creature Sapphire Sentinel|CM|golem's} {@spell dispel magic} creates a 20-foot-wide, 20-foot-high tunnel through the sandstorm that lasts for 1 minute.",
+								"The {@creature Sapphire Sentinel|CM|golem's} {@spell dispel magic|MOD} creates a 20-foot-wide, 20-foot-high tunnel through the sandstorm that lasts for 1 minute.",
 								"Those who make it through the sandstorm emerge to see the ruined wall and the mastaba that houses the vault. The following locations are keyed to the map of the mastaba.",
 								{
 									"type": "gallery",
@@ -28333,7 +28333,7 @@
 							"page": 208,
 							"id": "510",
 							"entries": [
-								"Locked stone double doors stand at opposite ends of this structure. Each double door requires a successful {@dc 15} Dexterity check to open using thieves' tools. A {@spell knock} spell or similar magic also opens a double door. Characters can also try to smash open the doors, which have AC 17, 100 hit points, and immunity to poison and psychic damage.",
+								"Locked stone double doors stand at opposite ends of this structure. Each double door requires a successful {@dc 15} Dexterity check to open using thieves' tools. A {@spell knock|MOD} spell or similar magic also opens a double door. Characters can also try to smash open the doors, which have AC 17, 100 hit points, and immunity to poison and psychic damage.",
 								"If the {@creature storm giant skeleton|CM} (see {@area area V1|50e|x}) was not alerted earlier, it awakens and attacks as soon as either double door opens. It can enter the mausoleum. When the characters open a door, read the following:",
 								{
 									"type": "insetReadaloud",
@@ -28420,7 +28420,7 @@
 													"style": "list-hang",
 													"name": "Treasure Hoard A",
 													"items": [
-														"4,450 gp 370 pp {@item Spell scroll} of {@spell wish} {@item Wand of polymorph}"
+														"4,450 gp 370 pp {@item Spell scroll} of {@spell wish|MOD} {@item Wand of polymorph}"
 													]
 												},
 												{
@@ -28441,7 +28441,7 @@
 									"page": 209,
 									"id": "51a",
 									"entries": [
-										"Netherese magic seals the double door that blocks passage to area V4. The only way to get past the door is through the use of the golem's sapphire. The {@spell dispel magic} property of this gem alone unlocks and breaks the spell. There is no other way, magical or not, to reach areas V4 and {@area V5|51d|x}.",
+										"Netherese magic seals the double door that blocks passage to area V4. The only way to get past the door is through the use of the golem's sapphire. The {@spell dispel magic|MOD} property of this gem alone unlocks and breaks the spell. There is no other way, magical or not, to reach areas V4 and {@area V5|51d|x}.",
 										"The character who bonded with the {@creature Sapphire Sentinel|CM|golem} can command it to use its sapphire to break the seal and open the door.",
 										"If the golem is instructed to open the door, read the following boxed text aloud to describe this event:",
 										{
@@ -28534,7 +28534,7 @@
 						"The story can conclude in one of the following ways.",
 						"{@b Open the Sarcophagus}. Opening the sarcophagus ages the prince thousands of years in a few seconds, turning him to dust but leaving his treasures (including the {@item Nether Scroll of Azumar|CM}) intact. If the {@creature Sapphire Sentinel|CM|golem} is active, it shudders and falls to its knees, its sapphire heart cracks with an audible pop (rendering it worthless), and the golem turns to dust.",
 						"{@b Let the Golem Do Its Thing}. If the {@creature Sapphire Sentinel|CM|golem} is allowed to do as it wishes, it pushes the prince's sealed sarcophagus through the portal into Elysium. Three {@creature Solar||solars} meet the golem on the other side, open the sarcophagus, welcome the prince into the afterlife, and take the {@item Nether Scroll of Azumar|CM} into safekeeping.",
-						"{@b Revive the Prince}. The prince is a human {@creature archmage}, but only a {@spell wish} spell can keep him alive after the sarcophagus is opened. If a wish is used to prevent the prince from turning to dust or to resurrect him after he turns to dust, he thanks the characters profusely. He embraces his {@creature Sapphire Sentinel|CM|golem} as it bows before him, sands of joy pouring from its eyes. The prince speaks Common and offers the characters all the treasure in his sarcophagus, except for his memoirs, the sapphire shard, and the {@item Nether Scroll of Azumar|CM}. Then, without hesitation, he walks into Elysium alongside the golem, taking his memoirs and the {@i Nether Scroll} with him.",
+						"{@b Revive the Prince}. The prince is a human {@creature archmage}, but only a {@spell wish|MOD} spell can keep him alive after the sarcophagus is opened. If a wish is used to prevent the prince from turning to dust or to resurrect him after he turns to dust, he thanks the characters profusely. He embraces his {@creature Sapphire Sentinel|CM|golem} as it bows before him, sands of joy pouring from its eyes. The prince speaks Common and offers the characters all the treasure in his sarcophagus, except for his memoirs, the sapphire shard, and the {@item Nether Scroll of Azumar|CM}. Then, without hesitation, he walks into Elysium alongside the golem, taking his memoirs and the {@i Nether Scroll} with him.",
 						{
 							"type": "entries",
 							"name": "Zikzokrishka Obtains the Nether Scroll",
@@ -28647,7 +28647,7 @@
 						"{@b Written by Toni Winslow-Brill}"
 					]
 				},
-				"A deadly fungal infection called the saprophytic plague is ravaging the Sword Coast. The plague not only targets beasts and humanoids but also destroys crops and stored foodstuffs, causing famine and sickness on an epic scale. Religious and civil authorities are unable to stem the tide of the saprophytic plague, and even a {@spell wish} spell can't undo the contagion, given how widespread it has become.",
+				"A deadly fungal infection called the saprophytic plague is ravaging the Sword Coast. The plague not only targets beasts and humanoids but also destroys crops and stored foodstuffs, causing famine and sickness on an epic scale. Religious and civil authorities are unable to stem the tide of the saprophytic plague, and even a {@spell wish|MOD} spell can't undo the contagion, given how widespread it has become.",
 				"The mystery surrounding {@i Xanthoria} has to do with the discovery of a mad druid's quest for lichdom and the plague she unleashed in the process. Ordinary liches contain their souls in inanimate objects, but the druid Xanthoria discovered a way to house her soul in a living being.",
 				{
 					"type": "section",
@@ -28783,7 +28783,7 @@
 									"page": 215,
 									"id": "534",
 									"entries": [
-										"Certain effects within the Lykortha Expanse can afflict characters with a type of madness brought on by the influence of Zuggtmoy. A {@spell greater restoration} spell or more powerful magic rids a character of this madness, which otherwise lasts until cured. The madness gives the character a new flaw that suppresses any contradictory character trait. Roll on the Madness of Zuggtmoy table to determine the flaw.",
+										"Certain effects within the Lykortha Expanse can afflict characters with a type of madness brought on by the influence of Zuggtmoy. A {@spell greater restoration|MOD} spell or more powerful magic rids a character of this madness, which otherwise lasts until cured. The madness gives the character a new flaw that suppresses any contradictory character trait. Roll on the Madness of Zuggtmoy table to determine the flaw.",
 										{
 											"type": "table",
 											"caption": "Madness of Zuggtmoy",

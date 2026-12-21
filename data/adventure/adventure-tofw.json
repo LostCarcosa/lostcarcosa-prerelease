@@ -294,7 +294,7 @@
 									"entries": [
 										"When a character dies, the multiversal glitch restores one of that character's incarnations of the player's choice to life soon after. This incarnation must be different from the one who just died, but each incarnation doesn't need to be played before a particular incarnation reappears.",
 										"Work the incarnation's return into the adventure, following the guidance in the \"Running Glitch Characters\" section. Let players discover that dead characters return in new incarnations during play rather than revealing this outright. When an incarnation appears, they are attuned to any magic items the dead character was attuned to when they died.",
-										"A dead character's body doesn't vanish when another incarnation manifests. Glitch characters can be affected by spells such as {@spell raise dead} and {@spell resurrection} until their next incarnation appears. Spells that permanently alter characters, such as {@spell reincarnate}, continue to affect an incarnation even after they die and return."
+										"A dead character's body doesn't vanish when another incarnation manifests. Glitch characters can be affected by spells such as {@spell raise dead|MOD} and {@spell resurrection|MOD} until their next incarnation appears. Spells that permanently alter characters, such as {@spell reincarnate|MOD}, continue to affect an incarnation even after they die and return."
 									]
 								}
 							]
@@ -501,7 +501,7 @@
 										{
 											"type": "item",
 											"name": "Lighting",
-											"entry": "The basement is dimly lit by sputtering {@spell continual flame} spells cast on wall sconces grasped by iron skeletal hands."
+											"entry": "The basement is dimly lit by sputtering {@spell continual flame|MOD} spells cast on wall sconces grasped by iron skeletal hands."
 										}
 									]
 								}
@@ -2998,7 +2998,7 @@
 									"id": "054",
 									"entries": [
 										"Unable to secure fresh ingredients in Undersigil, the Cakers prepped this pastry with the blood of a vargouille. A successful {@dc 16} Intelligence ({@skill Arcana}) check reveals the wings have black blood; they don't belong to a bat or any other Beast.",
-										"Creatures other than Constructs, Fiends, or Undead that partake of the cake are cursed. Over {@dice 1d4} hours, a cursed creature's head takes on fiendish aspects. At the end of this time, the creature dies, and its head tears from its body as a hostile {@creature vargouille reflection|MPP} (see {@book Morte's Planar Parade|MPP}). Casting {@spell greater restoration}, {@spell remove curse}, or a similar spell on the target before this transformation completes ends the curse and undoes its effects."
+										"Creatures other than Constructs, Fiends, or Undead that partake of the cake are cursed. Over {@dice 1d4} hours, a cursed creature's head takes on fiendish aspects. At the end of this time, the creature dies, and its head tears from its body as a hostile {@creature vargouille reflection|MPP} (see {@book Morte's Planar Parade|MPP}). Casting {@spell greater restoration|MOD}, {@spell remove curse}, or a similar spell on the target before this transformation completes ends the curse and undoes its effects."
 									]
 								},
 								{
@@ -3861,14 +3861,14 @@
 												"Hundreds of people from across the planes congregate around all manner of games, refreshments, and performances in this lavish, magical casino."
 											]
 										},
-										"This golden statue depicts the casino's owner, Shemeshka. The coins are an illusion. Physical inspection of the fountain, a {@spell detect magic} spell, or a successful {@dc 12} Intelligence ({@skill Investigation}) check reveals them as such.",
+										"This golden statue depicts the casino's owner, Shemeshka. The coins are an illusion. Physical inspection of the fountain, a {@spell detect magic|MOD} spell, or a successful {@dc 12} Intelligence ({@skill Investigation}) check reveals them as such.",
 										{
 											"type": "entries",
 											"name": "Scrying Statue",
 											"page": 22,
 											"id": "06f",
 											"entries": [
-												"Creatures in the security room ({@adventure area F10|ToFW|1|F10: Security Room}) can see and hear through the statue as if they were standing in its place. A {@spell detect magic} spell reveals an aura of divination magic around the statue."
+												"Creatures in the security room ({@adventure area F10|ToFW|1|F10: Security Room}) can see and hear through the statue as if they were standing in its place. A {@spell detect magic|MOD} spell reveals an aura of divination magic around the statue."
 											]
 										},
 										{
@@ -3962,7 +3962,7 @@
 													"2",
 													"Tooth",
 													"{@dice 1d4 + 1} teeth from various animals and strangers",
-													"{@item Spell Scroll (4th Level)||Spell scroll} of {@spell polymorph}"
+													"{@item Spell Scroll (4th Level)||Spell scroll} of {@spell polymorph|MOD}"
 												],
 												[
 													"3",
@@ -8425,7 +8425,7 @@
 										"An enclosed wagon sits in a soggy dell outside Excelsior. It appears to be made more of mold and moss than timbers. Instead of wheels, the wagon rests atop what appears to be six giant, rolled-up pill bugs. A rickety door stands at its rear."
 									]
 								},
-								"This wagon is the home of Uncle Longteeth, a {@creature night hag} that trades in artisanal larvae across the Lower Planes. Uncle Longteeth is waiting for another delivery from Sincerity and rudely tells visitors to go away. He attacks if his wagon is broken into or if he's presented with evidence that he's involved with Sincerity's crimes\u2014such as the fact that her sunfly pets are trained to come to him. The night hag flees using {@spell plane shift} if reduced to 30 or fewer hit points.",
+								"This wagon is the home of Uncle Longteeth, a {@creature night hag} that trades in artisanal larvae across the Lower Planes. Uncle Longteeth is waiting for another delivery from Sincerity and rudely tells visitors to go away. He attacks if his wagon is broken into or if he's presented with evidence that he's involved with Sincerity's crimes\u2014such as the fact that her sunfly pets are trained to come to him. The night hag flees using {@spell plane shift|MOD} if reduced to 30 or fewer hit points.",
 								"Uncle Longteeth's wagon is filled with empty, filthy cages. It also holds a locked chest, which a character can pick by succeeding on a {@dc 16} Dexterity check using thieves' tools. Inside the chest are six bottles that function similarly to {@item Iron Flask||iron flasks}, but they work only in the Outlands. Trapping a creature or releasing a creature in any of these flasks is possible only on this plane.",
 								"One of the flasks is empty, but the other five hold the individuals detailed in the \"{@adventure Missing Saints|ToFW|2|Missing Saints}\" section. If any of these individuals are freed, they confirm it was Sincerity who imprisoned them.",
 								{
@@ -9372,7 +9372,7 @@
 												{
 													"type": "item",
 													"name": "Sergeant Gauller",
-													"entry": "A quick-to-smile, lawful neutral {@creature cambion}, Gauller welcomes the characters' help but has no idea why foes from Acheron are attacking so aggressively. Gauller is wary of being targeted by the enemy and has a spellcaster in his service cast {@spell nondetection} on him every 8 hours."
+													"entry": "A quick-to-smile, lawful neutral {@creature cambion}, Gauller welcomes the characters' help but has no idea why foes from Acheron are attacking so aggressively. Gauller is wary of being targeted by the enemy and has a spellcaster in his service cast {@spell nondetection|MOD} on him every 8 hours."
 												},
 												{
 													"type": "item",
@@ -10275,7 +10275,7 @@
 											]
 										},
 										"Sesspech thanks the characters for bringing her group home and invites them to relax in Semuanya's Bog. If the characters decline, she thanks them again, and she and her companions depart. If you so choose, the lizardfolk might appear later when the characters need aid.",
-										"If the characters enter Semuanya's Bog with Sesspech, they're welcomed as guests. They can rest here for as long as they want, and followers of Semuanya can cast {@spell cure wounds}, {@spell greater restoration}, or {@spell reincarnate} if the characters ask.",
+										"If the characters enter Semuanya's Bog with Sesspech, they're welcomed as guests. They can rest here for as long as they want, and followers of Semuanya can cast {@spell cure wounds}, {@spell greater restoration|MOD}, or {@spell reincarnate|MOD} if the characters ask.",
 										"If the characters ask to meet Semuanya, a lizardfolk tells them that the deity comes and goes unpredictably, but that Semuanya often appears to those who accomplish some great physical feat.",
 										{
 											"type": "image",
@@ -10992,7 +10992,7 @@
 												{
 													"type": "item",
 													"name": "Light",
-													"entry": "Sconces lit by {@spell continual flame} spells or sourceless overhead illumination fill each area with bright light."
+													"entry": "Sconces lit by {@spell continual flame|MOD} spells or sourceless overhead illumination fill each area with bright light."
 												},
 												{
 													"type": "item",
@@ -12468,8 +12468,8 @@
 												"A circular mosaic of tiles on this alcove's floor depicts tormented faces caged beneath a lattice of razorvines."
 											]
 										},
-										"Shemeshka uses this magical mosaic to lock away her foes and ensure certain secrets stay secret. Any creature with the {@condition incapacitated} or {@condition restrained} condition that spends 1 minute within the mosaic's circle is affected by the minimus containment effect of the {@spell imprisonment} spell and is trapped within a randomly colored gemstone that appears on the floor of this area. Any gemstone created by the mosaic that is returned to this area for 1 minute shatters, ending the spell and releasing the creature imprisoned within. This would affect each of the gems in the mosaics in area P6a. The alcove can be used to imprison or free a creature 10 times every 24 hours.",
-										"The {@spell detect magic} spell reveals that the mosaic sheds an aura of abjuration magic.",
+										"Shemeshka uses this magical mosaic to lock away her foes and ensure certain secrets stay secret. Any creature with the {@condition incapacitated} or {@condition restrained} condition that spends 1 minute within the mosaic's circle is affected by the minimus containment effect of the {@spell imprisonment|MOD} spell and is trapped within a randomly colored gemstone that appears on the floor of this area. Any gemstone created by the mosaic that is returned to this area for 1 minute shatters, ending the spell and releasing the creature imprisoned within. This would affect each of the gems in the mosaics in area P6a. The alcove can be used to imprison or free a creature 10 times every 24 hours.",
+										"The {@spell detect magic|MOD} spell reveals that the mosaic sheds an aura of abjuration magic.",
 										{
 											"type": "entries",
 											"name": "Prisoners",
@@ -13055,7 +13055,7 @@
 											"items": [
 												"Beherit's skull is sapient and lawful evil, having an Intelligence of 22, a Wisdom of 18, and a Charisma of 19. It has hearing and {@sense darkvision} within a range of 120 feet.",
 												"The skull can speak Common and Infernal, and it can communicate with any creature within 10 feet of itself telepathically. Its voice is a hissing whisper. It reveals that it can communicate only to a single creature at a time.",
-												"The skull can cast the {@spell dominate monster} spell (save {@dc 20}) three times per day. It orders {@condition charmed} creatures to free it, carry it to the Nine Hells, and slay any creature that impedes this. The modrons marching through the caverns are immune to the skull's domination.",
+												"The skull can cast the {@spell dominate monster|MOD} spell (save {@dc 20}) three times per day. It orders {@condition charmed} creatures to free it, carry it to the Nine Hells, and slay any creature that impedes this. The modrons marching through the caverns are immune to the skull's domination.",
 												"The skull is impervious to damage."
 											]
 										},
@@ -13101,7 +13101,7 @@
 											"page": 91,
 											"id": "1fa",
 											"entries": [
-												"An {@item Ioun Stone, Mastery||Ioun stone (mastery)} is loosely embedded in the sculpted eye of one of the rocks floating over the pit. The first character with a passive Wisdom ({@skill Perception}) score of 18 or higher who comes within 5 feet of the rocks, or who checks the rocks with a {@spell detect magic} spell, notices the gem."
+												"An {@item Ioun Stone, Mastery||Ioun stone (mastery)} is loosely embedded in the sculpted eye of one of the rocks floating over the pit. The first character with a passive Wisdom ({@skill Perception}) score of 18 or higher who comes within 5 feet of the rocks, or who checks the rocks with a {@spell detect magic|MOD} spell, notices the gem."
 											]
 										}
 									]
@@ -13401,7 +13401,7 @@
 									"page": 94,
 									"id": "214",
 									"entries": [
-										"It would take hundreds of castings of spells like {@spell gate} or {@spell teleportation circle} to relocate all the modrons. You might allow the characters to develop outlandish schemes or entreat otherworldly beings to help the modrons escape. Debts and ramifications accrued here can provide springboards to future adventures."
+										"It would take hundreds of castings of spells like {@spell gate|MOD} or {@spell teleportation circle|MOD} to relocate all the modrons. You might allow the characters to develop outlandish schemes or entreat otherworldly beings to help the modrons escape. Debts and ramifications accrued here can provide springboards to future adventures."
 									]
 								},
 								{

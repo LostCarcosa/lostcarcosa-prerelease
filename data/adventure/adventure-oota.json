@@ -1633,7 +1633,7 @@
 									"entries": [
 										"A rope ladder leads down from the shrine into this chamber, which serves as private quarters to Mistress Ilvara, priestess of Lolth and commander of Velkynvelve.",
 										"Inside, the walls are hung with black mesh resembling a spider's web, extending from a central spot on the ceiling out to the walls, then draped down like curtains. Thick, woven mats cover the floor, while a low platform is covered with cushions and pillows to make a broad, divan-like bed. One side of the chamber contains a small table and two chairs, while the other holds a small shrine to Lolth, draped in white silk. A heavy chest of black-stained zurkhwood sits at the foot of the bed.",
-										"{@creature Drow Priestess of Lolth||Ilvara} retreats to her quarters for privacy, rest, and meditation. Roll a {@dice d6}. On 1\u20132, the priestess is here. On a roll of 1, {@creature Drow Elite Warrior||Shoor Vandree} is also here with her. Ilvara is furious if anyone dares to enter her quarters unbidden. If the characters catch her here, she casts {@spell web}, {@spell conjure animals}, or {@spell insect plague} to bedevil them while she flees and calls for help. If Shoor is with Ilvara, he attacks to cover her escape.",
+										"{@creature Drow Priestess of Lolth||Ilvara} retreats to her quarters for privacy, rest, and meditation. Roll a {@dice d6}. On 1\u20132, the priestess is here. On a roll of 1, {@creature Drow Elite Warrior||Shoor Vandree} is also here with her. Ilvara is furious if anyone dares to enter her quarters unbidden. If the characters catch her here, she casts {@spell web|MOD}, {@spell conjure animals}, or {@spell insect plague} to bedevil them while she flees and calls for help. If Shoor is with Ilvara, he attacks to cover her escape.",
 										{
 											"type": "entries",
 											"name": "Trap",
@@ -2184,7 +2184,7 @@
 							"id": "05c",
 							"entries": [
 								"Unless they obtain a supply of food and water, the adventurers must forage to survive on their journey. Finding sustenance in the Underdark is difficult but not impossible. Characters can gather food and water if the party travels at a normal or slow pace. A foraging character makes a Wisdom ({@skill Survival}) check. The DC is typically 15, but might be as high as 20 in some parts of the Underdark. Food and water requirements for characters are described in chapter 8, \"{@book Adventuring|PHB|8|Food and Water},\" of the {@i Player's Handbook}.",
-								"In addition to foraging, spells such as {@spell create food and water} and {@spell goodberry} can help provision the party, and there's always a chance for the characters to encounter others from whom they can buy or steal provisions. Additionally, many creatures the adventurers might meet and kill can be butchered, but the meat they yield spoils after a single day if uneaten. Eating spoiled meat might require a Constitution saving throw to keep the meal down, a Wisdom saving throw to avoid acquiring a level of madness from the awful experience (see \"{@area Madness|063|x}\" later in this chapter), or both.",
+								"In addition to foraging, spells such as {@spell create food and water} and {@spell goodberry|MOD} can help provision the party, and there's always a chance for the characters to encounter others from whom they can buy or steal provisions. Additionally, many creatures the adventurers might meet and kill can be butchered, but the meat they yield spoils after a single day if uneaten. Eating spoiled meat might require a Constitution saving throw to keep the meal down, a Wisdom saving throw to avoid acquiring a level of madness from the awful experience (see \"{@area Madness|063|x}\" later in this chapter), or both.",
 								{
 									"type": "entries",
 									"name": "Creature Food Yield",
@@ -2337,7 +2337,7 @@
 										},
 										"A creature's madness level starts at 0. When the creature fails a madness saving throw, its madness level increases by 1, and the creature immediately suffers the level's effect (as determined by rolling on the Short-Term Madness, Long-Term Madness, or Indefinite Madness table in the {@i Dungeon Master's Guide}, as appropriate). When the effect ends, the creature's madness level doesn't change. Any time the creature's madness level increases, it suffers the effect of the new level.",
 										"If a creature with level 3 madness fails a madness saving throw, its madness level becomes 1. In this way, characters can potentially accumulate multiple forms of madness.",
-										"Bouts of short- and long-term madness can be cured as described in the {@i Dungeon Master's Guide}. Given the demonic source of the madness, {@spell remove curse} and {@spell Dispel Evil and Good||dispel evil} are also effective as cures. A {@spell greater restoration} spell or more powerful magic is needed to cure indefinite madness and also resets a creature's madness level to 0."
+										"Bouts of short- and long-term madness can be cured as described in the {@i Dungeon Master's Guide}. Given the demonic source of the madness, {@spell remove curse} and {@spell Dispel Evil and Good||dispel evil} are also effective as cures. A {@spell greater restoration|MOD} spell or more powerful magic is needed to cure indefinite madness and also resets a creature's madness level to 0."
 									]
 								}
 							]
@@ -2354,9 +2354,9 @@
 						{
 							"type": "list",
 							"items": [
-								"A {@item spell scroll} of {@spell raise dead} can turn up among some treasure, either when it is needed or for the characters to save for later. A successful {@dc 15} spellcasting ability check is required for a lower-level character to use such a scroll.",
+								"A {@item spell scroll} of {@spell raise dead|MOD} can turn up among some treasure, either when it is needed or for the characters to save for later. A successful {@dc 15} spellcasting ability check is required for a lower-level character to use such a scroll.",
 								"A strange {@i faerzress} effect can bring a fallen character back to life, but not without a cost. The restored character's madness level increases by 1 upon being restored to life (see \"{@area Madness|063|x}\" earlier in this chapter).",
-								"If a fallen character's body is lost or left behind, the party's drow pursuers find it. The drow high priestess casts {@spell raise dead} on the corpse so that the character can be questioned. The character might escape later, or can be reunited with the other adventurers in a later chapter of the adventure when the drow catch up to them."
+								"If a fallen character's body is lost or left behind, the party's drow pursuers find it. The drow high priestess casts {@spell raise dead|MOD} on the corpse so that the character can be questioned. The character might escape later, or can be reunited with the other adventurers in a later chapter of the adventure when the drow catch up to them."
 							]
 						},
 						"If a player character is permanently slain, think about the ways a player might introduce a new character to the party in the midst of a journey through the Underdark.",
@@ -2612,7 +2612,7 @@
 							"page": 25,
 							"id": "07e",
 							"entries": [
-								"The drow try to capture the escaped prisoners if at all possible, since Ilvara wants the pleasure of teaching them a lesson about disobedience. If the dark elves reduce any characters to 0 hit points, those characters are knocked out rather than dying (see \"{@book Knocking a Creature Out|PHB|9|Knocking a Creature Out}\" in chapter 9 of the {@i Player's Handbook}). Even if one or more of the characters are accidentally killed, Ilvara is obsessed enough to cast {@spell raise dead} to restore them to life (assuming the character's soul is willing to return).",
+								"The drow try to capture the escaped prisoners if at all possible, since Ilvara wants the pleasure of teaching them a lesson about disobedience. If the dark elves reduce any characters to 0 hit points, those characters are knocked out rather than dying (see \"{@book Knocking a Creature Out|PHB|9|Knocking a Creature Out}\" in chapter 9 of the {@i Player's Handbook}). Even if one or more of the characters are accidentally killed, Ilvara is obsessed enough to cast {@spell raise dead|MOD} to restore them to life (assuming the character's soul is willing to return).",
 								"Captured characters are disarmed, their hands bound with spider silk rope, and gagged. The drow march them back to Velkynvelve unless Menzoberranzan is closer, in which case Ilvara takes them there instead. The characters will need to come up with a new plan of escape, ideally before Ilvara has the opportunity to torture them or sell them into slavery in the City of Spiders. If they escape her clutches again, the drow priestess continues her pursuit until she is dead or the party leaves the Underdark (see {@adventure chapter 7|OotA|6})."
 							]
 						}
@@ -4721,7 +4721,7 @@
 									"entries": [
 										"The air is stale and perceptibly thin. The temple contains enough air for the oozes, plus 160 hours of breathable air for one creature, divided by the number of creatures present. For example, a party of four adventurers has 40 hours of air. Characters who are at rest and not undertaking activities such as moving or fighting consume half as much air.",
 										"Once half of the breathable air is consumed, the characters suffer one level of {@condition exhaustion} (see {@book appendix A|PHB|11} of the {@i Player's Handbook}). For each additional 10 percent of the air used up, the characters suffer one additional level of {@condition exhaustion}. At 90 percent, the characters are unable to move. When the air is used up, they die. Once the first level of {@condition exhaustion} sets in, the characters become aware that they are running out of air, and know roughly how much they have left.",
-										"A lit torch or its equivalent uses up air as a character does. Briefer but hotter magical effects consume 1 hour of air per die of fire damage per round. For example, a {@spell fireball} spell that deals {@dice 8d6} fire damage consumes 8 hours of air, while a {@spell fire bolt} that deals {@dice 1d10} fire damage consumes 1 hour of air per use."
+										"A lit torch or its equivalent uses up air as a character does. Briefer but hotter magical effects consume 1 hour of air per die of fire damage per round. For example, a {@spell fireball|MOD} spell that deals {@dice 8d6} fire damage consumes 8 hours of air, while a {@spell fire bolt|MOD} that deals {@dice 1d10} fire damage consumes 1 hour of air per use."
 									]
 								},
 								{
@@ -5788,8 +5788,8 @@
 									"page": 38,
 									"id": "0e6",
 									"entries": [
-										"Opening the sarcophagus triggers a {@spell magic mouth} spell that calls out in a booming voice, \"You have disturbed the tomb of Brysis of Khaem! Accursed are you, most miserable of creatures!\" Each creature in the room, whether it hears the booming voice or not, must make a {@dc 15} Charisma saving throw. On a failure, the creature is cursed with disadvantage on attack rolls and saving throws. The creature can repeat the saving throw after 24 hours have elapsed, ending the effect on itself with a successful save. Otherwise, a {@spell remove curse} spell ends this effect, as does destroying the wraith in area 5.",
-										"If Brysis's wraith is destroyed, both the {@spell magic mouth} and the curse on the sarcophagus cease to function."
+										"Opening the sarcophagus triggers a {@spell magic mouth|MOD} spell that calls out in a booming voice, \"You have disturbed the tomb of Brysis of Khaem! Accursed are you, most miserable of creatures!\" Each creature in the room, whether it hears the booming voice or not, must make a {@dc 15} Charisma saving throw. On a failure, the creature is cursed with disadvantage on attack rolls and saving throws. The creature can repeat the saving throw after 24 hours have elapsed, ending the effect on itself with a successful save. Otherwise, a {@spell remove curse} spell ends this effect, as does destroying the wraith in area 5.",
+										"If Brysis's wraith is destroyed, both the {@spell magic mouth|MOD} and the curse on the sarcophagus cease to function."
 									]
 								}
 							]
@@ -5800,7 +5800,7 @@
 							"page": 38,
 							"id": "0e7",
 							"entries": [
-								"Brysis's true tomb is hidden below area 3 and has murals on the walls decorated with rich pigments and inlays of semiprecious stones. A gilded sarcophagus stands atop a stone bier along the west wall. An {@condition invisible} stone chest rests at the foot of the sarcophagus. Characters searching the area thoroughly locate the chest. The chest becomes visible within an {@spell antimagic field}, and a successful {@spell dispel magic} ({@dc 19}) also ends the {@spell invisibility} effect.",
+								"Brysis's true tomb is hidden below area 3 and has murals on the walls decorated with rich pigments and inlays of semiprecious stones. A gilded sarcophagus stands atop a stone bier along the west wall. An {@condition invisible} stone chest rests at the foot of the sarcophagus. Characters searching the area thoroughly locate the chest. The chest becomes visible within an {@spell antimagic field}, and a successful {@spell dispel magic|MOD} ({@dc 19}) also ends the {@spell invisibility} effect.",
 								"Brysis of Khaem has arisen as a murderous {@creature wraith}, bound to her tomb until she can steal enough life force to leave it. She arises from within the sarcophagus and attacks when creatures enter this chamber. She gloats about how the characters' deaths will free her from this prison, and how her victims will serve her even in death.",
 								{
 									"type": "image",
@@ -6428,7 +6428,7 @@
 												],
 												[
 													"3\u20134",
-													"Sunken statue with 500 gp black pearls for eyes; a thief who removes one or both gems becomes the target of a {@spell contagion} spell (save {@dc 14})."
+													"Sunken statue with 500 gp black pearls for eyes; a thief who removes one or both gems becomes the target of a {@spell contagion|MOD} spell (save {@dc 14})."
 												],
 												[
 													"5\u20136",
@@ -8650,7 +8650,7 @@
 								},
 								"At the end of each hour the adventurers stay inside either derro area, there is a 25 percent chance that {@dice 2d4} {@creature derro|OotA} (see {@adventure appendix C|OotA|19}) attack without warning. If the characters kill any derro, the chance of another attack becomes 50 percent every half hour.",
 								"Sneaking through the senseless arrangement of the burrows is relatively easy, as the derro are normally too preoccupied with their own mad scheming to notice a group trying not to attract attention. The characters can attempt a {@dc 10} group Dexterity ({@skill Stealth}) check, with success negating the need to roll for a possible attack at the end of each hour or half hour.",
-								"Other means of subterfuge such as illusions, climbing along the walls, or using flying or levitation magic automatically avoid detection, but invisibility of any kind activates magical wards placed by derro savants to guard against duergar intrusion. When a ward activates in response to the presence of an {@condition invisible} creature, nearby derro fly into a frenzy, creating a chaotic mob meant to drive away {@condition invisible} duergar patrols. Derro make active Wisdom ({@skill Perception}) checks contested by the characters' Dexterity ({@skill Stealth}) checks if a ward is activated. Characters using {@spell detect magic} actively can spot the {@condition invisible} sensor of a ward before it activates. Otherwise, {@condition invisible} characters encounter a ward every 15 minutes they move through derro territory.",
+								"Other means of subterfuge such as illusions, climbing along the walls, or using flying or levitation magic automatically avoid detection, but invisibility of any kind activates magical wards placed by derro savants to guard against duergar intrusion. When a ward activates in response to the presence of an {@condition invisible} creature, nearby derro fly into a frenzy, creating a chaotic mob meant to drive away {@condition invisible} duergar patrols. Derro make active Wisdom ({@skill Perception}) checks contested by the characters' Dexterity ({@skill Stealth}) checks if a ward is activated. Characters using {@spell detect magic|MOD} actively can spot the {@condition invisible} sensor of a ward before it activates. Otherwise, {@condition invisible} characters encounter a ward every 15 minutes they move through derro territory.",
 								{
 									"type": "entries",
 									"name": "Access to the Whorlstone Tunnels",
@@ -8847,7 +8847,7 @@
 							"page": 67,
 							"id": "1ac",
 							"entries": [
-								"The Whorlstone Tunnels are home to two unique kinds of {@i faerzress}-suffused mushrooms: bigwigs and pygmyworts. Any character who studies these mushrooms can identify their magical effects with a successful {@dc 15} Intelligence ({@skill Nature}) check, an {@spell identify} spell, or by trial and error. A single nibble of a mushroom alters a character's size by a few inches for 5 minutes, so characters foraging for food might discover the mushrooms' magic by accident. The size-altering effects of eating multiple bigwigs or pygmyworts aren't cumulative, although their durations are. These mushrooms lose their properties if they are taken outside the Whorlstone Tunnels for 1 hour or more.",
+								"The Whorlstone Tunnels are home to two unique kinds of {@i faerzress}-suffused mushrooms: bigwigs and pygmyworts. Any character who studies these mushrooms can identify their magical effects with a successful {@dc 15} Intelligence ({@skill Nature}) check, an {@spell identify|MOD} spell, or by trial and error. A single nibble of a mushroom alters a character's size by a few inches for 5 minutes, so characters foraging for food might discover the mushrooms' magic by accident. The size-altering effects of eating multiple bigwigs or pygmyworts aren't cumulative, although their durations are. These mushrooms lose their properties if they are taken outside the Whorlstone Tunnels for 1 hour or more.",
 								{
 									"type": "entries",
 									"name": "Bigwig",
@@ -9090,7 +9090,7 @@
 												"A {@item spell scroll} of {@spell see invisibility}",
 												"Two {@item Potion of Healing||potions of healing}",
 												"A worthless collection of dead vermin (spiders, centipedes, and the like) in various states of decomposition",
-												"Pages of lizard-skin parchment held together between two leather covers from two different books. The pages are full of mad scribbles and arcane formulas, but a character proficient in Intelligence ({@skill Arcana}) can study them for 1 hour to discover that they constitute a spellbook containing the {@spell Tenser's floating disk} and {@spell feign death} spells.",
+												"Pages of lizard-skin parchment held together between two leather covers from two different books. The pages are full of mad scribbles and arcane formulas, but a character proficient in Intelligence ({@skill Arcana}) can study them for 1 hour to discover that they constitute a spellbook containing the {@spell Floating Disk|MOD} and {@spell feign death} spells.",
 												"A strange lump of black metal, which {@creature Droki|OotA} intends to deliver to the Gray Ghosts (see below)",
 												"A scroll in a copper tube and four small pouches containing stone giant toenail clippings and skin flecks, which {@creature Droki|OotA} intends to deliver to the cultists (see below). Each pouch is tagged with a different name, and the scroll contains a list of names matching those on the tags, together with descriptions. One of the names is \"Dorhun,\" with a description corresponding to Stonespeaker Hgraam's apprentice. The rest of the names belong to other stone giants of Clan Cairngorm."
 											]
@@ -12074,7 +12074,7 @@
 													"entries": [
 														"A myconid with Zuggtmoy's gift can, as an action once per day, release a 20-foot-radius cloud of demon-tainted spores. Any other creature within the area that isn't already \"blessed\" with Zuggtmoy's gift must make a Constitution saving throw, with a save DC of 8 + the myconid's Constitution modifier + the myconid's proficiency bonus. A creature that forgoes or fails the saving throw becomes infected. While infected with Zuggtmoy's gift, the creature gains the ability to cast a special version of the {@spell tree stride} spell that has no components. This spell allows the infected creature to move through patches of mold and fungi instead of trees. Once it casts this spell, the infected creature can't cast the spell again until it finishes a long rest.",
 														"Any creature infected with Zuggtmoy's gift has disadvantage on attack rolls against plant creatures. In addition, whenever an infected creature finishes a short or long rest, it must make a {@dc 15} Wisdom saving throw. On a failed save, the creature lapses into a state of euphoric bliss. While in this state, the creature can't take actions, bonus actions, or reactions, and must use all of its movement to dance and twirl about. At the end of its turn, the creature can repeat the saving throw, ending the euphoric bliss effect on a success.",
-														"A {@spell remove curse} or {@spell greater restoration} spell rids a creature of Zuggtmoy's gift."
+														"A {@spell remove curse} or {@spell greater restoration|MOD} spell rids a creature of Zuggtmoy's gift."
 													]
 												}
 											]
@@ -12507,7 +12507,7 @@
 											"page": 77,
 											"id": "1ee",
 											"entries": [
-												"This path helps to channel the ritual magic the cultists use to tame the cave bears. Though the ritual is currently inactive, the area radiates a faint aura of enchantment under the scrutiny of a {@spell detect magic} spell."
+												"This path helps to channel the ritual magic the cultists use to tame the cave bears. Though the ritual is currently inactive, the area radiates a faint aura of enchantment under the scrutiny of a {@spell detect magic|MOD} spell."
 											]
 										},
 										{
@@ -12710,7 +12710,7 @@
 											"page": 80,
 											"id": "1fe",
 											"entries": [
-												"{@i Faerzress} has transformed Pelek's obsidian ring into a single-use magic item. When a living creature puts it on, the ring disappears, and the creature's skin becomes as hard as obsidian for the next hour. For as long as the effect lasts, the creature gains the benefit of a {@spell stoneskin} spell."
+												"{@i Faerzress} has transformed Pelek's obsidian ring into a single-use magic item. When a living creature puts it on, the ring disappears, and the creature's skin becomes as hard as obsidian for the next hour. For as long as the effect lasts, the creature gains the benefit of a {@spell stoneskin|MOD} spell."
 											]
 										},
 										{
@@ -14594,7 +14594,7 @@
 										"One voice calls out loudly in Undercommon\u2014a female drow fighting to speak. \"Please... for your gods of light... kill me!\" She manages to stir within her living grave, raising a spider medallion half-embedded in the bloated growth that was once her hand. Half her face is rotten and pustulate, a bed for the sprouting of scores of tiny mushrooms. \"The Great Seeder... trap... she's here... the Lady of Decay... Zuggtmoy...\""
 									]
 								},
-								"The drow is Xinaya, a young acolyte of Lolth. She was leading a routine scouting patrol out of Velkynvelve before Ilvara contacted her with a {@spell sending} spell. The patrol was ordered to search near the grove for the characters, anticipating that the escapees might seek shelter among the peaceful mushroom folk.",
+								"The drow is Xinaya, a young acolyte of Lolth. She was leading a routine scouting patrol out of Velkynvelve before Ilvara contacted her with a {@spell sending|MOD} spell. The patrol was ordered to search near the grove for the characters, anticipating that the escapees might seek shelter among the peaceful mushroom folk.",
 								"Upon her arrival, Xinaya made the mistake of accepting Phylo's invitation to visit the Garden of Welcome, where she and her patrol quickly became victims of the myconids' madness. She begs the adventurers to end her suffering and warn her people about the presence of the Demon Queen of Fungi in the Underdark, unaware of the madness that has already erupted in Menzoberranzan and throughout the Underdark (see {@adventure chapter 15|OotA|14}). Xinaya is too far gone to be saved, and any amount of damage kills her.",
 								"After the characters speak with Xinaya, {@creature Yestabrod|OotA} appears (see {@adventure appendix C|OotA|19}). The master of the foul garden takes delight in toying with trespassers.",
 								{
@@ -14616,7 +14616,7 @@
 							"page": 91,
 							"id": "250",
 							"entries": [
-								"Xinaya's equipment is piled in a heap not far from where she was buried. Characters searching the pile find a suit of {@item +2 studded leather armor}, a {@item +2 shortsword}, and a {@item bag of holding} containing two {@item Spell Scroll||spell scrolls} ({@spell remove curse} and {@spell spider climb}), 40 days of rations, and 320 sp. The drow spore servants wear chain shirts and carry shortswords. All of the armor and weapons found here are of drow construction (see the \"Drowcraft Items\" sidebar in {@adventure appendix B|OotA|18})."
+								"Xinaya's equipment is piled in a heap not far from where she was buried. Characters searching the pile find a suit of {@item +2 studded leather armor}, a {@item +2 shortsword}, and a {@item bag of holding} containing two {@item Spell Scroll||spell scrolls} ({@spell remove curse} and {@spell spider climb|MOD}), 40 days of rations, and 320 sp. The drow spore servants wear chain shirts and carry shortswords. All of the armor and weapons found here are of drow construction (see the \"Drowcraft Items\" sidebar in {@adventure appendix B|OotA|18})."
 							]
 						},
 						{
@@ -15116,7 +15116,7 @@
 													"id": "274",
 													"entries": [
 														"The wererat's innate spellcasting ability is Intelligence (spell save {@dc 11}). It can innately cast the following spells, requiring no material components:",
-														"At will: {@spell nondetection} (self only)",
+														"At will: {@spell nondetection|MOD} (self only)",
 														"1/day each: {@spell blindness/deafness}, {@spell blur}, {@spell disguise self}"
 													]
 												},
@@ -22010,7 +22010,7 @@
 									"page": 102,
 									"id": "296",
 									"entries": [
-										"The tunnel has a 30-foot-high ceiling, and embedded in its walls are {@item Spell Gem|OotA|spell gems} spaced 30 feet apart and 15 feet above the rough-hewn floor. The gems are set in sockets and held in place with {@item sovereign glue}, and each gem contains a {@spell symbol} spell. Any deep gnome who can see a gem can activate the spell within it by using its action to speak the proper command word. Any attempt to pry a {@item spell gem|OotA} from the wall destroys the gem.",
+										"The tunnel has a 30-foot-high ceiling, and embedded in its walls are {@item Spell Gem|OotA|spell gems} spaced 30 feet apart and 15 feet above the rough-hewn floor. The gems are set in sockets and held in place with {@item sovereign glue}, and each gem contains a {@spell symbol|MOD} spell. Any deep gnome who can see a gem can activate the spell within it by using its action to speak the proper command word. Any attempt to pry a {@item spell gem|OotA} from the wall destroys the gem.",
 										"At the north end of the tunnel is a smaller door made of stone reinforced with adamantine (see the \"Doors of Blingdenstone\" sidebar). Fifteen-foot-high ledges in alcoves flank the door. The ledges are currently unguarded, and the stone door opens easily to reveal the caves of Inner Blingdenstone beyond."
 									]
 								}
@@ -22652,14 +22652,14 @@
 					"page": 106,
 					"id": "2b3",
 					"entries": [
-						"A circle of stone menhirs predating Blingdenstone stands at the center of this small cavern. The gnomes believe this henge is a cluster of truly ancient galeb duhr, venerated as manifestations of the gods. The more religious members of the Stoneheart Enclave cast {@spell augury} and {@spell commune} spells within the circle, interpreting the responses to their entreaties through subtle changes in the vibrations in the bedrock below.",
+						"A circle of stone menhirs predating Blingdenstone stands at the center of this small cavern. The gnomes believe this henge is a cluster of truly ancient galeb duhr, venerated as manifestations of the gods. The more religious members of the Stoneheart Enclave cast {@spell augury|MOD} and {@spell commune} spells within the circle, interpreting the responses to their entreaties through subtle changes in the vibrations in the bedrock below.",
 						{
 							"type": "entries",
 							"name": "Cleanse the Steadfast Stone",
 							"page": 106,
 							"id": "2b4",
 							"entries": [
-								"Gurnik Tapfinger, head priest of Callarduran Smoothhands in the Stoneheart Enclave, approaches the characters if they show any interest in the Speaking Stones (use the {@creature priest} statistics in the {@i Monster Manual}, but also give Gurnik the Stone Camouflage, Gnome Cunning, and Innate Spellcasting features of a {@creature Deep Gnome (Svirfneblin)||deep gnome}). He asks them to undertake a task in a closed-off area of the old city known as Rockblight, where the temple of his god stands desecrated. If the characters agree, he gives them a ruby {@item spell gem|OotA} (see {@adventure appendix B|OotA|18}) containing the {@spell hallow} spell and asks them to place the gem in the Steadfast Stone's menhir (see area 22).",
+								"Gurnik Tapfinger, head priest of Callarduran Smoothhands in the Stoneheart Enclave, approaches the characters if they show any interest in the Speaking Stones (use the {@creature priest} statistics in the {@i Monster Manual}, but also give Gurnik the Stone Camouflage, Gnome Cunning, and Innate Spellcasting features of a {@creature Deep Gnome (Svirfneblin)||deep gnome}). He asks them to undertake a task in a closed-off area of the old city known as Rockblight, where the temple of his god stands desecrated. If the characters agree, he gives them a ruby {@item spell gem|OotA} (see {@adventure appendix B|OotA|18}) containing the {@spell hallow|MOD} spell and asks them to place the gem in the Steadfast Stone's menhir (see area 22).",
 								"Gurnik warns them that once they place the gem, Ogrémoch's Bane will send its servants to stop them. They must defeat these servants until the gem awakens three temple guardians, at which point the temple will be cleansed and the characters can leave. Once the characters accomplish this task, Gurnik channels the power of the cleansed temple, bestowing a {@reward blessing of protection} or a {@reward blessing of weapon enhancement} on each of the characters (each player's choice); see \"{@book Other Rewards|DMG|7|Other Rewards}\" in chapter 7 of the {@i Dungeon Master's Guide} for more information on blessings."
 							]
 						}
@@ -23191,7 +23191,7 @@
 											]
 										},
 										"An {@creature earth elemental} materializes out of the wall and attacks. When the elemental is reduced to 0 hit points, it crumbles, and a {@creature galeb duhr} emerges from the ground near the menhir in an unoccupied space. The galeb duhr faces outward in a guarding pose, but doesn't move or respond. Another earth elemental then emerges from the wall of the chamber and attacks, when it is destroyed, a second stoic galeb duhr appears. This summoning process repeats once more, until the third earth elemental appears and is destroyed. The elementals ignore the galeb duhr, which continue to stand motionless throughout the fight.",
-										"When the characters reduce three earth elementals to 0 hit points and summon three galeb duhr, a white light shines from the menhir, producing a {@spell hallow} effect protecting the galeb duhr from the influence of Ogrémoch's Bane. The galeb duhr then animate and acknowledge the characters with a grave nod, before settling down in their boulder guise around the menhir.",
+										"When the characters reduce three earth elementals to 0 hit points and summon three galeb duhr, a white light shines from the menhir, producing a {@spell hallow|MOD} effect protecting the galeb duhr from the influence of Ogrémoch's Bane. The galeb duhr then animate and acknowledge the characters with a grave nod, before settling down in their boulder guise around the menhir.",
 										"Gurnik delivers his promised blessings when the characters return to notify him of their success in the temple. He can sense whether or not the temple has been restored to its former glory, so if the characters fail to cleanse the temple but tell him they succeeded, he knows they're lying, and the deep gnomes' attitude toward the party worsens. If the characters accomplish Gurnik's task, they can make a {@dc 15} group Charisma check to improve the gnomes' attitude, with all characters making the check with advantage."
 									]
 								},
@@ -24076,10 +24076,10 @@
 											"type": "inset",
 											"id": "300",
 											"entries": [
-												"1st level: {@spell alarm}, {@spell color spray}, {@spell comprehend languages}, {@spell find familiar}, {@spell grease}, {@spell identify}, {@spell jump}, {@spell Tasha's hideous laughter}, {@spell unseen servant}",
-												"2nd level: {@spell alter self}, {@spell blur}, {@spell crown of madness}, {@spell gust of wind}, {@spell invisibility}, {@spell knock}, {@spell magic weapon}, {@spell phantasmal force}, {@spell spider climb}",
-												"3rd level: {@spell blink}, {@spell dispel magic}, {@spell gaseous form}, {@spell major image}, {@spell protection from energy}, {@spell slow}, {@spell tongues}, {@spell water breathing}",
-												"4th level: {@spell blight}, {@spell fabricate}, {@spell fire shield}, {@spell hallucinatory terrain}, {@spell locate creature}, {@spell phantasmal killer}, {@spell polymorph}, {@spell stoneskin}"
+												"1st level: {@spell alarm}, {@spell color spray}, {@spell comprehend languages|MOD}, {@spell find familiar|MOD}, {@spell grease}, {@spell identify|MOD}, {@spell jump}, {@spell Tasha's hideous laughter}, {@spell unseen servant}",
+												"2nd level: {@spell alter self}, {@spell blur}, {@spell crown of madness}, {@spell gust of wind}, {@spell invisibility}, {@spell knock|MOD}, {@spell magic weapon}, {@spell phantasmal force}, {@spell spider climb|MOD}",
+												"3rd level: {@spell blink}, {@spell dispel magic|MOD}, {@spell gaseous form}, {@spell major image}, {@spell protection from energy}, {@spell slow|MOD}, {@spell tongues}, {@spell water breathing}",
+												"4th level: {@spell blight}, {@spell fabricate}, {@spell fire shield}, {@spell hallucinatory terrain}, {@spell locate creature|MOD}, {@spell phantasmal killer}, {@spell polymorph|MOD}, {@spell stoneskin|MOD}"
 											]
 										},
 										"The second spellbook, titled {@i Magick from Beyond the Mirror}, contains the following spells:",
@@ -24087,10 +24087,10 @@
 											"type": "inset",
 											"id": "301",
 											"entries": [
-												"5th level: {@spell Bigby's hand}, {@spell cloudkill}, {@spell hold monster}, {@spell legend lore}, {@spell passwall}, {@spell Rary's telepathic bond}, {@spell telekinesis}, {@spell wall of stone}",
-												"6th level: {@spell chain lightning}, {@spell disintegrate}, {@spell Drawmij's instant summons}, {@spell eyebite}, {@spell flesh to stone}, {@spell Otto's irresistible dance}, {@spell true seeing}",
+												"5th level: {@spell Arcane Hand|MOD}, {@spell cloudkill}, {@spell hold monster}, {@spell legend lore|MOD}, {@spell passwall}, {@spell Telepathic Bond|MOD}, {@spell telekinesis}, {@spell wall of stone}",
+												"6th level: {@spell chain lightning}, {@spell disintegrate}, {@spell Instant Summons|MOD}, {@spell eyebite}, {@spell flesh to stone}, {@spell Irresistible Dance|MOD}, {@spell true seeing|MOD}",
 												"7th level: {@spell forcecage}, {@spell mirage arcane}, {@spell Mordenkainen's magnificent mansion}, {@spell prismatic spray}, {@spell reverse gravity}, {@spell teleport}",
-												"8th level: {@spell antimagic field}, {@spell feeblemind}, {@spell incendiary cloud}, {@spell maze}, {@spell power word stun}, {@spell telepathy}"
+												"8th level: {@spell antimagic field}, {@spell feeblemind}, {@spell incendiary cloud}, {@spell maze|MOD}, {@spell power word stun}, {@spell telepathy}"
 											]
 										}
 									]
@@ -24309,7 +24309,7 @@
 							"page": 118,
 							"id": "316",
 							"entries": [
-								"If the adventurers flee from the drow, use the chase rules in {@book chapter 8|DMG|8|Chases} of the {@i Dungeon Master's Guide} to play out the pursuit. The drow are on foot. If she gets close enough to do so, Ilvara tries to cut off the party's escape by casting {@spell web} across the tunnel ahead. In addition to giving chase, the {@creature drow} in the pursuit party pepper the characters with poisoned crossbow bolts, hoping to render some of them {@condition unconscious}.",
+								"If the adventurers flee from the drow, use the chase rules in {@book chapter 8|DMG|8|Chases} of the {@i Dungeon Master's Guide} to play out the pursuit. The drow are on foot. If she gets close enough to do so, Ilvara tries to cut off the party's escape by casting {@spell web|MOD} across the tunnel ahead. In addition to giving chase, the {@creature drow} in the pursuit party pepper the characters with poisoned crossbow bolts, hoping to render some of them {@condition unconscious}.",
 								{
 									"type": "entries",
 									"name": "Chase Complications",
@@ -24530,7 +24530,7 @@
 							"width": 1000,
 							"height": 656
 						},
-						"King Bruenor has learned of the characters' exploits from dwarf merchants and couriers recently returned from the Underdark. (If {@creature Eldeth Feldrun|OotA} was part of the adventurers' successful escape and returned safely to Gauntlgrym, word of the party's heroics came to Bruenor through her. See \"Gauntlgrym Connections.\") King Bruenor's summons reaches the characters by whatever method best suits the story, depending on where they go and what they are doing following their return to the surface world. It can be in the form of a messenger carrying a handwritten letter bearing the king's seal, or even an {@spell animal messenger} or {@spell sending} spell focused on one or more of the adventurers. Regardless of how it gets to them, the message is simple and clear:",
+						"King Bruenor has learned of the characters' exploits from dwarf merchants and couriers recently returned from the Underdark. (If {@creature Eldeth Feldrun|OotA} was part of the adventurers' successful escape and returned safely to Gauntlgrym, word of the party's heroics came to Bruenor through her. See \"Gauntlgrym Connections.\") King Bruenor's summons reaches the characters by whatever method best suits the story, depending on where they go and what they are doing following their return to the surface world. It can be in the form of a messenger carrying a handwritten letter bearing the king's seal, or even an {@spell animal messenger} or {@spell sending|MOD} spell focused on one or more of the adventurers. Regardless of how it gets to them, the message is simple and clear:",
 						{
 							"type": "insetReadaloud",
 							"id": "325",
@@ -28073,7 +28073,7 @@
 					"page": 135,
 					"id": "359",
 					"entries": [
-						"Mantol-Derith is hidden behind 10-foot-square secret doors carved to resemble walls of natural stone. A creature within 5 feet of a secret door can make a {@dc 15} Wisdom ({@skill Perception}) check to spot it. Each secret door has an {@spell arcane lock} spell cast on it. Speaking the proper password within 5 feet of a secret door opens it. Opening a secret door by any means other than the correct password triggers a magical disintegration trap on whichever side the door is opened from. Each creature in the 20-foot-square area directly in front of the secret door must succeed on a {@dc 15} Dexterity saving throw, taking 55 ({@dice 10d10}) force damage on a failed save, or half as much damage on a successful one. A creature reduced to 0 hit points by this trap is disintegrated, leaving only its possessions behind.",
+						"Mantol-Derith is hidden behind 10-foot-square secret doors carved to resemble walls of natural stone. A creature within 5 feet of a secret door can make a {@dc 15} Wisdom ({@skill Perception}) check to spot it. Each secret door has an {@spell arcane lock|MOD} spell cast on it. Speaking the proper password within 5 feet of a secret door opens it. Opening a secret door by any means other than the correct password triggers a magical disintegration trap on whichever side the door is opened from. Each creature in the 20-foot-square area directly in front of the secret door must succeed on a {@dc 15} Dexterity saving throw, taking 55 ({@dice 10d10}) force damage on a failed save, or half as much damage on a successful one. A creature reduced to 0 hit points by this trap is disintegrated, leaving only its possessions behind.",
 						{
 							"type": "entries",
 							"name": "1a. Northwest Entrance",
@@ -28236,7 +28236,7 @@
 							"type": "insetReadaloud",
 							"id": "368",
 							"entries": [
-								"The trench bisects an enormous cavern with a 30-foot-high ceiling supported by naturally formed stone columns. {@spell Continual flame} spells cast on stone lampposts reflect off crystals embedded in the walls and ceiling, illuminating myriad fountains, waterfalls, streams, and pools. Water drips from stalactites onto leather tarps covering clusters of merchant stalls west and east of the trench. Beyond these marketplaces are well-tended gardens of mold and fungi, crystal walkways, and stone bridges. The tranquil beauty of Mantol-Derith is undone by sounds of combat to the northeast, where you hear the thunderous boom of metal against stone and see panicked svirfneblin running from 8-foot-tall duergar."
+								"The trench bisects an enormous cavern with a 30-foot-high ceiling supported by naturally formed stone columns. {@spell Continual flame|MOD} spells cast on stone lampposts reflect off crystals embedded in the walls and ceiling, illuminating myriad fountains, waterfalls, streams, and pools. Water drips from stalactites onto leather tarps covering clusters of merchant stalls west and east of the trench. Beyond these marketplaces are well-tended gardens of mold and fungi, crystal walkways, and stone bridges. The tranquil beauty of Mantol-Derith is undone by sounds of combat to the northeast, where you hear the thunderous boom of metal against stone and see panicked svirfneblin running from 8-foot-tall duergar."
 							]
 						},
 						"The marketplaces of Mantol-Derith have been closed ever since the duergar attacked the svirfneblin. The duergar are killing any svirfneblin they encounter and breaking into the svirfneblin warehouse (see area 6a).",
@@ -28361,10 +28361,10 @@
 							"page": 138,
 							"id": "372",
 							"entries": [
-								"The drow warehouse is both a fortress and a residence. The stone double doors leading to it have an {@spell arcane lock} spell cast on them, which only Sirak Mazelor and her elite warrior guards can bypass.",
+								"The drow warehouse is both a fortress and a residence. The stone double doors leading to it have an {@spell arcane lock|MOD} spell cast on them, which only Sirak Mazelor and her elite warrior guards can bypass.",
 								"Characters who gain entry find the warehouse occupied by two female {@creature Drow Elite Warrior||drow elite warriors}, eighteen {@creature drow} merchants, nine {@creature quaggoth} slaves, and six {@creature Giant Lizard||giant lizards} fitted with saddles (use the giant riding lizard statistics in {@area chapter 8|34c|x}). The 30-foot-high ceiling of the warehouse is hidden with thick webs that conceal a dozen {@creature Giant Spider||giant spiders} loyal to the drow.",
 								"The warehouse's denizens attack the party unless the characters are accompanied by a drow. The merchants have been instructed to remain in the warehouse until Sirak Mazelor returns. The drow chief negotiator and her entourage have gone to the Zhentarim enclave (area 7) to meet with representatives of the Black Network, in the hopes of forging an alliance against the unruly duergar and svirfneblin enclaves.",
-								"The drow sleep in cots arranged in neat rows, while the merchants store their valuable wares in three stone buildings. The door to each building is protected by a {@spell glyph of warding} (save {@dc 14}) that triggers an explosive runes effect ({@dice 5d8} thunder damage) when a creature other than a drow opens it.",
+								"The drow sleep in cots arranged in neat rows, while the merchants store their valuable wares in three stone buildings. The door to each building is protected by a {@spell glyph of warding|MOD} (save {@dc 14}) that triggers an explosive runes effect ({@dice 5d8} thunder damage) when a creature other than a drow opens it.",
 								{
 									"type": "entries",
 									"name": "Treasure",
@@ -28439,9 +28439,9 @@
 													"entries": [
 														"Yantha is a 5th-level spellcaster. Her spellcasting ability is Intelligence (spell save {@dc 13}). She has the following wizard spells prepared:",
 														"Cantrips (at will): {@spell dancing lights}, {@spell friends}, {@spell mending}, {@spell prestidigitation}",
-														"1st level (4 slots): {@spell comprehend languages}, {@spell detect magic}, {@spell Tenser's floating disk}",
+														"1st level (4 slots): {@spell comprehend languages|MOD}, {@spell detect magic|MOD}, {@spell Floating Disk|MOD}",
 														"2nd level (3 slots): {@spell detect thoughts}, {@spell hold person}",
-														"3rd level (2 slots): {@spell sending}"
+														"3rd level (2 slots): {@spell sending|MOD}"
 													]
 												}
 											]
@@ -28471,7 +28471,7 @@
 												"{@dice 1d6} suits of plate mail"
 											]
 										},
-										"An iron safe stands in a corner of the storage building. The safe weighs 1,000 pounds, is locked, and contains {@dice 1d4} magic items (determined by rolling on Magic Item Table B in {@book chapter 7|DMG|7|Treasure Tables} of the {@i Dungeon Master's Guide}). Ghuldur knows the combination to unlock the safe, which otherwise requires a {@spell knock} spell or similar magic to open.",
+										"An iron safe stands in a corner of the storage building. The safe weighs 1,000 pounds, is locked, and contains {@dice 1d4} magic items (determined by rolling on Magic Item Table B in {@book chapter 7|DMG|7|Treasure Tables} of the {@i Dungeon Master's Guide}). Ghuldur knows the combination to unlock the safe, which otherwise requires a {@spell knock|MOD} spell or similar magic to open.",
 										"Yantha's gem-studded robe is worth 750 gp."
 									]
 								},
@@ -28481,7 +28481,7 @@
 									"page": 139,
 									"id": "37b",
 									"entries": [
-										"If the characters cure Yantha's madness, she confesses to giving Krimgol's black gem to her apprentice, Flink Thunderbonk. She doesn't know Flink's current whereabouts but can use a {@spell sending} spell to contact him, whereupon she learns that he's \"trapped\" in the drow enclave (area 4). She then asks the characters to rescue him.",
+										"If the characters cure Yantha's madness, she confesses to giving Krimgol's black gem to her apprentice, Flink Thunderbonk. She doesn't know Flink's current whereabouts but can use a {@spell sending|MOD} spell to contact him, whereupon she learns that he's \"trapped\" in the drow enclave (area 4). She then asks the characters to rescue him.",
 										"Restoring Yantha's sanity doesn't placate Ghuldur or Krimgol. The characters can only appease Krimgol by finding his gem and returning it to him. If he and his pet xorn are defeated in combat, Ghuldur can be persuaded to call off the duergar attacking the svirfneblin enclave (see area 6a)."
 									]
 								},
@@ -28675,7 +28675,7 @@
 									"page": 141,
 									"id": "38a",
 									"entries": [
-										"Ghazrim carries a key that unlocks shed 9. He also wears a gold ring fitted with a star ruby (worth 1,000 gp). A {@spell detect magic} spell reveals that the gem radiates a faint aura of divination magic. The gem's star-shaped core is a magical compass that guides the ring's wearer along the safest, shortest route to Gravenhollow. Ghazrim is aware of the ring's property and gives the ring to the characters if they claim to be headed that way."
+										"Ghazrim carries a key that unlocks shed 9. He also wears a gold ring fitted with a star ruby (worth 1,000 gp). A {@spell detect magic|MOD} spell reveals that the gem radiates a faint aura of divination magic. The gem's star-shaped core is a magical compass that guides the ring's wearer along the safest, shortest route to Gravenhollow. Ghazrim is aware of the ring's property and gives the ring to the characters if they claim to be headed that way."
 									]
 								}
 							]
@@ -29602,7 +29602,7 @@
 								},
 								"After his initial greeting, {@creature Veldyskar|OotA} speaks only if spoken to, and his answers are brief. With the basilisk as their guide, it takes the characters another eight hours to reach the gates of Gravenhollow.",
 								"Untold years ago, a visiting stone giant druid presented the librarians with a gift: {@creature Veldyskar|OotA}, an intelligent basilisk trained to serve the keepers as a guardian and general-purpose helper. The basilisk adapted readily to the timeless nature of the library and embraced his new duties with great dedication.",
-								"{@creature Veldyskar|OotA} is committed to the protection of the library and its librarians. If trouble arises, his philosophy is to petrify first and ask questions later. Initially, this presented a problem for the stone giant librarians, as the basilisk had some difficulty reconciling his temper and bestial nature with the recognition of what trouble might actually look like. The stone giants taught {@creature Veldyskar|OotA} how to cast {@spell greater restoration}, which the basilisk can do once per day to restore anyone who crosses him."
+								"{@creature Veldyskar|OotA} is committed to the protection of the library and its librarians. If trouble arises, his philosophy is to petrify first and ask questions later. Initially, this presented a problem for the stone giant librarians, as the basilisk had some difficulty reconciling his temper and bestial nature with the recognition of what trouble might actually look like. The stone giants taught {@creature Veldyskar|OotA} how to cast {@spell greater restoration|MOD}, which the basilisk can do once per day to restore anyone who crosses him."
 							]
 						},
 						{
@@ -29934,7 +29934,7 @@
 											"page": 154,
 											"id": "3e5",
 											"entries": [
-												"While in Gravenhollow, all creatures gain the benefit of the {@spell comprehend languages} spell."
+												"While in Gravenhollow, all creatures gain the benefit of the {@spell comprehend languages|MOD} spell."
 											]
 										},
 										{
@@ -29981,7 +29981,7 @@
 									"page": 154,
 									"id": "3ea",
 									"entries": [
-										"The library keeps its records on stone and crystal slabs, monoliths, and stelae fitting neatly in niches carved into the walls of every room. Thanks to the library's {@spell comprehend languages} effect, anyone can easily decipher and understand the runes and glyphs carved into the stone.",
+										"The library keeps its records on stone and crystal slabs, monoliths, and stelae fitting neatly in niches carved into the walls of every room. Thanks to the library's {@spell comprehend languages|MOD} effect, anyone can easily decipher and understand the runes and glyphs carved into the stone.",
 										"These records contain only what the librarians were able to write down. Even with their network of messengers and informants, and the visions they receive using the powers of the library, the stone giants are still mortal creatures. As such, the giants' own understanding might limit the characters' ability to locate information in the library.",
 										"The library's written records deal only with events in the Underdark and the history of giants. Like most stone giants, the librarians consider the surface world a realm of dreams, and what happens there is deemed less important than events in the Underdark.",
 										"To acquire information not inscribed in the records (including any events outside the Underdark), the characters need a {@item stonespeaker crystal|OotA} (see {@adventure appendix B|OotA|18}), after which they must find an appropriate archive to query events in the past, present, or future."
@@ -30081,7 +30081,7 @@
 							"items": [
 								"Vizeran's alignment is neutral evil.",
 								"Vizeran's fey ancestry gives him advantage on saving throws against being {@condition charmed}, and magic can't put him to sleep.",
-								"Vizeran can innately cast the following spells, requiring no material components: {@spell dancing lights} at will, {@spell darkness} once per day, {@spell faerie fire} once per day (spell save {@dc 15}), and {@spell levitate} (self only) once per day.",
+								"Vizeran can innately cast the following spells, requiring no material components: {@spell dancing lights} at will, {@spell darkness} once per day, {@spell faerie fire} once per day (spell save {@dc 15}), and {@spell levitate|MOD} (self only) once per day.",
 								"While in sunlight, Vizeran has disadvantage on attack rolls, as well as on Wisdom ({@skill Perception}) checks that rely on sight."
 							]
 						},
@@ -30097,7 +30097,7 @@
 						"If the characters are willing to talk to him, Vizeran tells them he has opposed the tyranny of Lolth and her priestesses for centuries. He believes that some kind of demonic invasion of the Underdark is underway, and he has come to Gravenhollow to confirm his suspicions and make plans to combat it.",
 						"The drow archmage suggests that the adventurers make their own inquiries\u2014and that they look in particular into Menzoberranzan and its archmage, Gromph Baenre. Vizeran then returns to his quarters, telling the adventurers how to seek the librarians if they don't already know how to do so.",
 						"During their time in the library, the characters can meet with Vizeran several times to exchange notes. The drow archmage already knows a lot of what has transpired since the demon lords arrived. He isn't, however, using the library to delve into specific events, so he welcomes the characters' input while remaining tight-lipped about his own intentions and goals.",
-						"If the characters threaten Vizeran, Kleve looms menacingly nearby even as the archmage tries to keep things civil, pointing out that there is nothing to be gained by fighting. If the adventurers attack him or Kleve, Vizeran casts {@spell time stop} and departs before {@creature Veldyskar|OotA} shows up (see \"A Place of Peace\" in the \"{@area Gravenhollow: General Features|3e2|x}\" sidebar). Kleve becomes {@condition invisible} and follows his master out of Gravenhollow. Despite their attack upon him, the archmage contacts the characters again in an attempt to forge an alliance (see chapter 12, \"{@adventure The Tower of Vengeance|OotA|11}\").",
+						"If the characters threaten Vizeran, Kleve looms menacingly nearby even as the archmage tries to keep things civil, pointing out that there is nothing to be gained by fighting. If the adventurers attack him or Kleve, Vizeran casts {@spell time stop|MOD} and departs before {@creature Veldyskar|OotA} shows up (see \"A Place of Peace\" in the \"{@area Gravenhollow: General Features|3e2|x}\" sidebar). Kleve becomes {@condition invisible} and follows his master out of Gravenhollow. Despite their attack upon him, the archmage contacts the characters again in an attempt to forge an alliance (see chapter 12, \"{@adventure The Tower of Vengeance|OotA|11}\").",
 						{
 							"type": "entries",
 							"name": "Approaching the Librarians",
@@ -30434,7 +30434,7 @@
 						}
 					]
 				},
-				"The sanctum features a permanent {@spell teleportation circle} that Vizeran can use to return to his home if his need is great. (He uses it only as a last resort, however, given the risks involved in teleporting in the Underdark; see \"{@area Faerzress|05f|x}\" in chapter 2.) Vizeran doesn't reveal this circle's existence to outsiders unless absolutely necessary, and he never gives away its sigil sequence.",
+				"The sanctum features a permanent {@spell teleportation circle|MOD} that Vizeran can use to return to his home if his need is great. (He uses it only as a last resort, however, given the risks involved in teleporting in the Underdark; see \"{@area Faerzress|05f|x}\" in chapter 2.) Vizeran doesn't reveal this circle's existence to outsiders unless absolutely necessary, and he never gives away its sigil sequence.",
 				{
 					"type": "inset",
 					"name": "Vizeran's Tower: General Features",
@@ -30466,7 +30466,7 @@
 							"page": 161,
 							"id": "41a",
 							"entries": [
-								"The central shaft of the tower has a permanent {@spell levitate} spell in effect, such that any creature that steps into the shaft (or that falls off the stairs) is suspended in midair. A creature that speaks the command word {@i aluhal'kafion} (\"descend\") drops 20 feet per round until it reaches the bottom of the shaft. If the word {@i ku'lam} (\"rise\") is spoken, a creature rises 20 feet per round until reaching the top level. Movement stops immediately if the creature says {@i ilkalik} (\"halt\"). While in the tower, Vizeran can deactivate or reactivate the levitation effect as an action."
+								"The central shaft of the tower has a permanent {@spell levitate|MOD} spell in effect, such that any creature that steps into the shaft (or that falls off the stairs) is suspended in midair. A creature that speaks the command word {@i aluhal'kafion} (\"descend\") drops 20 feet per round until it reaches the bottom of the shaft. If the word {@i ku'lam} (\"rise\") is spoken, a creature rises 20 feet per round until reaching the top level. Movement stops immediately if the creature says {@i ilkalik} (\"halt\"). While in the tower, Vizeran can deactivate or reactivate the levitation effect as an action."
 							]
 						}
 					]
@@ -30513,7 +30513,7 @@
 									"items": [
 										"Vizeran's alignment is neutral evil.",
 										"Vizeran's fey ancestry gives him advantage on saving throws against being {@condition charmed}, and magic can't put him to sleep.",
-										"Vizeran can innately cast the following spells, requiring no material components: {@spell dancing lights} at will, {@spell darkness} once per day, {@spell faerie fire} once per day (spell save {@dc 15}), and {@spell levitate} (self only) once per day.",
+										"Vizeran can innately cast the following spells, requiring no material components: {@spell dancing lights} at will, {@spell darkness} once per day, {@spell faerie fire} once per day (spell save {@dc 15}), and {@spell levitate|MOD} (self only) once per day.",
 										"While in sunlight, Vizeran has disadvantage on attack rolls, as well as on Wisdom ({@skill Perception}) checks that rely on sight."
 									]
 								}
@@ -30691,10 +30691,10 @@
 							"page": 165,
 							"id": "42a",
 							"entries": [
-								"Getting to the tower undetected is all but impossible. Vizeran knows whenever the secret door accessing the passage to Araj opens, by way of a permanent magical effect similar to a powerful {@spell alarm} spell. Intruders also have to deal with the {@spell guards and wards} spell active within the tower, which places {@spell arcane lock} spells on all the doors and sets {@spell web} spells across the central shaft and stairways. Doors within the Tower of Vengeance (including the main door) have AC 16, 25 hit points, a damage threshold of 5, resistance to thunder damage, and immunity to poison and psychic damage.",
-								"A {@spell magic mouth} spell at the entrance to the tower activates when intruders try to open the door, shouting: \"You dare to enter here unbidden? Flee for your lives now, while you still can!\" Another {@spell magic mouth} placed outside Vizeran's sanctum repeatedly calls out: \"Intruders! Beware!\" when any intruder approaches within 20 feet of the sanctum door.",
+								"Getting to the tower undetected is all but impossible. Vizeran knows whenever the secret door accessing the passage to Araj opens, by way of a permanent magical effect similar to a powerful {@spell alarm} spell. Intruders also have to deal with the {@spell guards and wards} spell active within the tower, which places {@spell arcane lock|MOD} spells on all the doors and sets {@spell web|MOD} spells across the central shaft and stairways. Doors within the Tower of Vengeance (including the main door) have AC 16, 25 hit points, a damage threshold of 5, resistance to thunder damage, and immunity to poison and psychic damage.",
+								"A {@spell magic mouth|MOD} spell at the entrance to the tower activates when intruders try to open the door, shouting: \"You dare to enter here unbidden? Flee for your lives now, while you still can!\" Another {@spell magic mouth|MOD} placed outside Vizeran's sanctum repeatedly calls out: \"Intruders! Beware!\" when any intruder approaches within 20 feet of the sanctum door.",
 								"The tower's twenty-four suits of {@creature animated armor} attack anyone who enters Araj without Vizeran's permission, and continue attacking until they are destroyed or he calls them off. At the first sign of trouble, the {@creature death slaad} Kleve stalks intruders invisibly and attempts to attack with surprise. If Kleve is reduced to half its hit points, it retreats to its master's side.",
-								"Vizeran casts his protective spells before entering combat, along with {@spell invisibility} (renewing the death slaad's {@spell invisibility} as well if he has time). As a last-ditch escape, Vizeran casts {@spell time stop} and uses the opportunity to flee or make a risky {@spell teleport} attempt to a bolt-hole shelter he has hidden in another Underdark location of your choice.",
+								"Vizeran casts his protective spells before entering combat, along with {@spell invisibility} (renewing the death slaad's {@spell invisibility} as well if he has time). As a last-ditch escape, Vizeran casts {@spell time stop|MOD} and uses the opportunity to flee or make a risky {@spell teleport} attempt to a bolt-hole shelter he has hidden in another Underdark location of your choice.",
 								"In the event the characters have the opportunity to loot Araj, they find the items listed under \"What Vizeran Offers,\" along with other treasure suitable for a foe of the archmage's power. See chapter 7, \"{@book Treasure|DMG|7|Random Treasure},\" of the {@i Dungeon Master's Guide} for guidelines on creating Vizeran's treasury, keeping in mind that the wily drow has likely trapped his most powerful magic items. If he survives and escapes, Vizeran adds those who dare to threaten him and loot his home to the list of people who will suffer his revenge."
 							]
 						}
@@ -38049,8 +38049,8 @@
 									"page": 177,
 									"id": "48c",
 									"entries": [
-										"One or more slaves can lead characters to a small room on the uppermost level of the complex. The room is sealed off with a 6-inch-thick circular stone door that can be rolled aside with a {@dc 20} Strength check or opened with a {@spell knock} spell or similar magic. The room holds a damaged {@creature duodrone} that Karazikar recently captured in the hopes of unlocking more information about the Maze Engine.",
-										"The duodrone has 1 hit point remaining and speaks its own language of clicks and whirs, always referring to itself as \"we\" or \"us.\" The demonic madness as scrambled its memory, but if a {@spell greater restoration} spell is cast on it, the modron remembers two things:",
+										"One or more slaves can lead characters to a small room on the uppermost level of the complex. The room is sealed off with a 6-inch-thick circular stone door that can be rolled aside with a {@dc 20} Strength check or opened with a {@spell knock|MOD} spell or similar magic. The room holds a damaged {@creature duodrone} that Karazikar recently captured in the hopes of unlocking more information about the Maze Engine.",
+										"The duodrone has 1 hit point remaining and speaks its own language of clicks and whirs, always referring to itself as \"we\" or \"us.\" The demonic madness as scrambled its memory, but if a {@spell greater restoration|MOD} spell is cast on it, the modron remembers two things:",
 										{
 											"type": "list",
 											"items": [
@@ -38336,7 +38336,7 @@
 							]
 						},
 						"No ordinary structure, the tower is a {@item Daern's instant fortress} (see chapter 7, \"{@book Treasure|DMG|7},\" of the {@i Dungeon Master's Guide}). Made entirely of adamantine, the two-story tower has remained sealed since its last owner retreated inside and locked the door behind her\u2014but not before a pair of shadow demons slipped in as well. The demons killed the owner and left her remains on the first floor. The tower can't be tipped over or otherwise moved from its position, and the arrow slits on each level are too narrow for anything bigger than a Tiny creature to squeeze through.",
-						"A character can learn the tower's command words by casting an {@spell identify} spell on it. The command word to open the front door or the trap door on the roof is \"mimsy.\" The command word to transform the tower into a one-inch metal cube is \"brillig,\" but speaking it has no effect since the shadow demons are still inside. To return the tower to its cube form, the adventurers must first empty it of any creatures.",
+						"A character can learn the tower's command words by casting an {@spell identify|MOD} spell on it. The command word to open the front door or the trap door on the roof is \"mimsy.\" The command word to transform the tower into a one-inch metal cube is \"brillig,\" but speaking it has no effect since the shadow demons are still inside. To return the tower to its cube form, the adventurers must first empty it of any creatures.",
 						"Four {@creature Gargoyle||gargoyles} perch atop the tower. They remain motionless as the characters enter the cavern, attacking only if anyone attempts to enter, climb, or damage the tower.",
 						"This cavern's rough floor has been flattened where the tower stands, while the floor behind the tower has collapsed into a shaft 300 feet deep and 100 feet in diameter. Several tunnels branch off from the rough-walled shaft at various points, allowing the characters to continue their journey after climbing down. They can move around the tower easily if they wish to ignore it.",
 						{
@@ -38756,7 +38756,7 @@
 									"page": 186,
 									"id": "4c6",
 									"entries": [
-										"This angel claws at its eyes, and its face appears torn and rent. When a character makes contact with the angel, it invites the character to ask a single question concerning a specific goal, event, or activity to occur within seven days. The angel replies as if the character had successfully cast the {@spell divination} spell."
+										"This angel claws at its eyes, and its face appears torn and rent. When a character makes contact with the angel, it invites the character to ask a single question concerning a specific goal, event, or activity to occur within seven days. The angel replies as if the character had successfully cast the {@spell divination|MOD} spell."
 									]
 								}
 							]
@@ -38851,7 +38851,7 @@
 							"page": 187,
 							"id": "4cf",
 							"entries": [
-								"The engine shuts down if any part of it comes into contact with an {@spell antimagic field} or if it is targeted by a successful {@spell dispel magic} ({@dc 19}). Otherwise, it can only be shut down by a {@spell wish} spell or divine intervention."
+								"The engine shuts down if any part of it comes into contact with an {@spell antimagic field} or if it is targeted by a successful {@spell dispel magic|MOD} ({@dc 19}). Otherwise, it can only be shut down by a {@spell wish|MOD} spell or divine intervention."
 							]
 						},
 						{
@@ -38891,7 +38891,7 @@
 										],
 										[
 											"16\u201319",
-											"The hollow interior of the engine flickers with crimson light until the end of its turn, whereupon one dead character or NPC of the DM's choice is restored to life, as though subjected to a {@spell resurrection} spell. The revived creature appears in a safe, unoccupied space within 120 feet of the engine."
+											"The hollow interior of the engine flickers with crimson light until the end of its turn, whereupon one dead character or NPC of the DM's choice is restored to life, as though subjected to a {@spell resurrection|MOD} spell. The revived creature appears in a safe, unoccupied space within 120 feet of the engine."
 										],
 										[
 											"20\u201322",
@@ -38915,7 +38915,7 @@
 										],
 										[
 											"40\u201343",
-											"Multicolored arcs of light play across the surface of the engine, which casts a {@spell polymorph} spell (save {@dc 18}) on each creature within 20 feet of it. Any creature that fails the saving throw is polymorphed into a {@creature flying snake}."
+											"Multicolored arcs of light play across the surface of the engine, which casts a {@spell polymorph|MOD} spell (save {@dc 18}) on each creature within 20 feet of it. Any creature that fails the saving throw is polymorphed into a {@creature flying snake}."
 										],
 										[
 											"44\u201348",
@@ -39034,7 +39034,7 @@
 											"page": 190,
 											"id": "4d8",
 											"entries": [
-												"The drow's innate spellcasting ability is Charisma (spell save DC equal to 10 + the drow's Charisma modifier). The drow can innately cast the following spells, requiring no material components: At will: {@spell dancing lights} 1/day each: {@spell darkness}, {@spell faerie fire}, {@spell levitate} (self only)"
+												"The drow's innate spellcasting ability is Charisma (spell save DC equal to 10 + the drow's Charisma modifier). The drow can innately cast the following spells, requiring no material components: At will: {@spell dancing lights} 1/day each: {@spell darkness}, {@spell faerie fire}, {@spell levitate|MOD} (self only)"
 											]
 										},
 										{
@@ -39336,7 +39336,7 @@
 										],
 										[
 											"17\u201319",
-											"{@spell Glyph of warding}"
+											"{@spell Glyph of warding|MOD}"
 										],
 										[
 											"20",
@@ -39493,7 +39493,7 @@
 							"page": 192,
 							"id": "4f4",
 							"entries": [
-								"Drow priestesses are fond of placing {@i glyphs of warding} in the tunnels surrounding Menzoberranzan. Such a glyph allows drow to pass safely but triggers whenever a non-drow passes by it. A drow {@spell glyph of warding} has a spell save DC of 13 and an explosive runes effect (see the spell's description in the {@i Player's Handbook})."
+								"Drow priestesses are fond of placing {@i glyphs of warding} in the tunnels surrounding Menzoberranzan. Such a glyph allows drow to pass safely but triggers whenever a non-drow passes by it. A drow {@spell glyph of warding|MOD} has a spell save DC of 13 and an explosive runes effect (see the spell's description in the {@i Player's Handbook})."
 							]
 						},
 						{
@@ -39516,7 +39516,7 @@
 											"page": 193,
 											"id": "4f7",
 											"entries": [
-												"Most streets and buildings are lit by eldritch green, blue, and violet lights as bright as torches (created with {@spell continual flame} spells). Other areas are dark."
+												"Most streets and buildings are lit by eldritch green, blue, and violet lights as bright as torches (created with {@spell continual flame|MOD} spells). Other areas are dark."
 											]
 										},
 										{
@@ -40395,7 +40395,7 @@
 							"id": "52e",
 							"entries": [
 								"The estates of the various drow houses are clustered beneath the plateau of Qu'ellarz'orl in an area called Narbondellyn, allowing the superiors of those drow to literally look down upon them. Largely untouched during Demogorgon's rampage, the so-called \"Broad Streets\" district remains the bright center of Menzoberranzan, as the lesser houses vie to outdo each other in shows of wealth, power, and influence. Soaring stalagmite towers and great manors rise across the area, which is also home to luxury shops, pleasure houses, and discriminating merchants.",
-								"A noble estate in Narbondellyn maintains its own militia, consisting of fifty or more highly disciplined {@creature drow} warriors and {@creature Drow Elite Warrior||drow elite warriors}, with one elite warrior for every ten drow warriors. In addition, an estate holds {@dice 3d6} {@creature drow Noble|OotA|drow nobles} and scores of slaves, {@dice 6d6} of which can be pressed into defending the house. These fighting slaves are usually {@creature Bugbear||bugbears}, {@creature Ogre||ogres}, {@creature Orc||orcs}, or {@creature Quaggoth||quaggoths}. Doors and windows are protected with {@spell glyph of warding} spells (spell save {@dc 13}), and {@dice 2d6} {@creature Gargoyle||gargoyles} watch for trouble from ledges and rooftops.",
+								"A noble estate in Narbondellyn maintains its own militia, consisting of fifty or more highly disciplined {@creature drow} warriors and {@creature Drow Elite Warrior||drow elite warriors}, with one elite warrior for every ten drow warriors. In addition, an estate holds {@dice 3d6} {@creature drow Noble|OotA|drow nobles} and scores of slaves, {@dice 6d6} of which can be pressed into defending the house. These fighting slaves are usually {@creature Bugbear||bugbears}, {@creature Ogre||ogres}, {@creature Orc||orcs}, or {@creature Quaggoth||quaggoths}. Doors and windows are protected with {@spell glyph of warding|MOD} spells (spell save {@dc 13}), and {@dice 2d6} {@creature Gargoyle||gargoyles} watch for trouble from ledges and rooftops.",
 								"If you want a random encounter to occur as the characters make their way through the Narbondellyn district, roll a {@dice d20} and consult the Narbondellyn Encounters table, or choose an encounter that you like. The party can avoid random encounters in Narbondellyn by succeeding on a {@dc 13} Dexterity ({@skill Stealth}) group check.",
 								{
 									"type": "entries",
@@ -40554,7 +40554,7 @@
 							"id": "539",
 							"entries": [
 								"Untouched by Demogorgon's rampage, the high southern plateau of Menzoberranzan is home to many of the oldest and greatest noble houses, with House Baenre situated at the plateau's highest point, to the east. At the west end of Qu'ellarz'orl is a small cavern containing a sculpted stalagmite tower. Within this tower rests the Chamber of the Ruling Council, where the matron mothers of the eight great drow houses gather and meet.",
-								"Each noble estate in Qu'ellarz'orl maintains its own militia, consisting of several hundred highly disciplined {@creature drow} warriors and {@creature Drow Elite Warrior||drow elite warriors}, with one elite warrior for every ten drow warriors. In addition, an estate holds {@dice 3d12} {@creature drow Noble|OotA|drow nobles} and scores of slaves, {@dice 10d10} of which can be pressed into defending the house. These fighting slaves are usually {@creature Bugbear||bugbears}, {@creature Ogre||ogres}, {@creature Orog||orogs}, or {@creature Quaggoth||quaggoths}. Doors and windows are protected with {@spell glyph of warding} spells (spell save {@dc 13}), and either {@dice 3d6} {@creature Gargoyle||gargoyles} or {@dice 3d6} {@creature Giant Spider||giant spiders} watch for trouble from ledges and rooftops. These gargoyles and giant spiders have {@sense truesight} out to a range of 120 feet, enabling them to spot {@condition invisible} trespassers.",
+								"Each noble estate in Qu'ellarz'orl maintains its own militia, consisting of several hundred highly disciplined {@creature drow} warriors and {@creature Drow Elite Warrior||drow elite warriors}, with one elite warrior for every ten drow warriors. In addition, an estate holds {@dice 3d12} {@creature drow Noble|OotA|drow nobles} and scores of slaves, {@dice 10d10} of which can be pressed into defending the house. These fighting slaves are usually {@creature Bugbear||bugbears}, {@creature Ogre||ogres}, {@creature Orog||orogs}, or {@creature Quaggoth||quaggoths}. Doors and windows are protected with {@spell glyph of warding|MOD} spells (spell save {@dc 13}), and either {@dice 3d6} {@creature Gargoyle||gargoyles} or {@dice 3d6} {@creature Giant Spider||giant spiders} watch for trouble from ledges and rooftops. These gargoyles and giant spiders have {@sense truesight} out to a range of 120 feet, enabling them to spot {@condition invisible} trespassers.",
 								"Roll for random encounters as the characters cross this district. You can roll a {@dice d20} and consult the Qu'ellarz'orl Encounters table, or choose an encounter that you like. The party can avoid random encounters in Qu'ellarz'orl by succeeding on a {@dc 15} Dexterity ({@skill Stealth}) group check.",
 								{
 									"type": "image",
@@ -41196,7 +41196,7 @@
 							"page": 206,
 							"id": "569",
 							"entries": [
-								"The black marble door to Gromph Baenre's chambers is etched with silvery runes around its edge and closed with an {@spell arcane lock} keyed to him. Picking the lock requires a successful {@dc 23} Dexterity check using thieves' tools, while forcing the door open requires a successful {@dc 25} Strength check. A {@spell knock} spell also opens the door, and Grin Ousstyl can have the spell prepared if none of the adventurers knows it.",
+								"The black marble door to Gromph Baenre's chambers is etched with silvery runes around its edge and closed with an {@spell arcane lock|MOD} keyed to him. Picking the lock requires a successful {@dc 23} Dexterity check using thieves' tools, while forcing the door open requires a successful {@dc 25} Strength check. A {@spell knock|MOD} spell also opens the door, and Grin Ousstyl can have the spell prepared if none of the adventurers knows it.",
 								{
 									"type": "insetReadaloud",
 									"id": "56a",
@@ -41204,7 +41204,7 @@
 										"The chamber beyond the door is floored in black marble, lined with shelves laden with books and scrolls, and dominated by a broad desk of polished bone. A plush chair covered with lizard hide sits behind the desk, while a smaller and simpler zurkhwood chair sits facing it on the opposite side. A seven-foot-tall obsidian statue of a four-armed, sword-wielding drow warrior stands behind the desk against one wall. Burning red candles are set about the room in holders made from skeletal hands."
 									]
 								},
-								"{@spell Continual flame} spells have been cast on the dozen candles in the room, filling the area with bright light. If anyone other than Gromph enters the chamber without speaking the word {@i tyrnae} (\"quench\"), a {@creature fire elemental} appears and attacks the intruders. Casting {@spell dispel magic} ({@dc 15}) on the door before it opens disables this trap, but the elemental can't be dispelled once it appears.",
+								"{@spell Continual flame|MOD} spells have been cast on the dozen candles in the room, filling the area with bright light. If anyone other than Gromph enters the chamber without speaking the word {@i tyrnae} (\"quench\"), a {@creature fire elemental} appears and attacks the intruders. Casting {@spell dispel magic|MOD} ({@dc 15}) on the door before it opens disables this trap, but the elemental can't be dispelled once it appears.",
 								"If anyone tampers with the desk or the shelves' contents, or attempts to remove anything from the room, the {@creature four-armed statue|OotA} animates and attacks. It has the statistics of a {@creature stone golem}, but replace its Multiattack and Slam action options with the following:",
 								{
 									"type": "inset",
@@ -41237,8 +41237,8 @@
 									"page": 206,
 									"id": "56e",
 									"entries": [
-										"Any party member with a passive Wisdom ({@skill Perception}) score of 20 or higher notices a secret door in the wall, while a character searching the room for secret doors must succeed on a {@dc 15} Wisdom ({@skill Perception}) check to find it. Any creature with 12 Hit Dice or fewer that approaches within 5 feet of the secret door without speaking the word {@i khaless} (\"trust\") triggers an {@spell imprisonment} spell (save {@dc 17}). On a failed save, the creature is trapped in minimus containment inside a gemstone in Gromph's inner sanctum (described in the next section). The trap ceases to exist once a creature becomes imprisoned. A successful {@spell dispel magic} ({@dc 19}) cast on the secret door removes the trap.",
-										"Opening the secret door requires a {@spell knock} spell or a successful {@dc 20} Intelligence ({@skill Arcana}) check to assess and manipulate its magic. Beyond it lies a dark void that can't be dispelled or destroyed. Anyone or anything that touches the void is instantly transported to a labyrinthine demiplane similar to that created by a {@spell maze} spell. A creature that succeeds on the {@dc 20} Intelligence check to escape the maze reappears in the middle of the outer sanctum. However, if a creature casts a spell of 5th level or higher while in the demiplane, all creatures and objects in the demiplane instantly appear in Gromph's inner sanctum instead."
+										"Any party member with a passive Wisdom ({@skill Perception}) score of 20 or higher notices a secret door in the wall, while a character searching the room for secret doors must succeed on a {@dc 15} Wisdom ({@skill Perception}) check to find it. Any creature with 12 Hit Dice or fewer that approaches within 5 feet of the secret door without speaking the word {@i khaless} (\"trust\") triggers an {@spell imprisonment|MOD} spell (save {@dc 17}). On a failed save, the creature is trapped in minimus containment inside a gemstone in Gromph's inner sanctum (described in the next section). The trap ceases to exist once a creature becomes imprisoned. A successful {@spell dispel magic|MOD} ({@dc 19}) cast on the secret door removes the trap.",
+										"Opening the secret door requires a {@spell knock|MOD} spell or a successful {@dc 20} Intelligence ({@skill Arcana}) check to assess and manipulate its magic. Beyond it lies a dark void that can't be dispelled or destroyed. Anyone or anything that touches the void is instantly transported to a labyrinthine demiplane similar to that created by a {@spell maze|MOD} spell. A creature that succeeds on the {@dc 20} Intelligence check to escape the maze reappears in the middle of the outer sanctum. However, if a creature casts a spell of 5th level or higher while in the demiplane, all creatures and objects in the demiplane instantly appear in Gromph's inner sanctum instead."
 									]
 								},
 								{
@@ -41247,8 +41247,8 @@
 									"page": 207,
 									"id": "56f",
 									"entries": [
-										"The collection of rare books and scrolls in the archmage's chambers is worth 15,000 gp, assuming the characters have the means to haul it out. A character who spends 10 minutes poring over the collection can make a {@dc 15} Intelligence ({@skill Arcana}) check. On a successful check, the character confirms that Gromph's grimoire isn't among the books in the collection and also identifies the collection's five most valuable tomes, worth 1,000 gp each. However, one of these valuable works is trapped with a {@spell glyph of warding} that triggers the third effect of {@spell bestow curse} (save {@dc 17}), and which lasts until dispelled.",
-										"The drawers of the desk are sealed with {@spell arcane lock} spells. Picking a drawer's lock requires thieves' tools and a successful {@dc 23} Dexterity check. A {@spell knock} spell or a successful {@spell dispel magic} ({@dc 15}) cast on a drawer removes its magical lock. When opened, the drawers are empty. An effect similar to {@spell Leomund's secret chest} shifts the drawers' contents into an extradimensional space when anyone other than Gromph opens them."
+										"The collection of rare books and scrolls in the archmage's chambers is worth 15,000 gp, assuming the characters have the means to haul it out. A character who spends 10 minutes poring over the collection can make a {@dc 15} Intelligence ({@skill Arcana}) check. On a successful check, the character confirms that Gromph's grimoire isn't among the books in the collection and also identifies the collection's five most valuable tomes, worth 1,000 gp each. However, one of these valuable works is trapped with a {@spell glyph of warding|MOD} that triggers the third effect of {@spell bestow curse} (save {@dc 17}), and which lasts until dispelled.",
+										"The drawers of the desk are sealed with {@spell arcane lock|MOD} spells. Picking a drawer's lock requires thieves' tools and a successful {@dc 23} Dexterity check. A {@spell knock|MOD} spell or a successful {@spell dispel magic|MOD} ({@dc 15}) cast on a drawer removes its magical lock. When opened, the drawers are empty. An effect similar to {@spell Secret Chest|MOD} shifts the drawers' contents into an extradimensional space when anyone other than Gromph opens them."
 									]
 								}
 							]
@@ -41279,7 +41279,7 @@
 									"id": "572",
 									"entries": [
 										"Gromph's grimoire rests atop the lectern near the circle and bears the title {@i Zhaun'ol'leal} (\"The Book of the Eight\" in Elvish) and describes rituals for summoning and binding powerful demons. It's open to a chapter that talks about the summoning of Demogorgon.",
-										"The various arcane components and ritual items in the workroom are worth 1,000 gp total. A 6,000 gp diamond also sits on a small stand atop a workbench. It contains any creature trapped by the {@spell imprisonment} spell that guards the secret door in Gromph's Outer Sanctum."
+										"The various arcane components and ritual items in the workroom are worth 1,000 gp total. A 6,000 gp diamond also sits on a small stand atop a workbench. It contains any creature trapped by the {@spell imprisonment|MOD} spell that guards the secret door in Gromph's Outer Sanctum."
 									]
 								},
 								{
@@ -41675,7 +41675,7 @@
 												]
 											]
 										},
-										"Subjects of Zuggtmoy, the myconids and their spore servants caper and dance madly to music only they can hear. The myconids insist that all other creatures they meet join them, releasing a cloud of spores if anyone refuses to do so. They can release this cloud once, and any creature within 30 feet of one or more of the myconids when the cloud is released must succeed on a {@dc 11} Constitution saving throw or become {@condition charmed}. While {@condition charmed} in this way, a creature can do nothing other than dance and use its movement to follow the myconid parade. The creature can repeat the saving throw at the end of each hour, ending the effect on itself on a success. Casting {@spell lesser restoration}, {@spell greater restoration}, {@spell remove curse}, or similar magic on a creature also ends the effect on it.",
+										"Subjects of Zuggtmoy, the myconids and their spore servants caper and dance madly to music only they can hear. The myconids insist that all other creatures they meet join them, releasing a cloud of spores if anyone refuses to do so. They can release this cloud once, and any creature within 30 feet of one or more of the myconids when the cloud is released must succeed on a {@dc 11} Constitution saving throw or become {@condition charmed}. While {@condition charmed} in this way, a creature can do nothing other than dance and use its movement to follow the myconid parade. The creature can repeat the saving throw at the end of each hour, ending the effect on itself on a success. Casting {@spell lesser restoration}, {@spell greater restoration|MOD}, {@spell remove curse}, or similar magic on a creature also ends the effect on it.",
 										"The myconids and their spore servants attack only if they're attacked or prevented from continuing on their march."
 									]
 								},
@@ -41870,7 +41870,7 @@
 							"id": "59b",
 							"entries": [
 								"As the psychic din awakens Araumycos from its trance, the shimmering colors piercing the silver of the Astral Plane flare even brighter. The following round, Araumycos enters into full rapport with the characters and their myconid allies. The entity reveals that Zuggtmoy has already infected its mind with her demonic influence, which Araumycos can feel growing in strength. It's only a matter of time before it falls to the demon queen's will. Focused but fearful, the entity asks the adventurers to cut out and destroy the diseased part of its mind before it's too late.",
-								"The characters are guided to the far side of the suspended fungus cluster inside the skull, where a dark mass is spreading. The first time any character comes within 20 feet of the dark mass, it erupts with the effect of an {@spell Evard's black tentacles} spell. The infected area of Araumycos's mind has AC 13, 100 hit points, and vulnerability to necrotic and psychic damage.",
+								"The characters are guided to the far side of the suspended fungus cluster inside the skull, where a dark mass is spreading. The first time any character comes within 20 feet of the dark mass, it erupts with the effect of an {@spell Black Tentacles|MOD} spell. The infected area of Araumycos's mind has AC 13, 100 hit points, and vulnerability to necrotic and psychic damage.",
 								"When the infected area first takes damage, Zuggtmoy senses it and turns her attention away from Juiblex in an attempt to stop the characters. As she exerts her will over Araumycos, a burst of spores spreads out in a cloud from the infected area. Any creature within 20 feet of the infected area must make a successful {@dc 19} Constitution saving throw or take {@dice 3d6} poison damage and become {@condition poisoned}. While {@condition poisoned} in this way, the creature takes {@dice 3d6} poison damage at the start of each of its turns. A {@condition poisoned} creature can repeat the saving throw on each of its turns, ending the effect on itself on a success.",
 								"As the characters destroy more of the infected area, the view beyond the bounds of the skull chamber begins to darken. When the area reaches 0 hit points, a powerful psychic wind howls through the area. Each character must make a successful {@dc 15} Intelligence saving throw to avoid the mental effect of a psychic wind (see \"{@book The Astral Plane|DMG|2|Astral Plane}\" in chapter 2 of the {@i Dungeon Master's Guide}). This psychic wind has no location effect, as the rapport ends thereafter and the characters awaken back in their physical bodies. Physical damage and ongoing effects suffered by their astral forms aren't carried over to the characters' physical bodies."
 							]
@@ -42033,7 +42033,7 @@
 					"page": 215,
 					"id": "5a8",
 					"entries": [
-						"Once the {@i dark heart} is in place, the ritual can begin. The adventurers and their allies take up a position not far from the {@i dark heart}, close to where the demons will appear. Where exactly depends on the placement of the talisman and the adventurers' own tactics and plans. They can use a {@spell sending} spell to signal Vizeran to begin the ritual once the talisman is in place. (If none of the characters can cast {@spell sending}, Vizeran can provide the spell on a {@i spell scroll}).",
+						"Once the {@i dark heart} is in place, the ritual can begin. The adventurers and their allies take up a position not far from the {@i dark heart}, close to where the demons will appear. Where exactly depends on the placement of the talisman and the adventurers' own tactics and plans. They can use a {@spell sending|MOD} spell to signal Vizeran to begin the ritual once the talisman is in place. (If none of the characters can cast {@spell sending|MOD}, Vizeran can provide the spell on a {@i spell scroll}).",
 						"Vizeran (assisted by Grin if the apprentice is available), performs the complex ritual in the sanctum of his tower. The ritual causes the {@i dark heart} to radiate a summons throughout the Underdark using the {@i faerzress}\u2014an irresistible call drawing the demons toward it. When the ritual reaches its conclusion at the end of nine hours, portals of {@i faerzress} form. All the demons and demon lords in the Underdark are drawn through those portals, appearing together in the area around the {@i dark heart} talisman.",
 						"Enraged by being forcibly summoned yet again by a ritual, the demons fly into a frenzy once they see each other, beginning a battle to the death. As each demon's material form is destroyed, its essence is banished back into the Abyss. The task of the adventurers is to be close at hand but not get caught up in the battle until one demon lord is left standing, weakened and spent from the conflict. That becomes the adventurers' cue to attack and destroy the last demon lord, banishing it to the Abyss if they succeed.",
 						{
@@ -42358,7 +42358,7 @@
 							"items": [
 								"Demogorgon has 290 hit points remaining and can't regain hit points due to the disruptive nature of Vizeran's {@i faerzress}-empowered ritual.",
 								"He has only one use of Legendary Resistance remaining for the day.",
-								"His {@spell feeblemind} innate spell is expended, as are all but one use each of {@spell dispel magic}, {@spell fear}, and {@spell telekinesis}.",
+								"His {@spell feeblemind} innate spell is expended, as are all but one use each of {@spell dispel magic|MOD}, {@spell fear}, and {@spell telekinesis}.",
 								"With all the other demon lords banished back to the Abyss, Demogorgon becomes the focus of the disruptive power of Vizeran's ritual. This imposes a \u22125 penalty to his attack rolls, ability checks, and saving throws."
 							]
 						},

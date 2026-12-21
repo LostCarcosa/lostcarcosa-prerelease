@@ -135,7 +135,7 @@
 										{
 											"type": "item",
 											"name": "Climbing the Walls",
-											"entry": "The top of the outer wall is 20 feet higher than the ground outside the keep, and the wall is too smooth to climb without proper gear or magic (such as a {@spell spider climb} spell). A character equipped with climbing gear can use it to try to scale the wall, doing so with a successful {@dc 10} Strength ({@skill Athletics}) check."
+											"entry": "The top of the outer wall is 20 feet higher than the ground outside the keep, and the wall is too smooth to climb without proper gear or magic (such as a {@spell spider climb|MOD} spell). A character equipped with climbing gear can use it to try to scale the wall, doing so with a successful {@dc 10} Strength ({@skill Athletics}) check."
 										},
 										{
 											"type": "item",
@@ -1053,7 +1053,7 @@
 												"Set into the east wall is a blackened fireplace. Above its blue marble mantelpiece hangs a metal shield bearing an insignia: a wolf's head with three lightning bolts above it."
 											]
 										},
-										"A character who examines the shield and succeeds on a {@dc 10} Intelligence ({@skill History}) check knows that its insignia belongs to the werewolf knight who built the keep. A {@spell detect magic} spell reveals an aura of abjuration magic around the shield. The first creature that touches the metal shield takes 13 ({@dice 3d8}) lightning damage, after which the shield becomes nonmagical and can be handled without injury.",
+										"A character who examines the shield and succeeds on a {@dc 10} Intelligence ({@skill History}) check knows that its insignia belongs to the werewolf knight who built the keep. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around the shield. The first creature that touches the metal shield takes 13 ({@dice 3d8}) lightning damage, after which the shield becomes nonmagical and can be handled without injury.",
 										{
 											"type": "entries",
 											"name": "Blue Marble Mantelpiece",
@@ -1197,7 +1197,7 @@
 											"name": "Model",
 											"id": "031",
 											"entries": [
-												"Any character who examines the model on the nightstand sees a toothpick-sized lightning rod mounted to the roof of the main keep. A {@spell detect magic} spell reveals an aura of transmutation magic around the tiny lightning rod. When separated from the model, the tiny rod magically grows into a 10-foot-long, steel lightning rod with a ball at one end. This is one of the six lightning rods needed to activate the lightning shield (see {@area area K21|03b|x})."
+												"Any character who examines the model on the nightstand sees a toothpick-sized lightning rod mounted to the roof of the main keep. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the tiny lightning rod. When separated from the model, the tiny rod magically grows into a 10-foot-long, steel lightning rod with a ball at one end. This is one of the six lightning rods needed to activate the lightning shield (see {@area area K21|03b|x})."
 											]
 										}
 									]
@@ -1221,7 +1221,7 @@
 											"id": "034",
 											"entries": [
 												"As the characters explore this room, the wardrobe shudders and jostles as though one or more creatures were trapped inside it. The chains around the wardrobe are held in place by a sturdy padlock. The silver key found in {@area area K3|00f|x} opens this lock. As an action, a character can also use thieves' tools to try to pick the lock, doing so with a successful {@dc 10} Dexterity check. The lock can also be broken; it has AC 17, 7 hit points, and immunity to poison and psychic damage.",
-												"A {@spell detect magic} spell reveals an aura of illusion magic around the wardrobe. The shuddering and jostling of the wardrobe are illusory effects, and the wardrobe contains nothing dangerous. Opening it reveals a 6-foot-tall, 1-foot-wide, 1-foot-deep wooden box standing on end. Packed inside this box are two halves of a 10-foot-long lightning rod. When placed end to end, the two halves magically meld into a single 10-foot-long lightning rod with a ball at one end. This is one of the six lightning rods needed to activate the lightning shield (see {@area area K21|03b|x})."
+												"A {@spell detect magic|MOD} spell reveals an aura of illusion magic around the wardrobe. The shuddering and jostling of the wardrobe are illusory effects, and the wardrobe contains nothing dangerous. Opening it reveals a 6-foot-tall, 1-foot-wide, 1-foot-deep wooden box standing on end. Packed inside this box are two halves of a 10-foot-long lightning rod. When placed end to end, the two halves magically meld into a single 10-foot-long lightning rod with a ball at one end. This is one of the six lightning rods needed to activate the lightning shield (see {@area area K21|03b|x})."
 											]
 										}
 									]
@@ -1259,7 +1259,7 @@
 											"id": "039",
 											"entries": [
 												"The book on the high shelf can be obtained by climbing the ladder or by using a {@spell mage hand} spell or similar magic. Inscribed on the book's spine in silver ink is the title, Moonlight Dance. The book, written by an unknown mystery writer, is a piece of detective fiction based on a true story. In the story, a tiefling investigator named Dagger Sharp tries to solve the murders of several villagers in the hamlet of Briar's End. A werewolf is suspected, but the true culprit is a scarecrow possessed by the evil spirit of an assassin whom the villagers buried alive months earlier. Dagger helps the villagers capture and dismember the scarecrow, then convinces the village priest to consecrate the assassin's grave, which lays the evil spirit to rest.",
-												"Any character who examines the book finds a tattered cloth bookmark with a steel needle stuck in it. A {@spell detect magic} spell reveals an aura of transmutation magic around the needle. If the needle is used to draw a drop of blood, it magically enlarges to become a 10-foot-long, steel lightning rod with a ball at one end. This is one of the six lightning rods needed to activate the lightning shield (see {@area area K21|03b|x})."
+												"Any character who examines the book finds a tattered cloth bookmark with a steel needle stuck in it. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the needle. If the needle is used to draw a drop of blood, it magically enlarges to become a 10-foot-long, steel lightning rod with a ball at one end. This is one of the six lightning rods needed to activate the lightning shield (see {@area area K21|03b|x})."
 											]
 										},
 										{
@@ -1268,7 +1268,7 @@
 											"id": "03a",
 											"entries": [
 												"The desk's open drawer contains an {@item Elemental Gem, Red Corundum||elemental gem (red corundum)} that's warm to the touch and is the source of the flickering red light. Instead of summoning a fire elemental, it summons a {@creature blaze|MCV3MC}.",
-												"The locked drawer can be opened with the silver key found in {@area area K3|00f|x}. As an action, a character can instead use thieves' tools to try to pick the lock, doing so with a successful {@dc 10} Dexterity check, or they can force it open with a successful {@dc 13} Strength ({@skill Athletics}) check. This drawer contains an unlocked wooden coffer, the lid of which bears a steel insignia depicting a wolf's head with three lightning bolts above it. Inside the coffer are thirty rings made of blue jade. Each blue jade ring is worth 10 gp. A {@spell detect magic} spell reveals an aura of abjuration magic around each ring. These rings protect their wearers against the keep's lightning shield (see area K21 for details)."
+												"The locked drawer can be opened with the silver key found in {@area area K3|00f|x}. As an action, a character can instead use thieves' tools to try to pick the lock, doing so with a successful {@dc 10} Dexterity check, or they can force it open with a successful {@dc 13} Strength ({@skill Athletics}) check. This drawer contains an unlocked wooden coffer, the lid of which bears a steel insignia depicting a wolf's head with three lightning bolts above it. Inside the coffer are thirty rings made of blue jade. Each blue jade ring is worth 10 gp. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around each ring. These rings protect their wearers against the keep's lightning shield (see area K21 for details)."
 											]
 										}
 									]

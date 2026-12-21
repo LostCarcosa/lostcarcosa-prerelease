@@ -874,7 +874,7 @@
 									"name": "Weapon Features",
 									"page": 16,
 									"entries": [
-										"At rank 2, the members of a franchise can add a weapon to their headquarters, choosing from the options in the \"{@book Siege Equipment|DMG|8|Siege Equipment}\" section of chapter 8 of the {@book Dungeon Master's Guide|DMG}. The DM can limit those options or change the details of specific choices, and players can also design unique offensive features, subject to approval by the DM. For example, a walking statue that strikes with a fist could be treated as a ram\u2014or the DM and the players might agree that it would be fun to use some of the effects of {@spell Bigby's hand} for such an attack.",
+										"At rank 2, the members of a franchise can add a weapon to their headquarters, choosing from the options in the \"{@book Siege Equipment|DMG|8|Siege Equipment}\" section of chapter 8 of the {@book Dungeon Master's Guide|DMG}. The DM can limit those options or change the details of specific choices, and players can also design unique offensive features, subject to approval by the DM. For example, a walking statue that strikes with a fist could be treated as a ram\u2014or the DM and the players might agree that it would be fun to use some of the effects of {@spell Arcane Hand|MOD} for such an attack.",
 										"Most siege weapons (whether mechanical or magical) require two characters, crew, or skilled hirelings to operate, and such weapons might be slow to reload or recharge. Headquarters weapons are not particularly effective against small bands of creatures (such as a group of goblins), but they can be useful against a single large threat (such as a dragon). If siege weapons are abused by franchisees, they might be targeted by enemies, break down, or require costly maintenance each time they are employed in battle.",
 										{
 											"type": "entries",
@@ -899,7 +899,7 @@
 											"name": "Lighthouse Energy Blast",
 											"page": 16,
 											"entries": [
-												"Magical power can be focused through a lighthouse beacon, requiring 1 round to gather energy and aim. The following round, the energy can be released. The beacon has AC 12, 75 hit points, immunity to poison and psychic damage, and vulnerability to cold. The explosion of energy can be treated as a {@spell scorching ray}, {@spell fireball}, or {@spell lightning bolt} spell, as the DM determines. More powerful features might require more time to recharge, or could be usable only a certain number of times per day. Such attacks might function at longer range but be unable to target creatures or objects within 60 feet of the lighthouse."
+												"Magical power can be focused through a lighthouse beacon, requiring 1 round to gather energy and aim. The following round, the energy can be released. The beacon has AC 12, 75 hit points, immunity to poison and psychic damage, and vulnerability to cold. The explosion of energy can be treated as a {@spell scorching ray}, {@spell fireball|MOD}, or {@spell lightning bolt} spell, as the DM determines. More powerful features might require more time to recharge, or could be usable only a certain number of times per day. Such attacks might function at longer range but be unable to target creatures or objects within 60 feet of the lighthouse."
 											],
 											"id": "033"
 										}
@@ -1665,7 +1665,7 @@
 									"page": 22,
 									"entries": [
 										"At rank 4, your {@item voting kit|AI} becomes a common magic item that conceals an extradimensional space. As a bonus action, you can place one tool kit that you are proficient with into the {@i voting kit}, or can remove it. No other type of object can be placed into the extradimensional space. A creature searching the {@i voting kit} finds and extracts the tool kit with a successful {@dc 20} Intelligence ({@skill Investigation}) or Wisdom ({@skill Perception}) check.",
-										"Additionally, you can use the {@item voting kit|AI} to cast {@spell charm person} (save {@dc 15}). This property of the kit can't be used again until the next dawn.",
+										"Additionally, you can use the {@item voting kit|AI} to cast {@spell charm person|MOD} (save {@dc 15}). This property of the kit can't be used again until the next dawn.",
 										{
 											"type": "quote",
 											"entries": [
@@ -1880,7 +1880,7 @@
 									"name": "Fluent in Boss",
 									"page": 24,
 									"entries": [
-										"Also at rank 2, your documancer training allows you to better process Head Office communications, as well as to understand what pleases your superiors. You can cast the {@spell augury} spell, with the spell's omens of weal or woe based solely on the perspective of Head Office. (It should be noted that Head Office at times has a surprisingly high disregard for potential woe to its employees.) Once you use this feature, you cannot use it again until dawn seven days later."
+										"Also at rank 2, your documancer training allows you to better process Head Office communications, as well as to understand what pleases your superiors. You can cast the {@spell augury|MOD} spell, with the spell's omens of weal or woe based solely on the perspective of Head Office. (It should be noted that Head Office at times has a surprisingly high disregard for potential woe to its employees.) Once you use this feature, you cannot use it again until dawn seven days later."
 									],
 									"id": "063"
 								},
@@ -1890,7 +1890,7 @@
 									"page": 24,
 									"entries": [
 										"At rank 3, your {@item documancy satchel|AI} gains additional features and becomes an uncommon magic item. One of the satchel's pouches now functions as a {@item bag of holding}.",
-										"Additionally, you can use an action to draw forth from the {@item documancy satchel|AI} a {@item spell scroll} of {@spell comprehend languages}. The scroll vanishes when used, or ten minutes after it appears. This property of the bag can't be used again until the next dawn."
+										"Additionally, you can use an action to draw forth from the {@item documancy satchel|AI} a {@item spell scroll} of {@spell comprehend languages|MOD}. The scroll vanishes when used, or ten minutes after it appears. This property of the bag can't be used again until the next dawn."
 									],
 									"id": "064"
 								},
@@ -2167,7 +2167,7 @@
 									"name": "Secret Satchel",
 									"page": 26,
 									"entries": [
-										"As a rank 3 hoardsperson, your {@item living loot satchel|AI} gets an upgrade to function as the replica chest used for the {@spell Leomund's secret chest} spell, becoming a rare magic item. You can open the secret chest through your {@item living loot satchel|AI} to deposit or withdraw items\u2014even items that wouldn't normally fit in your satchel, but which fit within the chest. Thanks to Head Office striking deals you don't want to know about with extraplanar creatures you really don't want to know about, there is no chance for the spell to end."
+										"As a rank 3 hoardsperson, your {@item living loot satchel|AI} gets an upgrade to function as the replica chest used for the {@spell Secret Chest|MOD} spell, becoming a rare magic item. You can open the secret chest through your {@item living loot satchel|AI} to deposit or withdraw items\u2014even items that wouldn't normally fit in your satchel, but which fit within the chest. Thanks to Head Office striking deals you don't want to know about with extraplanar creatures you really don't want to know about, there is no chance for the spell to end."
 									],
 									"id": "06e"
 								},
@@ -2459,7 +2459,7 @@
 									"name": "Whispered Arcana",
 									"page": 28,
 									"entries": [
-										"Also at rank 4, your {@item whisper jar|AI} gains access to even more magic. By whispering the name of one of the following spells into the jar as an action, you can cast that spell from the jar: {@spell detect evil and good}, {@spell detect magic}, {@spell detect poison and disease}, {@spell find traps}, {@spell identify}, or {@spell locate animals or plants}. This property of the {@item whisper jar|AI} can't be used again until the next dawn.",
+										"Also at rank 4, your {@item whisper jar|AI} gains access to even more magic. By whispering the name of one of the following spells into the jar as an action, you can cast that spell from the jar: {@spell detect extraplanar beings|MOD}, {@spell detect magic|MOD}, {@spell detect poison and disease}, {@spell find traps}, {@spell identify|MOD}, or {@spell locate animals or plants}. This property of the {@item whisper jar|AI} can't be used again until the next dawn.",
 										{
 											"type": "table",
 											"caption": "Why Be a Loremonger?",
@@ -2905,7 +2905,7 @@
 									"name": "Eldritch Occultant",
 									"page": 31,
 									"entries": [
-										"Starting at rank 2, your {@item occultant abacus|AI} becomes an uncommon magic item that can track lives both eliminated and saved. While holding your {@i occultant abacus} within 5 feet of a creature killed within the past 24 hours, you can cast the {@spell augury} spell. The course of action you inquire about with the spell does not need to have any connection to the dead creature. This property of the {@item occultant abacus|AI} can't be used again until the next dawn."
+										"Starting at rank 2, your {@item occultant abacus|AI} becomes an uncommon magic item that can track lives both eliminated and saved. While holding your {@i occultant abacus} within 5 feet of a creature killed within the past 24 hours, you can cast the {@spell augury|MOD} spell. The course of action you inquire about with the spell does not need to have any connection to the dead creature. This property of the {@item occultant abacus|AI} can't be used again until the next dawn."
 									],
 									"id": "08a"
 								},
@@ -3201,8 +3201,8 @@
 									"name": "Cards of Sending",
 									"page": 34,
 									"entries": [
-										"At rank 3, the power of your {@i portfolio keeper} becomes more potent, making it a rare magic item. When you give out a business card stored in your {@item portfolio keeper|AI}, you can choose to have the card allow its recipient to contact you through your {@item sending stone|AI} as if they had cast a {@spell sending} spell. A business card loses this power seven days after it has been given out, and no more than five cards can have this power at one time.",
-										"You can also use your {@item sending stone|AI} to cast {@spell sending} and contact anyone who has one of your business cards. Once you use this feature of the stone, you cannot use it again until dawn seven days later."
+										"At rank 3, the power of your {@i portfolio keeper} becomes more potent, making it a rare magic item. When you give out a business card stored in your {@item portfolio keeper|AI}, you can choose to have the card allow its recipient to contact you through your {@item sending stone|AI} as if they had cast a {@spell sending|MOD} spell. A business card loses this power seven days after it has been given out, and no more than five cards can have this power at one time.",
+										"You can also use your {@item sending stone|AI} to cast {@spell sending|MOD} and contact anyone who has one of your business cards. Once you use this feature of the stone, you cannot use it again until dawn seven days later."
 									],
 									"id": "096"
 								},
@@ -3230,7 +3230,7 @@
 									"name": "Charming Introduction",
 									"page": 34,
 									"entries": [
-										"Also at rank 4, you are able to make a focused effort to keep a potential customer's attention. When you provide a humanoid with a business card from your {@item portfolio keeper|AI}, you can cast {@spell charm person} on them (save {@dc 15}). The spell ends prematurely if the character loses the business card.",
+										"Also at rank 4, you are able to make a focused effort to keep a potential customer's attention. When you provide a humanoid with a business card from your {@item portfolio keeper|AI}, you can cast {@spell charm person|MOD} on them (save {@dc 15}). The spell ends prematurely if the character loses the business card.",
 										{
 											"type": "table",
 											"caption": "Why Be a Secretarian?",
@@ -3893,7 +3893,7 @@
 												],
 												[
 													"10",
-													"Truly, your intellect is as deep as a {@spell Tenser's floating disk}."
+													"Truly, your intellect is as deep as a {@spell Floating Disk|MOD}."
 												],
 												[
 													"11",
@@ -6039,7 +6039,7 @@
 									"name": "Master of Idiom",
 									"page": 69,
 									"entries": [
-										"As a warlock, you bring every dark aspect of your dark path and darker calling to bear darkly on your franchise's operations. Wrapping yourself in mysterious defensive power or tagging an enemy in the face with {@spell eldritch blast} are just as valuable for corporate espionage as for tomb raiding.",
+										"As a warlock, you bring every dark aspect of your dark path and darker calling to bear darkly on your franchise's operations. Wrapping yourself in mysterious defensive power or tagging an enemy in the face with {@spell eldritch blast|MOD} are just as valuable for corporate espionage as for tomb raiding.",
 										"How you present yourself to the world at large is often a subtle reflection of your patron. Being a member of an Acquisitions Incorporated franchise means you have no trouble wearing suitable business apparel to make the right impression. But whether that stylish suit is made from fine Calimshan silk or the flayed skin of fiends is totally up to you."
 									],
 									"id": "14b"
@@ -6211,7 +6211,7 @@
 									"page": 70,
 									"entries": [
 										"Though wizard encompasses a single class, the study of arcane magic lends itself to a broad range of specialization. As such, it's not enough to simply dedicate yourself to being the best wizard you can be. It's about figuring out which wizardly path best addresses your franchise's potential needs.",
-										"Enchanters and illusionists in the service of a franchise can boggle the minds of enemies and allies. Transmuters, conjurers, and necromancers ensure that franchise members always have the right tool or monster for the job. Abjurers and diviners can help avoid catastrophic events before they happen. And evokers and war mages? No one needs to be reminded of the simple yet devastating majesty of a {@spell fireball} spell. Well, they don't need to be reminded more than once."
+										"Enchanters and illusionists in the service of a franchise can boggle the minds of enemies and allies. Transmuters, conjurers, and necromancers ensure that franchise members always have the right tool or monster for the job. Abjurers and diviners can help avoid catastrophic events before they happen. And evokers and war mages? No one needs to be reminded of the simple yet devastating majesty of a {@spell fireball|MOD} spell. Well, they don't need to be reminded more than once."
 									],
 									"id": "155"
 								},
@@ -6385,7 +6385,7 @@
 									"name": "Necromancy",
 									"page": 72,
 									"entries": [
-										"As a necromancer, you've always had an easy time making friends. Hah! That's hilarious because your friends are undead. But not everyone else in your franchise sees the lighter side of your magical craft. Clearly, the labor-to-paid-benefits ratio of undead interns can't be beat, but you need to be cognizant of the potential public-relations nightmare of franchise-branded zombies running amok. Still, if things get bad, there's nothing like a general marketing campaign reminding local folk that necromancy means {@spell raise dead}. Even if you can't cast it."
+										"As a necromancer, you've always had an easy time making friends. Hah! That's hilarious because your friends are undead. But not everyone else in your franchise sees the lighter side of your magical craft. Clearly, the labor-to-paid-benefits ratio of undead interns can't be beat, but you need to be cognizant of the potential public-relations nightmare of franchise-branded zombies running amok. Still, if things get bad, there's nothing like a general marketing campaign reminding local folk that necromancy means {@spell raise dead|MOD}. Even if you can't cast it."
 									],
 									"id": "15f"
 								},
@@ -6455,7 +6455,7 @@
 								"{@spell Gift of Gab|AI}",
 								"{@spell Incite Greed|AI}",
 								"{@spell Jim's Glowing Coin|AI}",
-								"{@spell Jim's Magic Missile|AI}",
+								"{@spell Magic Missile|MOD}",
 								"{@spell Motivational Speech|AI}"
 							]
 						},
@@ -7517,7 +7517,7 @@
 											"name": "Charming Introduction (1/Day)",
 											"page": 216,
 											"entries": [
-												"As an action, the secretarian hands a business card from its {@item portfolio keeper|AI} to a creature within 5 feet of it. The target must succeed on a {@dc 13} Charisma saving throw or be {@condition charmed} by the secretarian, as if under the effect of the {@spell charm person} spell."
+												"As an action, the secretarian hands a business card from its {@item portfolio keeper|AI} to a creature within 5 feet of it. The target must succeed on a {@dc 13} Charisma saving throw or be {@condition charmed} by the secretarian, as if under the effect of the {@spell charm person|MOD} spell."
 											],
 											"id": "1ad"
 										}

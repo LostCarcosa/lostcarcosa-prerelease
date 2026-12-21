@@ -384,7 +384,7 @@
 									"page": 4,
 									"id": "007",
 									"entries": [
-										"A dead petitioner can be returned to life only by the {@spell true resurrection} spell or the {@spell wish} spell. If affected by these spells, a petitioner chooses whether to return in its original mortal form or as a petitioner."
+										"A dead petitioner can be returned to life only by the {@spell true resurrection|MOD} spell or the {@spell wish|MOD} spell. If affected by these spells, a petitioner chooses whether to return in its original mortal form or as a petitioner."
 									]
 								}
 							]
@@ -669,7 +669,7 @@
 							"page": 7,
 							"id": "01d",
 							"entries": [
-								"Creatures influenced by the Beastlands gain wilder or more animalistic features, such as larger eyes, thicker fur, or more prominent canine teeth. Beasts influenced by the Beastlands are often affected per the {@spell awaken} spell\u2014though normal Beasts also typically range through these areas in large numbers. A creature influenced by the Beastlands also gains one or more of following traits of your choice:",
+								"Creatures influenced by the Beastlands gain wilder or more animalistic features, such as larger eyes, thicker fur, or more prominent canine teeth. Beasts influenced by the Beastlands are often affected per the {@spell awaken|MOD} spell\u2014though normal Beasts also typically range through these areas in large numbers. A creature influenced by the Beastlands also gains one or more of following traits of your choice:",
 								{
 									"type": "inset",
 									"id": "01e",

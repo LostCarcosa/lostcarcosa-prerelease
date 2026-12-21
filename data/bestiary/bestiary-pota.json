@@ -88,7 +88,7 @@
 							"spells": [
 								"{@spell gust|xge}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}",
 								"{@spell shocking grasp}"
@@ -97,10 +97,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell feather fall}",
 								"{@spell mage armor}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -322,9 +322,9 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell prestidigitation}",
 								"{@spell shocking grasp}"
 							]
@@ -333,7 +333,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -347,8 +347,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -559,7 +559,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell blade ward}",
 								"{@spell light}",
 								"{@spell mending}",
@@ -569,7 +569,7 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell earth tremor|xge}",
+								"{@spell earth tremor|MOD}",
 								"{@spell expeditious retreat}",
 								"{@spell shield}"
 							]
@@ -578,13 +578,13 @@
 							"slots": 3,
 							"spells": [
 								"{@spell shatter}",
-								"{@spell spider climb}"
+								"{@spell spider climb|MOD}"
 							]
 						},
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell slow}"
+								"{@spell slow|MOD}"
 							]
 						}
 					},
@@ -880,7 +880,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
@@ -891,8 +891,8 @@
 							"slots": 4,
 							"spells": [
 								"{@spell expeditious retreat}",
-								"{@spell ice knife|xge}",
-								"{@spell magic missile}",
+								"{@spell ice knife|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -906,7 +906,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell sleet storm}"
+								"{@spell sleet storm|MOD}"
 							]
 						}
 					},
@@ -1402,7 +1402,7 @@
 						"0": {
 							"spells": [
 								"{@spell druidcraft}",
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell poison spray}",
 								"{@spell produce flame}"
 							]
@@ -1414,7 +1414,7 @@
 								"{@spell faerie fire}",
 								"{@spell healing word}",
 								"{@spell jump}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -1427,7 +1427,7 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell stinking cloud}"
 							]
 						},
@@ -1701,7 +1701,7 @@
 							"spells": [
 								"{@spell control flames|xge}",
 								"{@spell create bonfire|xge}",
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell minor illusion}"
 							]
@@ -1724,7 +1724,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell fireball}"
+								"{@spell fireball|MOD}"
 							]
 						}
 					},
@@ -1832,8 +1832,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell eldritch blast}",
+								"{@spell grave assault|MOD}",
+								"{@spell eldritch blast|MOD}",
 								"{@spell mage hand}"
 							]
 						},
@@ -1981,7 +1981,7 @@
 							"spells": [
 								"{@spell gust|xge}",
 								"{@spell light}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell ray of frost}"
 							]
 						},
@@ -2172,7 +2172,7 @@
 						"0": {
 							"spells": [
 								"{@spell control flames|xge}",
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell friends}",
 								"{@spell light}",
 								"{@spell minor illusion}"
@@ -2190,13 +2190,13 @@
 							"slots": 3,
 							"spells": [
 								"{@spell scorching ray}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell fireball}",
+								"{@spell fireball|MOD}",
 								"{@spell hypnotic pattern}"
 							]
 						},
@@ -2322,7 +2322,7 @@
 						"0": {
 							"spells": [
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell shape water|xge}"
 							]
 						},
@@ -2332,13 +2332,13 @@
 								"{@spell create or destroy water}",
 								"{@spell cure wounds}",
 								"{@spell fog cloud}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell darkvision}",
+								"{@spell darkvision|MOD}",
 								"{@spell hold person}",
 								"{@spell protection from poison}"
 							]
@@ -2347,8 +2347,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell call lightning}",
-								"{@spell sleet storm}",
-								"{@spell tidal wave|xge}"
+								"{@spell sleet storm|MOD}",
+								"{@spell tidal wave|MOD}"
 							]
 						},
 						"4": {
@@ -2361,7 +2361,7 @@
 						"5": {
 							"slots": 1,
 							"spells": [
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						}
 					},
@@ -2946,7 +2946,7 @@
 							"spells": [
 								"{@spell feather fall}",
 								"{@spell shield}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -3096,7 +3096,7 @@
 							"spells": [
 								"{@spell feather fall}",
 								"{@spell jump}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -3249,12 +3249,12 @@
 						"Imix's innate spellcasting ability is Charisma (spell save {@dc 20}, {@hit 12} to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell fireball}",
+						"{@spell fireball|MOD}",
 						"{@spell wall of fire}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell fire storm}",
+							"{@spell fire storm|MOD}",
 							"{@spell haste}",
 							"{@spell teleport}"
 						]
@@ -3439,7 +3439,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}",
 								"{@spell mage hand}",
 								"{@spell prestidigitation}"
@@ -3448,9 +3448,9 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
+								"{@spell detect magic|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}"
 							]
 						},
@@ -3458,14 +3458,14 @@
 							"slots": 3,
 							"spells": [
 								"{@spell misty step}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell fly}"
 							]
 						},
@@ -3591,7 +3591,7 @@
 				{
 					"name": "Petrifying Gaze",
 					"entries": [
-						"When a creature that can see Marlos's eyes starts its turn within 30 feet of him, Marlos can force it to make a {@dc 14} Constitution saving throw if Marlos isn't {@condition incapacitated} and can see the creature. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, a creature that fails the save begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the {@spell greater restoration} spell or other magic.",
+						"When a creature that can see Marlos's eyes starts its turn within 30 feet of him, Marlos can force it to make a {@dc 14} Constitution saving throw if Marlos isn't {@condition incapacitated} and can see the creature. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, a creature that fails the save begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the {@spell greater restoration|MOD} spell or other magic.",
 						"Unless {@status surprised}, a creature can avert its eyes to avoid the saving throw at the start of its turn. If the creature does so, it can't see Marlos until the start of its next turn, when it can decide to avert its eyes again. If the creature looks at Marlos in the meantime, it must immediately make the save.",
 						"If Marlos sees himself reflected on a polished surface within 30 feet of him and in an area of bright light, Marlos is, due to his curse, affected by his own gaze."
 					]
@@ -3726,7 +3726,7 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell pass without trace}"
+							"{@spell pass without trace|MOD}"
 						]
 					},
 					"ability": "con"
@@ -3740,20 +3740,20 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell blade ward}",
 								"{@spell friends}",
 								"{@spell light}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell mold earth|xge}"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell mage armor}",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -3761,21 +3761,21 @@
 							"spells": [
 								"{@spell Maximilian's earthen grasp|xge}",
 								"{@spell shatter}",
-								"{@spell suggestion}"
+								"{@spell suggestion|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell erupting earth|xge}"
+								"{@spell counterspell|MOD}",
+								"{@spell erupting earth|MOD}"
 							]
 						},
 						"4": {
 							"slots": 3,
 							"spells": [
-								"{@spell polymorph}",
-								"{@spell stoneskin}"
+								"{@spell polymorph|MOD}",
+								"{@spell stoneskin|MOD}"
 							]
 						},
 						"5": {
@@ -4226,11 +4226,11 @@
 						"Olhydra's innate spellcasting ability is Charisma (spell save {@dc 20}, {@hit 12} to hit with spell attacks). She can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell wall of ice}"
+						"{@spell wall of ice|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell storm of vengeance}"
+							"{@spell storm of vengeance|MOD}"
 						],
 						"3": [
 							"{@spell ice storm}"
@@ -4437,7 +4437,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell mage hand}"
 							]
 						},
@@ -4446,7 +4446,7 @@
 							"spells": [
 								"{@spell fog cloud}",
 								"{@spell mage armor}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -4587,7 +4587,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
+								"{@spell grave assault|MOD}",
 								"{@spell minor illusion}",
 								"{@spell prestidigitation}",
 								"{@spell shocking grasp}"
@@ -4598,7 +4598,7 @@
 							"spells": [
 								"{@spell false life}",
 								"{@spell mage armor}",
-								"{@spell magic missile}",
+								"{@spell magic missile|MOD}",
 								"{@spell ray of sickness}"
 							]
 						},
@@ -4859,10 +4859,10 @@
 						"1": {
 							"slots": 4,
 							"spells": [
-								"{@spell detect magic}",
-								"{@spell magic missile}",
+								"{@spell detect magic|MOD}",
+								"{@spell magic missile|MOD}",
 								"{@spell shield}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -4878,9 +4878,9 @@
 							"slots": 3,
 							"spells": [
 								"{@spell animate dead}",
-								"{@spell counterspell}",
-								"{@spell dispel magic}",
-								"{@spell fireball}"
+								"{@spell counterspell|MOD}",
+								"{@spell dispel magic|MOD}",
+								"{@spell fireball|MOD}"
 							]
 						},
 						"4": {
@@ -4894,7 +4894,7 @@
 							"slots": 3,
 							"spells": [
 								"{@spell cloudkill}",
-								"{@spell scrying}"
+								"{@spell scrying|MOD}"
 							]
 						},
 						"6": {
@@ -4908,20 +4908,20 @@
 							"slots": 1,
 							"spells": [
 								"{@spell finger of death}",
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						},
 						"8": {
 							"slots": 1,
 							"spells": [
-								"{@spell dominate monster}",
+								"{@spell dominate monster|MOD}",
 								"{@spell power word stun}"
 							]
 						},
 						"9": {
 							"slots": 1,
 							"spells": [
-								"{@spell time stop}"
+								"{@spell time stop|MOD}"
 							]
 						}
 					},
@@ -5168,8 +5168,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell chill touch}",
+								"{@spell acid splash|MOD}",
+								"{@spell grave assault|MOD}",
 								"{@spell friends}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}"
@@ -5180,7 +5180,7 @@
 							"spells": [
 								"{@spell disguise self}",
 								"{@spell mage armor}",
-								"{@spell magic missile}"
+								"{@spell magic missile|MOD}"
 							]
 						},
 						"2": {
@@ -5193,7 +5193,7 @@
 						"3": {
 							"slots": 2,
 							"spells": [
-								"{@spell tidal wave|xge}"
+								"{@spell tidal wave|MOD}"
 							]
 						}
 					},
@@ -5313,7 +5313,7 @@
 							"spells": [
 								"{@spell blade ward}",
 								"{@spell light}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell ray of frost}",
 								"{@spell shocking grasp}"
 							]
@@ -5323,7 +5323,7 @@
 							"spells": [
 								"{@spell feather fall}",
 								"{@spell mage armor}",
-								"{@spell witch bolt}"
+								"{@spell witch bolt|MOD}"
 							]
 						},
 						"2": {
@@ -5465,7 +5465,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
+								"{@spell acid splash|MOD}",
 								"{@spell blade ward}",
 								"{@spell light}",
 								"{@spell mending}",
@@ -5490,14 +5490,14 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell erupting earth|xge}",
+								"{@spell erupting earth|MOD}",
 								"{@spell meld into stone}"
 							]
 						},
 						"4": {
 							"slots": 1,
 							"spells": [
-								"{@spell stoneskin}"
+								"{@spell stoneskin|MOD}"
 							]
 						}
 					},
@@ -5621,7 +5621,7 @@
 								"{@spell friends}",
 								"{@spell gust|xge}",
 								"{@spell light}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell ray of frost}"
 							]
 						},
@@ -5636,7 +5636,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell levitate}",
+								"{@spell levitate|MOD}",
 								"{@spell misty step}"
 							]
 						},
@@ -5805,11 +5805,11 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell chill touch}",
-								"{@spell fire bolt}",
+								"{@spell grave assault|MOD}",
+								"{@spell fire bolt|MOD}",
 								"{@spell friends}",
 								"{@spell mage hand}",
-								"{@spell message}",
+								"{@spell message|MOD}",
 								"{@spell produce flame}",
 								"{@spell thaumaturgy}"
 							]
@@ -5818,7 +5818,7 @@
 							"slots": 4,
 							"spells": [
 								"{@spell burning hands}",
-								"{@spell chromatic orb}",
+								"{@spell chromatic orb|MOD}",
 								"{@spell hellish rebuke}",
 								"{@spell shield}"
 							]
@@ -5835,8 +5835,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell counterspell}",
-								"{@spell fireball}",
+								"{@spell counterspell|MOD}",
+								"{@spell fireball|MOD}",
 								"{@spell hypnotic pattern}"
 							]
 						},
@@ -5849,7 +5849,7 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell dominate person}"
+								"{@spell dominate person|MOD}"
 							]
 						}
 					},
@@ -5963,7 +5963,7 @@
 				11,
 				{
 					"ac": 16,
-					"condition": "with {@spell barkskin}",
+					"condition": "with {@spell barkskin|MOD}",
 					"braces": true
 				}
 			],
@@ -6000,7 +6000,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell light}",
 								"{@spell mending}",
 								"{@spell shillelagh}",
@@ -6020,7 +6020,7 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell barkskin}",
+								"{@spell barkskin|MOD}",
 								"{@spell spike growth}",
 								"{@spell spiritual weapon}"
 							]
@@ -6152,7 +6152,7 @@
 							"spells": [
 								"{@spell friends}",
 								"{@spell prestidigitation}",
-								"{@spell vicious mockery}"
+								"{@spell vicious mockery|MOD}"
 							]
 						},
 						"1": {
@@ -6160,7 +6160,7 @@
 							"spells": [
 								"{@spell disguise self}",
 								"{@spell dissonant whispers}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
@@ -6174,8 +6174,8 @@
 						"3": {
 							"slots": 3,
 							"spells": [
-								"{@spell nondetection}",
-								"{@spell sending}",
+								"{@spell nondetection|MOD}",
+								"{@spell sending|MOD}",
 								"{@spell tongues}"
 							]
 						},

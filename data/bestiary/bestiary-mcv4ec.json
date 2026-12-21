@@ -460,12 +460,12 @@
 					"daily": {
 						"2e": [
 							"{@spell animal messenger}",
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell Tasha's hideous laughter}"
 						],
 						"1e": [
 							"{@spell bestow curse}",
-							"{@spell dispel magic}"
+							"{@spell dispel magic|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -488,7 +488,7 @@
 				{
 					"name": "Polymorph Concoction (1/Day)",
 					"entries": [
-						"The witch hurls a bottle of liquid at a point up to 20 feet away from itself, which shatters into a cloud of magical smoke that fills a 10-foot-radius sphere. Each creature in that area must succeed on a {@dc 16} Wisdom saving throw or transform into a creature, as if under the effects of a {@spell polymorph} spell, transforming into one of the following forms (roll a {@dice d4}): 1, bat; 2, frog; 3, lizard; or 4, rat. This transformation lasts for 1 hour or until the creature drops to 0 hit points in its new form."
+						"The witch hurls a bottle of liquid at a point up to 20 feet away from itself, which shatters into a cloud of magical smoke that fills a 10-foot-radius sphere. Each creature in that area must succeed on a {@dc 16} Wisdom saving throw or transform into a creature, as if under the effects of a {@spell polymorph|MOD} spell, transforming into one of the following forms (roll a {@dice d4}): 1, bat; 2, frog; 3, lizard; or 4, rat. This transformation lasts for 1 hour or until the creature drops to 0 hit points in its new form."
 					]
 				},
 				{
@@ -705,12 +705,12 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"daily": {
 						"1": [
-							"{@spell locate creature}"
+							"{@spell locate creature|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -1188,8 +1188,8 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell enthrall}",
-							"{@spell Nystul's magic aura}"
+							"{@spell enthrall|MOD}",
+							"{@spell Mask Aura|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -1493,7 +1493,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell druidcraft}",
 						"{@spell mage armor} (self only)"
 					],
@@ -1652,14 +1652,14 @@
 						"The high fae casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 19}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell prestidigitation}",
-						"{@spell suggestion}"
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell major image}",
-							"{@spell zone of truth}"
+							"{@spell zone of truth|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -3100,7 +3100,7 @@
 						"The witchkite casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell minor illusion}",
 						"{@spell speak with dead}"
 					],

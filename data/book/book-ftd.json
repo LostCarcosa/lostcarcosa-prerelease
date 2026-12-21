@@ -462,7 +462,7 @@
 								],
 								[
 									"2nd",
-									"{@spell Rime's Binding Ice|FTD}",
+									"{@spell Binding Ice|MOD}",
 									"Evocation",
 									"No",
 									"No",
@@ -470,7 +470,7 @@
 								],
 								[
 									"3rd",
-									"{@spell Ashardalon's Stride|FTD}",
+									"{@spell Blazing Stride|MOD}",
 									"Transmutation",
 									"Yes",
 									"No",
@@ -478,7 +478,7 @@
 								],
 								[
 									"4th",
-									"{@spell Raulothim's Psychic Lance|FTD}",
+									"{@spell Psychic Lance|MOD}",
 									"Enchantment",
 									"No",
 									"No",
@@ -494,7 +494,7 @@
 								],
 								[
 									"6th",
-									"{@spell Fizban's Platinum Shield|FTD}",
+									"{@spell Platinum Shield|MOD}",
 									"Abjuration",
 									"Yes",
 									"No",
@@ -502,7 +502,7 @@
 								],
 								[
 									"7th",
-									"{@spell Draconic Transformation|FTD}",
+									"{@spell Draconic Transformation|MOD}",
 									"Transmutation",
 									"Yes",
 									"No",
@@ -2205,7 +2205,7 @@
 									],
 									"by": "Fizban"
 								},
-								"Most metallic and gem dragons can change shape to take on a Humanoid or Beast form by the time they reach adulthood or ancient age. A few other Dragon varieties possess similar abilities (including deep dragons, described in {@book chapter 6|FTD|6|Deep Dragons}), and you can give any dragon the Change Shape action of an adult or ancient dragon without affecting the dragon's challenge rating (as noted under \"{@book Customizing Dragons|FTD|3|Customizing Dragons}\" earlier in this chapter). Likewise, if you use the {@book Monster Manual|MM} variant rule to make dragons innate spellcasters, you could give any adult or older dragon the {@spell polymorph} spell to take on an alternate form.",
+								"Most metallic and gem dragons can change shape to take on a Humanoid or Beast form by the time they reach adulthood or ancient age. A few other Dragon varieties possess similar abilities (including deep dragons, described in {@book chapter 6|FTD|6|Deep Dragons}), and you can give any dragon the Change Shape action of an adult or ancient dragon without affecting the dragon's challenge rating (as noted under \"{@book Customizing Dragons|FTD|3|Customizing Dragons}\" earlier in this chapter). Likewise, if you use the {@book Monster Manual|MM} variant rule to make dragons innate spellcasters, you could give any adult or older dragon the {@spell polymorph|MOD} spell to take on an alternate form.",
 								"Dragons typically use their shape-shifting ability to move about in the world without drawing attention to themselves. Dragons like to know as much as they can about the lands around their lairs and the inhabitants of those lands, and posing as a more innocuous creature is an easy way to gather such information. Many metallic dragons also believe they are following the example of Bahamut, who is known to wander the worlds of the Material Plane in Humanoid guise, appearing sometimes as an elderly sage or wizard, other times as a young fisher or monk. In any of these forms, he is often accompanied by seven gold dragons in the form of brilliant yellow songbirds.",
 								"Famously, Bahamut traveled the world of Krynn in the guise of a human wizard named Fizban, guiding the peoples of that world as they prepared for war against the evil forces of Tiamat. In the same way, some metallic dragons use their Humanoid forms to influence people. Since they can remain in Humanoid form indefinitely, metallic dragons often create false identities and mundane lives for themselves. Thanks to their keen intellects and strong personalities, shape-shifted dragons can easily end up in positions of leadership\u2014either overtly as mayors, high priests, the heads of knightly orders, or crime bosses or behind the scenes as advisors, activists, or the spouses of rulers.",
 								{
@@ -2505,7 +2505,7 @@
 														],
 														[
 															"6",
-															"{@b Death Ward}. The dragon can cast the {@spell death ward} spell on itself and regains the ability to do so after a long rest."
+															"{@b Death Ward}. The dragon can cast the {@spell death ward|MOD} spell on itself and regains the ability to do so after a long rest."
 														]
 													]
 												}
@@ -3620,7 +3620,7 @@
 									"id": "105",
 									"entries": [
 										"The powerful magic bound up in a dragon's lair can forge connections to other worlds of the Material Plane or even other planes of existence. Magic portals to the Elemental Plane of Fire often appear around a red dragon's lair, for example, and the lairs of crystal and topaz dragons are suffused with positive and negative energy, respectively. Other planar connections that might appear around a dragon's lair include the following effects:",
-										"{@b Draconic Blessing}. Bahamut or Tiamat has placed the lair under the effect of a {@spell hallow} spell.",
+										"{@b Draconic Blessing}. Bahamut or Tiamat has placed the lair under the effect of a {@spell hallow|MOD} spell.",
 										"{@b Planar Portals}. Fissures, archways, or tunnels within 1 mile of the dragon's lair form magic portals to an appropriate Elemental Plane.",
 										"{@b Windows to Other Worlds}. Pools or passageways within the lair allow communication or travel between different worlds in the Material Plane. The dragon uses these to converse with echoes on other worlds."
 									]
@@ -3631,7 +3631,7 @@
 									"page": 65,
 									"id": "106",
 									"entries": [
-										"Regional effects sometimes give dragons unusual magical capabilities. For example, gold dragons can appear in the dreams of creatures that sleep near their lairs, green dragons can't be tracked near their lairs, brass dragons are aware of creatures that come near water in their territory, and gem dragons can use {@spell clairvoyance} to observe particular features near their lairs. Similar effects include the following examples:",
+										"Regional effects sometimes give dragons unusual magical capabilities. For example, gold dragons can appear in the dreams of creatures that sleep near their lairs, green dragons can't be tracked near their lairs, brass dragons are aware of creatures that come near water in their territory, and gem dragons can use {@spell clairvoyance|MOD} to observe particular features near their lairs. Similar effects include the following examples:",
 										"{@b Death Warning}. The dragon is instantly aware of the death of any creature within 1 mile of its lair and can review the last moments of the creature's life as seen through the creature's eyes.",
 										"{@b Menacing Dreams}. People who sleep within 6 miles of the dragon's lair dream of the menacing dragon.",
 										"{@b Name Alerts}. If the dragon's name is spoken within 1 mile of its lair, the dragon instantly knows it and hears everything said within 10 feet of that spot for the next 5 minutes."
@@ -3942,7 +3942,7 @@
 												]
 											]
 										},
-										"In general, ending the curse on a dragon's hoard is not as simple as casting a single spell. Magic can offer temporary respite, though. A {@spell remove curse} spell cast on any affected character suppresses the effect of the curse for 1 hour, while a {@spell greater restoration} spell suppresses the curse until the victim finishes a long rest.",
+										"In general, ending the curse on a dragon's hoard is not as simple as casting a single spell. Magic can offer temporary respite, though. A {@spell remove curse} spell cast on any affected character suppresses the effect of the curse for 1 hour, while a {@spell greater restoration|MOD} spell suppresses the curse until the victim finishes a long rest.",
 										"Returning the entire hoard to the dragon's lair ends the curse, but removing even a single coin activates it again. Short of the drastic step of abandoning the treasure, gathering the entire hoard together and performing some specific rite can end the curse. Such a rite might involve any or all of the elements suggested on the Breaking a Hoard Curse table.",
 										{
 											"type": "table",
@@ -3958,7 +3958,7 @@
 											"rows": [
 												[
 													"1",
-													"Cast the {@spell hallow} spell"
+													"Cast the {@spell hallow|MOD} spell"
 												],
 												[
 													"2",
@@ -5893,7 +5893,7 @@
 										[
 											"{@creature Ancient Blue Dragon||Ancient}",
 											"20",
-											"{@spell arcane eye}, {@spell create or destroy water}, {@spell major image}, {@spell project image}"
+											"{@spell arcane eye}, {@spell create or destroy water}, {@spell major image}, {@spell project image|MOD}"
 										]
 									]
 								}
@@ -6470,12 +6470,12 @@
 										[
 											"{@creature Adult Brass Dragon||Adult}",
 											"16",
-											"{@spell create or destroy water}, {@spell speak with animals}, {@spell suggestion}"
+											"{@spell create or destroy water}, {@spell speak with animals}, {@spell suggestion|MOD}"
 										],
 										[
 											"{@creature Ancient Brass Dragon||Ancient}",
 											"18",
-											"{@spell create or destroy water}, {@spell locate creature}, {@spell speak with animals}, {@spell suggestion}"
+											"{@spell create or destroy water}, {@spell locate creature|MOD}, {@spell speak with animals}, {@spell suggestion|MOD}"
 										]
 									]
 								}
@@ -7057,7 +7057,7 @@
 										[
 											"{@creature Ancient Bronze Dragon||Ancient}",
 											"20",
-											"{@spell beast sense}, {@spell control water}, {@spell detect thoughts}, {@spell heroes' feast},* {@spell speak with animals}"
+											"{@spell beast sense}, {@spell control water}, {@spell detect thoughts}, {@spell heroes' feast|MOD},* {@spell speak with animals}"
 										]
 									],
 									"footnotes": [
@@ -8338,7 +8338,7 @@
 											"rows": [
 												[
 													"1",
-													"An {@creature adult crystal dragon|FTD} convinces a {@creature druid} to cast the {@spell awaken} spell on creatures around the dragon's lair, so the dragon will never want for conversation."
+													"An {@creature adult crystal dragon|FTD} convinces a {@creature druid} to cast the {@spell awaken|MOD} spell on creatures around the dragon's lair, so the dragon will never want for conversation."
 												],
 												[
 													"2",
@@ -8807,7 +8807,7 @@
 												],
 												[
 													"6",
-													"An orphaned {@creature deep dragon wyrmling|FTD} is cared for by a {@creature giant constrictor snake} that is the recipient of a druid's {@spell awaken} spell."
+													"An orphaned {@creature deep dragon wyrmling|FTD} is cared for by a {@creature giant constrictor snake} that is the recipient of a druid's {@spell awaken|MOD} spell."
 												]
 											]
 										},
@@ -9398,7 +9398,7 @@
 												],
 												[
 													"3",
-													"A {@spell geas} spell forces an {@creature ancient dragon turtle|FTD} to carry a {@creature Lich||lich's} tower."
+													"A {@spell geas|MOD} spell forces an {@creature ancient dragon turtle|FTD} to carry a {@creature Lich||lich's} tower."
 												],
 												[
 													"4",
@@ -10305,7 +10305,7 @@
 												],
 												[
 													"6",
-													"A {@creature Faerie Dragon (Violet)||faerie dragon} nests in the branches of a tree that recently received the benefit of a {@creature Druid||druid's} {@spell awaken} spell and promises to teach the {@creature awakened tree} in exchange for shelter and companionship."
+													"A {@creature Faerie Dragon (Violet)||faerie dragon} nests in the branches of a tree that recently received the benefit of a {@creature Druid||druid's} {@spell awaken|MOD} spell and promises to teach the {@creature awakened tree} in exchange for shelter and companionship."
 												],
 												[
 													"7",
@@ -10633,17 +10633,17 @@
 										[
 											"{@creature Young Gold Dragon||Young}",
 											"17",
-											"{@spell bless}, {@spell cure wounds}, {@spell slow}, {@spell suggestion}, {@spell zone of truth}"
+											"{@spell bless}, {@spell cure wounds}, {@spell slow|MOD}, {@spell suggestion|MOD}, {@spell zone of truth|MOD}"
 										],
 										[
 											"{@creature Adult Gold Dragon||Adult}",
 											"21",
-											"{@spell bless}, {@spell commune}, {@spell cure wounds}, {@spell geas},* {@spell slow}, {@spell suggestion}, {@spell zone of truth}"
+											"{@spell bless}, {@spell commune}, {@spell cure wounds}, {@spell geas|MOD},* {@spell slow|MOD}, {@spell suggestion|MOD}, {@spell zone of truth|MOD}"
 										],
 										[
 											"{@creature Ancient Gold Dragon||Ancient}",
 											"24",
-											"{@spell bless}, {@spell commune},* {@spell cure wounds}, {@spell geas},* {@spell plane shift} (+16 to hit), {@spell slow}, {@spell suggestion}, {@spell word of recall}, {@spell zone of truth}"
+											"{@spell bless}, {@spell commune},* {@spell cure wounds}, {@spell geas|MOD},* {@spell plane shift|MOD} (+16 to hit), {@spell slow|MOD}, {@spell suggestion|MOD}, {@spell word of recall}, {@spell zone of truth|MOD}"
 										]
 									],
 									"footnotes": [
@@ -11254,7 +11254,7 @@
 										[
 											"{@creature Ancient Green Dragon||Ancient}",
 											"19",
-											"{@spell invisibility}, {@spell mass suggestion}, {@spell plant growth}, {@spell speak with animals}"
+											"{@spell invisibility}, {@spell mass suggestion|MOD}, {@spell plant growth}, {@spell speak with animals}"
 										]
 									]
 								}
@@ -12228,17 +12228,17 @@
 										[
 											"{@creature Young Red Dragon||Young}",
 											"16",
-											"{@spell bane}, {@spell heat metal}, {@spell hypnotic pattern}, {@spell suggestion}"
+											"{@spell bane}, {@spell heat metal}, {@spell hypnotic pattern}, {@spell suggestion|MOD}"
 										],
 										[
 											"{@creature Adult Red Dragon||Adult}",
 											"19",
-											"{@spell bane}, {@spell dominate person}, {@spell heat metal}, {@spell hypnotic pattern}, {@spell suggestion}"
+											"{@spell bane}, {@spell dominate person|MOD}, {@spell heat metal}, {@spell hypnotic pattern}, {@spell suggestion|MOD}"
 										],
 										[
 											"{@creature Ancient Red Dragon||Ancient}",
 											"21",
-											"{@spell bane}, {@spell dominate person}, {@spell heat metal}, {@spell hypnotic pattern}, {@spell power word stun}, {@spell suggestion}"
+											"{@spell bane}, {@spell dominate person|MOD}, {@spell heat metal}, {@spell hypnotic pattern}, {@spell power word stun}, {@spell suggestion|MOD}"
 										]
 									]
 								}
@@ -13185,7 +13185,7 @@
 							"id": "1db",
 							"entries": [
 								"Use the Shadow Dragon Personality Traits and Shadow Dragon Ideals tables to inspire your portrayal of distinctive shadow dragon characters.",
-								"If you use the variant rule in the {@book Monster Manual|MM} for making a dragon a spellcaster, shadow dragons typically have the spellcasting ability of their original forms. Over time, some shadow dragons might replace one or more of their innate spells with spells more appropriate to their tenebrous nature, such as {@spell darkness}, {@spell fog cloud}, {@spell misty step}, or {@spell nondetection}.",
+								"If you use the variant rule in the {@book Monster Manual|MM} for making a dragon a spellcaster, shadow dragons typically have the spellcasting ability of their original forms. Over time, some shadow dragons might replace one or more of their innate spells with spells more appropriate to their tenebrous nature, such as {@spell darkness}, {@spell fog cloud}, {@spell misty step}, or {@spell nondetection|MOD}.",
 								{
 									"type": "table",
 									"caption": "Shadow Dragon Personality Traits",
@@ -13738,17 +13738,17 @@
 										[
 											"{@creature Young Silver Dragon||Young}",
 											"16",
-											"{@spell beacon of hope}, {@spell calm emotions}, {@spell hold person}, {@spell zone of truth}"
+											"{@spell beacon of hope}, {@spell calm emotions}, {@spell hold person}, {@spell zone of truth|MOD}"
 										],
 										[
 											"{@creature Adult Silver Dragon||Adult}",
 											"18",
-											"{@spell beacon of hope}, {@spell calm emotions}, {@spell hold person}, {@spell polymorph}, {@spell zone of truth}"
+											"{@spell beacon of hope}, {@spell calm emotions}, {@spell hold person}, {@spell polymorph|MOD}, {@spell zone of truth|MOD}"
 										],
 										[
 											"{@creature Ancient Silver Dragon||Ancient}",
 											"21",
-											"{@spell beacon of hope}, {@spell calm emotions}, {@spell hold person}, {@spell polymorph}, {@spell teleport}, {@spell zone of truth}"
+											"{@spell beacon of hope}, {@spell calm emotions}, {@spell hold person}, {@spell polymorph|MOD}, {@spell teleport}, {@spell zone of truth|MOD}"
 										]
 									]
 								}
@@ -14352,7 +14352,7 @@
 												],
 												[
 													"3",
-													"A {@creature topaz dragon wyrmling|FTD} has developed a taste for crab meat and persistently hunts a {@creature giant crab} that always manages to evade the wyrmling. (The crab might have been the recipient of a druid's {@spell awaken} spell.)"
+													"A {@creature topaz dragon wyrmling|FTD} has developed a taste for crab meat and persistently hunts a {@creature giant crab} that always manages to evade the wyrmling. (The crab might have been the recipient of a druid's {@spell awaken|MOD} spell.)"
 												],
 												[
 													"4",

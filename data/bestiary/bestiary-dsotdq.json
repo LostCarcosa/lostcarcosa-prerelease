@@ -120,7 +120,7 @@
 						"1": {
 							"slots": 2,
 							"spells": [
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						}
 					},
@@ -170,12 +170,12 @@
 								[
 									"2nd",
 									"16 ({@dice 3d8 + 3})",
-									"Spellcasting. Andir learns another 1st-level spell: {@spell longstrider}."
+									"Spellcasting. Andir learns another 1st-level spell: {@spell longstrider|MOD}."
 								],
 								[
 									"3rd",
 									"22 ({@dice 4d8 + 4})",
-									"Spellcasting. Andir gains one 1st-level spell slot. He also learns another 1st-level spell: {@spell Tenser's floating disk}."
+									"Spellcasting. Andir gains one 1st-level spell slot. He also learns another 1st-level spell: {@spell Floating Disk|MOD}."
 								],
 								[
 									"4th",
@@ -185,7 +185,7 @@
 								[
 									"5th",
 									"33 ({@dice 6d8 + 6})",
-									"Proficiency Bonus. Andir's proficiency bonus increases by 1, so increase the following numbers by 1: his spell save DC, the bonus to hit of his Quarterstaff and spell attacks, and the bonuses in the Saving Throws and Skills entries. Spellcasting. Andir gains one 1st-level spell slot and two 2nd-level spell slots. He also learns a 2nd-level spell: {@spell knock}."
+									"Proficiency Bonus. Andir's proficiency bonus increases by 1, so increase the following numbers by 1: his spell save DC, the bonus to hit of his Quarterstaff and spell attacks, and the bonuses in the Saving Throws and Skills entries. Spellcasting. Andir gains one 1st-level spell slot and two 2nd-level spell slots. He also learns a 2nd-level spell: {@spell knock|MOD}."
 								],
 								[
 									"6th",
@@ -215,7 +215,7 @@
 								[
 									"11th",
 									"66 ({@dice 12d8 + 12})",
-									"Spellcasting. Andir gains one 3rd-level spell slot. He also learns another 3rd-level spell: {@spell sending}."
+									"Spellcasting. Andir gains one 3rd-level spell slot. He also learns another 3rd-level spell: {@spell sending|MOD}."
 								]
 							]
 						}
@@ -308,15 +308,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell knock}",
+										"{@spell knock|MOD}",
 										"{@spell invisibility}"
 									]
 								},
@@ -388,15 +388,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell knock}",
+										"{@spell knock|MOD}",
 										"{@spell invisibility}"
 									]
 								},
@@ -404,7 +404,7 @@
 									"slots": 3,
 									"spells": [
 										"{@spell haste}",
-										"{@spell sending}"
+										"{@spell sending|MOD}"
 									]
 								}
 							},
@@ -435,8 +435,8 @@
 								"1": {
 									"slots": 2,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}"
 									]
 								}
 							},
@@ -467,9 +467,9 @@
 								"1": {
 									"slots": 3,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								}
 							},
@@ -508,9 +508,9 @@
 								"1": {
 									"slots": 3,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								}
 							},
@@ -565,15 +565,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 2,
 									"spells": [
-										"{@spell knock}"
+										"{@spell knock|MOD}"
 									]
 								}
 							},
@@ -637,15 +637,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 2,
 									"spells": [
-										"{@spell knock}"
+										"{@spell knock|MOD}"
 									]
 								}
 							},
@@ -709,15 +709,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell knock}",
+										"{@spell knock|MOD}",
 										"{@spell invisibility}"
 									]
 								}
@@ -782,15 +782,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell knock}",
+										"{@spell knock|MOD}",
 										"{@spell invisibility}"
 									]
 								}
@@ -855,15 +855,15 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell thunderwave}",
-										"{@spell longstrider}",
-										"{@spell Tenser's floating disk}"
+										"{@spell thunderwave|MOD}",
+										"{@spell longstrider|MOD}",
+										"{@spell Floating Disk|MOD}"
 									]
 								},
 								"2": {
 									"slots": 3,
 									"spells": [
-										"{@spell knock}",
+										"{@spell knock|MOD}",
 										"{@spell invisibility}"
 									]
 								},
@@ -1061,12 +1061,12 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell dominate person}"
+							"{@spell dominate person|MOD}"
 						],
 						"2e": [
 							"{@spell dimension door}",
 							"{@spell disguise self}",
-							"{@spell sending}"
+							"{@spell sending|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -2291,7 +2291,7 @@
 							"{@spell enlarge/reduce}",
 							"{@spell invisibility}",
 							"{@spell stinking cloud}",
-							"{@spell web}"
+							"{@spell web|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -3439,8 +3439,8 @@
 						"Hrigg's spellcasting ability is Wisdom (spell save {@dc 12}, {@hit 4} to hit with spell attacks). He has the following cleric spells prepared:"
 					],
 					"will": [
-						"{@spell guidance}",
-						"{@spell sacred flame}"
+						"{@spell guidance|MOD}",
+						"{@spell sacred flame|MOD}"
 					],
 					"spells": {
 						"1": {
@@ -3501,12 +3501,12 @@
 								[
 									"3rd",
 									"22 ({@dice 4d8 + 4})",
-									"Spellcasting. Hrigg gains one 1st-level spell slot. He also learns another 1st-level spell: {@spell detect evil and good}."
+									"Spellcasting. Hrigg gains one 1st-level spell slot. He also learns another 1st-level spell: {@spell detect extraplanar beings|MOD}."
 								],
 								[
 									"4th",
 									"27 ({@dice 5d8 + 5})",
-									"Ability Score Improvement. Hrigg's Wisdom score increases by 2, raising the modifier by 1, so increase the following numbers by 1: his spell save DC and the bonus to hit of his spell attacks, his Wisdom saving throw bonus, his {@skill Medicine} and {@skill Perception} bonuses, and his passive {@skill Perception} score. Spellcasting. Hrigg learns another cantrip: {@spell spare the dying}."
+									"Ability Score Improvement. Hrigg's Wisdom score increases by 2, raising the modifier by 1, so increase the following numbers by 1: his spell save DC and the bonus to hit of his spell attacks, his Wisdom saving throw bonus, his {@skill Medicine} and {@skill Perception} bonuses, and his passive {@skill Perception} score. Spellcasting. Hrigg learns another cantrip: {@spell spare the dying|MOD}."
 								],
 								[
 									"5th",
@@ -3626,9 +3626,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 16}, {@hit 8} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							],
 							"spells": {
@@ -3637,7 +3637,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -3707,9 +3707,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 16}, {@hit 8} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}",
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}",
 								"{@spell thaumaturgy}"
 							],
 							"spells": {
@@ -3718,7 +3718,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -3756,8 +3756,8 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 12}, {@hit 4} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -3788,8 +3788,8 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 12}, {@hit 4} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -3797,7 +3797,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								}
 							},
@@ -3832,9 +3832,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 13}, {@hit 5} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -3842,7 +3842,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								}
 							},
@@ -3890,9 +3890,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 14}, {@hit 6} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -3900,7 +3900,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -3963,9 +3963,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 14}, {@hit 6} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -3973,7 +3973,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -4036,9 +4036,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 14}, {@hit 6} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -4046,7 +4046,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -4110,9 +4110,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 15}, {@hit 7} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -4120,7 +4120,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -4184,9 +4184,9 @@
 								"Hrigg's spellcasting ability is Wisdom (spell save {@dc 16}, {@hit 8} to hit with spell attacks). He has the following cleric spells prepared:"
 							],
 							"will": [
-								"{@spell guidance}",
-								"{@spell sacred flame}",
-								"{@spell spare the dying}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}",
+								"{@spell spare the dying|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -4194,7 +4194,7 @@
 									"spells": [
 										"{@spell cure wounds}",
 										"{@spell bless}",
-										"{@spell detect evil and good}"
+										"{@spell detect extraplanar beings|MOD}"
 									]
 								},
 								"2": {
@@ -5440,16 +5440,16 @@
 					],
 					"will": [
 						"{@spell light}",
-						"{@spell spare the dying}",
+						"{@spell spare the dying|MOD}",
 						"{@spell thaumaturgy}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell blade barrier}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell flame strike}",
 							"{@spell lesser restoration}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -5879,7 +5879,7 @@
 				{
 					"name": "Horrifying Visage",
 					"entries": [
-						"Each non-undead creature within 60 feet of Leedara that can see her must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to Leedara's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration} spell, but only within 24 hours of it occurring."
+						"Each non-undead creature within 60 feet of Leedara that can see her must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to Leedara's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration|MOD} spell, but only within 24 hours of it occurring."
 					]
 				},
 				{
@@ -6860,7 +6860,7 @@
 						"Lohezet casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 17}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell light}",
 						"{@spell prestidigitation}"
 					],
@@ -6871,7 +6871,7 @@
 						],
 						"1e": [
 							"{@spell arcane eye}",
-							"{@spell dominate person}",
+							"{@spell dominate person|MOD}",
 							"{@spell wall of force}"
 						]
 					},
@@ -7038,7 +7038,7 @@
 							"{@spell banishment} (cast at 6th level)"
 						],
 						"2e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell hold person} (cast at 3rd level)"
 						]
 					},
@@ -7914,7 +7914,7 @@
 								[
 									"3rd",
 									"22 ({@dice 4d6 + 8})",
-									"Spellcasting. Tem gains one 1st-level spell slot. She also learns another 1st-level spell: {@spell goodberry}."
+									"Spellcasting. Tem gains one 1st-level spell slot. She also learns another 1st-level spell: {@spell goodberry|MOD}."
 								],
 								[
 									"4th",
@@ -7949,12 +7949,12 @@
 								[
 									"10th",
 									"60 ({@dice 11d6 + 22})",
-									"Spellcasting. Tem learns another cantrip: {@spell resistance}."
+									"Spellcasting. Tem learns another cantrip: {@spell resistance|MOD}."
 								],
 								[
 									"11th",
 									"66 ({@dice 12d6 + 24})",
-									"Spellcasting. Tem gains one 3rd-level spell slot. She also learns another 3rd-level spell: {@spell dispel magic}."
+									"Spellcasting. Tem gains one 3rd-level spell slot. She also learns another 3rd-level spell: {@spell dispel magic|MOD}."
 								]
 							]
 						}
@@ -8036,7 +8036,7 @@
 								"{@spell druidcraft}",
 								"{@spell poison spray}",
 								"{@spell mending}",
-								"{@spell resistance}"
+								"{@spell resistance|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -8044,7 +8044,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								},
 								"2": {
@@ -8117,7 +8117,7 @@
 								"{@spell druidcraft}",
 								"{@spell poison spray}",
 								"{@spell mending}",
-								"{@spell resistance}"
+								"{@spell resistance|MOD}"
 							],
 							"spells": {
 								"1": {
@@ -8125,7 +8125,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								},
 								"2": {
@@ -8137,7 +8137,7 @@
 								"3": {
 									"slots": 1,
 									"spells": [
-										"{@spell dispel magic}"
+										"{@spell dispel magic|MOD}"
 									]
 								}
 							},
@@ -8216,7 +8216,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								}
 							},
@@ -8262,7 +8262,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								}
 							},
@@ -8323,7 +8323,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								}
 							},
@@ -8397,7 +8397,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								}
 							},
@@ -8471,7 +8471,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								},
 								"2": {
@@ -8551,7 +8551,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								},
 								"2": {
@@ -8631,7 +8631,7 @@
 									"spells": [
 										"{@spell healing word}",
 										"{@spell faerie fire}",
-										"{@spell goodberry}"
+										"{@spell goodberry|MOD}"
 									]
 								},
 								"2": {
@@ -8893,7 +8893,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell wall of stone}"
 						]
 					},

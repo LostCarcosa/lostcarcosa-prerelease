@@ -604,7 +604,7 @@
 								"{@adventure Map 4.1|TftYP-WPM|1|Map 4.1: Cutaway View} depicts a cross-section of the mountain, showing the lava pool and the shaft of the geyser. The numbers refer to key areas inside the mountain, showing their orientation with respect to one another.",
 								"The only possible entrance into the cone is a cave on the south slope known as the Wizard's Mouth. This cave actually seems to breathe, exhaling a large cloud of steam and then slowly inhaling, like a person breathing on a cold day. Each cycle takes about 30 seconds. Approaching the cave, the party will hear a whistling noise coinciding with the wind cycle. If it were not for the continuous roaring of the Plume, this whistling could be heard for a great distance.",
 								"The cave is about 8 feet in diameter and 40 feet long. At the end of the cave, near the roof, is a long, horizontal crevice about a foot wide. The air is sucked into this crack at great speed, creating the loud whistling noise and snuffing out torches. Shortly the rush of air slows down, stops for a couple of seconds, and then comes back out in a great blast of steam. This steam is not hot enough to scald anyone who keeps low and avoids the crevice, but it does make the cave very uncomfortable, like a hot sauna bath interrupted by blasts of cold air.",
-								"The ceiling and walls of the cave are slick with the condensed steam that runs down them. The floor is covered with several inches of fine muck. Only careful probing of the muck near the back of the cave will reveal a small trapdoor with a rusted iron ring set in it. Once the muck has been cleared away, a successful {@dc 20} Strength check is required to pull up the encrusted door. Magic such as {@spell knock} or {@spell passwall} can also help open or bypass the door.",
+								"The ceiling and walls of the cave are slick with the condensed steam that runs down them. The floor is covered with several inches of fine muck. Only careful probing of the muck near the back of the cave will reveal a small trapdoor with a rusted iron ring set in it. Once the muck has been cleared away, a successful {@dc 20} Strength check is required to pull up the encrusted door. Magic such as {@spell knock|MOD} or {@spell passwall} can also help open or bypass the door.",
 								"Directly beneath the door is a 20-foot-square vertical shaft and the beginning of a spiral staircase that leads down.",
 								{
 									"type": "inset",
@@ -3416,7 +3416,7 @@
 							"name": "2. Riddling Guardian",
 							"page": 98,
 							"entries": [
-								"A rather mangy, bedraggled {@creature gynosphinx} squats in the space where the three corridors converge. A {@spell wall of force} along the south side separates the gynosphinx from those who approach from that direction. This wall of force is weaker than most, and can be brought down by {@spell disintegrate}, {@spell dispel magic}, or {@spell passwall}.",
+								"A rather mangy, bedraggled {@creature gynosphinx} squats in the space where the three corridors converge. A {@spell wall of force} along the south side separates the gynosphinx from those who approach from that direction. This wall of force is weaker than most, and can be brought down by {@spell disintegrate}, {@spell dispel magic|MOD}, or {@spell passwall}.",
 								"The sphinx will let the characters pass (by removing the wall of force) if they can answer the following riddle:",
 								{
 									"type": "inset",
@@ -3447,7 +3447,7 @@
 							"page": 98,
 							"entries": [
 								"The door to this room appears normal on the way in: a large iron-bound oak door, swollen by dampness and difficult to open. When the characters have entered the room (or as many of them as are going in), the door will slam shut behind them. No tools, weapons, or magic available to the adventurers will open the door or prevent it from closing. Only the proper key inserted in the keyhole on the inside of the door will unlock it.",
-								"In the room, suspended from the ceiling by unbreakable wires, are nine silvered glass spheres, each about 2 feet in diameter. Unless otherwise noted, magically looking inside a sphere, such as with a {@spell clairvoyance} spell or a {@item ring of x-ray vision}, will show that it contains some apparent treasure and a key. (Each sphere holds a key, but only one of the keys opens the door.) A good, hard crack with a weapon will shatter any of the spheres (each has AC 13 and 3 hit points), dropping its contents (if not caught) into the muck below.",
+								"In the room, suspended from the ceiling by unbreakable wires, are nine silvered glass spheres, each about 2 feet in diameter. Unless otherwise noted, magically looking inside a sphere, such as with a {@spell clairvoyance|MOD} spell or a {@item ring of x-ray vision}, will show that it contains some apparent treasure and a key. (Each sphere holds a key, but only one of the keys opens the door.) A good, hard crack with a weapon will shatter any of the spheres (each has AC 13 and 3 hit points), dropping its contents (if not caught) into the muck below.",
 								"Number the globes 1 through 9 for your own reference. The globes contain the following items:",
 								{
 									"type": "list",
@@ -3498,12 +3498,12 @@
 								{
 									"type": "insetReadaloud",
 									"entries": [
-										"\"Stop before you put me on. I confer the following powers upon my wearer: {@spell invisibility}, {@spell haste}, immunity to charms, {@spell fly} once per day, {@spell detect magic}, and one {@spell wish}. I also provide the benefits of protection and spell turning. The only drawback is that once a year I permanently eat a small part of your life. I must be worn before I can leave this room; merely carrying me away is not possible. If ever I am removed from my wearer's finger, however, all my powers are lost. So you must decide right now who will wear me forever.\""
+										"\"Stop before you put me on. I confer the following powers upon my wearer: {@spell invisibility}, {@spell haste}, immunity to charms, {@spell fly} once per day, {@spell detect magic|MOD}, and one {@spell wish|MOD}. I also provide the benefits of protection and spell turning. The only drawback is that once a year I permanently eat a small part of your life. I must be worn before I can leave this room; merely carrying me away is not possible. If ever I am removed from my wearer's finger, however, all my powers are lost. So you must decide right now who will wear me forever.\""
 									],
 									"id": "02d"
 								},
 								"This situation is a basic loyalty and intelligence test. Will the party members cut each others' throats over the ring? Will they be suspicious enough to simply leave it alone? If they take time to think about it, they'll likely realize that the ring must be a hoax.",
-								"Someone who puts it on can cause it to exhibit any of the powers mentioned above, except for the {@spell wish} spell, as long as it remains in the room. While it is located here, the ring enables the wearer to produce the indicated spell effects at will (except for {@spell fly}), and it also acts as a {@item ring of spell turning} and a {@item ring of protection}.",
+								"Someone who puts it on can cause it to exhibit any of the powers mentioned above, except for the {@spell wish|MOD} spell, as long as it remains in the room. While it is located here, the ring enables the wearer to produce the indicated spell effects at will (except for {@spell fly}), and it also acts as a {@item ring of spell turning} and a {@item ring of protection}.",
 								"Once the ring leaves the area, however, it has no abilities and can't talk.",
 								{
 									"type": "list",
@@ -3705,7 +3705,7 @@
 											"name": "Treasure",
 											"page": 101,
 											"entries": [
-												"The space beneath the coffin contains {@item Whelm}, a sentient warhammer (see \"{@item whelm||Sample Sentient Items}\" in chapter 7 of the {@book Dungeon Master's Guide|DMG}), 10,000 sp and 9,000 gp in six leather sacks, a {@item potion of mind reading}, and three {@item Spell Scroll||spell scrolls} ({@spell conjure minor elementals}, {@spell dispel magic}, and {@spell magic mouth})."
+												"The space beneath the coffin contains {@item Whelm}, a sentient warhammer (see \"{@item whelm||Sample Sentient Items}\" in chapter 7 of the {@book Dungeon Master's Guide|DMG}), 10,000 sp and 9,000 gp in six leather sacks, a {@item potion of mind reading}, and three {@item Spell Scroll||spell scrolls} ({@spell conjure minor elementals}, {@spell dispel magic|MOD}, and {@spell magic mouth|MOD})."
 											],
 											"id": "037"
 										}
@@ -3800,10 +3800,10 @@
 															"page": 102,
 															"entries": [
 																"{@creature Snarla|TftYP} is a 6th-level spellcaster. Her spellcasting ability is Intelligence (spell save {@dc 14}, +6 to hit with spell attacks). She has the following wizard spells prepared:",
-																"Cantrips (at will): {@spell fire bolt}, {@spell light}, {@spell mage hand}, {@spell shocking grasp}",
-																"1st level (4 slots): {@spell magic missile}, {@spell shield}, {@spell thunderwave}",
-																"2nd level (3 slots): {@spell mirror image}, {@spell web}",
-																"3rd level (3 slots): {@spell dispel magic}, {@spell fear}, {@spell haste}, {@spell stinking cloud}"
+																"Cantrips (at will): {@spell fire bolt|MOD}, {@spell light}, {@spell mage hand}, {@spell shocking grasp}",
+																"1st level (4 slots): {@spell magic missile|MOD}, {@spell shield}, {@spell thunderwave|MOD}",
+																"2nd level (3 slots): {@spell mirror image}, {@spell web|MOD}",
+																"3rd level (3 slots): {@spell dispel magic|MOD}, {@spell fear}, {@spell haste}, {@spell stinking cloud}"
 															],
 															"id": "043"
 														}
@@ -3820,7 +3820,7 @@
 											"name": "Treasure",
 											"page": 102,
 											"entries": [
-												"The room has a couple of benches and a table, upon which are a large candlestick (worth 10 gp) and {@creature Snarla|TftYP}'s spellbook. The book contains the spells that she has prepared and no others. It is protected by an explosive runes {@spell glyph of warding} that deals {@dice 5d6} fire damage."
+												"The room has a couple of benches and a table, upon which are a large candlestick (worth 10 gp) and {@creature Snarla|TftYP}'s spellbook. The book contains the spells that she has prepared and no others. It is protected by an explosive runes {@spell glyph of warding|MOD} that deals {@dice 5d6} fire damage."
 											],
 											"id": "044"
 										}
@@ -3843,7 +3843,7 @@
 									"id": "046"
 								},
 								"Anyone who tries out the bed will find that it feels quite uncomfortable, and anybody who samples the food will be disappointed in the extreme, finding it tough and not very tasty.",
-								"In fact, the room is covered in illusions; a {@spell true seeing} spell or similar illusion-piercing magic reveals that the opulent bed is only an old straw mattress, and the delicious treats are just ordinary rations. The walls, floor, and ceiling of the room are quite bare. A {@spell dispel magic} spell will automatically remove the illusion.",
+								"In fact, the room is covered in illusions; a {@spell true seeing|MOD} spell or similar illusion-piercing magic reveals that the opulent bed is only an old straw mattress, and the delicious treats are just ordinary rations. The walls, floor, and ceiling of the room are quite bare. A {@spell dispel magic|MOD} spell will automatically remove the illusion.",
 								{
 									"type": "entries",
 									"entries": [
@@ -3969,7 +3969,7 @@
 									],
 									"id": "04d"
 								},
-								"The crab will intelligently attack intruders, being careful not to bump the protective skin walls. The crab is experienced in fighting in this manner, as is evidenced by the bones scattered about, but the characters are not. You will have to watch for characters whose actions might rip the water skin, especially any foolish enough to use two-handed weapons or a violent spell such as {@spell fireball} or {@spell lightning bolt}. Such people are likely to get the whole party boiled.",
+								"The crab will intelligently attack intruders, being careful not to bump the protective skin walls. The crab is experienced in fighting in this manner, as is evidenced by the bones scattered about, but the characters are not. You will have to watch for characters whose actions might rip the water skin, especially any foolish enough to use two-handed weapons or a violent spell such as {@spell fireball|MOD} or {@spell lightning bolt}. Such people are likely to get the whole party boiled.",
 								{
 									"type": "image",
 									"href": {
@@ -4070,7 +4070,7 @@
 								},
 								"The openings in the floor are pits, each 5 feet wide and 10 feet deep. Their bottoms are lined with rusty, razor-like blades. Anyone who falls in takes 6 ({@dice 1d12}) damage and must succeed on a {@dc 15} Constitution saving throw or contract a disease called super-tetanus (see below).",
 								"The walls, ceiling, and floor of the area between the pits are covered with a substance that is totally frictionless. This silvery stuff is inert and utterly unaffected by any force, magical or otherwise. Anything that alights on the surface will move in the direction of its last horizontal impetus, bouncing off the walls (if it strikes them) like a billiard ball, until it slides into a razor-pit. It is impossible for a creature even to stand still on the surface, for the slightest movement in any direction would unbalance it enough to send it moving in that direction.",
-								"Magic that augments movement (such as {@spell fly}, {@spell jump}, and {@spell levitate}) and teleportation effects do not work in this room.",
+								"Magic that augments movement (such as {@spell fly}, {@spell jump}, and {@spell levitate|MOD}) and teleportation effects do not work in this room.",
 								"The line near the west edge of the room is the illusion of a wall\u2014the actual wall is 10 feet farther away. Objects that make contact with the illusory wall will pass through it and seemingly disappear. This fact tends to frustrate (at least initially) any scheme for attaching a rope to the west wall from afar.",
 								"In fact, however, one way to get safely across is to get a rope strung through the room and fastened securely at both ends. Once this is done, characters can pull themselves across the floor and are able to control their speed. A clever party might be able to come up with other methods. Ingenuity is required.",
 								{
@@ -4280,7 +4280,7 @@
 									"width": 794,
 									"height": 1000
 								},
-								"The room is the residence of Qesnef, an {@creature oni} who lost a bet with Keraptis and as a result must confine himself in these luxurious surroundings, guarding his treasure, for 1,001 years. A {@spell magic mouth} spell warns him of the approach of trespassers, so he will disguise himself by using his Change Shape ability to take the form of a doughty halfling warrior, claiming to be someone who has been trapped by the evil wizard.",
+								"The room is the residence of Qesnef, an {@creature oni} who lost a bet with Keraptis and as a result must confine himself in these luxurious surroundings, guarding his treasure, for 1,001 years. A {@spell magic mouth|MOD} spell warns him of the approach of trespassers, so he will disguise himself by using his Change Shape ability to take the form of a doughty halfling warrior, claiming to be someone who has been trapped by the evil wizard.",
 								{
 									"type": "entries",
 									"entries": [

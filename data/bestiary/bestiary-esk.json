@@ -160,8 +160,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
-								"{@spell sacred flame}"
+								"{@spell guidance|MOD}",
+								"{@spell sacred flame|MOD}"
 							]
 						},
 						"1": {
@@ -182,7 +182,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell fire bolt}",
+								"{@spell fire bolt|MOD}",
 								"{@spell light}"
 							]
 						},

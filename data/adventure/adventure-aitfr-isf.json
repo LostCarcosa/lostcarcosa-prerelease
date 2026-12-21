@@ -660,7 +660,7 @@
 									"name": "Treasure",
 									"page": 10,
 									"entries": [
-										"To historians, sages, and collectors in a college or university, the value of the library's nonmagical collection is up to 5,500 gp. Three {@item spell scroll||spell scrolls} also remain in the collection: one scroll of {@spell chain lightning}, one scroll of {@spell Otiluke's freezing sphere}, and one scroll of {@spell wall of stone}."
+										"To historians, sages, and collectors in a college or university, the value of the library's nonmagical collection is up to 5,500 gp. Three {@item spell scroll||spell scrolls} also remain in the collection: one scroll of {@spell chain lightning}, one scroll of {@spell Freezing Sphere|MOD}, and one scroll of {@spell wall of stone}."
 									],
 									"id": "046"
 								}

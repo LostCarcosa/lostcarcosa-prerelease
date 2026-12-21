@@ -394,13 +394,13 @@
 					"will": [
 						"{@spell druidcraft}",
 						"{@spell fog cloud}",
-						"{@spell guidance}"
+						"{@spell guidance|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell goodberry}",
-							"{@spell greater restoration}",
-							"{@spell pass without trace}",
+							"{@spell goodberry|MOD}",
+							"{@spell greater restoration|MOD}",
+							"{@spell pass without trace|MOD}",
 							"{@spell speak with plants}"
 						]
 					},
@@ -586,7 +586,7 @@
 						],
 						"2e": [
 							"{@spell command}",
-							"{@spell detect evil and good}"
+							"{@spell detect extraplanar beings|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -1518,9 +1518,9 @@
 							"{@spell bane}",
 							"{@spell fear}",
 							"{@spell freedom of movement}",
-							"{@spell greater restoration}",
+							"{@spell greater restoration|MOD}",
 							"{@spell hold monster}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "wis",

@@ -62,7 +62,7 @@
 							"name": "Faction Taboo: Resurrection",
 							"id": "004",
 							"entries": [
-								"Resurrection magic is anathema to the Heralds of Dust. As a result, most Dusters shun spells that restore the dead to life\u2014such as {@spell raise dead}, {@spell reincarnate}, and {@spell revivify}\u2014and they almost never offer such magic to others. Members make exceptions for magic that causes individuals to rise as Undead\u2014a transformation Dusters view as a natural stepping stone on the path to True Death."
+								"Resurrection magic is anathema to the Heralds of Dust. As a result, most Dusters shun spells that restore the dead to life\u2014such as {@spell raise dead|MOD}, {@spell reincarnate|MOD}, and {@spell revivify|MOD}\u2014and they almost never offer such magic to others. Members make exceptions for magic that causes individuals to rise as Undead\u2014a transformation Dusters view as a natural stepping stone on the path to True Death."
 							]
 						},
 						{
@@ -157,11 +157,11 @@
 											],
 											"rows": [
 												[
-													"{@spell Identify}, {@spell illusory script}",
+													"{@spell Identify|MOD}, {@spell illusory script|MOD}",
 													"25 gp"
 												],
 												[
-													"{@spell Darkvision}, {@spell gentle repose}",
+													"{@spell Darkvision|MOD}, {@spell gentle repose|MOD}",
 													"50 gp"
 												],
 												[
@@ -400,7 +400,7 @@
 										],
 										[
 											"8",
-											"A ritual chamber affected by a permanent {@spell hallow} spell"
+											"A ritual chamber affected by a permanent {@spell hallow|MOD} spell"
 										],
 										[
 											"9",
@@ -2482,7 +2482,7 @@
 											"name": "Containment Crypts",
 											"id": "023",
 											"entries": [
-												"Eight cylindrical glass crypts span the height of the vault. A permanent {@spell magic circle} spell (save {@dc 15}) in each tube prevents the creatures trapped here from escaping, but the vault's magic sometimes falters enough for a prisoner or two, all of which are hostile, to slip out from its crypts. An {@spell identify} spell cast on a crypt reveals the creature trapped within.",
+												"Eight cylindrical glass crypts span the height of the vault. A permanent {@spell magic circle|MOD} spell (save {@dc 15}) in each tube prevents the creatures trapped here from escaping, but the vault's magic sometimes falters enough for a prisoner or two, all of which are hostile, to slip out from its crypts. An {@spell identify|MOD} spell cast on a crypt reveals the creature trapped within.",
 												"The contents of the crypts are as follows:",
 												{
 													"type": "list",

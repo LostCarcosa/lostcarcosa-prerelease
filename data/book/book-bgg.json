@@ -96,7 +96,7 @@
 					"entries": [
 						"Myths, fairy tales, folklore, and fantasy literature throughout the real world depict a tremendous range of giants. Some tales suggest that the humans of past ages were gigantic, and the relatively small stature of present-day humans is a mark of their degeneracy. Others imagine remote realms\u2014cloud castles or lost continents\u2014where Brobdingnagian people dwell, set apart from their puny relatives.",
 						"In the worlds of Dungeons & Dragons, the story of the giants is a tragic one that echoes this whole range of fantasy and myth. Begotten by the mighty god Annam, who intended them to rule the worlds with wisdom as well as might, giants have fallen far short of the lofty destiny their progenitor imagined for them. Now supplanted by myriad smaller peoples of the worlds, giants live apart in remote steadings, undersea palaces, subterranean realms, and flying citadels.",
-						"{@i Bigby Presents: Glory of the Giants} explores giants' role in D&D and their realms across the worlds. It delves into the history of the giants and details the places where they live in isolation, as well as the ruins they left behind in their decline. Our guide in this exploration is the wizard Bigby, a former apprentice of Mordenkainen and creator of the spell {@spell Bigby's hand}. Though he began his career determined to use magic to dominate and control others, he eventually changed his ways and has worked hard to make amends for his past villainy. One factor that influenced his change of heart was Bigby's recurring encounters with Diancastra, a demigod revered by many giants. Throughout this book, we see glimpses into the relationship between these two mighty figures of legend.",
+						"{@i Bigby Presents: Glory of the Giants} explores giants' role in D&D and their realms across the worlds. It delves into the history of the giants and details the places where they live in isolation, as well as the ruins they left behind in their decline. Our guide in this exploration is the wizard Bigby, a former apprentice of Mordenkainen and creator of the spell {@spell Arcane Hand|MOD}. Though he began his career determined to use magic to dominate and control others, he eventually changed his ways and has worked hard to make amends for his past villainy. One factor that influenced his change of heart was Bigby's recurring encounters with Diancastra, a demigod revered by many giants. Throughout this book, we see glimpses into the relationship between these two mighty figures of legend.",
 						"This introduction presents a portion of the saga of Diancastra. The saga is a window into important aspects of giants' life and thought, and it introduces themes that reappear throughout the book: Annam's retreat from his children, the giants' fall from grace, and the hope some giants hold for a future restoration of their ancient glory.",
 						"{@book Chapter 1|BGG|1} introduces giant-themed options for adventurers, including a subclass that allows characters to tap into the magic of giants (the Path of the Giant barbarian), two giant-related backgrounds (the giant foundling and the rune carver), and a wide selection of feats. The chapter also includes roleplaying suggestions to help you connect a character of any class to the grandeur of giants.",
 						"{@book Chapter 2|BGG|2} offers advice and tables to help Dungeon Masters use giants in play. It covers roleplaying tips, an overview of the hierarchical structure of the ordning and giants' religion, and ideas about giants' organizations and societies.",
@@ -299,7 +299,7 @@
 											"id": "013",
 											"entries": [
 												"Giant Runes and Dwarvish Script",
-												"When Annam created the giants, he also taught them language and gave them runes of power. These symbols are pictographs: each symbol represents a whole word or concept rather than a single letter or sound. Each rune holds latent magical power, much like the glyphs inscribed in magic circles of protection, teleportation circles, and magical traps like the {@spell glyph of warding} spell. Thus, the first giants treated these runes as a sacred secret and rarely wrote them.",
+												"When Annam created the giants, he also taught them language and gave them runes of power. These symbols are pictographs: each symbol represents a whole word or concept rather than a single letter or sound. Each rune holds latent magical power, much like the glyphs inscribed in magic circles of protection, teleportation circles, and magical traps like the {@spell glyph of warding|MOD} spell. Thus, the first giants treated these runes as a sacred secret and rarely wrote them.",
 												"It wasn't until long after the first flourishing of the giants' culture that the introduction of the Dwarvish script\u2014an alphabetic set of symbols, where each glyph represents a single sound\u2014made transcribing the Giant language an easier task. To this day, most written forms of the Giant language use the {@book Dwarvish script|PHB|4|Languages} (as described in the {@book Player's Handbook|PHB}), and the knowledge of Giant runes is rare except among those who study magical writing."
 											]
 										},
@@ -4545,7 +4545,7 @@
 										{
 											"type": "item",
 											"name": "Infused Water",
-											"entry": "Water taken from the waterfall retains the imbued positive energy for 24 hours, during which time the water sheds dim light in a 5-foot radius. A creature that isn't a Construct or an Undead that drinks the water gains {@dice 2d10} {@book temporary hit points|PHB|9|Temporary Hit Points} and the benefits of a {@spell greater restoration} spell. A creature that gains these benefits can't do so again until it finishes a long rest."
+											"entry": "Water taken from the waterfall retains the imbued positive energy for 24 hours, during which time the water sheds dim light in a 5-foot radius. A creature that isn't a Construct or an Undead that drinks the water gains {@dice 2d10} {@book temporary hit points|PHB|9|Temporary Hit Points} and the benefits of a {@spell greater restoration|MOD} spell. A creature that gains these benefits can't do so again until it finishes a long rest."
 										},
 										{
 											"type": "item",
@@ -4716,7 +4716,7 @@
 										{
 											"type": "item",
 											"name": "Ordning's Path",
-											"entry": "A creature who spends 8 hours meditating in the grotto on the nature of order and the rightful course of history can cast one of the following spells at the end of that time (no additional casting time or spell components required): {@spell legend lore}, {@spell greater restoration}, or {@spell remove curse} (cast at 9th level). The spellcasting ability for the spell is the creature's choice of Intelligence, Wisdom, or Charisma. After casting the spell, the creature gains 2 levels of {@condition exhaustion}."
+											"entry": "A creature who spends 8 hours meditating in the grotto on the nature of order and the rightful course of history can cast one of the following spells at the end of that time (no additional casting time or spell components required): {@spell legend lore|MOD}, {@spell greater restoration|MOD}, or {@spell remove curse} (cast at 9th level). The spellcasting ability for the spell is the creature's choice of Intelligence, Wisdom, or Charisma. After casting the spell, the creature gains 2 levels of {@condition exhaustion}."
 										}
 									]
 								}
@@ -4840,7 +4840,7 @@
 										{
 											"type": "item",
 											"name": "Dreaming Intuition",
-											"entry": "The creature casts either the {@spell commune} or the {@spell divination} spell as it sleeps, requiring no additional casting time, action, or spell components. The spells tap into a collective reservoir of dreams, and the answers come as dream imagery. This reservoir can answer the caster's questions if the subject has ever been dreamed of."
+											"entry": "The creature casts either the {@spell commune} or the {@spell divination|MOD} spell as it sleeps, requiring no additional casting time, action, or spell components. The spells tap into a collective reservoir of dreams, and the answers come as dream imagery. This reservoir can answer the caster's questions if the subject has ever been dreamed of."
 										}
 									]
 								},
@@ -5110,7 +5110,7 @@
 										{
 											"type": "item",
 											"name": "Dispelling the Shroud",
-											"entry": "A {@spell dispel magic} spell targeting an area of the forest ends the effect in a 20-foot cube for 1 hour if the caster succeeds on a {@dc 20} ability check using the caster's spellcasting ability. The affected area reverts to a fetid swamp."
+											"entry": "A {@spell dispel magic|MOD} spell targeting an area of the forest ends the effect in a 20-foot cube for 1 hour if the caster succeeds on a {@dc 20} ability check using the caster's spellcasting ability. The affected area reverts to a fetid swamp."
 										},
 										{
 											"type": "item",
@@ -5542,7 +5542,7 @@
 										{
 											"type": "item",
 											"name": "Boundless Bounty",
-											"entry": "With 2 hours of foraging for the choicest foods, a character can gather enough magical food to furnish a {@spell heroes' feast} spell (no other components required). A creature who receives the benefits of the spell must make a {@dc 15} Constitution saving throw. On a failed save, the creature suffers uncomfortable indigestion for 12 hours. On a successful save, the creature gains the enlarge effect of the {@spell enlarge/reduce} spell for 12 hours. Once this magical feast has been gathered, the grove can't furnish another until the next dawn."
+											"entry": "With 2 hours of foraging for the choicest foods, a character can gather enough magical food to furnish a {@spell heroes' feast|MOD} spell (no other components required). A creature who receives the benefits of the spell must make a {@dc 15} Constitution saving throw. On a failed save, the creature suffers uncomfortable indigestion for 12 hours. On a successful save, the creature gains the enlarge effect of the {@spell enlarge/reduce} spell for 12 hours. Once this magical feast has been gathered, the grove can't furnish another until the next dawn."
 										},
 										{
 											"type": "item",
@@ -5866,7 +5866,7 @@
 									"entries": [
 										"Entering Horizon's Edge",
 										"The lost giant empire left puzzle cubes scattered across the Material and Inner Planes, and these cubes are among the few ways to enter Horizon's Edge. A {@item Horizon puzzle cube|BGG} is an 8-inch magical cube made of gold, iron, crystal, and copper, and it is worth 5,000 gp to a sage or collector. A functioning puzzle cube can be solved with 30 minutes of work and a successful {@dc 25} Intelligence ({@skill Investigation}) check. When the cube is solved, a 30-foot-diameter portal appears before the creature who solved the cube, leading to the northeastern platform of Horizon's Edge. The portal is two-way and remains open for 10 minutes or until a creature uses an action to change the puzzle's configuration. Puzzle cubes don't function while on Horizon's Edge, but a device somewhere in the demiplane allows a cube to function in reverse while the cube is fitted into it.",
-										"Without a puzzle cube, the {@spell plane shift} spell can reach the demiplane, but the specifications for the tuning fork necessary for the spell to access the plane are lost. A trek through the Deep Ethereal might reveal the single ethereal curtain that reaches the demiplane."
+										"Without a puzzle cube, the {@spell plane shift|MOD} spell can reach the demiplane, but the specifications for the tuning fork necessary for the spell to access the plane are lost. A trek through the Deep Ethereal might reveal the single ethereal curtain that reaches the demiplane."
 									]
 								}
 							]
@@ -6230,7 +6230,7 @@
 									"page": 90,
 									"id": "11d",
 									"entries": [
-										"A {@creature storm giant} who sought to cleanse the Far Realm corruption from the keep has succumbed to the corruption and now gathers creatures from the {@book Giant Kin Encounters table|BGG|3|Giant Kin Encounters} in {@book chapter 3|BGG|3} to unleash on surrounding settlements. The giant can be cleansed of Far Realm influence by the {@spell remove curse} or {@spell greater restoration} spell, but only if the spell is cast while the giant has the {@condition incapacitated} condition and the caster succeeds on a {@dc 20} ability check using the caster's spellcasting ability."
+										"A {@creature storm giant} who sought to cleanse the Far Realm corruption from the keep has succumbed to the corruption and now gathers creatures from the {@book Giant Kin Encounters table|BGG|3|Giant Kin Encounters} in {@book chapter 3|BGG|3} to unleash on surrounding settlements. The giant can be cleansed of Far Realm influence by the {@spell remove curse} or {@spell greater restoration|MOD} spell, but only if the spell is cast while the giant has the {@condition incapacitated} condition and the caster succeeds on a {@dc 20} ability check using the caster's spellcasting ability."
 									]
 								},
 								{
@@ -6453,7 +6453,7 @@
 										{
 											"type": "item",
 											"name": "Star Port",
-											"entry": "The largest circle of runes is a permanent teleportation circle. Additionally, at night, a character can spend 10 minutes tracing constellation carvings that match the stars visible in the sky to cast the {@spell sending} spell from the circle. If the target is on the Material, Astral, or Ethereal Plane, there is no chance the message doesn't arrive, and the recipient knows the direction to the Runic Circle until it finishes a long rest. Targets on other worlds of the Material Plane might perceive the direction as nonsense, such as in the sky, in the ground, or in a direction that doesn't correspond to three-dimensional space."
+											"entry": "The largest circle of runes is a permanent teleportation circle. Additionally, at night, a character can spend 10 minutes tracing constellation carvings that match the stars visible in the sky to cast the {@spell sending|MOD} spell from the circle. If the target is on the Material, Astral, or Ethereal Plane, there is no chance the message doesn't arrive, and the recipient knows the direction to the Runic Circle until it finishes a long rest. Targets on other worlds of the Material Plane might perceive the direction as nonsense, such as in the sky, in the ground, or in a direction that doesn't correspond to three-dimensional space."
 										}
 									]
 								}
@@ -6875,12 +6875,12 @@
 										{
 											"type": "item",
 											"name": "Death Ray",
-											"entry": "As an action, a creature can use the observatory controls to direct a deadly bolt of magical energy at a point it can see, including locations viewed through the observatory's Remote Viewing property (but not through any other means of scrying or magical sensing). The ray creates a line of destruction 10 feet wide starting from the target point and progressing 100 feet in a direction of the creature's choice. Creatures and objects in that line take 143 ({@dice 26d10}) force damage. A creature reduced to 0 hit points is disintegrated into fine gray ash and can be returned to life only by a {@spell true resurrection} or {@spell wish} spell. A creature that activates this property gains 6 levels of {@condition exhaustion}. Immunity to lightning or thunder damage reduces the number of levels gained by 1 for each such immunity."
+											"entry": "As an action, a creature can use the observatory controls to direct a deadly bolt of magical energy at a point it can see, including locations viewed through the observatory's Remote Viewing property (but not through any other means of scrying or magical sensing). The ray creates a line of destruction 10 feet wide starting from the target point and progressing 100 feet in a direction of the creature's choice. Creatures and objects in that line take 143 ({@dice 26d10}) force damage. A creature reduced to 0 hit points is disintegrated into fine gray ash and can be returned to life only by a {@spell true resurrection|MOD} or {@spell wish|MOD} spell. A creature that activates this property gains 6 levels of {@condition exhaustion}. Immunity to lightning or thunder damage reduces the number of levels gained by 1 for each such immunity."
 										},
 										{
 											"type": "item",
 											"name": "Remote Viewing",
-											"entry": "As an action, a creature operating the controls can make a {@dc 20} Intelligence ({@skill Arcana}) check. On a successful check, the creature can cast the {@spell scrying} spell (spell save {@dc 17}) from the device. A magical image of the target appears before the controls."
+											"entry": "As an action, a creature operating the controls can make a {@dc 20} Intelligence ({@skill Arcana}) check. On a successful check, the creature can cast the {@spell scrying|MOD} spell (spell save {@dc 17}) from the device. A magical image of the target appears before the controls."
 										}
 									]
 								}
@@ -7008,7 +7008,7 @@
 										{
 											"type": "item",
 											"name": "Font of Life",
-											"entry": "A dead creature buried in the soil within 30 feet of the sapling for 24 hours returns to life as if by a {@spell true resurrection} spell. Once this property has been used, all properties of the sapling are suppressed for 30 days. Alternatively, a dead creature buried in the clearing's soil more than 30 feet from the sapling for 24 hours returns to life as if by a {@spell Reincarnate||reincarnation} spell."
+											"entry": "A dead creature buried in the soil within 30 feet of the sapling for 24 hours returns to life as if by a {@spell true resurrection|MOD} spell. Once this property has been used, all properties of the sapling are suppressed for 30 days. Alternatively, a dead creature buried in the clearing's soil more than 30 feet from the sapling for 24 hours returns to life as if by a {@spell Reincarnate|MOD|reincarnation} spell."
 										},
 										{
 											"type": "item",

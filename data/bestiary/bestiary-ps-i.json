@@ -59,7 +59,7 @@
 					"_": {
 						"mode": "addSpells",
 						"will": [
-							"{@spell protection from evil and good}"
+							"{@spell protection from extraplanar beings|MOD}"
 						],
 						"daily": {
 							"1e": [
@@ -156,7 +156,7 @@
 				{
 					"name": "Psychic Assault",
 					"entries": [
-						"The creepy doll targets one creature it can see within 10 feet of it that has a brain. The target must succeed on a {@dc 12} Intelligence saving throw or take 11 ({@damage 2d10}) psychic damage. Also on a failure, roll {@dice 3d6}. If the total equals or exceeds the target's Intelligence score, that score is reduced to 0. The target is {@condition stunned} until it regains at least one point of Intelligence, as from the {@spell greater restoration} spell or similar magic."
+						"The creepy doll targets one creature it can see within 10 feet of it that has a brain. The target must succeed on a {@dc 12} Intelligence saving throw or take 11 ({@damage 2d10}) psychic damage. Also on a failure, roll {@dice 3d6}. If the total equals or exceeds the target's Intelligence score, that score is reduced to 0. The target is {@condition stunned} until it regains at least one point of Intelligence, as from the {@spell greater restoration|MOD} spell or similar magic."
 					]
 				},
 				{
@@ -254,7 +254,7 @@
 					"_": {
 						"mode": "addSpells",
 						"will": [
-							"{@spell protection from evil and good}"
+							"{@spell protection from extraplanar beings|MOD}"
 						],
 						"daily": {
 							"1e": [
@@ -437,7 +437,7 @@
 							"name": "Horrifying Visage",
 							"type": "entries",
 							"entries": [
-								"Black-aligned geists can make themselves terrible to behold, even when they are possessing the living. Each non-undead creature within 60 feet of the geist that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this geist's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration} spell, but only within 24 hours of it occurring."
+								"Black-aligned geists can make themselves terrible to behold, even when they are possessing the living. Each non-undead creature within 60 feet of the geist that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this geist's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration|MOD} spell, but only within 24 hours of it occurring."
 							]
 						}
 					]
@@ -478,7 +478,7 @@
 							"items": {
 								"name": "Horrifying Visage",
 								"entries": [
-									"Black-aligned geists can make themselves terrible to behold, even when they are possessing the living. Each non-undead creature within 60 feet of the geist that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this geist's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration} spell, but only within 24 hours of it occurring."
+									"Black-aligned geists can make themselves terrible to behold, even when they are possessing the living. Each non-undead creature within 60 feet of the geist that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this geist's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a {@spell greater restoration|MOD} spell, but only within 24 hours of it occurring."
 								]
 							}
 						}
@@ -617,16 +617,16 @@
 							"slots": 4,
 							"spells": [
 								"{@spell entangle}",
-								"{@spell longstrider}",
+								"{@spell longstrider|MOD}",
 								"{@spell speak with animals}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
 								"{@spell animal messenger}",
-								"{@spell barkskin}"
+								"{@spell barkskin|MOD}"
 							]
 						}
 					},
@@ -1117,7 +1117,7 @@
 								"0": {
 									"spells": [
 										"{@spell light}",
-										"{@spell sacred flame}",
+										"{@spell sacred flame|MOD}",
 										"{@spell thaumaturgy}"
 									]
 								},
@@ -1139,7 +1139,7 @@
 								"3": {
 									"slots": 2,
 									"spells": [
-										"{@spell dispel magic}",
+										"{@spell dispel magic|MOD}",
 										"{@spell spirit guardians}"
 									]
 								}
@@ -1155,7 +1155,7 @@
 							"spells": {
 								"0": {
 									"spells": [
-										"{@spell fire bolt}",
+										"{@spell fire bolt|MOD}",
 										"{@spell light}",
 										"{@spell mage hand}",
 										"{@spell prestidigitation}"
@@ -1164,9 +1164,9 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell detect magic}",
+										"{@spell detect magic|MOD}",
 										"{@spell mage armor}",
-										"{@spell magic missile}",
+										"{@spell magic missile|MOD}",
 										"{@spell shield}"
 									]
 								},
@@ -1174,14 +1174,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell misty step}",
-										"{@spell suggestion}"
+										"{@spell suggestion|MOD}"
 									]
 								},
 								"3": {
 									"slots": 3,
 									"spells": [
-										"{@spell counterspell}",
-										"{@spell fireball}",
+										"{@spell counterspell|MOD}",
+										"{@spell fireball|MOD}",
 										"{@spell fly}"
 									]
 								},
@@ -1284,7 +1284,7 @@
 								"0": {
 									"spells": [
 										"{@spell light}",
-										"{@spell sacred flame}",
+										"{@spell sacred flame|MOD}",
 										"{@spell thaumaturgy}"
 									]
 								},
@@ -1306,7 +1306,7 @@
 								"3": {
 									"slots": 2,
 									"spells": [
-										"{@spell dispel magic}",
+										"{@spell dispel magic|MOD}",
 										"{@spell spirit guardians}"
 									]
 								}
@@ -1329,7 +1329,7 @@
 							"spells": {
 								"0": {
 									"spells": [
-										"{@spell fire bolt}",
+										"{@spell fire bolt|MOD}",
 										"{@spell light}",
 										"{@spell mage hand}",
 										"{@spell prestidigitation}"
@@ -1338,9 +1338,9 @@
 								"1": {
 									"slots": 4,
 									"spells": [
-										"{@spell detect magic}",
+										"{@spell detect magic|MOD}",
 										"{@spell mage armor}",
-										"{@spell magic missile}",
+										"{@spell magic missile|MOD}",
 										"{@spell shield}"
 									]
 								},
@@ -1348,14 +1348,14 @@
 									"slots": 3,
 									"spells": [
 										"{@spell misty step}",
-										"{@spell suggestion}"
+										"{@spell suggestion|MOD}"
 									]
 								},
 								"3": {
 									"slots": 3,
 									"spells": [
-										"{@spell counterspell}",
-										"{@spell fireball}",
+										"{@spell counterspell|MOD}",
+										"{@spell fireball|MOD}",
 										"{@spell fly}"
 									]
 								},

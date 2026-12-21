@@ -89,7 +89,7 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell guidance}",
+								"{@spell guidance|MOD}",
 								"{@spell mending}",
 								"{@spell shape water|XGE}",
 								"{@spell shillelagh}"
@@ -107,17 +107,17 @@
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell darkvision}",
+								"{@spell darkvision|MOD}",
 								"{@spell hold person}",
 								"{@spell lesser restoration}",
-								"{@spell moonbeam}"
+								"{@spell moonbeam|MOD}"
 							]
 						},
 						"3": {
 							"slots": 3,
 							"spells": [
 								"{@spell conjure animals}",
-								"{@spell dispel magic}",
+								"{@spell dispel magic|MOD}",
 								"{@spell water breathing}"
 							]
 						},
@@ -131,7 +131,7 @@
 						"5": {
 							"slots": 2,
 							"spells": [
-								"{@spell greater restoration}",
+								"{@spell greater restoration|MOD}",
 								"{@spell mass cure wounds}"
 							]
 						},
@@ -396,28 +396,28 @@
 							"spells": [
 								"{@spell frostbite|XGE}",
 								"{@spell mending}",
-								"{@spell resistance}",
+								"{@spell resistance|MOD}",
 								"{@spell shape water|XGE}",
-								"{@spell thunderclap|XGE}*"
+								"{@spell thunderclap|MOD}*"
 							]
 						},
 						"1": {
 							"slots": 4,
 							"spells": [
 								"{@spell create or destroy water}",
-								"{@spell charm person}",
+								"{@spell charm person|MOD}",
 								"{@spell cure wounds}",
-								"{@spell thunderwave}"
+								"{@spell thunderwave|MOD}"
 							]
 						},
 						"2": {
 							"slots": 3,
 							"spells": [
-								"{@spell darkvision}",
+								"{@spell darkvision|MOD}",
 								"{@spell hold person}",
 								"{@spell mirror image}*",
 								"{@spell misty step}*",
-								"{@spell pass without trace}",
+								"{@spell pass without trace|MOD}",
 								"{@spell protection from poison}"
 							]
 						},
@@ -425,8 +425,8 @@
 							"slots": 3,
 							"spells": [
 								"{@spell conjure animals}",
-								"{@spell dispel magic}",
-								"{@spell tidal wave|XGE}",
+								"{@spell dispel magic|MOD}",
+								"{@spell tidal wave|MOD}",
 								"{@spell water breathing}*",
 								"{@spell water walk}*"
 							]
@@ -446,7 +446,7 @@
 							"spells": [
 								"{@spell conjure elemental}*",
 								"{@spell maelstrom|XGE}",
-								"{@spell scrying}*",
+								"{@spell scrying|MOD}*",
 								"{@spell tree stride}"
 							]
 						},
@@ -459,7 +459,7 @@
 						"7": {
 							"slots": 1,
 							"spells": [
-								"{@spell plane shift}"
+								"{@spell plane shift|MOD}"
 							]
 						}
 					},
@@ -691,8 +691,8 @@
 					"spells": {
 						"0": {
 							"spells": [
-								"{@spell acid splash}",
-								"{@spell chill touch}",
+								"{@spell acid splash|MOD}",
+								"{@spell grave assault|MOD}",
 								"{@spell light}",
 								"{@spell prestidigitation}",
 								"{@spell ray of frost}"
@@ -717,7 +717,7 @@
 							"slots": 2,
 							"spells": [
 								"{@spell lightning bolt}",
-								"{@spell tidal wave|XGE}"
+								"{@spell tidal wave|MOD}"
 							]
 						},
 						"4": {

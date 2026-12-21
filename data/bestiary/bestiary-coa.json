@@ -877,10 +877,10 @@
 							"{@spell Antimagic Field}",
 							"{@spell Earthquake}",
 							"{@spell Flame Strike}",
-							"{@spell Gate}",
+							"{@spell Gate|MOD}",
 							"{@spell Heal}",
 							"{@spell Mass Heal}",
-							"{@spell Wish}"
+							"{@spell Wish|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -970,7 +970,7 @@
 				{
 					"name": "Channel Ruby Rod",
 					"entries": [
-						"The Ruby Rod has 66 charges. Asmodeus may spend its charges to cast one of the following spells from it, with a spell save DC of 20: {@spell Lesser Restoration} (3 charges), {@spell Wall of Force} (7 charges), {@spell Greater Restoration} (12 charges), {@spell Chain Lightning} (15 charges), {@spell Prismatic Spray} (23 charges), {@spell Globe of Invulnerability} (33 charges)"
+						"The Ruby Rod has 66 charges. Asmodeus may spend its charges to cast one of the following spells from it, with a spell save DC of 20: {@spell Lesser Restoration} (3 charges), {@spell Wall of Force} (7 charges), {@spell Greater Restoration|MOD} (12 charges), {@spell Chain Lightning} (15 charges), {@spell Prismatic Spray} (23 charges), {@spell Globe of Invulnerability} (33 charges)"
 					]
 				},
 				{
@@ -1595,19 +1595,19 @@
 					"will": [
 						"{@spell Animate Dead}",
 						"{@spell Darkness}",
-						"{@spell Detect Evil and Good}",
-						"{@spell Detect Magic}",
+						"{@spell Detect Extraplanar Beings|MOD}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Dispel Evil and Good}",
-						"{@spell Hallow}",
+						"{@spell Hallow|MOD}",
 						"{@spell Hold Monster}",
-						"{@spell Suggestion}",
+						"{@spell Suggestion|MOD}",
 						"{@spell Teleport}",
-						"{@spell True Seeing}"
+						"{@spell True Seeing|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell Symbol} (pain or insanity)",
-							"{@spell Wish}"
+							"{@spell Symbol|MOD} (pain or insanity)",
+							"{@spell Wish|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -1674,7 +1674,7 @@
 				{
 					"name": "Heart of Pestilence {@recharge 5}",
 					"entries": [
-						"Baalzebul channels pestilence into his body, sickening creatures within 50 feet that can see him. Sickened creatures must make a {@dc 21} Charisma saving throw, followed by a {@dc 21} Constitution saving throw. Failing the Charisma save makes a creature have the {@condition frightened} condition, while failing the Constitution save makes a creature weak. While weakened, a creature deals half damage on melee attacks. Both effects last for 1 minute or until a {@spell Greater Restoration} spell or similar is cast."
+						"Baalzebul channels pestilence into his body, sickening creatures within 50 feet that can see him. Sickened creatures must make a {@dc 21} Charisma saving throw, followed by a {@dc 21} Constitution saving throw. Failing the Charisma save makes a creature have the {@condition frightened} condition, while failing the Constitution save makes a creature weak. While weakened, a creature deals half damage on melee attacks. Both effects last for 1 minute or until a {@spell Greater Restoration|MOD} spell or similar is cast."
 					]
 				}
 			],
@@ -1974,21 +1974,21 @@
 						"Bel casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 24}):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
-						"{@spell Fireball}"
+						"{@spell Detect Magic|MOD}",
+						"{@spell Fireball|MOD}"
 					],
 					"daily": {
 						"2e": [
-							"{@spell Dispel Magic}",
+							"{@spell Dispel Magic|MOD}",
 							"{@spell Hold Monster}",
 							"{@spell Mirror Image}",
-							"{@spell Mislead}",
-							"{@spell Raise Dead}",
+							"{@spell Mislead|MOD}",
+							"{@spell Raise Dead|MOD}",
 							"{@spell Teleport}",
 							"{@spell Wall of Fire}"
 						],
 						"1e": [
-							"{@spell Imprisonment}",
+							"{@spell Imprisonment|MOD}",
 							"{@spell Meteor Swarm}"
 						]
 					},
@@ -2040,7 +2040,7 @@
 				{
 					"name": "Fireball",
 					"entries": [
-						"Bel casts {@spell Fireball}."
+						"Bel casts {@spell Fireball|MOD}."
 					]
 				},
 				{
@@ -2500,7 +2500,7 @@
 				{
 					"name": "Mental Blocker",
 					"entries": [
-						"Adramalech fortifies the mind of a creature he can see within 60 feet of him, or himself. The target benefits as if the {@spell Greater Restoration} spell has been cast on them and is granted resistance to psychic damage until the end of Adramalech's next turn."
+						"Adramalech fortifies the mind of a creature he can see within 60 feet of him, or himself. The target benefits as if the {@spell Greater Restoration|MOD} spell has been cast on them and is granted resistance to psychic damage until the end of Adramalech's next turn."
 					]
 				}
 			],
@@ -3046,8 +3046,8 @@
 						"1e": [
 							"{@spell Antilife Shell}",
 							"{@spell Incendiary Cloud}",
-							"{@spell Scrying}",
-							"{@spell Weird}"
+							"{@spell Scrying|MOD}",
+							"{@spell Weird|MOD}"
 						]
 					},
 					"ability": "int",
@@ -3752,21 +3752,21 @@
 						"Ekengarik casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell Detect Magic}",
-						"{@spell Dispel Magic}",
+						"{@spell Detect Magic|MOD}",
+						"{@spell Dispel Magic|MOD}",
 						"{@spell Heroism}",
-						"{@spell Magic Missile}"
+						"{@spell Magic Missile|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell Evard's Black Tentacles}",
+							"{@spell Black Tentacles|MOD}",
 							"{@spell Cone of Cold}",
 							"{@spell Confusion}",
 							"{@spell Dimension Door}",
-							"{@spell Geas}",
+							"{@spell Geas|MOD}",
 							"{@spell Invisibility}",
 							"{@spell Prismatic Wall}",
-							"{@spell Slow}"
+							"{@spell Slow|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -5314,7 +5314,7 @@
 					],
 					"will": [
 						"{@spell Bless}",
-						"{@spell Detect Evil and Good}"
+						"{@spell Detect Extraplanar Beings|MOD}"
 					],
 					"daily": {
 						"1": [
@@ -5323,9 +5323,9 @@
 						"2e": [
 							"{@spell Commune}",
 							"{@spell Heal}",
-							"{@spell Legend Lore}",
-							"{@spell Raise Dead}",
-							"{@spell Scrying}"
+							"{@spell Legend Lore|MOD}",
+							"{@spell Raise Dead|MOD}",
+							"{@spell Scrying|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -5455,21 +5455,21 @@
 					],
 					"will": [
 						"{@spell False Life}",
-						"{@spell Gentle Repose}",
+						"{@spell Gentle Repose|MOD}",
 						"{@spell Lesser Restoration}",
-						"{@spell Protection from Evil and Good}",
+						"{@spell Protection from Extraplanar Beings|MOD}",
 						"{@spell Speak with Dead}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell Antilife Shell}",
 							"{@spell Blight}",
-							"{@spell Death Ward}",
+							"{@spell Death Ward|MOD}",
 							"{@spell Dispel Evil and Good}",
-							"{@spell Greater Restoration}",
-							"{@spell Raise Dead}",
+							"{@spell Greater Restoration|MOD}",
+							"{@spell Raise Dead|MOD}",
 							"{@spell Regenerate}",
-							"{@spell Revivify}",
+							"{@spell Revivify|MOD}",
 							"{@spell Spiritual Weapon}"
 						]
 					},
@@ -5806,7 +5806,7 @@
 						"{@spell Cone of Cold}",
 						"{@spell Darkness}",
 						"{@spell Ice Storm}",
-						"{@spell Wall of Ice}"
+						"{@spell Wall of Ice|MOD}"
 					],
 					"ability": "int",
 					"displayAs": "action"
@@ -5882,7 +5882,7 @@
 				{
 					"name": "Amnesia",
 					"entries": [
-						"Levistus selects a {@condition stunned} creature that he can see. The creature must succeed on a {@dc 23} Charisma saving throw or Levistus erases a specific memory from the target. The memory must be one that the target experienced in the last 24 hours and that lasted no more than 10 minutes. The memory can only be restored with a {@spell Remove Curse} or a {@spell Greater Restoration} spell."
+						"Levistus selects a {@condition stunned} creature that he can see. The creature must succeed on a {@dc 23} Charisma saving throw or Levistus erases a specific memory from the target. The memory must be one that the target experienced in the last 24 hours and that lasted no more than 10 minutes. The memory can only be restored with a {@spell Remove Curse} or a {@spell Greater Restoration|MOD} spell."
 					]
 				},
 				{
@@ -6428,26 +6428,26 @@
 					],
 					"will": [
 						"{@spell Darkness}",
-						"{@spell Detect Evil and Good}",
-						"{@spell Detect Magic}",
-						"{@spell Dispel Magic}",
-						"{@spell Geas} (duration 1 year)",
-						"{@spell Greater Restoration}",
-						"{@spell Hallow}",
+						"{@spell Detect Extraplanar Beings|MOD}",
+						"{@spell Detect Magic|MOD}",
+						"{@spell Dispel Magic|MOD}",
+						"{@spell Geas|MOD} (duration 1 year)",
+						"{@spell Greater Restoration|MOD}",
+						"{@spell Hallow|MOD}",
 						"{@spell Hold Monster}",
-						"{@spell Locate Creature}",
+						"{@spell Locate Creature|MOD}",
 						"{@spell Locate Object}",
 						"{@spell Major Image}",
-						"{@spell Resurrection}",
-						"{@spell Scrying}",
-						"{@spell Suggestion}",
+						"{@spell Resurrection|MOD}",
+						"{@spell Scrying|MOD}",
+						"{@spell Suggestion|MOD}",
 						"{@spell Wall of Fire}"
 					],
 					"daily": {
 						"1e": [
 							"{@spell Meteor Swarm}",
-							"{@spell Symbol}",
-							"{@spell Wish}"
+							"{@spell Symbol|MOD}",
+							"{@spell Wish|MOD}"
 						]
 					},
 					"ability": "int",
@@ -7099,15 +7099,15 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell Aura of Purity}",
-							"{@spell Compelled Duel}",
+							"{@spell Aura of Purity|MOD}",
+							"{@spell Compelled Duel|MOD}",
 							"{@spell Crusader's Mantle}",
-							"{@spell Death Ward}",
+							"{@spell Death Ward|MOD}",
 							"{@spell Dispel Evil and Good}",
 							"{@spell Find Steed}",
 							"{@spell Lesser Restoration}",
 							"{@spell Remove Curse}",
-							"{@spell Revivify}",
+							"{@spell Revivify|MOD}",
 							"{@spell Shield of Faith}"
 						]
 					},
@@ -7509,7 +7509,7 @@
 						"Sarevok casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 18}):"
 					],
 					"will": [
-						"{@spell Resistance}",
+						"{@spell Resistance|MOD}",
 						"{@spell Thaumaturgy}"
 					],
 					"daily": {
@@ -7519,11 +7519,11 @@
 							"{@spell Astral Projection}",
 							"{@spell Blade Barrier}",
 							"{@spell Command}",
-							"{@spell Contagion}",
-							"{@spell Dispel Magic}",
-							"{@spell Divination}",
+							"{@spell Contagion|MOD}",
+							"{@spell Dispel Magic|MOD}",
+							"{@spell Divination|MOD}",
 							"{@spell Etherealness}",
-							"{@spell Fire Storm}",
+							"{@spell Fire Storm|MOD}",
 							"{@spell Harm}",
 							"{@spell Hold Person}",
 							"{@spell Silence}"
@@ -7543,7 +7543,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"If Sarevok is killed, he gains a new body in 24 hours, regaining all his hit points. The new body appears on the altar of the temple of Bhaal beneath Baldur's Gate. This ability ceases to function if a cleric of good alignment casts {@spell Hallow} on the altar in the temple of Bhaal."
+						"If Sarevok is killed, he gains a new body in 24 hours, regaining all his hit points. The new body appears on the altar of the temple of Bhaal beneath Baldur's Gate. This ability ceases to function if a cleric of good alignment casts {@spell Hallow|MOD} on the altar in the temple of Bhaal."
 					]
 				}
 			],
@@ -7742,7 +7742,7 @@
 					"name": "Burrow {@recharge 5}",
 					"entries": [
 						"On a hit, the creature takes an additional 32 ({@damage 5d12}) slashing damage as the wings merge with it. While merged, the creature moves with the shredwing, takes 19 ({@damage 3d12}) necrotic damage at the start of each of its turn, and has the {@condition grappled} condition. The shredwing can unmerge at any time, leaving the creature and dropping it if airborne. The only other way to end the merge is to kill the shredwing.",
-						"If the merged creature dies while merged, the shredwing permanently takes over its body. It gains the merged creature's hit dice, natural armor, possessions, and languages. If any of the merged creature's statistics are higher than the shredwing, it inherits those statistics as well. A creature permanently merged by the shredwing can only be resurrected through a {@spell Wish} spell or similar."
+						"If the merged creature dies while merged, the shredwing permanently takes over its body. It gains the merged creature's hit dice, natural armor, possessions, and languages. If any of the merged creature's statistics are higher than the shredwing, it inherits those statistics as well. A creature permanently merged by the shredwing can only be resurrected through a {@spell Wish|MOD} spell or similar."
 					]
 				}
 			],
@@ -8141,7 +8141,7 @@
 					"will": [
 						"{@spell Bane}",
 						"{@spell Disguise Self}",
-						"{@spell Dispel Magic}",
+						"{@spell Dispel Magic|MOD}",
 						"{@spell Mage Armor}",
 						"{@spell Mirror Image}",
 						"{@spell Thaumaturgy}"
@@ -8151,13 +8151,13 @@
 							"{@spell Bestow Curse}",
 							"{@spell Blindness/Deafness}",
 							"{@spell Blink}",
-							"{@spell Charm Person}",
-							"{@spell Contagion}",
+							"{@spell Charm Person|MOD}",
+							"{@spell Contagion|MOD}",
 							"{@spell Dimension Door}",
-							"{@spell Dominate Person}",
+							"{@spell Dominate Person|MOD}",
 							"{@spell Hold Person}",
-							"{@spell Pass Without Trace}",
-							"{@spell Polymorph}",
+							"{@spell Pass Without Trace|MOD}",
+							"{@spell Polymorph|MOD}",
 							"{@spell Teleport}"
 						]
 					},
@@ -9124,8 +9124,8 @@
 					],
 					"will": [
 						"{@spell Alter Self} (can become Medium when changing her appearance)",
-						"{@spell Detect Evil and Good}",
-						"{@spell Fireball}",
+						"{@spell Detect Extraplanar Beings|MOD}",
+						"{@spell Fireball|MOD}",
 						"{@spell Invisibility} (self only)",
 						"{@spell Major Image}",
 						"{@spell Wall of Fire}"
@@ -9359,23 +9359,23 @@
 					],
 					"will": [
 						"{@spell Arcane Eye}",
-						"{@spell Detect Magic}",
+						"{@spell Detect Magic|MOD}",
 						"{@spell Detect Thoughts}",
 						"{@spell Fly}",
 						"{@spell Light}",
 						"{@spell Locate Object}",
 						"{@spell Mage Armor}",
 						"{@spell Mage Hand}",
-						"{@spell Message}",
+						"{@spell Message|MOD}",
 						"{@spell Prestidigitation}"
 					],
 					"daily": {
 						"1": [
 							"{@spell Cone of Cold}",
 							"{@spell Foresight}",
-							"{@spell Stoneskin}",
-							"{@spell Rary's telepathic bond}",
-							"{@spell True Seeing}"
+							"{@spell Stoneskin|MOD}",
+							"{@spell Telepathic Bond|MOD}",
+							"{@spell True Seeing|MOD}"
 						]
 					},
 					"ability": "int",

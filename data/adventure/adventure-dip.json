@@ -5169,7 +5169,7 @@
 									"page": 15,
 									"id": "06f",
 									"entries": [
-										"Against the south wall of this otherwise empty room rests a 80-pound iron chest with clawed feet. Its built-in lock bears a tiny circular indentation instead of a traditional keyhole. Close inspection of the indentation reveals a tiny symbol of a handaxe clutched in a gauntlet. This symbol matches the one on the castellan's signet ring (found in {@area area A14|05a|x}), albeit reversed. If the castellan's signet ring is placed in the indentation, the chest unlocks and remains unlocked until its lid is closed tight. The chest can also be unlocked with a successful {@dc 20} Dexterity check using {@item thieves' tools|PHB}, or by a {@spell knock} spell or similar magic.",
+										"Against the south wall of this otherwise empty room rests a 80-pound iron chest with clawed feet. Its built-in lock bears a tiny circular indentation instead of a traditional keyhole. Close inspection of the indentation reveals a tiny symbol of a handaxe clutched in a gauntlet. This symbol matches the one on the castellan's signet ring (found in {@area area A14|05a|x}), albeit reversed. If the castellan's signet ring is placed in the indentation, the chest unlocks and remains unlocked until its lid is closed tight. The chest can also be unlocked with a successful {@dc 20} Dexterity check using {@item thieves' tools|PHB}, or by a {@spell knock|MOD} spell or similar magic.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -5923,7 +5923,7 @@
 										"You come upon a sixty-foot-wide forest clearing, in the middle of which is a black, needle-like spire\u2014a forty-foot-tall pine tree ravaged by fire long ago, its limbs burned off. Tied to the dead tree near its base are several ghastly dolls made of twigs bound with black hair."
 									]
 								},
-								"Ten twig dolls are bound to the charred tree, all within easy reach. A {@spell detect magic} spell reveals an aura of transmutation magic emanating from the tree and the ground in a 60-foot radius around it.",
+								"Ten twig dolls are bound to the charred tree, all within easy reach. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic emanating from the tree and the ground in a 60-foot radius around it.",
 								"Close examination of a twig doll reveals something wrapped inside it. By breaking a doll apart, characters can see that it contains a still-beating pig's heart. Any damage to a heart kills it and causes the dead tree's roots to magically animate and erupt from the ground.",
 								"When the constricting roots erupt, each creature standing in the clearing must succeed on a {@dc 12} Dexterity saving throw or take 5 ({@dice 2d4}) bludgeoning damage and be {@condition restrained}. The creature takes this damage again at the start of each of its turns until it escapes. A creature can use an action to free itself or another creature within its reach with a successful {@dc 15} Strength ({@skill Athletics}) check, or by dealing 5 or more slashing damage against a root with a single melee weapon attack. The roots have AC 13 and immunity to all damage except slashing."
 							]
@@ -8188,7 +8188,7 @@
 									"page": 20,
 									"id": "0b0",
 									"entries": [
-										"One of the white rocks atop the hill acts as a stone plug embedded in the earth. Characters searching the hilltop can spot a opening beneath the base of the rock with a successful {@dc 10} Wisdom ({@skill Perception}) check. By lashing ropes around the top of the rock, the characters can topple it with a successful {@dc 19} Strength ({@skill Athletics}) check. A {@spell knock} spell also causes it to topple over. The opening beneath the rock reveals a 2-foot-wide spiral staircase with flagstone steps, descending 30 feet to area D2."
+										"One of the white rocks atop the hill acts as a stone plug embedded in the earth. Characters searching the hilltop can spot a opening beneath the base of the rock with a successful {@dc 10} Wisdom ({@skill Perception}) check. By lashing ropes around the top of the rock, the characters can topple it with a successful {@dc 19} Strength ({@skill Athletics}) check. A {@spell knock|MOD} spell also causes it to topple over. The opening beneath the rock reveals a 2-foot-wide spiral staircase with flagstone steps, descending 30 feet to area D2."
 									]
 								},
 								{
@@ -13468,7 +13468,7 @@
 											"page": 29,
 											"id": "10d",
 											"entries": [
-												"The book on the pedestal is a spellbook that the rock gnomes of Gnomengarde share. Its cover describes its title as {@i Magick of Gnomengarde} (in Common and Gnomish), and it contains the wizard spells {@spell burning hands}, {@spell detect magic}, {@spell identify}, {@spell mage armor}, {@spell magic missile}, {@spell shield}, and {@spell sleep}."
+												"The book on the pedestal is a spellbook that the rock gnomes of Gnomengarde share. Its cover describes its title as {@i Magick of Gnomengarde} (in Common and Gnomish), and it contains the wizard spells {@spell burning hands}, {@spell detect magic|MOD}, {@spell identify|MOD}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell shield}, and {@spell sleep}."
 											]
 										}
 									]
@@ -13495,7 +13495,7 @@
 											"page": 29,
 											"id": "110",
 											"entries": [
-												"Amid the clutter, the characters can find a {@item clockwork amulet|XGE} and a {@item pole of collapsing|XGE}, most easily by scanning the room with a {@spell detect magic} spell. It otherwise takes 1 hour to find each item. Give the players the {@item Clockwork Amulet|XGE} and {@item Pole of Collapsing|XGE} {@deck magic item cards|DIP|cards} if their characters acquire and identify these magic items or they can reference them in the {@5etools Magic Items Listing|items.html}."
+												"Amid the clutter, the characters can find a {@item clockwork amulet|XGE} and a {@item pole of collapsing|XGE}, most easily by scanning the room with a {@spell detect magic|MOD} spell. It otherwise takes 1 hour to find each item. Give the players the {@item Clockwork Amulet|XGE} and {@item Pole of Collapsing|XGE} {@deck magic item cards|DIP|cards} if their characters acquire and identify these magic items or they can reference them in the {@5etools Magic Items Listing|items.html}."
 											]
 										}
 									]
@@ -13679,7 +13679,7 @@
 							"type": "list",
 							"items": [
 								"The dragon is targeted by a spell or takes damage.",
-								"Someone or something makes a noise loud enough to interrupt the dragon's slumber. Noises that qualify include the clap of a {@spell thunderwave} spell, sounds of combat in areas not completely sealed off from the outside by doors, or a whisper in the dragon's ear."
+								"Someone or something makes a noise loud enough to interrupt the dragon's slumber. Noises that qualify include the clap of a {@spell thunderwave|MOD} spell, sounds of combat in areas not completely sealed off from the outside by doors, or a whisper in the dragon's ear."
 							]
 						},
 						"If the dragon realizes intruders are near but can't determine their whereabouts, it lets out a roar and takes to the air. As it circles the fortress, it glances around for signs of intrusion. If it finds nothing to attack, it returns to the rooftop and waits for intruders to come to it. The dragon is small enough that it can squeeze through doorways and passageways, but it needs an incentive to enter the fortress because it dislikes confined spaces. Like most white dragons, Cryovain is slow-witted and easily baited.",
@@ -16805,7 +16805,7 @@
 											"page": 33,
 											"id": "143",
 											"entries": [
-												"The secret door in the south wall is designed so that it can be opened only from inside the room by pulling on a hidden handle. A {@spell knock} spell or similar magic can open it from the outside. The door opens onto a ledge overlooking an icy mountain slope."
+												"The secret door in the south wall is designed so that it can be opened only from inside the room by pulling on a hidden handle. A {@spell knock|MOD} spell or similar magic can open it from the outside. The door opens onto a ledge overlooking an icy mountain slope."
 											]
 										}
 									]
@@ -20536,7 +20536,7 @@
 									"page": 39,
 									"id": "17f",
 									"entries": [
-										"Rows of crumbling pillars support the 40-foot-high vaulted ceiling of this hall. Humanoid bones litter the dusty floor, and a 10-foot-square hole in the ceiling leads to the belfry. No rope hangs from the bell, which appears to be made of untarnished copper. The belfry can be reached from outside by climbing the outer walls and rooftop, which requires a successful {@dc 15} Strength ({@skill Athletics}) check. Characters can reach the belfry from inside using magic such as a {@spell spider climb} or {@spell fly} spell.",
+										"Rows of crumbling pillars support the 40-foot-high vaulted ceiling of this hall. Humanoid bones litter the dusty floor, and a 10-foot-square hole in the ceiling leads to the belfry. No rope hangs from the bell, which appears to be made of untarnished copper. The belfry can be reached from outside by climbing the outer walls and rooftop, which requires a successful {@dc 15} Strength ({@skill Athletics}) check. Characters can reach the belfry from inside using magic such as a {@spell spider climb|MOD} or {@spell fly} spell.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -20579,7 +20579,7 @@
 												"Six stone pillars brace the vaulted ceiling of this temple, the floor of which is buried under a thick layer of dust. Also covered in dust are four humanoid skeletons in tattered priestly vestments, lying near a stone altar situated in an alcove under four narrow windows. Carved into the front of the altar is a humanoid eye."
 											]
 										},
-										"A {@spell detect magic} spell reveals an aura of divination magic around the altar. If Cryovain has been slain, nothing happens when a character touches the altar. Otherwise, any character touching the altar experiences a vision lasting 1 minute, during which time the character is {@condition incapacitated}. In the vision, the character floats through the roof of the shrine, soars toward {@adventure Icespire Hold|DIP|8}, and sees the {@creature Young White Dragon||white dragon} asleep on the fortress's rooftop. (The divination power of the altar is effectively telling the characters where they must go to defeat the dragon.) A character receives this vision only once. Nothing happens to a character who touches the altar a second time.",
+										"A {@spell detect magic|MOD} spell reveals an aura of divination magic around the altar. If Cryovain has been slain, nothing happens when a character touches the altar. Otherwise, any character touching the altar experiences a vision lasting 1 minute, during which time the character is {@condition incapacitated}. In the vision, the character floats through the roof of the shrine, soars toward {@adventure Icespire Hold|DIP|8}, and sees the {@creature Young White Dragon||white dragon} asleep on the fortress's rooftop. (The divination power of the altar is effectively telling the characters where they must go to defeat the dragon.) A character receives this vision only once. Nothing happens to a character who touches the altar a second time.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -22029,7 +22029,7 @@
 												[
 													"T14",
 													"{@i Orca}",
-													"Locked chest that holds a fully charged {@item wand of secrets} and a leather-bound spellbook that contains the wizard spells {@spell blur}, {@spell charm person}, {@spell comprehend languages}, {@spell hold person}, {@spell mage armor}, {@spell sleep}, and {@spell spider climb}"
+													"Locked chest that holds a fully charged {@item wand of secrets} and a leather-bound spellbook that contains the wizard spells {@spell blur}, {@spell charm person|MOD}, {@spell comprehend languages|MOD}, {@spell hold person}, {@spell mage armor}, {@spell sleep}, and {@spell spider climb|MOD}"
 												]
 											]
 										}
@@ -24327,7 +24327,7 @@
 											"page": 44,
 											"id": "1b5",
 											"entries": [
-												"A {@spell detect magic} spell reveals a dim aura of transmutation magic around each pumpkin. As an action, a character can carve open a pumpkin to reveal six servings of seeds within. Any creature that eats a serving of pumpkin seeds as an action regains 1 hit point. If a creature eats more than five servings of pumpkin seeds in 1 hour, it must succeed on a {@dc 12} Constitution saving throw or be {@condition poisoned} for {@dice 1d4} hours."
+												"A {@spell detect magic|MOD} spell reveals a dim aura of transmutation magic around each pumpkin. As an action, a character can carve open a pumpkin to reveal six servings of seeds within. Any creature that eats a serving of pumpkin seeds as an action regains 1 hit point. If a creature eats more than five servings of pumpkin seeds in 1 hour, it must succeed on a {@dc 12} Constitution saving throw or be {@condition poisoned} for {@dice 1d4} hours."
 											]
 										}
 									]
@@ -24568,7 +24568,7 @@
 											"page": 47,
 											"id": "1cf",
 											"entries": [
-												"A {@spell detect magic} spell reveals an aura of conjuration magic emanating from the fireplace mantel. Any character who searches it and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check discovers that the mantelpiece is actually a lid concealing a long, hidden compartment. The wizard who built the manse hid her {@item staff of birdcalls|XGE} here. If the characters obtain and identify the staff, give the players the {@item Staff of Birdcalls|XGE} {@card Staff of Birdcalls|Magic Item Cards|DIP|card} or they can reference it in the {@5etools Magic Items Listing|items.html}."
+												"A {@spell detect magic|MOD} spell reveals an aura of conjuration magic emanating from the fireplace mantel. Any character who searches it and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check discovers that the mantelpiece is actually a lid concealing a long, hidden compartment. The wizard who built the manse hid her {@item staff of birdcalls|XGE} here. If the characters obtain and identify the staff, give the players the {@item Staff of Birdcalls|XGE} {@card Staff of Birdcalls|Magic Item Cards|DIP|card} or they can reference it in the {@5etools Magic Items Listing|items.html}."
 											]
 										}
 									]
@@ -24587,7 +24587,7 @@
 												"Hanging on a hook on the far wall is a handsome cloak that billows softly as the door opens. Against the north wall sits a wooden chest with tiny clawed feet."
 											]
 										},
-										"The chest weighs 30 pounds and is magically locked. A {@spell knock} spell unlocks it, or the chest can be smashed open. It's a Small object with AC 15, 20 hit points, and immunity to poison and psychic damage.",
+										"The chest weighs 30 pounds and is magically locked. A {@spell knock|MOD} spell unlocks it, or the chest can be smashed open. It's a Small object with AC 15, 20 hit points, and immunity to poison and psychic damage.",
 										{
 											"type": "entries",
 											"name": "Treasure",

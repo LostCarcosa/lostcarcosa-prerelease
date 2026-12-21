@@ -108,7 +108,7 @@
 				"entry": "{@creature acolyte||acolytes}, {@creature cultist||cultists}, {@creature cult fanatic||cult fanatics}, {@creature mage||mages}, or {@creature priest||priests} for Cultists, Initiates, and Priests; {@creature gladiator||gladiators}, {@creature guard||guards}, {@creature knight||knights}, {@creature veteran||veterans}, or infrequently {@creature wight||wights} riding undead horses with the statistics of Large-sized {@creature zombie||zombies} for Grimnants; and {@creature assassin||assassins}, {@creature bandit||bandits}, {@creature bandit captain||bandit captains}, {@creature spy||spies}, or {@creature thug||thugs} for Infiltrators and Assassins."
 			},
 			"signatureSpells": {
-				"entry": "{@spell Chill touch} (cantrip), {@spell hex} (1st level), {@spell phantasmal force} (2nd level), {@spell fear} (3rd level)"
+				"entry": "{@spell Grave Assault|MOD} (cantrip), {@spell hex} (1st level), {@spell phantasmal force} (2nd level), {@spell fear} (3rd level)"
 			},
 			"entries": [
 				{
@@ -205,7 +205,7 @@
 				"entry": "{@creature Acolyte}, {@creature bandit}, {@creature bandit captain}, {@creature cult fanatic}, {@creature cultist}, {@creature mage}, {@creature noble}, {@creature spy}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Guidance} (cantrip), {@spell identify} (1st level), {@spell see invisibility} (2nd level), {@spell clairvoyance} (3rd level)"
+				"entry": "{@spell Guidance|MOD} (cantrip), {@spell identify|MOD} (1st level), {@spell see invisibility} (2nd level), {@spell clairvoyance|MOD} (3rd level)"
 			},
 			"entries": [
 				"Dispater trades in secrets, offering them in return for a creature's soul. His cults typically trade secrets to devils in return for other information. They often hatch conspiracies aimed at toppling and replacing governments or religious orders.",
@@ -239,7 +239,7 @@
 				"entry": "{@creature Acolyte}, {@creature archmage}, {@creature bandit captain}, {@creature cult fanatic}, {@creature cultist}, {@creature knight}, {@creature noble}, {@creature priest}, {@creature spy}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Friends} (cantrip), {@spell charm person} (1st level), {@spell suggestion} (2nd level), {@spell hypnotic pattern} (3rd level)"
+				"entry": "{@spell Friends} (cantrip), {@spell charm person|MOD} (1st level), {@spell suggestion|MOD} (2nd level), {@spell hypnotic pattern} (3rd level)"
 			},
 			"entries": [
 				"Fierna is a master manipulator. Mortals who desire success in love or who seek to become beloved leaders at the head of a band of fanatics are drawn to striking bargains with her.",
@@ -320,7 +320,7 @@
 				"entry": "{@creature Bandit}, {@creature bandit captain}, {@creature berserker}, {@creature cult fanatic}, {@creature cultist}, {@creature gladiator}, {@creature thug}, {@creature tribal warrior}, {@creature veteran||veterans}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Shillelagh} (cantrip), {@spell wrathful smite} (1st level), {@spell enhance ability} (2nd level), {@spell aura of vitality} (3rd level)"
+				"entry": "{@spell Shillelagh} (cantrip), {@spell wrathful smite} (1st level), {@spell enhance ability} (2nd level), {@spell aura of vitality|MOD} (3rd level)"
 			},
 			"entries": [
 				"Despite being deposed, Geryon still has the ability to strike bargains. He deals especially with those who seek brute strength. Any warlike monster-such as {@creature orc||orcs}, {@creature ogre||ogres}, and {@creature troll||trolls}-can be lured into Geryon's cult.",
@@ -354,7 +354,7 @@
 				"entry": "{@creature Bandit}, {@creature bandit captain}, {@creature cult fanatic}, {@creature cultist}, {@creature knight}, {@creature noble}, {@creature spy}, {@creature thug}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Friends} (cantrip), {@spell charm person} (1st level), {@spell invisibility} (2nd level), {@spell haste} (3rd level)"
+				"entry": "{@spell Friends} (cantrip), {@spell charm person|MOD} (1st level), {@spell invisibility} (2nd level), {@spell haste} (3rd level)"
 			},
 			"entries": [
 				"As an expert in finding loopholes and exploiting the law for her own good, Glasya is a patron of thieves and other criminals, especially corrupt nobles. Her influence is supposed to strengthen family bonds, but she has taken a liberal interpretation of that and offers gifts that can be turned against family members.",
@@ -466,7 +466,7 @@
 				"entry": "{@creature Assassin}, {@creature bandit captain}, {@creature cult fanatic}, {@creature cultist}, {@creature mage}, {@creature noble}, {@creature spy}, {@creature thug}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Blade ward} (cantrip), {@spell expeditious retreat} (1st level), {@spell spider climb} (2nd level), {@spell gaseous form} (3rd level)"
+				"entry": "{@spell Blade ward} (cantrip), {@spell expeditious retreat} (1st level), {@spell spider climb|MOD} (2nd level), {@spell gaseous form} (3rd level)"
 			},
 			"entries": [
 				"Levistus has no cult in the traditional sense. Instead, he offers favors to those who are desperate to escape a seemingly inevitable fate.",
@@ -493,7 +493,7 @@
 				"entry": "{@creature Bandit}, {@creature bandit captain}, {@creature cult fanatic}, {@creature cultist}, {@creature noble}, {@creature spy}, {@creature thug}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Mending} (cantrip), {@spell Tenser's floating disk} (1st level), {@spell arcane lock} (2nd level), {@spell glyph of warding} (3rd level)"
+				"entry": "{@spell Mending} (cantrip), {@spell Floating Disk|MOD} (1st level), {@spell arcane lock|MOD} (2nd level), {@spell glyph of warding|MOD} (3rd level)"
 			},
 			"entries": [
 				"Mammon's greed overwhelms everything else. He deals with mortals who desire material wealth and provides them with the ability to spread that greed like an infection.",
@@ -527,7 +527,7 @@
 				"entry": "{@creature Archmage}, {@creature cult fanatic}, {@creature cultist}, {@creature mage}, {@creature priest}"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Fire bolt} (cantrip), {@spell burning hands} (1st level), {@spell flaming sphere} (2nd level), {@spell fireball} (3rd level)"
+				"entry": "{@spell Fire bolt|MOD} (cantrip), {@spell burning hands} (1st level), {@spell flaming sphere} (2nd level), {@spell fireball|MOD} (3rd level)"
 			},
 			"entries": [
 				"As a master of the arcane arts, Mephistopheles finds eager recruits among those who study magic. Any monsters that use spells, such as {@creature storm giant||storm giants} and {@creature oni}, might follow him, and wizards' guilds and conclaves of sages are the most likely to come under his influence.",
@@ -1034,7 +1034,7 @@
 				"entry": "Up to a +4 bonus to Strength, Wisdom, or both"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Hunter's mark} (1st level), {@spell beast sense} (2nd level), {@spell slow} (3rd level)"
+				"entry": "{@spell Hunter's mark} (1st level), {@spell beast sense} (2nd level), {@spell slow|MOD} (3rd level)"
 			},
 			"entries": [
 				"Baphomet grants the gifts of cunning and physical power. He grants his rank-and-file followers the Unerring Tracker trait, and cult leaders gain the Incite the Hunters trait. All of his devotees also gain the Labyrinthine Recall trait.",
@@ -1076,7 +1076,7 @@
 				"entry": "Up to a +4 bonus to Strength, Charisma, or both"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Charm person} (1st level), {@spell enlarge/reduce} (2nd level), {@spell vampiric touch} (3rd level)"
+				"entry": "{@spell Charm person|MOD} (1st level), {@spell enlarge/reduce} (2nd level), {@spell vampiric touch} (3rd level)"
 			},
 			"entries": [
 				"Demogorgon's followers are typically lone killers driven by the whispering voice of their master. His most blessed followers gain the Two Minds of Madness trait.",
@@ -1184,7 +1184,7 @@
 				"entry": "Up to a +8 bonus to Constitution, with an equal penalty to Intelligence, Wisdom, and Charisma"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Grease} (1st level), {@spell web} (2nd level), {@spell gaseous form} (3rd level)"
+				"entry": "{@spell Grease} (1st level), {@spell web|MOD} (2nd level), {@spell gaseous form} (3rd level)"
 			},
 			"entries": [
 				"The Faceless Lord's followers are bizarre loners who prefer the company of slimes and oozes to other creatures. They gain the hardiness of a slime at the cost of their minds. Lesser followers gain the Liquid Movement trait. The most dedicated devotees of ooze also gain the Slimy Organs trait.",
@@ -1329,7 +1329,7 @@
 				"entry": "Up to a +4 bonus to Constitution, with an equal penalty to Intelligence, Wisdom, and Charisma"
 			},
 			"signatureSpells": {
-				"entry": "{@spell Ray of sickness} (1st level), {@spell suggestion} (2nd level), {@spell plant growth} (3rd level)"
+				"entry": "{@spell Ray of sickness} (1st level), {@spell suggestion|MOD} (2nd level), {@spell plant growth} (3rd level)"
 			},
 			"entries": [
 				"Zuggtmoy's followers are primarily mindless victims of her children's strange spores. The spores burrow into a victim's brain, turning it into a fanatic servitor. Each victim gains the Spore Kissed trait.",

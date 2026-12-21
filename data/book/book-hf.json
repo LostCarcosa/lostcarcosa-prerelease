@@ -392,7 +392,7 @@
 							"name": "Use Magic",
 							"page": "xxvii",
 							"entries": [
-								"For denizens of the multiverse, it is preferable (and much safer) to cast {@spell mage hand}, and have your spectral appendage cut the vegetables for you. Of course, if you have a druid or cleric in your midst, they can simply cast {@spell heroes' feast} and skip all of the fuss! If you are not so arcanely inclined, please take your time. Speed won't win you any awards in the kitchen, and severed digits will rarely improve upon any of the recipes. However, the lizardfolk recipe for {@recipe Fried Fingers} is an exception to this rule."
+								"For denizens of the multiverse, it is preferable (and much safer) to cast {@spell mage hand}, and have your spectral appendage cut the vegetables for you. Of course, if you have a druid or cleric in your midst, they can simply cast {@spell heroes' feast|MOD} and skip all of the fuss! If you are not so arcanely inclined, please take your time. Speed won't win you any awards in the kitchen, and severed digits will rarely improve upon any of the recipes. However, the lizardfolk recipe for {@recipe Fried Fingers} is an exception to this rule."
 							],
 							"id": "013"
 						},
@@ -2854,7 +2854,7 @@
 					"name": "Goodberry Blend",
 					"page": 191,
 					"entries": [
-						"Few spells in a druid or ranger's repertoire are as handy or nutritious as a well-timed casting of {@spell Goodberry}. A single \"goodberry,\" transmuted by drawing upon the divine essence of nature itself, can provide an adventurer with a full day of nourishment; some have denoted their enchanted healing properties. But despite any druidic lore or magic, one thing is certain: this healthy blend of field berries boosted by green essentials, banana slices, honey, and a pinch of salt will provide anyone with the vital essentials needed to start the day's journey.",
+						"Few spells in a druid or ranger's repertoire are as handy or nutritious as a well-timed casting of {@spell Goodberry|MOD}. A single \"goodberry,\" transmuted by drawing upon the divine essence of nature itself, can provide an adventurer with a full day of nourishment; some have denoted their enchanted healing properties. But despite any druidic lore or magic, one thing is certain: this healthy blend of field berries boosted by green essentials, banana slices, honey, and a pinch of salt will provide anyone with the vital essentials needed to start the day's journey.",
 						{
 							"type": "statblock",
 							"tag": "recipe",

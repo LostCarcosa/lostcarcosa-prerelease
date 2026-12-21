@@ -67,7 +67,7 @@
 					],
 					"will": [
 						"{@spell Druidcraft}",
-						"{@spell Resistance}"
+						"{@spell Resistance|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -196,7 +196,7 @@
 						],
 						"1e": [
 							"{@spell Disguise Self}",
-							"{@spell Levitate}",
+							"{@spell Levitate|MOD}",
 							"{@spell Mage Armor}"
 						]
 					},

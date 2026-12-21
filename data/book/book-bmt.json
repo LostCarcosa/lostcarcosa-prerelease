@@ -419,7 +419,7 @@
 										{
 											"type": "item",
 											"name": "Euryale",
-											"entry": "As an action, you can brandish this card at one creature you can see within 30 feet of yourself and attempt to turn it to stone. The target must succeed on a {@dc 17} Constitution saving throw, or it begins to turn to stone and has the {@condition restrained} condition. The affected target must repeat the saving throw at the end of its next turn. On a successful save, the effect ends on the target. On a failed save, the target has the {@condition petrified} condition (instead of the {@condition restrained} condition) until it is removed by the {@spell Greater Restoration} spell or similar magic. Once this property is used, it can't be used again until the next dawn."
+											"entry": "As an action, you can brandish this card at one creature you can see within 30 feet of yourself and attempt to turn it to stone. The target must succeed on a {@dc 17} Constitution saving throw, or it begins to turn to stone and has the {@condition restrained} condition. The affected target must repeat the saving throw at the end of its next turn. On a successful save, the effect ends on the target. On a failed save, the target has the {@condition petrified} condition (instead of the {@condition restrained} condition) until it is removed by the {@spell Greater Restoration|MOD} spell or similar magic. Once this property is used, it can't be used again until the next dawn."
 										},
 										{
 											"type": "item",
@@ -444,12 +444,12 @@
 										{
 											"type": "item",
 											"name": "Jester",
-											"entry": "As an action, you can brandish this card and use it to cast the {@spell Otto's Irresistible Dance} spell (save {@dc 17}), and you have advantage on Constitution saving throws to maintain concentration on it. Once this property is used, it can't be used again until the next dawn."
+											"entry": "As an action, you can brandish this card and use it to cast the {@spell Irresistible Dance|MOD} spell (save {@dc 17}), and you have advantage on Constitution saving throws to maintain concentration on it. Once this property is used, it can't be used again until the next dawn."
 										},
 										{
 											"type": "item",
 											"name": "Key",
-											"entry": "As an action, you can brandish this card and use it to cast the {@spell Knock} spell, with no sound made by the spell. This property can be used five times, and it regains all expended uses at dawn."
+											"entry": "As an action, you can brandish this card and use it to cast the {@spell Knock|MOD} spell, with no sound made by the spell. This property can be used five times, and it regains all expended uses at dawn."
 										},
 										{
 											"type": "item",
@@ -2751,7 +2751,7 @@
 									"id": "06a",
 									"entries": [
 										"Wealth can transform people's lives; you just have to give the characters good reasons for spending their gold. Friends and loved ones, for example, can benefit from their largess, especially if these allies are experiencing hard times. If characters are attached to a settlement and its inhabitants, improving a neighborhood or the whole settlement can quickly expend their new wealth.",
-										"But an ally shouldn't simply approach characters and ask for money; instead, make the ally's financial needs part of a story. For example, if a dragon destroys the castle of a just ruler and devours the ruler's family, characters might be expected to hunt down the dragon, but wealthy ones can pay for the castle to be rebuilt and buy enough diamonds to cast {@spell Resurrection} for the ruler and their entire family."
+										"But an ally shouldn't simply approach characters and ask for money; instead, make the ally's financial needs part of a story. For example, if a dragon destroys the castle of a just ruler and devours the ruler's family, characters might be expected to hunt down the dragon, but wealthy ones can pay for the castle to be rebuilt and buy enough diamonds to cast {@spell Resurrection|MOD} for the ruler and their entire family."
 									]
 								}
 							]
@@ -5219,7 +5219,7 @@
 									"id": "152",
 									"entries": [
 										"Hilarion's residence is a gleaming white dome that suggests both a lofty temple and a majestic palace in its architecture and furnishings. Sun shines through a circular window in the top of the dome, and Hilarion can usually be found seated on a throne beneath that shaft of sunlight.",
-										"A permanent teleportation circle is inscribed in the floor before the throne, allowing anyone who knows the circle's sigil sequence and the {@spell Teleport} or {@spell Teleportation Circle} spell to teleport directly to the dome. The throne also allows anyone seated on it to cast the {@spell Sending} spell using the throne. Hilarion uses this feature to communicate with knights across the multiverse, but the angel allows knights or even some visitors to use this magic.",
+										"A permanent teleportation circle is inscribed in the floor before the throne, allowing anyone who knows the circle's sigil sequence and the {@spell Teleport} or {@spell Teleportation Circle|MOD} spell to teleport directly to the dome. The throne also allows anyone seated on it to cast the {@spell Sending|MOD} spell using the throne. Hilarion uses this feature to communicate with knights across the multiverse, but the angel allows knights or even some visitors to use this magic.",
 										"The Dome of the Sun is said to have a hidden vault beneath it. One or more evil artifacts are rumored to be stashed in this vault to keep them from being used for malevolent ends. It's generally believed that Hilarion is the only being who knows how to access the vault, but knights of the Solar Bastion suspect traps, other angels, or perhaps heavenly Constructs protect the vault as well."
 									]
 								},
@@ -5350,7 +5350,7 @@
 											"page": 79,
 											"id": "15c",
 											"entries": [
-												"Knights of the Solar Bastion cast any spell available to them on your behalf without charge. See the {@creature Solar Bastion knight|BMT} stat block in this chapter for an example knight's spellcasting abilities. Some knights may have other spells they can cast, at the DM's discretion. The knight provides any costly material components needed for the spell, as long as you demonstrate your need and are in good standing with the Solar Bastion. In extreme circumstances, your group can appeal to Hilarion for more powerful magical assistance, including the {@spell Resurrection} spell."
+												"Knights of the Solar Bastion cast any spell available to them on your behalf without charge. See the {@creature Solar Bastion knight|BMT} stat block in this chapter for an example knight's spellcasting abilities. Some knights may have other spells they can cast, at the DM's discretion. The knight provides any costly material components needed for the spell, as long as you demonstrate your need and are in good standing with the Solar Bastion. In extreme circumstances, your group can appeal to Hilarion for more powerful magical assistance, including the {@spell Resurrection|MOD} spell."
 											]
 										},
 										{
@@ -5415,7 +5415,7 @@
 												],
 												[
 													"6",
-													"Hilarion. The solar speaks to you directly, via the {@spell Sending} spell or after summoning you to the Solar Bastion."
+													"Hilarion. The solar speaks to you directly, via the {@spell Sending|MOD} spell or after summoning you to the Solar Bastion."
 												]
 											]
 										},
@@ -5605,7 +5605,7 @@
 										"{@creature Boss Augustus|BMT|Augustus} is a hulking human werewolf of few words. He shares leadership of the guild with Boss Delour and has a knack for planning heists. Guild members consider him a brutal but fair leader. Some perceptive guild members\u2014like Kathra Bitterwind\u2014have noticed he's become more reclusive recently, and when he does appear, he's restless.",
 										"Augustus is a natural-born lycanthrope, born to {@creature werewolf} parents. His parents were slain by monster hunters when he was young, and he traveled from town to town for most of his life, fleeing whenever townsfolk discovered his true nature.",
 										"Delour and Pyrite accepted Augustus in a way he'd never experienced before. When the three of them created the Moonstalkers guild, Augustus relished his new life of crime. But over time, his passion has faded. The riches they gathered mean nothing to him now. The violence grates on him, and he no longer empathizes with Delour's fantasies of revenge. Instead, Augustus secretly longs to end his curse and integrate into society.",
-										"Only a {@spell Wish} spell can end Augustus's curse. He has ordered Wanewort, a {@creature night hag}, to find anyone with access to that spell and plans to offer anything in his power in exchange for undoing his curse. And if bargaining doesn't work, there's always blackmail. (See the \"{@book Using the Moonstalkers in Your Campaign|BMT|10|Using the Moonstalkers in Your Campaign}\" section later in this chapter for more details.)"
+										"Only a {@spell Wish|MOD} spell can end Augustus's curse. He has ordered Wanewort, a {@creature night hag}, to find anyone with access to that spell and plans to offer anything in his power in exchange for undoing his curse. And if bargaining doesn't work, there's always blackmail. (See the \"{@book Using the Moonstalkers in Your Campaign|BMT|10|Using the Moonstalkers in Your Campaign}\" section later in this chapter for more details.)"
 									]
 								},
 								{
@@ -5648,7 +5648,7 @@
 									"entries": [
 										"Wanewort the {@creature night hag} performs rituals that help the guild pull off its schemes. She uses divination magic to scope out locations for future heists and casts illusions that disguise Moonstalker members. Occasionally she provides a member with a {@i Hag Eye} necklace, allowing her to see what they see so she can provide real-time guidance during a mission. She reports to the bosses, but they give her ample rein to pursue her own endeavors and delegate tasks to guild members. Wanewort has special lair actions she can use while in the Moonstalkers' guildhall (see {@book area 11|BMT|10|11: Wanewort's Den}).",
 										"Wanewort has ten {@creature Imp||imps} as companions. They spend almost all their time in the form of house cats, not out of secrecy, but because Wanewort prefers them that way. Guild members never see her without one of these cats in her arms, twining around her legs, or following in her wake. She pampers these imp-cats like spoiled children.",
-										"Augustus has asked Wanewort to find someone who can cast the {@spell Wish} spell, but he hasn't told her why. She has developed a ritual that alerts her whenever someone draws the Moon card from a {@item Deck of Many Things}, anywhere in the world. She figures this is less dangerous than contacting spellcasters powerful enough to cast the {@spell Wish} spell."
+										"Augustus has asked Wanewort to find someone who can cast the {@spell Wish|MOD} spell, but he hasn't told her why. She has developed a ritual that alerts her whenever someone draws the Moon card from a {@item Deck of Many Things}, anywhere in the world. She figures this is less dangerous than contacting spellcasters powerful enough to cast the {@spell Wish|MOD} spell."
 									]
 								}
 							]
@@ -5697,12 +5697,12 @@
 										{
 											"type": "item",
 											"name": "Illumination",
-											"entry": "Magical moonstones in the ceilings shed bright light in all rooms. The {@spell Dispel Magic} spell can turn off a moonstone's glow."
+											"entry": "Magical moonstones in the ceilings shed bright light in all rooms. The {@spell Dispel Magic|MOD} spell can turn off a moonstone's glow."
 										},
 										{
 											"type": "item",
 											"name": "Protection from Scrying",
-											"entry": "Wanewort's hag rituals prevent locations or creatures in the guildhall from being targeted by the {@spell Scrying} spell."
+											"entry": "Wanewort's hag rituals prevent locations or creatures in the guildhall from being targeted by the {@spell Scrying|MOD} spell."
 										}
 									]
 								},
@@ -6719,7 +6719,7 @@
 									"page": 87,
 									"id": "184",
 									"entries": [
-										"A large scrying pool takes up much of this room. Wanewort uses it for her {@spell Scrying} spells. Anyone who looks at the pool while Wanewort is scrying sees the same creature or location that she does. When not actively being used to scry, the pool's surface shows a reflection of the moon in its current phase."
+										"A large scrying pool takes up much of this room. Wanewort uses it for her {@spell Scrying|MOD} spells. Anyone who looks at the pool while Wanewort is scrying sees the same creature or location that she does. When not actively being used to scry, the pool's surface shows a reflection of the moon in its current phase."
 									]
 								},
 								{
@@ -6767,8 +6767,8 @@
 							"page": 87,
 							"id": "189",
 							"entries": [
-								"If your characters have access to the {@spell Wish} spell\u2014for example, because they've drawn the Moon card from a {@item Deck of Many Things}\u2014Boss Augustus makes them an offer they can't refuse. The characters could also be drawn into this story if a noncombatant draws the Moon card and becomes a target for the Moonstalkers.",
-								"Wanewort's ritual tells her the name and location of anyone who draws the Moon card. She also has contacts looking for anyone who can cast the {@spell Wish} spell on their own. Once she has a target, she resorts to one of three tactics:",
+								"If your characters have access to the {@spell Wish|MOD} spell\u2014for example, because they've drawn the Moon card from a {@item Deck of Many Things}\u2014Boss Augustus makes them an offer they can't refuse. The characters could also be drawn into this story if a noncombatant draws the Moon card and becomes a target for the Moonstalkers.",
+								"Wanewort's ritual tells her the name and location of anyone who draws the Moon card. She also has contacts looking for anyone who can cast the {@spell Wish|MOD} spell on their own. Once she has a target, she resorts to one of three tactics:",
 								{
 									"type": "list",
 									"style": "list-hang-notitle",
@@ -6786,7 +6786,7 @@
 										{
 											"type": "item",
 											"name": "Kidnapping",
-											"entry": "Wanewort sends a team of Moonstalkers to kidnap the character or the party. She's more likely to attempt this with a low-level character or noncombatant who drew the Moon card than with high-level characters who can cast the {@spell Wish} spell on their own."
+											"entry": "Wanewort sends a team of Moonstalkers to kidnap the character or the party. She's more likely to attempt this with a low-level character or noncombatant who drew the Moon card than with high-level characters who can cast the {@spell Wish|MOD} spell on their own."
 										}
 									]
 								},
@@ -8299,7 +8299,7 @@
 										],
 										[
 											"8",
-											"Euryale. Natural vegetation in the region grows poisonous thorns. A creature that enters or ends its turn in {@book difficult terrain|PHB|8|Difficult Terrain} caused by this vegetation must succeed on a {@dc 12} Constitution saving throw or take 7 ({@dice 2d6}) poison damage. If this damage reduces a creature to 0 hit points, the creature instead has 1 hit point and has the {@condition petrified} condition until that condition is removed by the {@spell Greater Restoration} spell or similar magic."
+											"Euryale. Natural vegetation in the region grows poisonous thorns. A creature that enters or ends its turn in {@book difficult terrain|PHB|8|Difficult Terrain} caused by this vegetation must succeed on a {@dc 12} Constitution saving throw or take 7 ({@dice 2d6}) poison damage. If this damage reduces a creature to 0 hit points, the creature instead has 1 hit point and has the {@condition petrified} condition until that condition is removed by the {@spell Greater Restoration|MOD} spell or similar magic."
 										],
 										[
 											"9",
@@ -8919,7 +8919,7 @@
 									"page": 104,
 									"id": "1cc",
 									"entries": [
-										"Spellcasters who cast the {@spell Teleport} or {@spell Teleportation Circle} spell can use the sigil sequence inscribed on this permanent teleportation circle."
+										"Spellcasters who cast the {@spell Teleport} or {@spell Teleportation Circle|MOD} spell can use the sigil sequence inscribed on this permanent teleportation circle."
 									]
 								},
 								{
@@ -8971,7 +8971,7 @@
 												],
 												[
 													"3",
-													"Excess cosmic energy overloads the telescope, causing it to explode. Each creature within 60 feet of the telescope takes {@dice 8d6} necrotic damage. Any Humanoid who survives this damage is transformed into a different kind of creature, as if it had been subject to the {@spell Reincarnate} spell."
+													"Excess cosmic energy overloads the telescope, causing it to explode. Each creature within 60 feet of the telescope takes {@dice 8d6} necrotic damage. Any Humanoid who survives this damage is transformed into a different kind of creature, as if it had been subject to the {@spell Reincarnate|MOD} spell."
 												],
 												[
 													"4",
@@ -9898,7 +9898,7 @@
 										],
 										[
 											"6",
-											"Regenerative bark covers the creature's skin, granting the effects of a {@spell Barkskin} spell for 24 hours."
+											"Regenerative bark covers the creature's skin, granting the effects of a {@spell Barkskin|MOD} spell for 24 hours."
 										],
 										[
 											"7",
@@ -10055,7 +10055,7 @@
 										],
 										[
 											"2nd",
-											"{@spell Moonbeam}, {@spell Protection from Poison}"
+											"{@spell Moonbeam|MOD}, {@spell Protection from Poison}"
 										],
 										[
 											"3rd",
@@ -10256,7 +10256,7 @@
 												{
 													"type": "item",
 													"name": "Key",
-													"entry": "During a long rest, the character experiences a dream that gives them insights on their current quest. This could be a prophecy telling them where to go next, a vision of someone who can assist the party, or a wise figure who receives and answers questions in a manner similar to the {@spell Divination} spell."
+													"entry": "During a long rest, the character experiences a dream that gives them insights on their current quest. This could be a prophecy telling them where to go next, a vision of someone who can assist the party, or a wise figure who receives and answers questions in a manner similar to the {@spell Divination|MOD} spell."
 												},
 												{
 													"type": "item",
@@ -10314,7 +10314,7 @@
 									]
 								},
 								"Granny Goosefinger, a {@creature green hag}, makes and sells dolls here. Some dolls are made of porcelain, others of cloth. All have round, beady eyes and perfectly painted smiles. Granny Goosefinger also has three {@item Magnifying Glass|PHB|magnifying glasses}, one {@item spyglass|PHB}, and ten {@item Steel Mirror|PHB|mirrors} for sale.",
-								"If any characters gave their hair to a merchant at the market's fruit stands, the party might see their hair already glued atop the heads of some of the dolls, perhaps crafted in the characters' own likenesses; Granny Goosefinger works fast. Though she puts most of the hair the goblins give her toward decorating the dolls, she saves a bit for {@spell Scrying} spells or evil hag magic.",
+								"If any characters gave their hair to a merchant at the market's fruit stands, the party might see their hair already glued atop the heads of some of the dolls, perhaps crafted in the characters' own likenesses; Granny Goosefinger works fast. Though she puts most of the hair the goblins give her toward decorating the dolls, she saves a bit for {@spell Scrying|MOD} spells or evil hag magic.",
 								"Granny Goosefinger refers to the characters in cloying terms like \"dearie\" or \"my sweets.\" There's a calm, collected wickedness behind her smile.",
 								{
 									"type": "entries",
@@ -10506,7 +10506,7 @@
 							"page": 115,
 							"id": "1f7",
 							"entries": [
-								"Gremorly's ritual forces any Humanoid who dies within the keep to return as a ghost that's unable to pass beyond the keep's walls. The ritual can be broken by disassembling, moving, or destroying all three ritual rods, which the necromancer placed in the armory ({@book area 3|BMT|14|3: Armory}), the kitchen ({@book area 7|BMT|14|7: Kitchen and Pantry}), and the observatory ({@book area 15|BMT|14|15: Observatory}). Each rod is protected by a {@spell Glyph of Warding}. Once the ghost trap is broken, all the ghosts in the keep can leave except Gremorly, who remains to haunt the observatory.",
+								"Gremorly's ritual forces any Humanoid who dies within the keep to return as a ghost that's unable to pass beyond the keep's walls. The ritual can be broken by disassembling, moving, or destroying all three ritual rods, which the necromancer placed in the armory ({@book area 3|BMT|14|3: Armory}), the kitchen ({@book area 7|BMT|14|7: Kitchen and Pantry}), and the observatory ({@book area 15|BMT|14|15: Observatory}). Each rod is protected by a {@spell Glyph of Warding|MOD}. Once the ghost trap is broken, all the ghosts in the keep can leave except Gremorly, who remains to haunt the observatory.",
 								{
 									"type": "entries",
 									"name": "Side Effects",
@@ -11676,7 +11676,7 @@
 											"id": "205",
 											"entries": [
 												"Set into a metal tripod in the center of the room is a 3-foot-long metal rod decorated with runes and glowing with necromantic magic. The entire assembly weighs 8 pounds. This is one of three rods Gremorly set up to turn Harrowhall into a ghost trap. If the rod is removed from its tripod or destroyed, the necromantic energy fades and the rod becomes nonmagical. The rod and tripod assembly has AC 19, 5 hit points, and immunity to poison and psychic damage.",
-												"The rod is protected with a {@spell Glyph of Warding}; if anyone comes within 5 feet of the rod or anything touches it, explosive runes on the rod fill the room with acid. All creatures in the room must make a {@dc 15} Dexterity saving throw, taking {@dice 5d8} acid damage on a failed save, or half as much damage on a successful one. Once the glyph has gone off, or if it is dispelled, the ritual rod can be safely moved, destroyed, or disassembled. The glyph doesn't activate if the rod is moved without anyone touching it or approaching it, such as by using the {@spell Mage Hand} cantrip. Knocking the rod over by throwing an object at it triggers the explosive runes."
+												"The rod is protected with a {@spell Glyph of Warding|MOD}; if anyone comes within 5 feet of the rod or anything touches it, explosive runes on the rod fill the room with acid. All creatures in the room must make a {@dc 15} Dexterity saving throw, taking {@dice 5d8} acid damage on a failed save, or half as much damage on a successful one. Once the glyph has gone off, or if it is dispelled, the ritual rod can be safely moved, destroyed, or disassembled. The glyph doesn't activate if the rod is moved without anyone touching it or approaching it, such as by using the {@spell Mage Hand} cantrip. Knocking the rod over by throwing an object at it triggers the explosive runes."
 											]
 										}
 									]
@@ -11751,7 +11751,7 @@
 											"page": 120,
 											"id": "20d",
 											"entries": [
-												"A second ritual rod, identical to the one in the armory ({@book area 3|BMT|14|3: Armory}), stands in the center of the kitchen. This rod is also protected by a {@spell Glyph of Warding}, but if triggered, the explosive runes deal cold damage instead of acid damage."
+												"A second ritual rod, identical to the one in the armory ({@book area 3|BMT|14|3: Armory}), stands in the center of the kitchen. This rod is also protected by a {@spell Glyph of Warding|MOD}, but if triggered, the explosive runes deal cold damage instead of acid damage."
 											]
 										},
 										{
@@ -11875,7 +11875,7 @@
 											"page": 121,
 											"id": "219",
 											"entries": [
-												"Once the characters deal with the phase spiders, they\u2014or the Spellseekers from {@book area 10|BMT|14|10: Eastern Bedrooms}\u2014can search for Exploring Arcanum, a book from Gremorly's collection that includes the ritual he used to make his ghost trap. Characters can find the tome with 10 minutes of careful searching. The book explains how the ritual rods must be placed and how to safely move them; any character who reads this ritual can move or dismantle the ritual rods without triggering their {@spell Glyph of Warding||Glyphs of Warding}."
+												"Once the characters deal with the phase spiders, they\u2014or the Spellseekers from {@book area 10|BMT|14|10: Eastern Bedrooms}\u2014can search for Exploring Arcanum, a book from Gremorly's collection that includes the ritual he used to make his ghost trap. Characters can find the tome with 10 minutes of careful searching. The book explains how the ritual rods must be placed and how to safely move them; any character who reads this ritual can move or dismantle the ritual rods without triggering their {@spell Glyph of Warding|MOD|Glyphs of Warding}."
 											]
 										}
 									]
@@ -11911,7 +11911,7 @@
 											"page": 121,
 											"id": "21d",
 											"entries": [
-												"A third ritual rod, identical to the one in the armory (see {@book area 3|BMT|14|3: Armory}), stands in the northwest corner of the room. This rod is also protected by a {@spell Glyph of Warding}, but if triggered, the explosive runes deal fire damage instead of acid damage.",
+												"A third ritual rod, identical to the one in the armory (see {@book area 3|BMT|14|3: Armory}), stands in the northwest corner of the room. This rod is also protected by a {@spell Glyph of Warding|MOD}, but if triggered, the explosive runes deal fire damage instead of acid damage.",
 												"{@creature Gremorly's ghost|BMT} (see the accompanying stat block) haunts the observatory. He appears as a translucent human figure wearing trousers, shoes, a long coat with wide sleeves, and a wizard's hat. He has a long beard and bushy eyebrows, and he carries a ghostly staff. Gremorly has forgotten the circumstances of his death and goes about his business as if he were still alive. He moves from one telescope to another, occasionally consulting the astronomical charts on the table or checking the ritual rod. He doesn't notice the characters unless they interact with him or the ritual rod. If the characters draw his attention, he snickers with glee. \"More fodder for my ghost army,\" he says, raising his staff. \"I hope you've made peace with your gods.\" Gremorly fights until he is destroyed."
 											]
 										},
@@ -12735,7 +12735,7 @@
 								"More than a century ago, adventurers investigating the abbey found a way inside the watchtower. They slew the Aberrations' beholder leader and dispelled the Far Realm magic that isolated the spire. Time once again began to affect the watchtower, though nothing remained alive within its walls.",
 								"Recently, a fell comet streaked through the sky above the abbey. As it did, lingering traces of the Far Realm energy woke again. The dead beholder was reanimated as a diabolical Undead known as a death tyrant. This creature, and other Far Realm Aberrations that fell from the comet, still hunt within the tower. But the knights' protective magic hasn't failed entirely; the creatures within the watchtower are trapped inside until someone or something frees them.",
 								"The watchtower is in better physical shape than the rest of the abbey. It was protected from time's ravages during the centuries it was trapped in a pocket dimension. The spire still has wooden floors and a ceiling. The circular stairs within are weakened and precarious but mostly intact. The chambers within the tower are home to four {@creature Red Slaad||red slaadi} (an equal number of {@creature Star Spawn Mangler|MPMM|star spawn manglers} from {@book Mordenkainen Presents: Monsters of the Multiverse|MPMM} might replace or supplement the slaadi). The top of the watchtower, however, is the domain of the {@creature death tyrant}.",
-								"None of the Aberrations within the watchtower can leave it, thanks to the ancient knights' protective spells, but characters might agree to remove these wards as part of a deal with the death tyrant. A character who is aware of the wards and able to perceive them (for example, via the {@spell Detect Magic} spell) can permanently remove them with the {@spell Dispel Magic} spell ({@dc 16}). Alternatively, anyone can attempt to remove the wards by performing a 1-hour ritual outside the watchtower and succeeding on a {@dc 21} Intelligence ({@skill Arcana}) check. Removing these protective spells allows the Aberrations inside the tower to leave, something they're all eager to do. Physical damage to the watchtower\u2014volcanic activity, for example, spreading from Mekkalath's lair\u2014could also break the wards and release the creatures trapped within.",
+								"None of the Aberrations within the watchtower can leave it, thanks to the ancient knights' protective spells, but characters might agree to remove these wards as part of a deal with the death tyrant. A character who is aware of the wards and able to perceive them (for example, via the {@spell Detect Magic|MOD} spell) can permanently remove them with the {@spell Dispel Magic|MOD} spell ({@dc 16}). Alternatively, anyone can attempt to remove the wards by performing a 1-hour ritual outside the watchtower and succeeding on a {@dc 21} Intelligence ({@skill Arcana}) check. Removing these protective spells allows the Aberrations inside the tower to leave, something they're all eager to do. Physical damage to the watchtower\u2014volcanic activity, for example, spreading from Mekkalath's lair\u2014could also break the wards and release the creatures trapped within.",
 								"The death tyrant is desperate to escape the watchtower and promises anything to characters who reach the tower's summit. The tyrant keeps the strict letter of any promise it makes, but as it cares nothing for living creatures and respects only power, characters who try to direct it against Mekkalath might regret their decision. For example, the death tyrant might agree to attack the dragon, then start by slaying the peaceful minotaurs and turning them into its zombie minions. Mekkalath is aware of the death tyrant, and if it escapes, Mekkalath soon moves to destroy this potential rival and secure his dominance over the hill. Such a battle might last long enough for daring characters to infiltrate Dragon's Roost and abscond with treasures from Mekkalath's hoard.",
 								{
 									"type": "quote",
@@ -13102,7 +13102,7 @@
 											"page": 134,
 											"id": "23c",
 											"entries": [
-												"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
+												"The drone launches a tiny orb of magical force at a creature it can see within 30 feet of itself. The creature must succeed on a {@dc 15} Constitution saving throw or be encased in the orb, which expands to a size just large enough to contain the creature. While encased, the creature doesn't need to breathe, eat, or drink, and it doesn't age. Nothing can pass through the orb, nor can any creature teleport or use planar travel to enter or exit the orb. As a bonus action, the drone can move the orb and its contents up to 30 feet in any direction. A successful casting of the {@spell Dispel Magic|MOD} spell on the orb ({@dc 15}) destroys it. The orb otherwise remains intact until the drone spends an action to end the effect or the drone is destroyed. A drone can have only one detention orb active at a time; if the drone creates a detention orb when it already has one active, the first orb disappears, freeing the creature inside."
 											]
 										}
 									]
@@ -13177,7 +13177,7 @@
 										}
 									]
 								},
-								"Casting a {@spell Knock} spell on a red door's lock suppresses the lock for 10 minutes, casting a {@spell Knock} spell on a blue door's lock suppresses the lock for 1 minute, and casting a {@spell Knock} spell on a yellow door's lock suppresses the lock until the start of the caster's next turn."
+								"Casting a {@spell Knock|MOD} spell on a red door's lock suppresses the lock for 10 minutes, casting a {@spell Knock|MOD} spell on a blue door's lock suppresses the lock for 1 minute, and casting a {@spell Knock|MOD} spell on a yellow door's lock suppresses the lock until the start of the caster's next turn."
 							]
 						},
 						{
@@ -13204,7 +13204,7 @@
 							"page": 135,
 							"id": "241",
 							"entries": [
-								"No spell other than {@spell Wish} can be used to leave the Donjon Sphere or transport a character from one part of it to another. Effects that banish creatures to other planes of existence don't work inside the sphere. A creature that attempts to cast a spell or use a magic item or artifact to teleport from the sphere hears a dull fizzing in its head as the effect fails. The exception to this rule is magic that allows transit to the Border Ethereal, such as the {@spell Etherealness} spell. A creature that enters the Border Ethereal from the Donjon Sphere is returned to the sphere upon leaving that plane.",
+								"No spell other than {@spell Wish|MOD} can be used to leave the Donjon Sphere or transport a character from one part of it to another. Effects that banish creatures to other planes of existence don't work inside the sphere. A creature that attempts to cast a spell or use a magic item or artifact to teleport from the sphere hears a dull fizzing in its head as the effect fails. The exception to this rule is magic that allows transit to the Border Ethereal, such as the {@spell Etherealness} spell. A creature that enters the Border Ethereal from the Donjon Sphere is returned to the sphere upon leaving that plane.",
 								"Magic that summons creatures or objects from other planes, or that allows contact with beings from other planes, functions normally inside the Donjon Sphere, as does magic that involves an extradimensional space. Any spells cast within such an extradimensional space are subject to the same restrictions as magic cast in the Donjon Sphere. While characters are in the sphere, those who receive spells from deities or otherworldly patrons continue to do so."
 							]
 						},
@@ -15723,7 +15723,7 @@
 												}
 											]
 										},
-										"The knights are initially indifferent to the characters. If made friendly, they are willing to work with the party to escape the sphere. Emerist and Hielyo can tell the party about the secret doors between {@book areas 19|BMT|16|19: Elevator Room} and {@book 22a|BMT|16|22a: Communal Room}, though the knights don't know how to operate the elevator in area 19. They also offer the party a {@item Spell Scroll (1st Level)||Spell Scroll} of {@spell Comprehend Languages} and a {@item Chime of Opening} with 4 charges remaining. The {@item Chime of Opening} can be used to open key card\u2013locked doors like the {@spell Knock} spell, as described in the \"{@book Doors and Key Cards|BMT|16|Doors and Key Cards}\" section; when used this way, one use of the chime is equivalent to one casting of the {@spell Knock} spell."
+										"The knights are initially indifferent to the characters. If made friendly, they are willing to work with the party to escape the sphere. Emerist and Hielyo can tell the party about the secret doors between {@book areas 19|BMT|16|19: Elevator Room} and {@book 22a|BMT|16|22a: Communal Room}, though the knights don't know how to operate the elevator in area 19. They also offer the party a {@item Spell Scroll (1st Level)||Spell Scroll} of {@spell Comprehend Languages|MOD} and a {@item Chime of Opening} with 4 charges remaining. The {@item Chime of Opening} can be used to open key card\u2013locked doors like the {@spell Knock|MOD} spell, as described in the \"{@book Doors and Key Cards|BMT|16|Doors and Key Cards}\" section; when used this way, one use of the chime is equivalent to one casting of the {@spell Knock|MOD} spell."
 									]
 								},
 								{
@@ -15959,7 +15959,7 @@
 									"page": 141,
 									"id": "26c",
 									"entries": [
-										"A glass orb wrapped in tattered oilcloth lies in one corner of this room. When uncovered, the orb shines light as if affected by the {@spell Continual Flame} spell."
+										"A glass orb wrapped in tattered oilcloth lies in one corner of this room. When uncovered, the orb shines light as if affected by the {@spell Continual Flame|MOD} spell."
 									]
 								},
 								{
@@ -16275,7 +16275,7 @@
 							"page": 145,
 							"id": "288",
 							"entries": [
-								"While the House of Cards exists, spells such as {@spell Plane Shift} can access it if the caster knows where they're trying to go. But the {@item Deck of Many Things} can also provide access to the dungeon. A creature touching the deck from which the Void card was drawn knows the House of Cards can be accessed in the following ways:",
+								"While the House of Cards exists, spells such as {@spell Plane Shift|MOD} can access it if the caster knows where they're trying to go. But the {@item Deck of Many Things} can also provide access to the dungeon. A creature touching the deck from which the Void card was drawn knows the House of Cards can be accessed in the following ways:",
 								{
 									"type": "list",
 									"style": "list-hang-notitle",
@@ -19635,7 +19635,7 @@
 											"page": 149,
 											"id": "2a7",
 											"entries": [
-												"The past fate hag appears as an adolescent girl. The first time a character tries talking to her, she asks what the character regrets most. If the character answers truthfully, the hag grants them the benefit of either a {@spell Greater Restoration} spell or a {@spell Heal} spell (the player's choice)."
+												"The past fate hag appears as an adolescent girl. The first time a character tries talking to her, she asks what the character regrets most. If the character answers truthfully, the hag grants them the benefit of either a {@spell Greater Restoration|MOD} spell or a {@spell Heal} spell (the player's choice)."
 											]
 										},
 										{
@@ -19738,7 +19738,7 @@
 														}
 													]
 												},
-												"Successfully casting the {@spell Dispel Magic} spell ({@dc 15}) nullifies all the corridor's traps for 1 minute."
+												"Successfully casting the {@spell Dispel Magic|MOD} spell ({@dc 15}) nullifies all the corridor's traps for 1 minute."
 											]
 										}
 									]
@@ -19781,7 +19781,7 @@
 												"A luminous figure shimmers in the air. Its blank face floats above its humanlike torso, which fades into nothing just above the waist. \"Welcome,\" it intones in a melodious voice. \"You have faced death to find wisdom, and I honor your achievement. I shall answer one question to steer you on your way.\""
 											]
 										},
-										"The apparition is an extension of the Sage card. It answers one question posed to it as if the asker were using the {@spell Divination} spell with no chance of a random reading. The apparition respects the spirit of the question asked; it doesn't twist its answers or waste an answer on a frivolous question asked without thought.",
+										"The apparition is an extension of the Sage card. It answers one question posed to it as if the asker were using the {@spell Divination|MOD} spell with no chance of a random reading. The apparition respects the spirit of the question asked; it doesn't twist its answers or waste an answer on a frivolous question asked without thought.",
 										"If asked about how to retrieve a soul from the House of Cards, it answers, \"The Rogue guards the Puzzle, beyond which hides the Key. But the lock itself lies beneath your first steps.\""
 									]
 								},
@@ -19798,7 +19798,7 @@
 												"This massive chamber is dotted with thick, irregular columns of stacked cards, which make it difficult to see far into the room. Rogues leer from the room's card faces. The door to the east is the Star card, while the door to the south shows the back of a card. The door to the west displays the Puzzle card."
 											]
 										},
-										"Three of the columns in this room, colored in a lighter blue tone on the map, are illusions. Within them hide a number of creatures equal to the number of characters in the party, each identical in appearance to one character or to an ally accompanying the party. The creatures use the {@creature spy} stat block with the following changes: they are neutral evil Fey who speak all languages known to the characters in the room. These creatures can see through the illusory columns as if the columns were ghostly images; casting {@spell Dispel Magic} on an illusory pillar causes it to vanish.",
+										"Three of the columns in this room, colored in a lighter blue tone on the map, are illusions. Within them hide a number of creatures equal to the number of characters in the party, each identical in appearance to one character or to an ally accompanying the party. The creatures use the {@creature spy} stat block with the following changes: they are neutral evil Fey who speak all languages known to the characters in the room. These creatures can see through the illusory columns as if the columns were ghostly images; casting {@spell Dispel Magic|MOD} on an illusory pillar causes it to vanish.",
 										"The Fey try to kill the characters and fight to the death. They use hit-and-run tactics to launch attacks, ducking behind and hiding within illusory columns when possible to create the impression that they vanish.",
 										{
 											"type": "entries",
@@ -19856,7 +19856,7 @@
 											"page": 151,
 											"id": "2c1",
 											"entries": [
-												"The secret doors in this room can't be located without a {@spell True Seeing} spell or similar magic."
+												"The secret doors in this room can't be located without a {@spell True Seeing|MOD} spell or similar magic."
 											]
 										},
 										{
@@ -20047,7 +20047,7 @@
 							"entries": [
 								"The adventure in the House of Cards concludes when the mask is placed on the face of the soulless character or if the soulless character dies before their soul is returned.",
 								"When the mask is placed on the face of the soulless character, the House of Cards tumbles down, and the entire demiplane collapses. The adventurers return to where they were before they entered the House of Cards, or in the nearest unoccupied space.",
-								"If the soulless creature dies before the mask is placed on their face, the House of Cards collapses as described above, and the soulless character is slain forever. Not even a {@spell Wish} spell can return them to life.",
+								"If the soulless creature dies before the mask is placed on their face, the House of Cards collapses as described above, and the soulless character is slain forever. Not even a {@spell Wish|MOD} spell can return them to life.",
 								{
 									"type": "inset",
 									"id": "2d6",
@@ -21642,7 +21642,7 @@
 											"page": 173,
 											"id": "317",
 											"entries": [
-												"{@creature Malaxxix|BMT} can cast the {@spell Scrying} spell on the cursed creature without material components or a spell slot. {@creature Malaxxix|BMT} doesn't need to be on the same plane of existence as the creature to use this ability, and the creature automatically fails the saving throw against the spell."
+												"{@creature Malaxxix|BMT} can cast the {@spell Scrying|MOD} spell on the cursed creature without material components or a spell slot. {@creature Malaxxix|BMT} doesn't need to be on the same plane of existence as the creature to use this ability, and the creature automatically fails the saving throw against the spell."
 											]
 										},
 										{
@@ -21652,7 +21652,7 @@
 											"id": "318",
 											"entries": [
 												"As an action, {@creature Malaxxix|BMT} can teleport, along with any equipment it is wearing or carrying, to an unoccupied space within 60 feet of the cursed creature, regardless of the creature's location in the multiverse.",
-												"The curse of {@creature Malaxxix|BMT} lasts until ended with a {@spell Remove Curse} spell, a {@spell Greater Restoration} spell, or similar magic."
+												"The curse of {@creature Malaxxix|BMT} lasts until ended with a {@spell Remove Curse} spell, a {@spell Greater Restoration|MOD} spell, or similar magic."
 											]
 										}
 									]
@@ -22066,7 +22066,7 @@
 												{
 													"type": "item",
 													"name": "Powerful Flowers",
-													"entry": "{@creature Euryale|BMT}'s garden contains many magical flowers, including some that allow an individual to cast the {@spell Wish} spell. Characters might seek out {@creature Euryale|BMT}'s flower garden if they need powerful magic dispelled, such as the effects of the more ruinous cards from a {@item Deck of Many Things}."
+													"entry": "{@creature Euryale|BMT}'s garden contains many magical flowers, including some that allow an individual to cast the {@spell Wish|MOD} spell. Characters might seek out {@creature Euryale|BMT}'s flower garden if they need powerful magic dispelled, such as the effects of the more ruinous cards from a {@item Deck of Many Things}."
 												},
 												{
 													"type": "item",
@@ -22909,7 +22909,7 @@
 												],
 												[
 													"20",
-													"Wishing Lion. This flower appears as a dandelion with a tiny lion head embedded in the fluff. As an action, you can blow on the fluff and cast the {@spell Wish} spell. The flower is then destroyed. This flower retains its magic until the spell is cast."
+													"Wishing Lion. This flower appears as a dandelion with a tiny lion head embedded in the fluff. As an action, you can blow on the fluff and cast the {@spell Wish|MOD} spell. The flower is then destroyed. This flower retains its magic until the spell is cast."
 												]
 											]
 										},

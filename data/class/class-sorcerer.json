@@ -316,7 +316,7 @@
 									"type": "entries",
 									"name": "Quick Build",
 									"entries": [
-										"You can make a sorcerer quickly by following these suggestions. First, Charisma should be your highest ability score, followed by Constitution. Second, choose the hermit background. Third, choose the {@spell light}, {@spell prestidigitation}, {@spell ray of frost}, and {@spell shocking grasp} cantrips, along with the 1st-level spells {@spell shield} and {@spell magic missile}."
+										"You can make a sorcerer quickly by following these suggestions. First, Charisma should be your highest ability score, followed by Constitution. Second, choose the hermit background. Third, choose the {@spell light}, {@spell prestidigitation}, {@spell ray of frost}, and {@spell shocking grasp} cantrips, along with the 1st-level spells {@spell shield} and {@spell magic missile|MOD}."
 									]
 								}
 							]
@@ -1363,11 +1363,11 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell absorb elements}"
+							"{@spell absorb elements|XGE}"
 						],
 						[
 							"3rd",
-							"{@spell rime's binding ice|ftd}"
+							"{@spell binding ice|MOD}"
 						],
 						[
 							"5th",
@@ -1379,11 +1379,11 @@
 						],
 						[
 							"9th",
-							"{@spell immolation}"
+							"{@spell immolation|XGE}"
 						],
 						[
 							"11th",
-							"{@spell fizban's platinum shield|ftd}"
+							"{@spell platinum shield|MOD}"
 						]
 					]
 				}
@@ -1572,15 +1572,15 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell chaos bolt}"
+							"{@spell chaos bolt|XGE}"
 						],
 						[
 							"3rd",
-							"{@spell spell flux|COFS:A}"
+							"{@spell spell flux|COFSA}"
 						],
 						[
 							"5th",
-							"{@spell fox's fangs|COFS:A}"
+							"{@spell fox's fangs|COFSA}"
 						],
 						[
 							"7th",
@@ -1652,11 +1652,11 @@
 						],
 						[
 							"07-08",
-							"You cast {@spell fireball} as a 3rd-level spell centered on yourself."
+							"You cast {@spell fireball|MOD} as a 3rd-level spell centered on yourself."
 						],
 						[
 							"09-10",
-							"You cast {@spell magic missile} as a 5th-level spell."
+							"You cast {@spell magic missile|MOD} as a 5th-level spell."
 						],
 						[
 							"11-12",
@@ -1728,7 +1728,7 @@
 						],
 						[
 							"45-46",
-							"You cast {@spell levitate} on yourself."
+							"You cast {@spell levitate|MOD} on yourself."
 						],
 						[
 							"47-48",
@@ -1740,7 +1740,7 @@
 						],
 						[
 							"51-52",
-							"A spectral shield hovers near you for the next minute, granting you a +2 bonus to AC and immunity to {@spell magic missile}."
+							"A spectral shield hovers near you for the next minute, granting you a +2 bonus to AC and immunity to {@spell magic missile|MOD}."
 						],
 						[
 							"53-54",
@@ -1792,7 +1792,7 @@
 						],
 						[
 							"77-78",
-							"You cast {@spell polymorph} on yourself. If you fail the saving throw, you turn into a sheep for the spell's duration."
+							"You cast {@spell polymorph|MOD} on yourself. If you fail the saving throw, you turn into a sheep for the spell's duration."
 						],
 						[
 							"79-80",
@@ -1820,7 +1820,7 @@
 						],
 						[
 							"91-92",
-							"If you die within the next minute, you immediately come back to life as if by the {@spell reincarnate} spell."
+							"If you die within the next minute, you immediately come back to life as if by the {@spell reincarnate|MOD} spell."
 						],
 						[
 							"93-94",
@@ -1994,7 +1994,7 @@
 						],
 						[
 							"11th",
-							"{@spell mental prison}"
+							"{@spell mental prison|XGE}"
 						]
 					]
 				}
@@ -2135,7 +2135,7 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell alarm}, {@spell protection from evil and good}"
+							"{@spell alarm}, {@spell protection from extraplanar beings|MOD}"
 						],
 						[
 							"3rd",
@@ -2143,7 +2143,7 @@
 						],
 						[
 							"5th",
-							"{@spell dispel magic}, {@spell protection from energy}"
+							"{@spell dispel magic|MOD}, {@spell protection from energy}"
 						],
 						[
 							"7th",
@@ -2151,7 +2151,7 @@
 						],
 						[
 							"9th",
-							"{@spell greater restoration}, {@spell wall of force}"
+							"{@spell greater restoration|MOD}, {@spell wall of force}"
 						]
 					]
 				},
@@ -2337,7 +2337,7 @@
 						],
 						[
 							"Neutrality",
-							"{@spell protection from evil and good}"
+							"{@spell protection from extraplanar beings|MOD}"
 						]
 					]
 				}
@@ -2491,7 +2491,7 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell blackflame|COFS:A}"
+							"{@spell blackflame|DAPC}"
 						],
 						[
 							"3rd",
@@ -2499,11 +2499,11 @@
 						],
 						[
 							"5th",
-							"{@spell animate shadow|COFS:A}"
+							"{@spell animate shadow|OCC}"
 						],
 						[
 							"7th",
-							"{@spell shadow refuge|COFS:A}"
+							"{@spell shadow refuge|COFSA}"
 						],
 						[
 							"9th",
@@ -2511,7 +2511,7 @@
 						],
 						[
 							"11th",
-							"{@spell banshee's wail|COFS:A}"
+							"{@spell banshee's wail|DAPC}"
 						]
 					]
 				}
@@ -2651,11 +2651,11 @@
 					"rows": [
 						[
 							"1st",
-							"{@spell thunderwave}"
+							"{@spell thunderwave|MOD}"
 						],
 						[
 							"3rd",
-							"{@spell dark lightning|COFS:A}"
+							"{@spell dark lightning|COFSA}"
 						],
 						[
 							"5th",
@@ -2663,11 +2663,11 @@
 						],
 						[
 							"7th",
-							"{@spell storm sphere}"
+							"{@spell storm sphere|XGE}"
 						],
 						[
 							"9th",
-							"{@spell storm's eye|COFS:A}"
+							"{@spell storm's eye|COFSA}"
 						],
 						[
 							"11th",

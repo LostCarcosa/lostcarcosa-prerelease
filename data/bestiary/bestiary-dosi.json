@@ -163,7 +163,7 @@
 				{
 					"name": "Inquiring Mind (1/Day)",
 					"entries": [
-						"The kobold can cast {@spell detect magic}, requiring no spell components and using Intelligence as the spellcasting ability."
+						"The kobold can cast {@spell detect magic|MOD}, requiring no spell components and using Intelligence as the spellcasting ability."
 					]
 				},
 				{

@@ -441,7 +441,7 @@
 									"entries": [
 										"The dryad-hags also lend each character a woven crown of willow branches\u2014an uncommon magic item called a {@item crown of the forest|IMR}. They insist that the crowns be worn at all times for the characters' own safety, claiming (truthfully) that the crowns will allow the characters to see the sunbeam tripwires and step safely through them. However, the crowns also intensify the hags' illusion of themselves as dryads and Olitor as a satyr, make the unicorn {@creature Banrion|IMR} appear to be a fiendish, haggard beast, and make the fey in the unicorn's care appear as vicious kobolds.",
 										"While wearing a crown, a character automatically fails any Intelligence ({@skill Investigation}) check made to see through an illusion. An illusion that is touched still has its true nature revealed. However, a character wearing the crown has such a strong sense that the illusion is real that they might not know which of their senses to believe.",
-										"If a crown is closely examined by a character who succeeds on a {@dc 20} Intelligence ({@skill Nature}) or Wisdom ({@skill Perception}) check, or with a {@spell detect magic} spell cast using a 3rd-level or higher spell slot, the nature of its magic is discovered."
+										"If a crown is closely examined by a character who succeeds on a {@dc 20} Intelligence ({@skill Nature}) or Wisdom ({@skill Perception}) check, or with a {@spell detect magic|MOD} spell cast using a 3rd-level or higher spell slot, the nature of its magic is discovered."
 									]
 								},
 								{
@@ -1556,7 +1556,7 @@
 									"id": "061",
 									"entries": [
 										"The stone table here is the first piece of stone cut for the tomb's excavation. It holds a number of important documents of {@creature Moghadam|IMR}'s creation, including the master map of the tomb. This map features a notation in Undercommon: \"The true master of the tomb is he who plans its construction.\"",
-										"Characters who have a chance to look around this area can also find {@item calligrapher's supplies|PHB}; a {@item forgery kit|PHB}; {@item Spell Scroll||spell scrolls} of {@spell arcane lock}, {@spell glyph of warding}, and {@spell legend lore}; a {@item wand of secrets}; and a strongbox containing 30 pp."
+										"Characters who have a chance to look around this area can also find {@item calligrapher's supplies|PHB}; a {@item forgery kit|PHB}; {@item Spell Scroll||spell scrolls} of {@spell arcane lock|MOD}, {@spell glyph of warding|MOD}, and {@spell legend lore|MOD}; a {@item wand of secrets}; and a strongbox containing 30 pp."
 									]
 								}
 							]
@@ -1574,7 +1574,7 @@
 									"page": 16,
 									"id": "063",
 									"entries": [
-										"The two {@creature Umber Hulk||umber hulks} have symbols magically scribed on their mandibles by {@creature Moghadam|IMR}, placing them under the effect of a permanent {@spell dominate monster} spell. Their handlers (at area B when the characters first arrive) know the command words that compel the hulks into service.",
+										"The two {@creature Umber Hulk||umber hulks} have symbols magically scribed on their mandibles by {@creature Moghadam|IMR}, placing them under the effect of a permanent {@spell dominate monster|MOD} spell. Their handlers (at area B when the characters first arrive) know the command words that compel the hulks into service.",
 										"Unless ordered otherwise, the umber hulks stay in this area, defending themselves if necessary. If the characters are at the tomb site long enough, they might witness the umber hulks carving out new areas of the dungeon in the blank part of the map."
 									]
 								},
@@ -1811,7 +1811,7 @@
 									"page": 20,
 									"id": "07b",
 									"entries": [
-										"The girallon wears a golden armband (worth 250 gp) on one of its left arms, scribed by {@creature Moghadam|IMR} with magical symbols that place the creature under the effect of a permanent {@spell dominate monster} spell. Phenex ({@area area 14|093|x}) knows the command words that compel the girallon into service."
+										"The girallon wears a golden armband (worth 250 gp) on one of its left arms, scribed by {@creature Moghadam|IMR} with magical symbols that place the creature under the effect of a permanent {@spell dominate monster|MOD} spell. Phenex ({@area area 14|093|x}) knows the command words that compel the girallon into service."
 									]
 								},
 								{
@@ -1925,7 +1925,7 @@
 									"page": 20,
 									"id": "088",
 									"entries": [
-										"The girallon wears a golden armband (worth 250 gp) on one of its left arms, scribed by {@creature Moghadam|IMR} with magical symbols that place the creature under the effect of a permanent {@spell dominate monster} spell. Phenex ({@area area 14|093|x}) knows the command words that compel the girallon into service."
+										"The girallon wears a golden armband (worth 250 gp) on one of its left arms, scribed by {@creature Moghadam|IMR} with magical symbols that place the creature under the effect of a permanent {@spell dominate monster|MOD} spell. Phenex ({@area area 14|093|x}) knows the command words that compel the girallon into service."
 									]
 								},
 								{
@@ -2025,7 +2025,7 @@
 											"type": "list",
 											"items": [
 												"The gold chest has four {@item Potion of Greater Healing||potions of greater healing}, a {@item potion of flying}, and a {@item potion of poison}.",
-												"The silver chest contains {@item Spell Scroll||spell scrolls} of {@spell guards and wards}, {@spell summon lesser demons|XGE} (see {@adventure appendix C|IMR|8}), and {@spell teleportation circle}; and a {@item wand of web}.",
+												"The silver chest contains {@item Spell Scroll||spell scrolls} of {@spell guards and wards}, {@spell summon lesser demons|XGE} (see {@adventure appendix C|IMR|8}), and {@spell teleportation circle|MOD}; and a {@item wand of web}.",
 												"The oak chest holds 278 pp, ninety-seven small gems (worth 10 gp each), and a peridot (5,000 gp)."
 											]
 										}
@@ -2102,7 +2102,7 @@
 									"id": "099",
 									"entries": [
 										"As long as the worshipers chant, the ceremony fueling the balor's prison ({@area area 6|072|x}) remains active. They continue to chant while they are physically able and while Phenex commands them. The ceremony fuels Phenex as well, allowing him to maintain it without need for sustenance or sleep.",
-										"Anyone entering the chapel while the ceremony is underway must succeed on a {@dc 15} Wisdom saving throw or fall under an effect equivalent to a {@spell mass suggestion} spell. While a character is under this effect, Phenex can direct them to sit and join the ceremony. Any character who does so takes up the chant, and has their Constitution score reduced by 1 each round on initiative count 0. A character reduced to 0 hit points while under this effect dies and has their body and all possessions transformed into a chunk of black rock (see below). A character under the effect of the ceremony can make another saving throw at the end of each turn, ending the effect with a success.",
+										"Anyone entering the chapel while the ceremony is underway must succeed on a {@dc 15} Wisdom saving throw or fall under an effect equivalent to a {@spell mass suggestion|MOD} spell. While a character is under this effect, Phenex can direct them to sit and join the ceremony. Any character who does so takes up the chant, and has their Constitution score reduced by 1 each round on initiative count 0. A character reduced to 0 hit points while under this effect dies and has their body and all possessions transformed into a chunk of black rock (see below). A character under the effect of the ceremony can make another saving throw at the end of each turn, ending the effect with a success.",
 										"(This version of the ceremony is more potent than that suffered by the other worshipers, who would otherwise have all turned to black rock by now. Phenex is concentrating his magic in an effort to defeat the characters.)",
 										"If Phenex is defeated, any remaining worshipers immediately cease chanting and collapse into exhausted unconsciousness. Once a character is freed from the ceremony and out of combat, their hit point maximum is restored at a rate of 1 hit point per round. Anyone transformed into a black rock unfortunately remains in this condition."
 									]
@@ -2113,7 +2113,7 @@
 									"page": 22,
 									"id": "09a",
 									"entries": [
-										"When a worshiper's life energy has been drained by the ceremony, they are transformed into a large black rock, carried out of the tomb, and set on the hillside (where they'll eventually form the image of a grinning skull). A {@spell greater restoration} or {@spell wish} spell can end the {@condition petrified} condition for one victim, restoring them and their gear."
+										"When a worshiper's life energy has been drained by the ceremony, they are transformed into a large black rock, carried out of the tomb, and set on the hillside (where they'll eventually form the image of a grinning skull). A {@spell greater restoration|MOD} or {@spell wish|MOD} spell can end the {@condition petrified} condition for one victim, restoring them and their gear."
 									]
 								},
 								{
@@ -2123,7 +2123,7 @@
 									"id": "09b",
 									"entries": [
 										"This block of strange material glows with an inner light of opalescent blue, owing to the missing components of the {@i Infernal Machine of Lum the Mad} wired into its workings. There are three such components, each a deep sapphire blue. Removing one component safely requires a successful {@dc 14} Dexterity check using thieves' tools, jeweler's tools, or tinker's tools.",
-										"In addition, {@creature Tarnhem|IMR}'s flaming whip and lightning-imbued longsword have also been worked into the altar. On a failed check to remove a missing component, these weapons cast a {@spell lightning bolt} or a {@spell fireball} at the character making the check (a {@chance 50} chance for either spell; save {@dc 16} for both). If {@creature Tarnhem|IMR} is freed, he comes here directly to recover these weapons, and is the only creature that can do so. Anyone else attempting to claim them automatically triggers a {@spell lightning bolt} or a {@spell fireball}."
+										"In addition, {@creature Tarnhem|IMR}'s flaming whip and lightning-imbued longsword have also been worked into the altar. On a failed check to remove a missing component, these weapons cast a {@spell lightning bolt} or a {@spell fireball|MOD} at the character making the check (a {@chance 50} chance for either spell; save {@dc 16} for both). If {@creature Tarnhem|IMR} is freed, he comes here directly to recover these weapons, and is the only creature that can do so. Anyone else attempting to claim them automatically triggers a {@spell lightning bolt} or a {@spell fireball|MOD}."
 									]
 								},
 								{
@@ -2285,7 +2285,7 @@
 									"page": 23,
 									"id": "0ac",
 									"entries": [
-										"The first three curtains are sheets of thick webbing that function as the product of the {@spell web} spell. The fourth is a disguised {@creature trapper|VGM} kept by {@creature Seodra|IMR} as a pet, and which attacks anyone who passes by it except {@creature Seodra|IMR} and {@creature Moghadam|IMR}.",
+										"The first three curtains are sheets of thick webbing that function as the product of the {@spell web|MOD} spell. The fourth is a disguised {@creature trapper|VGM} kept by {@creature Seodra|IMR} as a pet, and which attacks anyone who passes by it except {@creature Seodra|IMR} and {@creature Moghadam|IMR}.",
 										"Once the characters move beyond the curtains, read:",
 										{
 											"type": "insetReadaloud",
@@ -2330,7 +2330,7 @@
 											"entries": [
 												"If {@creature Seodra|IMR} has all six diamond teeth (the three in the Tomb of Horrors, along with the three she has with her in {@area area 31|151|x} of chapter 4), the jeweled eyes from the great statue in the Temple of Moloch ({@area area 25|13a|x} of {@adventure chapter 4|IMR|4}), and the silver skull (also in {@area area 31|151|x} of chapter 4), she will have all she needs to complete Acererak's demilich skull.",
 												"The magic of the ritual that creates the skull shrinks down the great rubies of Moloch's eyes to fit the silver skull. The last stage of the ritual involves placing the finished skull atop the manikin in area 18a. The spirit of the archmage Acererak then possesses the manikin and transforms it into an eye of fear and flame. If the characters are present, they can treat with Acererak in this form.",
-												"The {@creature eye of fear and flame|MFF} attacks at once if the characters are known to have undertaken any actions against {@creature Moghadam|IMR}, the tomb, or its workers. If not, and if Acererak is impressed with their adventuring acumen, the archmage promises to grant a great boon in exchange for some measure of service necessary for the completion of his tomb. The details of the service are left to your determination. The boon can be the equivalent of a {@spell wish} spell, though whether or not Acererak fulfills any promise is left to you to decide."
+												"The {@creature eye of fear and flame|MFF} attacks at once if the characters are known to have undertaken any actions against {@creature Moghadam|IMR}, the tomb, or its workers. If not, and if Acererak is impressed with their adventuring acumen, the archmage promises to grant a great boon in exchange for some measure of service necessary for the completion of his tomb. The details of the service are left to your determination. The boon can be the equivalent of a {@spell wish|MOD} spell, though whether or not Acererak fulfills any promise is left to you to decide."
 											]
 										}
 									]
@@ -4893,7 +4893,7 @@
 									"page": 38,
 									"id": "13c",
 									"entries": [
-										"The eyes of the statue are the largest rubies ever recovered from the underground lake, and were cut and faceted by the temple's first priests. With a successful {@dc 12} Intelligence ({@skill Arcana}) check or a {@spell detect magic} spell, a character discerns that the gem eyes are a focal point for the magic of the temple, and are magically connected to the various control panels making use of the missing components from the {@i Infernal Machine of Lum the Mad}. A successful {@dc 12} Wisdom ({@skill Perception}) check made to examine the gems reveals that they are connected to the statue with silver wires similar to those seen in {@creature Thessalar|IMR}'s labs.",
+										"The eyes of the statue are the largest rubies ever recovered from the underground lake, and were cut and faceted by the temple's first priests. With a successful {@dc 12} Intelligence ({@skill Arcana}) check or a {@spell detect magic|MOD} spell, a character discerns that the gem eyes are a focal point for the magic of the temple, and are magically connected to the various control panels making use of the missing components from the {@i Infernal Machine of Lum the Mad}. A successful {@dc 12} Wisdom ({@skill Perception}) check made to examine the gems reveals that they are connected to the statue with silver wires similar to those seen in {@creature Thessalar|IMR}'s labs.",
 										"The gems can be removed with a successful {@dc 20} Dexterity check using thieves' tools. However, doing so deactivates any control panel still utilizing components from the {@i Infernal Machine} in the temple (in areas 9, 14, 15, 16, and 22). This disrupts the experiments and frees the bound creatures in all those areas.",
 										"The {@creature eidolon|MTF} in this area (see below) can enter the statue to transform it into a {@creature sacred statue|MTF}. The statue can be attacked to destroy it, preventing the eidolon from animating it. When not occupied by the eidolon, the statue has AC 17, 50 hit points, resistance to piercing and slashing damage, and immunity to poison and psychic damage. The statue is also vulnerable to the set of superior mason's tools found in {@area area 11|08a|x} of {@adventure chapter 3|IMR|3}. A character proficient with mason's tools can use the superior set to destroy the statue with a successful {@dc 13} Dexterity check.",
 										"If the sacred statue is destroyed, the eidolon can enter one of the other appropriate statues in area 24."
@@ -5380,7 +5380,7 @@
 									"entries": [
 										"Uncut rubies and other gems are piled and sorted here according to size\u2014two hundred tiny stones (worth 10 gp each), one hundred small stones (25 gp each), twenty medium stones (100 gp each), and five large stones (200 gp each).",
 										"A small cask holds cut and polished rubies\u2014fifty small gems (worth 100 gp each), ten medium gems (150 gp each), and five large gems (250 gp each).",
-										"In addition, five magic gems and stones are stored in individual coffers scattered about the room\u2014an {@item Elemental Gem, Yellow Diamond||elemental gem (earth)}, an {@item Ioun stone of vitality|IMR} (see {@adventure appendix C|IMR|8}), and three {@item Spell Gem|OotA|spell gems} (see {@adventure appendix C|IMR|8}). Two of the spell gems are {@item Spell Gem (Lapis lazuli)|OotA|lapis lazuli} holding {@spell identify} and {@spell unseen servant}. The third is a {@item Spell Gem (Quartz)|OotA|quartz} holding {@spell locate object}."
+										"In addition, five magic gems and stones are stored in individual coffers scattered about the room\u2014an {@item Elemental Gem, Yellow Diamond||elemental gem (earth)}, an {@item Ioun stone of vitality|IMR} (see {@adventure appendix C|IMR|8}), and three {@item Spell Gem|OotA|spell gems} (see {@adventure appendix C|IMR|8}). Two of the spell gems are {@item Spell Gem (Lapis lazuli)|OotA|lapis lazuli} holding {@spell identify|MOD} and {@spell unseen servant}. The third is a {@item Spell Gem (Quartz)|OotA|quartz} holding {@spell locate object}."
 									]
 								},
 								{
@@ -5542,7 +5542,7 @@
 								"The other agent arrives with a full complement of a dozen servants (use the {@creature cultist} stat block).",
 								"During the raid, both agents attempt to attune to the {@i Infernal Machine}. You can decide which one is successful or allow chance to decide (see \"Complications\" below), taking into account the actions of the characters if they support one agent or the other.",
 								"During the fight, both agents shout out accusations that reveal the other's true natures. Those natures are then confirmed by the agents themselves. Any injury dealt to {@creature Lynx Creatlach|IMR} shows the unnatural construction of her undead flesh and the rune-scribed skeleton beneath it. Any injury dealt to {@creature Sir Ursas|IMR} causes him to shout out in rage, swearing vengeance \"in the name of my unholy patron, Bel!\"",
-								"If either agent gains control of the {@i Infernal Machine}, they immediately use it to attempt to defeat their rival. (The machine has all its normal functions except its {@spell wish} ability, which will require additional programming.) If confronted by the characters, the agent turns the {@i Infernal Machine} against them. If the characters leave the agent in control of the machine, the agent departs with it to the Nine Hells when their rival has been dealt with."
+								"If either agent gains control of the {@i Infernal Machine}, they immediately use it to attempt to defeat their rival. (The machine has all its normal functions except its {@spell wish|MOD} ability, which will require additional programming.) If confronted by the characters, the agent turns the {@i Infernal Machine} against them. If the characters leave the agent in control of the machine, the agent departs with it to the Nine Hells when their rival has been dealt with."
 							]
 						},
 						{
@@ -5599,7 +5599,7 @@
 										],
 										[
 											"71\u201375",
-											"A spellcaster fighting for {@creature Sir Ursas|IMR} casts a {@spell fireball} that explodes at a location of your determination."
+											"A spellcaster fighting for {@creature Sir Ursas|IMR} casts a {@spell fireball|MOD} that explodes at a location of your determination."
 										],
 										[
 											"76\u201380",
@@ -5732,7 +5732,7 @@
 							"id": "18b",
 							"entries": [
 								"As written, the mechanical guides can safely teleport the characters to and from the specific adventure locations. If it fits with your campaign, you might opt to allow teleportation to other locations in time and space with a successful {@dc 20} Intelligence ({@skill Arcana}) check. A failed check causes the characters to be misdirected physically or temporally, as you determine. If the characters claim any missing components of the {@i Infernal Machine}, those components can be added to the mechanical guide, providing a +2 bonus to this check per component.",
-								"You might decide that neither agent would ever allow the components they already possess to leave their sight, or that the characters are the first ones to have come across any missing components. If so, Lynx's guide is powered by a dangerous combination of living {@spell teleport} and {@spell time stop} spells, and might malfunction as you see fit. {@creature Sir Ursas|IMR}'s guide is a captured quarut (an inevitable that seeks to uphold the laws of space and time), and which is forced to use its powers as Ursas demands. Though the quarut is programmed to prevent it from revealing its plight outright, it might provide clues during the adventure that all is not as it seems."
+								"You might decide that neither agent would ever allow the components they already possess to leave their sight, or that the characters are the first ones to have come across any missing components. If so, Lynx's guide is powered by a dangerous combination of living {@spell teleport} and {@spell time stop|MOD} spells, and might malfunction as you see fit. {@creature Sir Ursas|IMR}'s guide is a captured quarut (an inevitable that seeks to uphold the laws of space and time), and which is forced to use its powers as Ursas demands. Though the quarut is programmed to prevent it from revealing its plight outright, it might provide clues during the adventure that all is not as it seems."
 							]
 						},
 						{
@@ -6062,7 +6062,7 @@
 											"page": 50,
 											"id": "1ad",
 											"entries": [
-												"This black card spells disaster. Your soul is drawn from your body and held within a soul gem in the Temple of Moloch (with the gemsmith in {@area area 31|151|x}). While your soul is trapped in this way, your body is {@condition incapacitated}. {@spell Divination}, {@spell contact other plane}, or a similar spell of 4th level or higher reveals the location of the soul gem. You draw no more cards."
+												"This black card spells disaster. Your soul is drawn from your body and held within a soul gem in the Temple of Moloch (with the gemsmith in {@area area 31|151|x}). While your soul is trapped in this way, your body is {@condition incapacitated}. {@spell Divination|MOD}, {@spell contact other plane}, or a similar spell of 4th level or higher reveals the location of the soul gem. You draw no more cards."
 											]
 										}
 									]

@@ -92,7 +92,7 @@
 						"1e": [
 							"{@spell confusion}",
 							"{@spell crown of madness}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -337,7 +337,7 @@
 					"daily": {
 						"3e": [
 							"{@spell cure wounds}",
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell sleep}"
 						],
 						"1e": [
@@ -964,7 +964,7 @@
 					"will": [
 						"{@spell command}",
 						"{@spell guiding bolt}",
-						"{@spell spare the dying}"
+						"{@spell spare the dying|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -1144,7 +1144,7 @@
 					],
 					"will": [
 						"{@spell command}",
-						"{@spell compelled duel}"
+						"{@spell compelled duel|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -1206,7 +1206,7 @@
 				{
 					"name": "Reduce to Ash (Costs 3 Actions)",
 					"entries": [
-						"The ashen rider targets a creature it can see within 60 feet of it. The target must succeed on a {@dc 18} Constitution saving throw, or it takes 27 ({@damage 5d10}) necrotic damage and its hit point maximum is reduced by an amount equal to the necrotic damage taken. This reduction lasts until the target finishes a long rest. If the target's hit point maximum is reduced to 0, its body and everything it is wearing and carrying, except for magic items, are reduced to ash. A creature reduced to ash can't be revived by any means short of a {@spell wish} spell."
+						"The ashen rider targets a creature it can see within 60 feet of it. The target must succeed on a {@dc 18} Constitution saving throw, or it takes 27 ({@damage 5d10}) necrotic damage and its hit point maximum is reduced by an amount equal to the necrotic damage taken. This reduction lasts until the target finishes a long rest. If the target's hit point maximum is reduced to 0, its body and everything it is wearing and carrying, except for magic items, are reduced to ash. A creature reduced to ash can't be revived by any means short of a {@spell wish|MOD} spell."
 					]
 				}
 			],
@@ -2901,11 +2901,11 @@
 					"name": "Innate Spellcasting",
 					"type": "spellcasting",
 					"headerEntries": [
-						"Hythonia's spellcasting ability is Charisma (spell save {@dc 18}). She can innately cast {@spell animate objects} once per day requiring no material components."
+						"Hythonia's spellcasting ability is Charisma (spell save {@dc 18}). She can innately cast {@spell animate objects|MOD} once per day requiring no material components."
 					],
 					"daily": {
 						"1": [
-							"{@spell animate objects}"
+							"{@spell animate objects|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -2921,7 +2921,7 @@
 				{
 					"name": "Petrifying Gaze",
 					"entries": [
-						"When a creature that can see Hythonia's eyes starts its turn within 30 feet of her, Hythonia can force it to make a {@dc 18} Constitution saving throw if she isn't {@condition incapacitated} and can see the creature. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, on a failed save the creature begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the {@spell greater restoration} spell or other magic. Unless {@status surprised}, a creature can avert its eyes to avoid the saving throw at the start of its turn. If the creature does so, it can't see Hythonia until the start of its next turn, when it can avert its eyes again. If the creature looks at Hythonia in the meantime, it must immediately make the save. If Hythonia sees herself reflected on a polished surface within 30 feet of her and in an area of bright light, she is affected by her own gaze."
+						"When a creature that can see Hythonia's eyes starts its turn within 30 feet of her, Hythonia can force it to make a {@dc 18} Constitution saving throw if she isn't {@condition incapacitated} and can see the creature. If the saving throw fails by 5 or more, the creature is instantly {@condition petrified}. Otherwise, on a failed save the creature begins to turn to stone and is {@condition restrained}. The {@condition restrained} creature must repeat the saving throw at the end of its next turn, becoming {@condition petrified} on a failure or ending the effect on a success. The petrification lasts until the creature is freed by the {@spell greater restoration|MOD} spell or other magic. Unless {@status surprised}, a creature can avert its eyes to avoid the saving throw at the start of its turn. If the creature does so, it can't see Hythonia until the start of its next turn, when it can avert its eyes again. If the creature looks at Hythonia in the meantime, it must immediately make the save. If Hythonia sees herself reflected on a polished surface within 30 feet of her and in an area of bright light, she is affected by her own gaze."
 					]
 				},
 				{
@@ -3229,8 +3229,8 @@
 						"The lampad's spellcasting ability is Charisma ({@hit 6} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell chill touch} (see \"Actions\" below)",
-						"{@spell gentle repose}"
+						"{@spell grave assault|MOD} (see \"Actions\" below)",
+						"{@spell gentle repose|MOD}"
 					],
 					"ability": "cha"
 				}
@@ -3359,7 +3359,7 @@
 					"daily": {
 						"1e": [
 							"{@spell banishment}",
-							"{@spell detect evil and good}"
+							"{@spell detect extraplanar beings|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -3851,9 +3851,9 @@
 					"daily": {
 						"1e": [
 							"{@spell confusion}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell hold person}",
-							"{@spell suggestion}"
+							"{@spell suggestion|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -4076,7 +4076,7 @@
 						"The oracle's spellcasting ability is Wisdom (spell save {@dc 13}, {@hit 5} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell guidance}",
+						"{@spell guidance|MOD}",
 						"{@spell light}",
 						"{@spell thaumaturgy}"
 					],
@@ -4088,8 +4088,8 @@
 							"{@spell hold person}"
 						],
 						"1e": [
-							"{@spell augury}",
-							"{@spell scrying}"
+							"{@spell augury|MOD}",
+							"{@spell scrying|MOD}"
 						]
 					},
 					"ability": "wis"
@@ -4207,7 +4207,7 @@
 						"The oread's spellcasting ability is Charisma (spell save {@dc 14}, {@hit 6} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
 					],
 					"will": [
-						"{@spell fire bolt} (see \"Actions\" below)"
+						"{@spell fire bolt|MOD} (see \"Actions\" below)"
 					],
 					"daily": {
 						"3": [

@@ -279,7 +279,7 @@
 											"id": "015",
 											"entries": [
 												"As their characters fight a creature, players expect to learn more about the creature's strengths, weaknesses, and abilities. It's okay to share such information with them as it becomes apparent. For example, you can describe a creature's wounds closing up when it regenerates.",
-												"Characters don't need to fight a creature to know certain facts about it. For example, a character who has the Witchlight hand background and chose a sprite for a carnival companion would know a lot about sprites, including their ability to turn {@condition invisible}. Similarly, if a character intuits that a {@creature treant}, being a creature made of wood, has vulnerability to fire damage, just smile faintly and say, \"That's a reasonable hypothesis.\" If the treant takes double damage from a {@spell fireball} spell, be sure to let players know how badly the fire hurt it.",
+												"Characters don't need to fight a creature to know certain facts about it. For example, a character who has the Witchlight hand background and chose a sprite for a carnival companion would know a lot about sprites, including their ability to turn {@condition invisible}. Similarly, if a character intuits that a {@creature treant}, being a creature made of wood, has vulnerability to fire damage, just smile faintly and say, \"That's a reasonable hypothesis.\" If the treant takes double damage from a {@spell fireball|MOD} spell, be sure to let players know how badly the fire hurt it.",
 												"Don't be afraid to dole out information to characters who have the applicable knowledge. If you're not sure whether the characters possess such knowledge, have them make an Intelligence check (see the {@book Dungeon Master's Guide|DMG} for more guidance about {@book ability checks|DMG|8|Ability Checks}), and share the information if one or more characters succeed on the check."
 											]
 										}
@@ -618,7 +618,7 @@
 									"page": 16,
 									"id": "049",
 									"entries": [
-										"Each character, having lost something precious as a child, is unable to gain {@book inspiration|PHB|4|inspiration} (as described in the {@book Player's Handbook|PHB}) until they get back what was taken from them. A {@spell remove curse} spell is not powerful enough to end this effect on a character, but a {@spell wish} spell can. This might not seem like much of a drawback, as characters can cope just fine without ever gaining inspiration. Think of it more as a splinter under one's fingernail\u2014a nagging, mildly painful annoyance that slightly diminishes one's happiness. (Hags, by their cruel actions, can spread aggravation and misery throughout the multiverse in all sorts of ways.)",
+										"Each character, having lost something precious as a child, is unable to gain {@book inspiration|PHB|4|inspiration} (as described in the {@book Player's Handbook|PHB}) until they get back what was taken from them. A {@spell remove curse} spell is not powerful enough to end this effect on a character, but a {@spell wish|MOD} spell can. This might not seem like much of a drawback, as characters can cope just fine without ever gaining inspiration. Think of it more as a splinter under one's fingernail\u2014a nagging, mildly painful annoyance that slightly diminishes one's happiness. (Hags, by their cruel actions, can spread aggravation and misery throughout the multiverse in all sorts of ways.)",
 										"The players don't know it yet, but the Witchlight Carnival operates under a peculiar set of rules. By entering the carnival without tickets as children, the characters inadvertently set themselves up to be robbed. Whatever thing was taken from each character as a child vanished suddenly while that character was distracted by the magic of the carnival. All such thefts can be traced back to the hags of Prismeer, who use thieves to acquire and collect all manner of strange things and to whom the carnival owners are beholden.",
 										"For each character in the adventuring party, roll a {@dice d8} and consult the Lost Things table to determine what was stolen from that character. If a player doesn't like their result, let them choose an option they prefer. You can swap out some of the entries on the Lost Things table with others that you or your players create, using the ones described below as models.",
 										"Use the adventure's {@adventure Story Tracker|WBtW|11} to record what each character has lost.",
@@ -711,7 +711,7 @@
 											"page": 17,
 											"id": "04e",
 											"entries": [
-												"To all other creatures, the character's handwriting is illegible and requires a {@spell comprehend languages} spell or similar magic to decipher. The hag who claimed this prize has since used it to create an {@item instrument of scribing|XGE} (see {@adventure appendix A|WBtW|6}). The DM chooses the kind of instrument. When the character plays this instrument for the first time, their handwriting becomes legible.",
+												"To all other creatures, the character's handwriting is illegible and requires a {@spell comprehend languages|MOD} spell or similar magic to decipher. The hag who claimed this prize has since used it to create an {@item instrument of scribing|XGE} (see {@adventure appendix A|WBtW|6}). The DM chooses the kind of instrument. When the character plays this instrument for the first time, their handwriting becomes legible.",
 												{
 													"type": "image",
 													"href": {
@@ -1017,7 +1017,7 @@
 											"page": 21,
 											"id": "05d",
 											"entries": [
-												"This letter has similar text to the first letter, as well as the symbol of a deity worshiped in your campaign world (choose an appropriate deity). This letter can be taken to any temple where that deity is worshiped and presented to the high priest, who would then grant the letter's bearer a favor. An example of an appropriate favor would be one free casting of a spell of 5th level or lower from the cleric spell list, such as {@spell commune} or {@spell raise dead}."
+												"This letter has similar text to the first letter, as well as the symbol of a deity worshiped in your campaign world (choose an appropriate deity). This letter can be taken to any temple where that deity is worshiped and presented to the high priest, who would then grant the letter's bearer a favor. An example of an appropriate favor would be one free casting of a spell of 5th level or lower from the cleric spell list, such as {@spell commune} or {@spell raise dead|MOD}."
 											]
 										},
 										{
@@ -1027,7 +1027,7 @@
 											"id": "05e",
 											"entries": [
 												"This letter bears the signature and arcane sigil of Saya Kalternax, a wizard known throughout the land. (You can replace this wizard with another mage that better suits your campaign.) The letter describes the kinship between this wizard and the adventuring party to which Madryck once belonged. It concludes with, \"By the terms of a magically binding agreement, the bearer of this letter is owed one favor from Saya Kalternax or, in the event of their untimely demise, one of Saya's devoted apprentices.\" Although Saya died a few years ago, this letter can be presented to one of their apprentices (who might be difficult to locate, at your discretion). Examples of an appropriate favor would be the brewing of a rare or uncommon potion, the scribing of a rare or uncommon scroll, or the loan of a spellbook containing a selection of wizard spells of 5th level and lower. If you need statistics for this spellcaster, use the {@creature mage} stat block. Give the mage whatever alignment and languages you like.",
-												"If Madryck passes away before the characters return from their Feywild excursion (an event likely to occur only if the characters delay their return by a year or longer), he leaves behind a trusted associate who can give them the key and provide directions to his hidden treasure. This associate might be a friendly pixie or faerie dragon, an awakened squirrel (the beneficiary of a druid's {@spell awaken} spell), or some other trustworthy creature of Madryck's acquaintance.",
+												"If Madryck passes away before the characters return from their Feywild excursion (an event likely to occur only if the characters delay their return by a year or longer), he leaves behind a trusted associate who can give them the key and provide directions to his hidden treasure. This associate might be a friendly pixie or faerie dragon, an awakened squirrel (the beneficiary of a druid's {@spell awaken|MOD} spell), or some other trustworthy creature of Madryck's acquaintance.",
 												{
 													"type": "image",
 													"href": {
@@ -1833,7 +1833,7 @@
 											"page": 34,
 											"id": "08f",
 											"entries": [
-												"As an action, a creature can scatter these tea leaves on the ground in a 5-foot-radius circle, duplicating the effect of a {@spell protection from evil and good} spell that lasts for 10 minutes. To gain the spell's protection, a creature must stand in the circle of tea leaves. In addition, a cup of hot, delicious tea magically appears in the protected creature's hands. A pouch contains enough leaves for one use."
+												"As an action, a creature can scatter these tea leaves on the ground in a 5-foot-radius circle, duplicating the effect of a {@spell protection from extraplanar beings|MOD} spell that lasts for 10 minutes. To gain the spell's protection, a creature must stand in the circle of tea leaves. In addition, a cup of hot, delicious tea magically appears in the protected creature's hands. A pouch contains enough leaves for one use."
 											]
 										}
 									]
@@ -2012,7 +2012,7 @@
 										"Near the entrance, a small, smiling tree turns your way and beckons you over. A red squirrel clings to its leafy canopy, peering at you suspiciously."
 									]
 								},
-								"Northwind, a Prismeer native, is a carefree {@creature treant sapling|WBtW} (see the accompanying stat block). {@adventure Appendix D|WBtW|9} contains additional roleplaying notes for Northwind. Northwind's squirrel companion, Red, sizes up guests while keeping at least one beady eye on Northwind's acorns. Red is the beneficiary of a druid's {@spell awaken} spell; he uses the {@creature weasel} stat block but has an Intelligence of 10 and speaks Common.",
+								"Northwind, a Prismeer native, is a carefree {@creature treant sapling|WBtW} (see the accompanying stat block). {@adventure Appendix D|WBtW|9} contains additional roleplaying notes for Northwind. Northwind's squirrel companion, Red, sizes up guests while keeping at least one beady eye on Northwind's acorns. Red is the beneficiary of a druid's {@spell awaken|MOD} spell; he uses the {@creature weasel} stat block but has an Intelligence of 10 and speaks Common.",
 								{
 									"type": "image",
 									"href": {
@@ -2435,7 +2435,7 @@
 												"One character at a time can ride Pinecone, an excitable pug that listens only to pixies.",
 												"The kingdom's centerpiece is a pixie palace made entirely of old cocoon husks beautifully woven together.",
 												"Characters can dine on cucamelon sandwiches and thimbleberry tarts inside one of the pixie cottages.",
-												"Characters can ride the wheel, which is powered by a talkative hamster named Biscuit. An {@spell awaken} spell cast on the hamster gives it an Intelligence of 10 and the ability to speak Common."
+												"Characters can ride the wheel, which is powered by a talkative hamster named Biscuit. An {@spell awaken|MOD} spell cast on the hamster gives it an Intelligence of 10 and the ability to speak Common."
 											]
 										},
 										"Characters who spend time talking to the pixies or Biscuit learn the following rumors:",
@@ -2653,7 +2653,7 @@
 										],
 										[
 											"7",
-											"Cuddly toy spider. As an action, you can stroke the spider to gain the benefit of a {@spell spider climb} spell that lasts for 1 hour. Once used, the toy turns into a real spider and crawls away."
+											"Cuddly toy spider. As an action, you can stroke the spider to gain the benefit of a {@spell spider climb|MOD} spell that lasts for 1 hour. Once used, the toy turns into a real spider and crawls away."
 										],
 										[
 											"8",
@@ -3040,7 +3040,7 @@
 											"id": "0da",
 											"entries": [
 												"{@creature Mister Witch|WBtW}'s bunk is neat and unadorned. {@creature Mister Light|WBtW}'s bunk is gaudy and messy, with costumes strewn everywhere. Characters who search through the gear find a hatbox containing the crown of the Witchlight Monarch; this splendid crown of gold butterflies teleports back to its hatbox at the end of each evening and is ceremoniously produced from its box during the monarch's coronation (see \"{@area Timed Events|0eb|x}\" later in the chapter).",
-												"Any character who searches the wagon for secret compartments finds one with a successful {@dc 15} Intelligence ({@skill Investigation}) check. The compartment is located in a bench and contains a tiny, bejeweled chest worth 50 gp. This chest is a replica of a much larger chest hidden on the Ethereal Plane (with the help of a {@spell Leomund's secret chest} spell). While holding the replica chest, {@creature Mister Witch|WBtW} can use an action to summon the larger chest. He can send the larger chest back to the Ethereal Plane by using an action and touching both the chest and the replica."
+												"Any character who searches the wagon for secret compartments finds one with a successful {@dc 15} Intelligence ({@skill Investigation}) check. The compartment is located in a bench and contains a tiny, bejeweled chest worth 50 gp. This chest is a replica of a much larger chest hidden on the Ethereal Plane (with the help of a {@spell Secret Chest|MOD} spell). While holding the replica chest, {@creature Mister Witch|WBtW} can use an action to summon the larger chest. He can send the larger chest back to the Ethereal Plane by using an action and touching both the chest and the replica."
 											]
 										},
 										{
@@ -3572,7 +3572,7 @@
 							"entries": [
 								"The poster map of Prismeer shows the Feywild domain divided into four sections: the splinter-realms of Hither, Thither, and Yon, and the Palace of Heart's Desire. These fragments are partitioned off from one another and the rest of the Feywild by walls of shimmering, silvery mist.",
 								"The hags of the Hourglass Coven and their minions can travel freely between Hither, Thither, Yon, and the Palace of Heart's Desire simply by walking into or flying over the border mist, whereupon they are instantly transported to the border of whichever part of Prismeer contains their intended destination. Most other creatures\u2014including the characters\u2014are forbidden from leaving one part of Prismeer and entering another. Upon reaching the edge of Hither, Thither, Yon, or the palace, they find all paths forward blocked by the mist, which disorients them and sends them back the way they came. Those who try to fly above the mist never get where they intend to go, their destination always appearing to be miles away.",
-								"The outer borders of Prismeer are blocked by similar walls of mist through which no creature can pass without Zybilna's consent (which she can't give while frozen in time). Even the hags of the Hourglass Coven are bound by this restriction; they must use {@spell plane shift} spells to leave Prismeer or reenter it. Other creatures capable of casting the spell can do the same."
+								"The outer borders of Prismeer are blocked by similar walls of mist through which no creature can pass without Zybilna's consent (which she can't give while frozen in time). Even the hags of the Hourglass Coven are bound by this restriction; they must use {@spell plane shift|MOD} spells to leave Prismeer or reenter it. Other creatures capable of casting the spell can do the same."
 							]
 						},
 						{
@@ -3736,11 +3736,11 @@
 										],
 										[
 											"7",
-											"The creature's corpse is preserved for 10 days, as though affected by a {@spell gentle repose} spell. While preserved in this way, the corpse is encased in an opalescent film like the skin of a bubble. Any further damage to the corpse breaks the spell."
+											"The creature's corpse is preserved for 10 days, as though affected by a {@spell gentle repose|MOD} spell. While preserved in this way, the corpse is encased in an opalescent film like the skin of a bubble. Any further damage to the corpse breaks the spell."
 										],
 										[
 											"8",
-											"The creature instantly returns to life with 1 hit point, as though affected by a {@spell revivify} spell."
+											"The creature instantly returns to life with 1 hit point, as though affected by a {@spell revivify|MOD} spell."
 										]
 									]
 								}
@@ -3959,7 +3959,7 @@
 						},
 						"The characters are on an isolated section of the Queen's Way (shown on the accompanying {@adventure map of Hither|WBtW|2|Hither}), which once was an elevated highway leading to and from the Palace of Heart's Desire. Since Zybilna became frozen in time, the Queen's Way has gradually fallen apart so that only sections of it now remain standing.",
 						"The highway is 20 feet wide and 100 feet above the swamp. The section supporting the characters is west of Slanty Tower on the map. Large, colorful shelf mushrooms cling to the lower half of each support pillar. The marshland surrounding the pillars is hidden under a 10-foot-thick blanket of fog that heavily obscures all creatures inside it.",
-						"Handholds and footholds carved into each pillar lead down to the mushrooms. Characters can use the handholds, footholds, and shelf mushrooms to descend a pillar safely, or they can accomplish the same feat using climbing gear (no ability checks required in either case). {@spell Feather fall}, {@spell spider climb}, and similar spells also enable characters to reach the ground safely. Any character who tries to climb a pillar without using handholds, footholds, climbing gear, or magic must succeed on a {@dc 13} Strength ({@skill Athletics}) check or fall, taking damage as normal.",
+						"Handholds and footholds carved into each pillar lead down to the mushrooms. Characters can use the handholds, footholds, and shelf mushrooms to descend a pillar safely, or they can accomplish the same feat using climbing gear (no ability checks required in either case). {@spell Feather fall}, {@spell spider climb|MOD}, and similar spells also enable characters to reach the ground safely. Any character who tries to climb a pillar without using handholds, footholds, climbing gear, or magic must succeed on a {@dc 13} Strength ({@skill Athletics}) check or fall, taking damage as normal.",
 						{
 							"type": "entries",
 							"name": "Balloon Crash",
@@ -4386,7 +4386,7 @@
 												}
 											]
 										},
-										"A {@spell detect magic} spell reveals an aura of abjuration magic around the birdcage. While {@creature Sir Talavar|WBtW} is in it, he can't cast spells, but he can use his Euphoria Breath. The cage is locked and can't be destroyed, and its lock can't be picked. A {@spell knock} spell or similar magic opens it, however.",
+										"A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around the birdcage. While {@creature Sir Talavar|WBtW} is in it, he can't cast spells, but he can use his Euphoria Breath. The cage is locked and can't be destroyed, and its lock can't be picked. A {@spell knock|MOD} spell or similar magic opens it, however.",
 										{
 											"type": "inset",
 											"name": "The Calamitous Flight of Sir Talavar and Wigglewog",
@@ -6787,7 +6787,7 @@
 													"id": "18d",
 													"entries": [
 														"If the characters return his original heart to him, Octavian reciprocates by giving them his {@item pipes of haunting}.",
-														"While Octavian and his true heart are within 5 feet of one another, any spell that ends a curse can swap the goat's heart in Octavian's chest with his still-beating true heart. When Octavian regains his true heart, the goat's heart appears at his feet as a dead, desiccated lump of tissue. A {@spell detect magic} spell reveals an aura of abjuration magic around the goat's heart after it is removed from Octavian's body, and an {@spell identify} spell or similar magic reveals what it does. A creature that eats more than half of the goat's heart gains the benefit of a {@item potion of invulnerability}."
+														"While Octavian and his true heart are within 5 feet of one another, any spell that ends a curse can swap the goat's heart in Octavian's chest with his still-beating true heart. When Octavian regains his true heart, the goat's heart appears at his feet as a dead, desiccated lump of tissue. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around the goat's heart after it is removed from Octavian's body, and an {@spell identify|MOD} spell or similar magic reveals what it does. A creature that eats more than half of the goat's heart gains the benefit of a {@item potion of invulnerability}."
 													]
 												},
 												{
@@ -6829,7 +6829,7 @@
 													"page": 85,
 													"id": "192",
 													"entries": [
-														"The small wooden chest contains cookware, spices, old fish bones, and a mummified toad. A {@spell detect magic} spell reveals an aura of evocation magic around the toad, and an {@spell identify} spell or similar magic reveals what it does.",
+														"The small wooden chest contains cookware, spices, old fish bones, and a mummified toad. A {@spell detect magic|MOD} spell reveals an aura of evocation magic around the toad, and an {@spell identify|MOD} spell or similar magic reveals what it does.",
 														"If the mummified toad is tossed into a pot or kettle of water, it disappears and produces a {@spell darkness} spell that emanates from the container and lasts for 10 minutes."
 													]
 												}
@@ -6914,7 +6914,7 @@
 												"A bulbous, green-black cauldron with a thick lid sits above a bed of hot coals on six sturdy iron legs that protrude from its curved bottom like the extremities of a crab. A wooden ladle hangs from a lanyard looped around the lid's knob."
 											]
 										},
-										"Bavlorna's cauldron is 4 feet in diameter and 3 feet tall. The cauldron is hot to the touch, because it is being heated by the coals. The cauldron's lid is held shut by an {@spell arcane lock} spell, the password for which is \"spittlespew.\" If anyone tries to remove the lid without first speaking the password, the cauldron scuttles away; it has a walking speed of 30 feet and returns to its spot over the coals after 10 minutes.",
+										"Bavlorna's cauldron is 4 feet in diameter and 3 feet tall. The cauldron is hot to the touch, because it is being heated by the coals. The cauldron's lid is held shut by an {@spell arcane lock|MOD} spell, the password for which is \"spittlespew.\" If anyone tries to remove the lid without first speaking the password, the cauldron scuttles away; it has a walking speed of 30 feet and returns to its spot over the coals after 10 minutes.",
 										"If the cauldron scuttles away, a {@creature magmin} emerges from within the pile of hot coals. It introduces itself as the coal tender and asks the characters, in Ignan, \"You want in that cauldron?\" He offers to give them the password in exchange for some dry wood (he loves the sound that dry wood makes when it burns). If the characters give him a bundle of dry wood (which can be obtained from the darklings in {@adventure area D10|WBtW|3|D10. Trinket, Bauble, and Charm's}), the magmin shares the password. The magmin lingers until the cauldron returns, at which point the magmin dives under the coals and disappears.",
 										{
 											"type": "list",
@@ -6937,7 +6937,7 @@
 													"page": 86,
 													"id": "19d",
 													"entries": [
-														"Inside the cauldron is a bubbling, frothy, gray-black liquid that radiates an aura of transmutation magic under the scrutiny of a detect magic spell. Any creature that drinks a pint or more of the liquid is targeted by a {@spell polymorph} spell (save {@dc 14}) that lasts for 1 hour. The creature is transformed into either a {@creature giant frog} (75 percent chance) or a {@creature giant dragonfly|WBtW} (25 percent chance; see {@adventure appendix C|WBtW|8})."
+														"Inside the cauldron is a bubbling, frothy, gray-black liquid that radiates an aura of transmutation magic under the scrutiny of a detect magic spell. Any creature that drinks a pint or more of the liquid is targeted by a {@spell polymorph|MOD} spell (save {@dc 14}) that lasts for 1 hour. The creature is transformed into either a {@creature giant frog} (75 percent chance) or a {@creature giant dragonfly|WBtW} (25 percent chance; see {@adventure appendix C|WBtW|8})."
 													]
 												},
 												{
@@ -7755,7 +7755,7 @@
 													"page": 87,
 													"id": "1a9",
 													"entries": [
-														"A {@spell detect magic} spell reveals an aura of conjuration magic around the freestanding mirror, which acts as a portal. Touching the reflective surface of the mirror while speaking the command word, \"bandersnatch,\" causes the surface to become a swirling vortex of mist. A creature that steps into this vortex is instantly transported to the Hall of Illusions in the Witchlight Carnival (see {@area chapter 1|0a6|x}). In the Hall of Illusions, the portal resembles an oval doorway of swirling mist that remains active for 1 minute. While the portal is active, a creature in the Hall of Illusions can pass through it and reappear in front of the mirror or in the nearest unoccupied space. Once the portal closes, it can't be reopened except by touching the mirror's surface and speaking the password again.",
+														"A {@spell detect magic|MOD} spell reveals an aura of conjuration magic around the freestanding mirror, which acts as a portal. Touching the reflective surface of the mirror while speaking the command word, \"bandersnatch,\" causes the surface to become a swirling vortex of mist. A creature that steps into this vortex is instantly transported to the Hall of Illusions in the Witchlight Carnival (see {@area chapter 1|0a6|x}). In the Hall of Illusions, the portal resembles an oval doorway of swirling mist that remains active for 1 minute. While the portal is active, a creature in the Hall of Illusions can pass through it and reappear in front of the mirror or in the nearest unoccupied space. Once the portal closes, it can't be reopened except by touching the mirror's surface and speaking the password again.",
 														"Breaking the mirror renders it nonmagical and closes the portal instantly. The mirror is a Medium object with AC 13, 4 hit points, and immunity to poison and psychic damage."
 													]
 												},
@@ -7929,8 +7929,8 @@
 													"page": 90,
 													"id": "1bb",
 													"entries": [
-														"A {@spell detect magic} spell reveals an aura of transmutation magic around this mirror. The mirror's frame is stuck to the wall with {@item sovereign glue}, and the mirror can't be removed without destroying it. The mirror alters the reflection of any creature that gazes into it, rendering the reflection bereft of expression or emotion, except if a creature smiles into the mirror. In that case, the creature's reflection also smiles, and a secret door in the wall holding the mirror swings inward, revealing a hidden passage ({@area area B9|1bd|x}).",
-														"Any character who examines the wall behind the mirror and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check sees the edges of the secret door, which can also be forced open with a {@spell knock} spell or similar magic. Bavlorna can open the secret door without having to smile or use magic."
+														"A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around this mirror. The mirror's frame is stuck to the wall with {@item sovereign glue}, and the mirror can't be removed without destroying it. The mirror alters the reflection of any creature that gazes into it, rendering the reflection bereft of expression or emotion, except if a creature smiles into the mirror. In that case, the creature's reflection also smiles, and a secret door in the wall holding the mirror swings inward, revealing a hidden passage ({@area area B9|1bd|x}).",
+														"Any character who examines the wall behind the mirror and succeeds on a {@dc 10} Wisdom ({@skill Perception}) check sees the edges of the secret door, which can also be forced open with a {@spell knock|MOD} spell or similar magic. Bavlorna can open the secret door without having to smile or use magic."
 													]
 												}
 											]
@@ -7958,7 +7958,7 @@
 														"A moldy scent hangs in the air in this dark, L-shaped hallway."
 													]
 												},
-												"The secret door leading to area B7 is easily spotted from this side but requires a {@spell knock} spell or similar magic to open. Only Bavlorna can open the secret door without using magic.",
+												"The secret door leading to area B7 is easily spotted from this side but requires a {@spell knock|MOD} spell or similar magic to open. Only Bavlorna can open the secret door without using magic.",
 												{
 													"type": "entries",
 													"name": "Shrinking Effect",
@@ -8292,14 +8292,14 @@
 													"page": 95,
 													"id": "1de",
 													"entries": [
-														"The padlocked chest has clawed iron feet and the initials B.B. crudely carved into its lid. It takes 1 minute and a successful {@dc 15} Dexterity check using thieves' tools to pick the padlock. On a check that fails by 5 or more, or if the lock is smashed off, the chest transforms into a Small animated object and attacks whoever tried to open it (see the {@spell animate objects} spell for its statistics).",
+														"The padlocked chest has clawed iron feet and the initials B.B. crudely carved into its lid. It takes 1 minute and a successful {@dc 15} Dexterity check using thieves' tools to pick the padlock. On a check that fails by 5 or more, or if the lock is smashed off, the chest transforms into a Small animated object and attacks whoever tried to open it (see the {@spell animate objects|MOD} spell for its statistics).",
 														"The chest contains the following items:",
 														{
 															"type": "list",
 															"items": [
 																"A 12-inch-tall marionette that Bavlorna stole from her sister, Endelyn. It has faces on opposite sides of its head. One face is a moon, and the other is a sun. As an art object, the marionette is worth 25 gp.",
 																"An unpunched ticket from the Witchlight Carnival. The ticket is signed by Isolde, the carnival's original owner.",
-																"Three {@item Spell Scroll||spell scrolls} of {@spell identify} tied together with a lute string."
+																"Three {@item Spell Scroll||spell scrolls} of {@spell identify|MOD} tied together with a lute string."
 															]
 														}
 													]
@@ -8533,7 +8533,7 @@
 							"id": "1ed",
 							"entries": [
 								"When Zybilna ruled Prismeer, the forests of Thither were home to a host of fairy rings that functioned as fey crossings to different worlds in the Material Plane. Granny Nightshade has corrupted as many of the rings as she could find, making them dangerous to visitors.",
-								"Fairy rings are depicted on the map of Thither. Each ring is a 20-foot-diameter circle of colorful, 6-inch-tall toadstools located in a small clearing protected by the thick forest canopy. It radiates an aura of conjuration magic when scrutinized with a {@spell detect magic} spell.",
+								"Fairy rings are depicted on the map of Thither. Each ring is a 20-foot-diameter circle of colorful, 6-inch-tall toadstools located in a small clearing protected by the thick forest canopy. It radiates an aura of conjuration magic when scrutinized with a {@spell detect magic|MOD} spell.",
 								"To determine whether a fairy ring is uncorrupted or corrupted, roll a {@dice d8}. On a roll of 3 or higher, the fairy ring is uncorrupted; otherwise, it is corrupted.",
 								{
 									"type": "image",
@@ -8551,7 +8551,7 @@
 									"page": 100,
 									"id": "1ee",
 									"entries": [
-										"Roll a {@dice d8} when the characters come across an uncorrupted fairy ring. On a roll of 1 or 2, there are no creatures in the ring's vicinity. On a roll of 3 or higher, the ring has a {@creature swarm of campestris|WBtW} (see {@adventure appendix C|WBtW|8}) singing and dancing inside it. Using body language, these cute, mushroom-like creatures urge the characters to join in their reverie. Any character who does so can make a {@dc 12} Charisma ({@skill Performance}) check, gaining the benefit of a {@spell true seeing} spell that lasts for 24 hours on a successful check (no effect on a failure). The campestris aren't clever enough to answer complex questions about Thither or offer reliable directions, and they speak by mimicking words they can hear.",
+										"Roll a {@dice d8} when the characters come across an uncorrupted fairy ring. On a roll of 1 or 2, there are no creatures in the ring's vicinity. On a roll of 3 or higher, the ring has a {@creature swarm of campestris|WBtW} (see {@adventure appendix C|WBtW|8}) singing and dancing inside it. Using body language, these cute, mushroom-like creatures urge the characters to join in their reverie. Any character who does so can make a {@dc 12} Charisma ({@skill Performance}) check, gaining the benefit of a {@spell true seeing|MOD} spell that lasts for 24 hours on a successful check (no effect on a failure). The campestris aren't clever enough to answer complex questions about Thither or offer reliable directions, and they speak by mimicking words they can hear.",
 										"The campestris' love for singing is obvious. Any character who tries to teach them a new song can make a {@dc 13} Charisma ({@skill Performance}) check. On a successful check, the campestris adopt the song into their routine and bestow a {@reward charm of heroism} (see \"{@book Supernatural Gifts|DMG|7|Supernatural Gifts}\" in the {@book Dungeon Master's Guide|DMG}) on the character responsible. The campestris in any given fairy ring can bestow this charm once only. Check the {@adventure Story Tracker|WBtW|11}: any character who received singing lessons from Palasha the mermaid in {@area chapter 1|0bd|x} has advantage on this check.",
 										{
 											"type": "entries",
@@ -8572,7 +8572,7 @@
 									"page": 101,
 									"id": "1f0",
 									"entries": [
-										"A corrupted fairy ring has no campestris singing and dancing inside it. Instead, Granny Nightshade has cast {@spell awaken} spells on the {@dice 3d8 + 60} toadstools that form the ring, giving each of them the ability to speak Common. These awakened toadstools are mocking and rude toward visitors not accompanied by Granny Nightshade, and they move away from one another, breaking the ring, whenever someone other than the hag tries to use it as a fey crossing, rendering it unusable. Each awakened toadstool has AC 7, 1 hit point, no effective attacks, an Intelligence score of 10, and other ability scores of 1. Killing more than half of a ring's toadstools renders the ring unusable."
+										"A corrupted fairy ring has no campestris singing and dancing inside it. Instead, Granny Nightshade has cast {@spell awaken|MOD} spells on the {@dice 3d8 + 60} toadstools that form the ring, giving each of them the ability to speak Common. These awakened toadstools are mocking and rude toward visitors not accompanied by Granny Nightshade, and they move away from one another, breaking the ring, whenever someone other than the hag tries to use it as a fey crossing, rendering it unusable. Each awakened toadstool has AC 7, 1 hit point, no effective attacks, an Intelligence score of 10, and other ability scores of 1. Killing more than half of a ring's toadstools renders the ring unusable."
 									]
 								}
 							]
@@ -8778,7 +8778,7 @@
 										"The dryad, Meadowleaf, was bound to an enchanted tree that Granny Nightshade felled and used to make wooden toys. Believing the characters to be mercenaries hired by Granny Nightshade to capture Will of the Feywild and the Getaway Gang, the dryad points an accusing finger toward them and orders the awakened shrubs, \"Show these villains the true meaning of revenge!\"",
 										"A character can use an action to make a {@dc 13} Charisma ({@skill Persuasion}) check in the hope of ending hostilities. On a successful check, the character convinces Meadowleaf (and, by extension, the shrubs) not to attack on their next turn, giving the characters a brief time in which to counter any false notions the dryad might have about the party's intentions and allegiances. If the characters make a sound argument in their defense, or if four or more shrubs are killed in the ensuing battle, Meadowleaf calls off the attack.",
 										"The dryad is too bitter and angry to apologize for any errors in judgment on her part. Reminding her of the rule of hospitality (see \"{@area Rules of Conduct|105|x}\" in {@adventure chapter 2|WBtW|2}) is enough to convince her that she should be nicer to travelers passing through the forest, which is the closest thing she has to a home now that her beloved tree is gone.",
-										"Deprived of her tree, Meadowleaf is doomed to sink ever deeper into despair. If her encounter with the characters ends peacefully, she urges them to restore Zybilna to power so that other dryads won't suffer a similar fate. She also gives the characters three sycamore seeds. A creature that eats one of these seeds gains the benefit of a {@spell pass without trace} spell, which lasts for 1 hour."
+										"Deprived of her tree, Meadowleaf is doomed to sink ever deeper into despair. If her encounter with the characters ends peacefully, she urges them to restore Zybilna to power so that other dryads won't suffer a similar fate. She also gives the characters three sycamore seeds. A creature that eats one of these seeds gains the benefit of a {@spell pass without trace|MOD} spell, which lasts for 1 hour."
 									]
 								},
 								{
@@ -8796,7 +8796,7 @@
 												"Eight tiny houses made of woven twigs are nestled among the boughs of the tree. Squirrels dart nervously around these wee domiciles."
 											]
 										},
-										"The tree is dying due to the presence of the evil hag: it has simply given up the will to live. The tree is home to twenty-four {@creature Pixie||pixies}, all of which are {@condition invisible} when the characters first arrive. The pixies share their twig houses with three families of squirrels. Less than an hour ago, three {@creature Redcap|VGM|redcaps} emerged from the woods and started throwing rocks at the pixie houses, trying to destroy them out of spite. The pixies retaliated by polymorphing the redcaps into {@creature Goat||goats}. When the {@spell polymorph} spells wear off in about 10 minutes, the pixies plan to polymorph the redcaps again unless they leave immediately. The pixies are unaccustomed to dealing with redcaps and don't know what else to do.",
+										"The tree is dying due to the presence of the evil hag: it has simply given up the will to live. The tree is home to twenty-four {@creature Pixie||pixies}, all of which are {@condition invisible} when the characters first arrive. The pixies share their twig houses with three families of squirrels. Less than an hour ago, three {@creature Redcap|VGM|redcaps} emerged from the woods and started throwing rocks at the pixie houses, trying to destroy them out of spite. The pixies retaliated by polymorphing the redcaps into {@creature Goat||goats}. When the {@spell polymorph|MOD} spells wear off in about 10 minutes, the pixies plan to polymorph the redcaps again unless they leave immediately. The pixies are unaccustomed to dealing with redcaps and don't know what else to do.",
 										"If the characters approach the tree and do not appear threatening, three pixies named Amaryllis, Calluna, and Zinnia become visible and warn the characters not to slay the goats, lest they transform back into redcaps. The pixies are nonviolent and would appreciate the characters' help. One thing the characters can do is gather up the redcaps' sickles (which they dropped when they started throwing rocks at the tree). The seizure of these weapons causes the goats to attack.",
 										"If they are deprived of their weapons and returned to their normal forms, the redcaps stomp their iron boots and demand that their sickles be returned to them. If the characters refuse to do so, the redcaps scream in fury and swear profusely before stomping away. Without their sickles, these redcaps are all bluster. If their weapons are returned to them, the redcaps attack the characters, hoping to soak their hats in the characters' blood. If the characters seem unable to deal with the redcaps on their own, the pixies use their magic to assist.",
 										"Once the redcaps are no longer a threat, the pixies share the following information with the characters:",
@@ -8932,7 +8932,7 @@
 										"Inside the cave, a wizened old man wearing a blindfold sits at a spinning wheel, surrounded by piles of gold. As he spins, he reaches down and grasps handfuls of coins, which transform at his touch into gleaming gold fibers."
 									]
 								},
-								"Nib is an unarmed human {@creature commoner} (neutral) from a city called Waterdeep on a world called Toril. He is {@condition blinded}, but only while wearing his blindfold. His cave contains a total of 27,213 gp, heaped in piles on the floor\u2014what's left of Nib's acquired wealth. The gold radiates an aura of conjuration magic if inspected with a {@spell detect magic} spell. {@adventure Appendix D|WBtW|9} has additional roleplaying notes for Nib.",
+								"Nib is an unarmed human {@creature commoner} (neutral) from a city called Waterdeep on a world called Toril. He is {@condition blinded}, but only while wearing his blindfold. His cave contains a total of 27,213 gp, heaped in piles on the floor\u2014what's left of Nib's acquired wealth. The gold radiates an aura of conjuration magic if inspected with a {@spell detect magic|MOD} spell. {@adventure Appendix D|WBtW|9} has additional roleplaying notes for Nib.",
 								"If the characters inquire about Nib's predicament, he recounts his sorry tale:",
 								{
 									"type": "insetReadaloud",
@@ -9004,7 +9004,7 @@
 											]
 										},
 										"Nib wears his blindfold to avoid inadvertently glancing over his shoulder or catching glimpses of the apparitions reflected in his piles of gold.",
-										"Nib warns the characters not to take any of his gold, lest they be cursed like him. Any character who steals gold from Nib's cave is haunted by {@dice 1d4} apparitions similar to those that haunt Nib. As a consequence of these hauntings, the character gains 1 level of {@condition exhaustion} after finishing a long rest. Levels of {@condition exhaustion} gained from this effect cannot be removed until the character ends the haunting by returning the gold. A {@spell wish} spell ends the hauntings and automatically returns the stolen gold to the cave. A {@spell remove curse} or {@spell greater restoration} spell cast on the culprit suppresses the effect for 24 hours.",
+										"Nib warns the characters not to take any of his gold, lest they be cursed like him. Any character who steals gold from Nib's cave is haunted by {@dice 1d4} apparitions similar to those that haunt Nib. As a consequence of these hauntings, the character gains 1 level of {@condition exhaustion} after finishing a long rest. Levels of {@condition exhaustion} gained from this effect cannot be removed until the character ends the haunting by returning the gold. A {@spell wish|MOD} spell ends the hauntings and automatically returns the stolen gold to the cave. A {@spell remove curse} or {@spell greater restoration|MOD} spell cast on the culprit suppresses the effect for 24 hours.",
 										"Nib has been to Loomlurch, and has visited the goblin candy market ({@area area L2|232|x}), Granny Nightshade's parlor ({@area area L3|237|x}), and the workshop ({@area area L4|23e|x}). If the characters ask Nib for more information about Granny Nightshade and Loomlurch, he imparts the following details:",
 										{
 											"type": "list",
@@ -9299,7 +9299,7 @@
 										"Characters who have a passive Wisdom ({@skill Perception}) score of 17 or higher are not {@status surprised} by {@creature Zarak|WBtW}. All other creatures in the area, including Lamorna, are {@status surprised}.",
 										"On Lamorna's first turn after the surprise round, she teleports away, denying {@creature Zarak|WBtW} his prize and leaving him to face the characters alone. At this point, {@creature Zarak|WBtW} is disgusted with himself for not felling the unicorn immediately (\"I didn't know unicorns could do that,\" he mutters as Lamorna teleports away), but he's smart enough not to antagonize the characters any more than he already has. If the characters aren't spoiling for a fight, {@creature Zarak|WBtW} is satisfied to stand down and retreat back into the forest.",
 										"{@creature Zarak|WBtW} is willing to give up his hunt in exchange for gold or if the characters seem likely to kill him. Characters who tell {@creature Zarak|WBtW} about the riches in Nib's cave (see \"{@area Nib's Cave|206|x}\" earlier in the chapter) pique his greed; if he is led there, he takes all the gold he can carry and falls prey to Nib's curse.",
-										"The characters can try to capture {@creature Zarak|WBtW}, but he'd rather die than surrender his weapons and his freedom. He's not much use as a hostage, since no other member of the League of Malevolence cares what happens to him, and he refuses to divulge the secret ways to and from the Palace of Heart's Desire. But if a {@spell charm person} spell or similar magic is used to make him friendly toward one or more of the characters, he can be coaxed into sharing the following information with them:",
+										"The characters can try to capture {@creature Zarak|WBtW}, but he'd rather die than surrender his weapons and his freedom. He's not much use as a hostage, since no other member of the League of Malevolence cares what happens to him, and he refuses to divulge the secret ways to and from the Palace of Heart's Desire. But if a {@spell charm person|MOD} spell or similar magic is used to make him friendly toward one or more of the characters, he can be coaxed into sharing the following information with them:",
 										{
 											"type": "list",
 											"items": [
@@ -9506,7 +9506,7 @@
 											"height": 1055,
 											"credit": "Andrew Mar"
 										},
-										"This {@creature green dragon wyrmling} likes to hide in painted wooden boxes, of which there are three: one each in areas {@area L3|237|x}, {@area L6|24f|x}, and {@area L7|253|x}. Each box is 3 feet on a side and has a hinged lid. A {@spell detect magic} spell reveals an aura of conjuration magic around a box. A crank protruding from one side of the box attaches to a tiny metal music box mounted to the wooden box's inside wall. Winding the crank causes the music box to play a 10-second tune reminiscent of a child's lullaby. As the final note sounds, roll a {@dice d8}. If the roll is 3 or lower and Cradlefall has not yet been defeated, the wyrmling bursts out like a jack-in-the-box, attacking creatures he considers his enemies. If the wyrmling has been dealt with, the lid springs open, but the box is empty.",
+										"This {@creature green dragon wyrmling} likes to hide in painted wooden boxes, of which there are three: one each in areas {@area L3|237|x}, {@area L6|24f|x}, and {@area L7|253|x}. Each box is 3 feet on a side and has a hinged lid. A {@spell detect magic|MOD} spell reveals an aura of conjuration magic around a box. A crank protruding from one side of the box attaches to a tiny metal music box mounted to the wooden box's inside wall. Winding the crank causes the music box to play a 10-second tune reminiscent of a child's lullaby. As the final note sounds, roll a {@dice d8}. If the roll is 3 or lower and Cradlefall has not yet been defeated, the wyrmling bursts out like a jack-in-the-box, attacking creatures he considers his enemies. If the wyrmling has been dealt with, the lid springs open, but the box is empty.",
 										"While curled up in a box with the lid closed, Cradlefall can use an action to teleport himself and anything he is holding to another closed box in Loomlurch. When he is not hiding in a box, Cradlefall curls up in front of the oven in Granny Nightshade's kitchen ({@area area L13|271|x}). {@adventure Appendix D|WBtW|9} has additional roleplaying notes for Cradlefall."
 									]
 								},
@@ -11701,7 +11701,7 @@
 																],
 																[
 																	"8",
-																	"You are targeted by a {@spell polymorph} spell and automatically fail the saving throw against it. The new form is a butterfly (use the {@creature bat} stat block, but omit its {@sense darkvision}, Echolocation trait, and Bite attack)."
+																	"You are targeted by a {@spell polymorph|MOD} spell and automatically fail the saving throw against it. The new form is a butterfly (use the {@creature bat} stat block, but omit its {@sense darkvision}, Echolocation trait, and Bite attack)."
 																]
 															]
 														}
@@ -11928,7 +11928,7 @@
 																{
 																	"type": "item",
 																	"name": "Eldercap",
-																	"entry": "Eating one of these white and gray mushrooms causes the eater to look much older for 1 hour. This magical effect is an illusion that can be ended with a {@spell dispel magic} spell."
+																	"entry": "Eating one of these white and gray mushrooms causes the eater to look much older for 1 hour. This magical effect is an illusion that can be ended with a {@spell dispel magic|MOD} spell."
 																},
 																{
 																	"type": "item",
@@ -11976,7 +11976,7 @@
 													"id": "24d",
 													"entries": [
 														"Several large pumpkins grow in one spot amid thick, leafy vines. A wooden staircase on the edge of the pumpkin patch ascends to a 20-foot-high wooden balcony outside {@area area L8|258|x}.",
-														"If a creature other than Granny Nightshade or a Small Humanoid (such as a human child or a halfling) enters the pumpkin patch, three fat pumpkins burst open, and a {@creature giant poisonous snake} slithers out of each of them. Granny Nightshade has cast an {@spell awaken} spell on each of these snakes, giving it an Intelligence score of 10 and the ability to speak Common. Their names are Essaveth, Jahassi, and Sinius. They act as watchdogs, but they won't climb stairs. If one of these snakes is wounded, it slithers into the pumpkin patch on its next turn, gaining {@quickref Cover||3||total cover}. On subsequent turns, it tries to hide and has advantage on Dexterity ({@skill Stealth}) checks as long as the pumpkin patch provides cover."
+														"If a creature other than Granny Nightshade or a Small Humanoid (such as a human child or a halfling) enters the pumpkin patch, three fat pumpkins burst open, and a {@creature giant poisonous snake} slithers out of each of them. Granny Nightshade has cast an {@spell awaken|MOD} spell on each of these snakes, giving it an Intelligence score of 10 and the ability to speak Common. Their names are Essaveth, Jahassi, and Sinius. They act as watchdogs, but they won't climb stairs. If one of these snakes is wounded, it slithers into the pumpkin patch on its next turn, gaining {@quickref Cover||3||total cover}. On subsequent turns, it tries to hide and has advantage on Dexterity ({@skill Stealth}) checks as long as the pumpkin patch provides cover."
 													]
 												},
 												{
@@ -11985,7 +11985,7 @@
 													"page": 121,
 													"id": "24e",
 													"entries": [
-														"Five scarecrows are staked in a line near the pumpkin patch, and a {@spell detect magic} spell reveals an aura of abjuration magic around each one. If an intruder moves within 50 feet of any of them, all five scarecrows scream loudly enough to alert everyone inside Loomlurch. Each scarecrow is a Medium object with AC 11, 5 hit points, vulnerability to fire damage, and immunity to poison and psychic damage."
+														"Five scarecrows are staked in a line near the pumpkin patch, and a {@spell detect magic|MOD} spell reveals an aura of abjuration magic around each one. If an intruder moves within 50 feet of any of them, all five scarecrows scream loudly enough to alert everyone inside Loomlurch. Each scarecrow is a Medium object with AC 11, 5 hit points, vulnerability to fire damage, and immunity to poison and psychic damage."
 													]
 												}
 											]
@@ -12025,7 +12025,7 @@
 											"items": [
 												"He can use his Healing Touch action to treat a character's wounds and remove any poisons or diseases afflicting that character.",
 												"Once a day, he can teleport himself and up to three willing party members to any location in Thither up to 1 mile away.",
-												"He can cast {@spell pass without trace} on himself and the entire party at will. This spell requires Elidon's concentration and lasts for up to 1 hour."
+												"He can cast {@spell pass without trace|MOD} on himself and the entire party at will. This spell requires Elidon's concentration and lasts for up to 1 hour."
 											]
 										},
 										{
@@ -12494,7 +12494,7 @@
 										"{@i Tales from the Gloaming Court} is a set of eleven hefty, green-covered, illustrated books filled with stories and illustrations of Feywild intrigue that shed light on the Seelie and Unseelie courts. (Volumes 3 and 8 are missing from Skabatha's collection and can be found in {@adventure chapter 4|WBtW|4}.)",
 										"{@i Three Rules to Rule By} is a thin, dog-eared book that describes the rules of hospitality, ownership, and reciprocity in detail (see \"{@area Rules of Conduct|105|x}\" in {@adventure chapter 2|WBtW|2}).",
 										"{@i Twilight Tides} is a fat, wrinkled book about navigating the oceans of the Feywild.",
-										"After two books were stolen from her collection (volumes 3 and 8 of {@i Tales from the Gloaming Court}), Skabatha placed wards on every one of the remaining books. Any book that is removed from her study turns to ashes instantly. A {@spell detect magic} spell reveals an aura of abjuration magic around each book.",
+										"After two books were stolen from her collection (volumes 3 and 8 of {@i Tales from the Gloaming Court}), Skabatha placed wards on every one of the remaining books. Any book that is removed from her study turns to ashes instantly. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around each book.",
 										"Shelved among the books are hundreds of scrolls that bear no magical wards; they describe encounters with individuals who struck bargains with Skabatha, and the horrible curses she put on each of them for failing to uphold their end.",
 										{
 											"type": "entries",
@@ -12525,7 +12525,7 @@
 																"{@i Granny Nightshade}"
 															]
 														},
-														"Any character who can rightfully claim this reward is better off not doing so, for it comes in the form of a potion that, if drunk, gives the imbiber a Strength score of 4 (the strength of a normal {@creature octopus}). The effect lasts until the creature receives the benefit of a {@spell remove curse} spell, a {@spell greater restoration} spell, or similar magic."
+														"Any character who can rightfully claim this reward is better off not doing so, for it comes in the form of a potion that, if drunk, gives the imbiber a Strength score of 4 (the strength of a normal {@creature octopus}). The effect lasts until the creature receives the benefit of a {@spell remove curse} spell, a {@spell greater restoration|MOD} spell, or similar magic."
 													]
 												},
 												{
@@ -12584,7 +12584,7 @@
 										},
 										"If {@creature Skabatha Nightshade|WBtW} (see {@area appendix B|462|x}) is here, she is asleep inside the dollhouse in her miniaturized form. While Granny Nightshade is sleeping, a character must succeed on a {@dc 12} Dexterity ({@skill Stealth}) check to sneak up on her without waking her. Talking near the dollhouse also awakens her.",
 										"The dollhouse is fully enclosed, rather than being open at the back as a normal dollhouse would be. A Tiny creature can enter the dollhouse through its front door or one of its windows and explore its interior, which has a gloomy foyer, parlor, kitchen, and dining room on the ground floor; two bedrooms, a sewing room, and a nonfunctional bath on the second floor; and a spooky, spacious attic. If you used the \"Lost Things\" adventure hook and Granny Nightshade stole from the characters, any items that their lost things were transformed into are kept inside the dollhouse's attic, along with the items listed in the \"Treasure\" section below.",
-										"Characters who inspect the outside of the dollhouse closely can see that the roof is hinged, like the lid of a toy box. It is held shut by an {@spell arcane lock} spell that only Granny Nightshade can bypass without using magic. No amount of brute force will open the sealed roof, but a {@spell knock} spell or similar magic opens it, granting access to the attic and its contents. Granny Nightshade also set a password (\"rumpleclump\") that, when spoken within 5 feet of the dollhouse, suppresses the {@spell arcane lock} spell for 1 minute. Cradlefall and Pincushion know the password but won't divulge it unless their very existence is threatened. Mishka (see {@area area L13|271|x}) also knows the password and shares it with any characters who are willing to help her.",
+										"Characters who inspect the outside of the dollhouse closely can see that the roof is hinged, like the lid of a toy box. It is held shut by an {@spell arcane lock|MOD} spell that only Granny Nightshade can bypass without using magic. No amount of brute force will open the sealed roof, but a {@spell knock|MOD} spell or similar magic opens it, granting access to the attic and its contents. Granny Nightshade also set a password (\"rumpleclump\") that, when spoken within 5 feet of the dollhouse, suppresses the {@spell arcane lock|MOD} spell for 1 minute. Cradlefall and Pincushion know the password but won't divulge it unless their very existence is threatened. Mishka (see {@area area L13|271|x}) also knows the password and shares it with any characters who are willing to help her.",
 										"Creatures inside the dollhouse can't be affected by spells or attacks that originate outside the dollhouse, and the dollhouse is enchanted to be immune to all damage. If it is knocked over, each creature inside the dollhouse must succeed on a {@dc 15} Dexterity saving throw or take {@dice 1d6} bludgeoning damage from colliding with walls, furniture, and junk.",
 										{
 											"type": "entries",
@@ -13013,7 +13013,7 @@
 									"page": 136,
 									"id": "2a0",
 									"entries": [
-										"The characters come across a throne hewn from a boulder and etched with astronomical symbols. A {@spell detect magic} spell reveals an aura of divination magic around the throne. An inscription in Elvish engraved around the seat of the throne reads:",
+										"The characters come across a throne hewn from a boulder and etched with astronomical symbols. A {@spell detect magic|MOD} spell reveals an aura of divination magic around the throne. An inscription in Elvish engraved around the seat of the throne reads:",
 										{
 											"type": "inset",
 											"id": "2a1",
@@ -13034,7 +13034,7 @@
 									"page": 136,
 									"id": "2a2",
 									"entries": [
-										"The characters come upon three {@creature Giant Goat||giant goats}, each of which has received the benefit of an {@spell awaken} spell, raising its Intelligence score to 10 and granting it the ability to speak Elvish. These goats have silvery-gray fur, wizened faces, and golden, hourglass-shaped pupils that observe the characters closely.",
+										"The characters come upon three {@creature Giant Goat||giant goats}, each of which has received the benefit of an {@spell awaken|MOD} spell, raising its Intelligence score to 10 and granting it the ability to speak Elvish. These goats have silvery-gray fur, wizened faces, and golden, hourglass-shaped pupils that observe the characters closely.",
 										"The goats have the ability to hear prophecies and secrets whispered on the wind. Upon seeing the characters, the goats bleat the following:",
 										{
 											"type": "list",
@@ -13132,7 +13132,7 @@
 												"\"My arms are so very sore, I don't want to fly this kite anymore! But if I let go of this string, Creeping Lyn says I'll become an old thing! The curse comes from those five blue bows, but they won't come off while the wind blows.\""
 											]
 										},
-										"The kite, which was created and brought to life by Endelyn, is a Small animated object (see the {@spell animate objects} spell for its statistics). The bows can't be removed from the string while the kite is in the air, and the string can't be cut. The kite, its string, and the bows turn to ashes if the kite is reduced to 0 hit points.",
+										"The kite, which was created and brought to life by Endelyn, is a Small animated object (see the {@spell animate objects|MOD} spell for its statistics). The bows can't be removed from the string while the kite is in the air, and the string can't be cut. The kite, its string, and the bows turn to ashes if the kite is reduced to 0 hit points.",
 										"The safest way to free Feenia from the kite without aging her is to untie the bows, which can be accomplished only while the kite is on the ground (see \"The Kite Falls\" below). Once the kite falls to the ground, it takes an action to untie each bow. Another way to free Feenia is to reduce the kite to 0 hit points with a single attack or effect before it can react (see \"The Kite Reacts\" below).",
 										{
 											"type": "entries",
@@ -13537,7 +13537,7 @@
 									"id": "2c5",
 									"entries": [
 										"The mine is a twisting labyrinth of 8-foot-high, 3-foot-wide tunnels that corkscrew into the ground. The brigganocks made these tunnels big enough to accommodate ponies (which they use as beasts of burden) and their good friend {@creature Molliver|WBtW}, whom the characters will encounter if they head deeper into the mine (see \"{@creature Molliver|WBtW}\" below).",
-										"The characters encounter no brigganocks in the upper reaches of the mine, but the sound of activity persists. After 10 minutes of navigating the mine, each character must succeed on a {@dc 19} Constitution saving throw or fall asleep for 1 hour, lulled into a magical slumber by the rhythmic racket of the miners. On a successful save, a creature is immune to this effect permanently. Elves and other creatures that can't be put to sleep by magic are also immune to the effect. Creatures that are put to sleep in this way can't be awakened early by any means short of a {@spell wish} spell.",
+										"The characters encounter no brigganocks in the upper reaches of the mine, but the sound of activity persists. After 10 minutes of navigating the mine, each character must succeed on a {@dc 19} Constitution saving throw or fall asleep for 1 hour, lulled into a magical slumber by the rhythmic racket of the miners. On a successful save, a creature is immune to this effect permanently. Elves and other creatures that can't be put to sleep by magic are also immune to the effect. Creatures that are put to sleep in this way can't be awakened early by any means short of a {@spell wish|MOD} spell.",
 										"Eight {@creature Brigganock|WBtW|brigganocks} (see {@adventure appendix C|WBtW|8}) arrive 5 minutes later, each one pushing a tiny wheelbarrow that contains ropes and pitons. If they encounter party members who are still awake, the brigganocks look surprised, turn their wheelbarrows around, and retreat whence they came, passing {@creature Molliver|WBtW} as they return to the mine's depths (see \"{@creature Molliver|WBtW}\" below). Otherwise, if there's no one around to stop them, they use their Time Lapse action to rapidly pin sleeping party members to the floor using their hammers, pitons, and ropes.",
 										"Creatures pinned to the floor are {@condition restrained}, {@condition prone}, and unable to stand up until they free themselves or are released by someone else. A creature can use an action to try to snap the ropes that bind it or to wriggle free of them, doing so with a successful {@dc 16} Strength ({@skill Athletics}) check or {@dc 16} Dexterity ({@skill Acrobatics}) check. If a creature has a knife or other sharp tool that it can reach while pinned to the floor, it can use an action to try to saw through its ropes, doing so with a successful {@dc 16} Dexterity ({@skill Sleight of Hand}) check. A creature that gets free can use an action to release a creature that is still pinned (no ability check required).",
 										{
@@ -13654,7 +13654,7 @@
 									"page": 148,
 									"id": "2cf",
 									"entries": [
-										"A permanent illusion of a rock wall conceals an 8-foot-high, 3-foot-wide tunnel in the back wall of Obud's grotto. This secret tunnel leads to a storage room ({@area area M12|31c|x}) beneath Motherhorn's stage. The illusory wall has no substance, which means that creatures and objects can pass right through it. A successful casting of {@spell dispel magic} ({@dc 19}) causes the illusory wall to disappear.",
+										"A permanent illusion of a rock wall conceals an 8-foot-high, 3-foot-wide tunnel in the back wall of Obud's grotto. This secret tunnel leads to a storage room ({@area area M12|31c|x}) beneath Motherhorn's stage. The illusory wall has no substance, which means that creatures and objects can pass right through it. A successful casting of {@spell dispel magic|MOD} ({@dc 19}) causes the illusory wall to disappear.",
 										"Obud informs the characters that Creeping Lyn is unaware of this tunnel's existence (\"Let's keep it that way, aye?\" he adds). The characters can return to the grotto through the tunnel whenever they want, provided they are on good terms with the brigganocks. If the characters use the tunnel without Obud's consent, brigganock miners spend the next 8 hours collapsing the tunnel on itself, preventing the characters from returning to the mine by that route."
 									]
 								},
@@ -16464,7 +16464,7 @@
 													"entries": [
 														"The stage is hewn from solid rock, with patches of moss or lichen growing here and there. It's a 10,000-foot drop from the top of the outer walls that surround the stage to the base of the mountain.",
 														"Two wooden cranes that extend from the rear of the stage are used to hoist large props and backdrops from the workshop ({@area area M11|315|x}) to the stage. One unarmed goblin (neutral noncombatant) operates each crane. These crane operators, named Specklenose and Zolt, are also Feenia's parents (see the \"{@area Evil Kite|2a6|x}\" random encounter). After Feenia was caught stealing props, her parents were forced to surrender their shadows to Endelyn as punishment for being \"bad parents.\" Ever since then, they have been shunned by their peers (see the \"{@area Shadowless|29d|x}\" sidebar earlier in the chapter). The characters might have encountered the goblins' detached shadows in the \"{@area Goblin Shadows|2ac|x}\" random encounter; if those shadows were destroyed, Specklenose and Zolt have their normal shadows back and are no longer being shunned.",
-														"The lighting rig built over the stage is an intricate wooden device operated by four unarmed goblins (neutral noncombatants) in theater masks. Mounted to the rig are a dozen shuttered cylinders, each one with a {@spell continual flame} spell cast inside it. The flames come in different colors, but they give off no heat. The goblins can swivel these cylinders to focus the lights on different parts of the stage, and they use the shutters on the cylinders to adjust the lights' brightness.",
+														"The lighting rig built over the stage is an intricate wooden device operated by four unarmed goblins (neutral noncombatants) in theater masks. Mounted to the rig are a dozen shuttered cylinders, each one with a {@spell continual flame|MOD} spell cast inside it. The flames come in different colors, but they give off no heat. The goblins can swivel these cylinders to focus the lights on different parts of the stage, and they use the shutters on the cylinders to adjust the lights' brightness.",
 														"The cranes and the lighting rig were constructed by brigganocks and are manipulated by iron ropes made of korred hair. Any character who knows the korreds' special jig (see \"{@area Korred Dance|2b7|x}\" earlier in the chapter) can command the hair to operate these contraptions; otherwise, a device can be manually operated by a character who makes a successful {@dc 15} Intelligence ({@skill Arcana}) check."
 													]
 												}
@@ -16772,7 +16772,7 @@
 												"A tall, thin, cloaked figure stands in the shadows. A rictus grin forms beneath the cowl as the figure pulls a lever that juts from a wall. An instant later, golden lightning leaps between the spheres, catching the shackled goblin in its path. Before you can react, the goblin transforms into a wooden mask that falls to the floor. \"Binky!\" shrieks the caged goblin."
 											]
 										},
-										"Endelyn uses the lightning-powered arcane device in this room to punish those who irritate her. The device has 3 charges and regains all expended charges after 8 hours. Pulling the lever expends 1 charge and causes a line of golden lightning, 10 feet long and 5 feet wide, to flash between the two copper spheres. Any creature in this line must succeed on a {@dc 16} Wisdom saving throw or be magically transformed into an inanimate wooden mask, along with whatever it is wearing or carrying. The mask bears a striking resemblance to the creature's visage, and the transformation lasts until the mask is targeted by a successful {@spell dispel magic} spell ({@dc 19}). Every mask created in this fashion is a Tiny wooden object with AC 15, 5 hit points, and immunity to poison and psychic damage. A mask that is reduced to 0 hit points is destroyed and can't be transformed back into the creature it once was.",
+										"Endelyn uses the lightning-powered arcane device in this room to punish those who irritate her. The device has 3 charges and regains all expended charges after 8 hours. Pulling the lever expends 1 charge and causes a line of golden lightning, 10 feet long and 5 feet wide, to flash between the two copper spheres. Any creature in this line must succeed on a {@dc 16} Wisdom saving throw or be magically transformed into an inanimate wooden mask, along with whatever it is wearing or carrying. The mask bears a striking resemblance to the creature's visage, and the transformation lasts until the mask is targeted by a successful {@spell dispel magic|MOD} spell ({@dc 19}). Every mask created in this fashion is a Tiny wooden object with AC 15, 5 hit points, and immunity to poison and psychic damage. A mask that is reduced to 0 hit points is destroyed and can't be transformed back into the creature it once was.",
 										"Each copper rod is a Medium object with AC 15, 18 hit points, and immunity to lightning, poison, and psychic damage. The lever is a Small object with AC 15, 10 hit points, and immunity to poison and psychic damage. Destroying the lever or either rod renders the device inoperable until it is repaired.",
 										"The creature holding the lever is a {@creature darkling elder|VGM} (see {@adventure appendix C|WBtW|8}) who takes sadistic pleasure in turning other creatures into masks. A female {@creature goblin} (neutral) named Vig is locked in one of the cages and is doomed to suffer the same fate as her friend, Binky, unless the characters intervene on her behalf. Both goblins worked the cranes in {@area area M2|2e8|x} until they accidentally dropped a backdrop in the middle of a performance, ruining the show and angering Endelyn. If the characters attack the darkling elder, it fights back. At the same time, Vig shouts in Common, \"Leave me to my fate! Bitter End can do worse than turn me into a mask!\"",
 										"As an action, a character using thieves' tools can try to pick the lock on either cage or the shackles on the chair, doing so with a successful {@dc 12} Dexterity check. The darkling carries a ring of three keys, two of which open the padlocks on the cages; the third key unlocks the chair's shackles.",
@@ -16845,7 +16845,7 @@
 													"page": 159,
 													"id": "312",
 													"entries": [
-														"This dangling, 3-foot-diameter sphere of white glass sheds bright light out to a range of 20 feet and dim light for an additional 20 feet. Casting {@spell dispel magic} on the sphere automatically causes its light to go out."
+														"This dangling, 3-foot-diameter sphere of white glass sheds bright light out to a range of 20 feet and dim light for an additional 20 feet. Casting {@spell dispel magic|MOD} on the sphere automatically causes its light to go out."
 													]
 												},
 												{
@@ -17084,7 +17084,7 @@
 														"The device is powered by electricity transmitted through its central element: an 80-foot-tall lightning rod that forms its vertical axis. A creature that touches any part of the lightning rod, enters the contraption's space for the first time on a turn, or starts its turn in the contraption's space must make a {@dc 15} Dexterity saving throw, taking 44 ({@dice 8d10}) lightning damage on a failed save, or half as much damage on a successful one. A creature in metal armor makes the saving throw with disadvantage.",
 														"The Orrery of Tragedies isn't one object, but dozens of smaller objects joined together. To destroy the whole thing, at least eight of its components (not including the lightning rod) must be reduced to 0 hit points. Each component is a Large object with AC 19, 27 hit points, and immunity to lightning, poison, and psychic damage.",
 														"The central lightning rod is eight 10-foot-long lightning rods attached end to end. Each smaller rod weighs 100 pounds and has AC 17, 25 hit points, and immunity to lightning, poison, and psychic damage. Reducing one of these rods to 0 hit points destroys it and causes the rods above it to fall, making the lowest rod the most obvious target. If three or more of these rods fall or are destroyed, the assembly is no longer tall enough to conduct lightning; the contraption shuts down after 1 minute and remains powerless until the lightning rod assembly is rebuilt.",
-														"Contact with an antimagic field shuts down the contraption for the field's duration. A successful {@spell dispel magic} spell ({@dc 19}) causes the contraption to shut down for 1 minute, though it remains charged with lightning during this time.",
+														"Contact with an antimagic field shuts down the contraption for the field's duration. A successful {@spell dispel magic|MOD} spell ({@dc 19}) causes the contraption to shut down for 1 minute, though it remains charged with lightning during this time.",
 														{
 															"type": "image",
 															"href": {
@@ -17208,7 +17208,7 @@
 													"page": 164,
 													"id": "332",
 													"entries": [
-														"Four cells sealed by stone doors branch off from the walls of this empty chamber. Stone levers jutting from the walls next to the doorways are used to raise and lower the cell doors, which can't be opened from the inside except by the use of a {@spell knock} spell or similar magic. Each one has a small window through which its contents can be seen.",
+														"Four cells sealed by stone doors branch off from the walls of this empty chamber. Stone levers jutting from the walls next to the doorways are used to raise and lower the cell doors, which can't be opened from the inside except by the use of a {@spell knock|MOD} spell or similar magic. Each one has a small window through which its contents can be seen.",
 														"Unless the characters have been detained here, three of the cells are open and unoccupied. The fourth cell is closed and holds Gleam's twin, Glister (use the {@creature Selenelion twin|WBtW} stat block in {@adventure appendix C|WBtW|8}). Describe the cell and its occupant as follows:",
 														{
 															"type": "insetReadaloud",
@@ -17292,7 +17292,7 @@
 											]
 										},
 										"This chamber is unoccupied until {@creature Endelyn Moongrave|WBtW} (see {@area appendix B|459|x}) has need of it. The hag uses the room for private meetings with visitors, particularly those who want to know their futures or who want to strike bargains with her. Endelyn stands in the otherwise empty alcove when performing her auguries (described below).",
-										"A {@spell detect magic} spell cast on the alcove reveals an aura of conjuration magic emanating from it. While standing in the alcove, Endelyn can use a bonus action to speak a command word (\"imprek\") and teleport to her wardrobe in {@area area M22|34c|x}, along with anything she is wearing or carrying, provided the wardrobe's main compartment is empty and the wardrobe hasn't been destroyed.",
+										"A {@spell detect magic|MOD} spell cast on the alcove reveals an aura of conjuration magic emanating from it. While standing in the alcove, Endelyn can use a bonus action to speak a command word (\"imprek\") and teleport to her wardrobe in {@area area M22|34c|x}, along with anything she is wearing or carrying, provided the wardrobe's main compartment is empty and the wardrobe hasn't been destroyed.",
 										{
 											"type": "entries",
 											"id": "33a",
@@ -17531,7 +17531,7 @@
 									"page": 168,
 									"id": "34c",
 									"entries": [
-										"A {@spell detect magic} spell reveals an aura of abjuration magic on the door to this room. If a creature other than Endelyn touches the door, a hand of force similar to that created by the {@spell Bigby's hand} spell tries to shove the creature away from the door. The creature must succeed on a {@dc 15} Strength saving throw or be pushed off the balcony, falling onto the Orrery of Tragedies and then tumbling 20 feet to the floor in {@area area M14|323|x}. The treacherous fall deals 14 ({@dice 4d6}) bludgeoning damage, and if the orrery is operational, the creature takes lightning damage as well (see area M14 for details).",
+										"A {@spell detect magic|MOD} spell reveals an aura of abjuration magic on the door to this room. If a creature other than Endelyn touches the door, a hand of force similar to that created by the {@spell Arcane Hand|MOD} spell tries to shove the creature away from the door. The creature must succeed on a {@dc 15} Strength saving throw or be pushed off the balcony, falling onto the Orrery of Tragedies and then tumbling 20 feet to the floor in {@area area M14|323|x}. The treacherous fall deals 14 ({@dice 4d6}) bludgeoning damage, and if the orrery is operational, the creature takes lightning damage as well (see area M14 for details).",
 										"The magic trap on the door can be dispelled ({@dc 15}). A character who examines the door and succeeds on a {@dc 15} Intelligence ({@skill Investigation}) check spots a faint glyph etched into the doorknob. If this glyph is defaced using the point of a dagger or some other tool, the magic is negated, and the door can be opened safely.",
 										"When the characters can see into the room, read the following boxed text aloud, modifying it accordingly if Endelyn is present:",
 										{
@@ -17641,7 +17641,7 @@
 			"id": "355",
 			"entries": [
 				"The archfey Zybilna is known to grant wishes to mortals brave enough to visit her abode: the Palace of Heart's Desire.",
-				"Zybilna's fairytale palace sits at the heart of Prismeer. On some worlds, the archfey is seen as a fairy godmother of sorts, casting {@spell wish} spells for the benefit of the lost, the forsaken, or the betrayed. Sometimes her wishes would bring happiness, other times despair. Her palace was a destination for anyone seeking their heart's desire.",
+				"Zybilna's fairytale palace sits at the heart of Prismeer. On some worlds, the archfey is seen as a fairy godmother of sorts, casting {@spell wish|MOD} spells for the benefit of the lost, the forsaken, or the betrayed. Sometimes her wishes would bring happiness, other times despair. Her palace was a destination for anyone seeking their heart's desire.",
 				"Zybilna no longer grants wishes, for she is trapped in temporal stasis\u2014frozen in time by the magic of her cauldron, which the hags of the Hourglass Coven have turned against her. Freeing Zybilna is the only way to repair the damage the hags have done to Prismeer, but doing so carries certain risks, for Zybilna has a dark side that she has hidden away for many years.",
 				{
 					"type": "image",
@@ -17660,7 +17660,7 @@
 					"page": 171,
 					"id": "356",
 					"entries": [
-						"In this chapter, the characters explore the halls of Lavoglia, better known as the Palace of Heart's Desire. Most likely, they've learned of Zybilna's betrayal at the hands of the Hourglass Coven and are searching for a way to free her. The characters can undo the spell that froze Zybilna in time and learn that she is, in fact, {@creature Iggwilv the Witch Queen|WBtW}. If all goes well, they can free Zybilna and count on her help in return\u2014perhaps even gaining a {@spell wish} spell for their trouble.",
+						"In this chapter, the characters explore the halls of Lavoglia, better known as the Palace of Heart's Desire. Most likely, they've learned of Zybilna's betrayal at the hands of the Hourglass Coven and are searching for a way to free her. The characters can undo the spell that froze Zybilna in time and learn that she is, in fact, {@creature Iggwilv the Witch Queen|WBtW}. If all goes well, they can free Zybilna and count on her help in return\u2014perhaps even gaining a {@spell wish|MOD} spell for their trouble.",
 						"Before your first game session in this chapter, follow these steps to help make the players' experience as entertaining as possible:",
 						{
 							"type": "list",
@@ -17850,14 +17850,14 @@
 									"height": 1061,
 									"credit": "Irina Nordsol"
 								},
-								"Magical wards on all the windows and many of the doors render them immune to all damage and their locks impossible to pick, although a {@spell knock} spell or similar magic opens a locked window or door. Assume a door is unlocked and a window is locked unless the text states otherwise.",
+								"Magical wards on all the windows and many of the doors render them immune to all damage and their locks impossible to pick, although a {@spell knock|MOD} spell or similar magic opens a locked window or door. Assume a door is unlocked and a window is locked unless the text states otherwise.",
 								{
 									"type": "entries",
 									"name": "Crown Locks",
 									"page": 173,
 									"id": "364",
 									"entries": [
-										"Most of the locked doors in the palace can be unlocked by placing the crown from the maiden's pond ({@area area P8|383|x}) on the head of either the iron lion in area P9 or the iron hart in area P10. It is assumed that the characters will revisit areas P9 and P10 from time to time so that they can toggle the locks to provide entry where they want to go. Once opened, a crown-locked door can be propped open to keep it from locking again when the crown is removed from the head of the lion or the hart. A crown-locked door can also be opened with a {@spell knock} spell.",
+										"Most of the locked doors in the palace can be unlocked by placing the crown from the maiden's pond ({@area area P8|383|x}) on the head of either the iron lion in area P9 or the iron hart in area P10. It is assumed that the characters will revisit areas P9 and P10 from time to time so that they can toggle the locks to provide entry where they want to go. Once opened, a crown-locked door can be propped open to keep it from locking again when the crown is removed from the head of the lion or the hart. A crown-locked door can also be opened with a {@spell knock|MOD} spell.",
 										"The maps of the palace use the following symbols to denote these locked doors:",
 										{
 											"type": "gallery",
@@ -20410,7 +20410,7 @@
 											"page": 176,
 											"id": "370",
 											"entries": [
-												"Many of the trees in the garden bear glittering gold and silver fruit. A {@spell detect magic} spell reveals auras of divination magic around the gold fruit and auras of abjuration magic around the silver fruit.",
+												"Many of the trees in the garden bear glittering gold and silver fruit. A {@spell detect magic|MOD} spell reveals auras of divination magic around the gold fruit and auras of abjuration magic around the silver fruit.",
 												"A creature that eats more than half of a gold-skinned fruit gains advantage on Wisdom saving throws for 24 hours, but this benefit ends on the creature if it eats a silver-skinned fruit. A creature that eats more than half of a silver-skinned fruit gains 10 temporary hit points, which go away if the creature eats a gold-skinned fruit. Once it is plucked from the branch, a golden or silver fruit spoils after 10 minutes and loses its magical property."
 											]
 										},
@@ -20447,7 +20447,7 @@
 												"Sumai, a farmer (lawful good, male, human {@creature commoner}) from the world of Toril, carries a carnivorous pumpkin named Yamzu (an {@creature awakened shrub} that speaks Common, with a Bite attack identical to the shrub's Rake attack except it deals piercing damage instead of slashing damage). Sumai wants Yamzu to stop devouring his livestock, but he doesn't want to harm the pumpkin.",
 												"Lord Eld, a faultlessly polite aristocrat (chaotic good, male, high elf {@creature noble}) from the world of Oerth, was transformed into a living statue by wild magic emanating from a family crypt. He wants the effect to be undone and to be restored to his true form. While in this form, he has resistance to all damage, but his speed is halved.",
 												"Obal Obb, a headless dwarf (lawful good, male, mountain dwarf {@creature commoner}) hailing from the world of Oerth, is searching for his missing head, which was stolen. The magic that deprived Obal of his head left him {@condition blinded} but, miraculously, he can hear just fine. He stomps his foot once to communicate \"yes,\" and twice for \"no.\"",
-												"Bodger, a {@creature brown bear} from a world of your choice, hopes to undo a curse put on him by a cruel river spirit who resented him eating its fish. Thanks to the {@spell awaken} spell that was cast on him by a friendly druid, Bodger has an Intelligence of 10 and speaks Common.",
+												"Bodger, a {@creature brown bear} from a world of your choice, hopes to undo a curse put on him by a cruel river spirit who resented him eating its fish. Thanks to the {@spell awaken|MOD} spell that was cast on him by a friendly druid, Bodger has an Intelligence of 10 and speaks Common.",
 												"Majera d'Valzey (neutral, female, human {@creature noble}) from the world of Eberron, has a magic quill named Dictado. The quill scrawls out anything Majera says, and her place at the table is piled with sheets of parchment. Majera is hoping to break the terms of an arranged marriage."
 											]
 										},
@@ -20460,7 +20460,7 @@
 											"page": 177,
 											"id": "374",
 											"entries": [
-												"Each of these four {@creature Badger||badgers} received one of {@creature Skabatha Nightshade|WBtW}'s {@spell awaken} spells, which granted it an Intelligence of 10 and the ability to speak Common. {@creature Bavlorna Blightstraw|WBtW} crafted instruments for the badgers, and {@creature Endelyn Moongrave|WBtW} taught them how to play their instruments. They now have proficiency in the {@skill Performance} skill.",
+												"Each of these four {@creature Badger||badgers} received one of {@creature Skabatha Nightshade|WBtW}'s {@spell awaken|MOD} spells, which granted it an Intelligence of 10 and the ability to speak Common. {@creature Bavlorna Blightstraw|WBtW} crafted instruments for the badgers, and {@creature Endelyn Moongrave|WBtW} taught them how to play their instruments. They now have proficiency in the {@skill Performance} skill.",
 												"The hags have instructed the badgers to entertain visitors and discourage them from entering the palace until the Hourglass Coven gets around to striking bargains with them. The badgers proudly declare their allegiance to the hags, saying, \"What fine ladies they are. Their names should be Sweetness, Kindness, and Charity, for all the good they do!\" (The badgers aren't evil, just misguided.)"
 											]
 										},
@@ -20497,7 +20497,7 @@
 												"Twelve moss-covered standing stones form a ring in the middle of a small clearing. An arcane sigil is inscribed on the inward-facing side of each stone, and the space between the stones is free of vegetation."
 											]
 										},
-										"A {@spell detect magic} spell reveals an aura of conjuration magic around the standing stones. Any character who examines the sigils on the stones and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can determine that they combine into a sequence that allows the ring of standing stones to function as a teleportation circle. A character who has this sequence written down or committed to memory can use it in conjunction with the {@spell teleportation circle} spell to arrive inside the ring, provided the spell is cast somewhere in the Feywild."
+										"A {@spell detect magic|MOD} spell reveals an aura of conjuration magic around the standing stones. Any character who examines the sigils on the stones and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can determine that they combine into a sequence that allows the ring of standing stones to function as a teleportation circle. A character who has this sequence written down or committed to memory can use it in conjunction with the {@spell teleportation circle|MOD} spell to arrive inside the ring, provided the spell is cast somewhere in the Feywild."
 									]
 								},
 								{
@@ -20513,7 +20513,7 @@
 												"A marble fountain rises from a plinth on the bank of the stream, overflowing with time-frozen water that spills from the mouths of sculpted animals. The frozen spray surrounding the fountain creates rainbows in the air around it."
 											]
 										},
-										"A {@spell detect magic} spell reveals an aura of transmutation magic around the fountain. The magic of this fountain still functions even though its waters are frozen in time. The water can be handled and made to hold new forms as if it were soft dough, but any water removed from the fountain takes on the consistency of normal water. Any Beast that bathes in the fountain's still waters is awakened, as if by the {@spell awaken} spell, provided it meets the spell's requirements. The effect ends if the awakened Beast leaves the palace garden.",
+										"A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the fountain. The magic of this fountain still functions even though its waters are frozen in time. The water can be handled and made to hold new forms as if it were soft dough, but any water removed from the fountain takes on the consistency of normal water. Any Beast that bathes in the fountain's still waters is awakened, as if by the {@spell awaken|MOD} spell, provided it meets the spell's requirements. The effect ends if the awakened Beast leaves the palace garden.",
 										"Any Humanoid that drinks from the fountain or bathes in its waters must make a {@dc 15} Intelligence saving throw. On a failed save, its Intelligence score drops to 3 for 24 hours, and it gains the following flaw, which supersedes any conflicting trait: \"I have the disposition of a wild animal.\" Any magic that ends a curse ends the effect on the creature immediately."
 									]
 								},
@@ -20920,7 +20920,7 @@
 													"items": [
 														"Sixty-one ornate silver rings (10 gp each)",
 														"Thirty ornate gold rings (25 gp each)",
-														"An onyx ring (50 gp) that radiates an aura of illusion magic under the scrutiny of a {@spell detect magic} spell (when worn, the ring creates illusory butterflies that flutter around the wearer)"
+														"An onyx ring (50 gp) that radiates an aura of illusion magic under the scrutiny of a {@spell detect magic|MOD} spell (when worn, the ring creates illusory butterflies that flutter around the wearer)"
 													]
 												}
 											]
@@ -21041,7 +21041,7 @@
 												"The tea cart from the banquet hall rolls onto the terrace and careens over to your table. Cups, saucers, bowls, utensils, and napkins fly out of the cart's drawers and arrange themselves before you. They are joined by a waddling cauldron of soup, a piping-hot tea kettle, and a pair of lit candles in candlesticks. A serving spoon hops onto the cart, bows, and says in Common, \"I am Demitasse, your head waiter. I believe a light supper of tea and soup is in order.\""
 											]
 										},
-										"Magic similar to an {@spell animate objects} spell makes the cart and its collection of objects act as described. The kettle and the cauldron never run out of tea and hot soup, provided they remain inside the palace grounds.",
+										"Magic similar to an {@spell animate objects|MOD} spell makes the cart and its collection of objects act as described. The kettle and the cauldron never run out of tea and hot soup, provided they remain inside the palace grounds.",
 										"A creature that drinks both the tea and the soup gains 10 temporary hit points\u2014a benefit each creature can gain only once every 24 hours.",
 										"Demitasse, the only animated object on the cart that can speak, is impeccably polite and treats guests with respect. As tea is served, it compliments the characters on their appearance, their manners, or whatever else it thinks might make them happy. Characters who speak to Demitasse about Zybilna learn the following information:",
 										{
@@ -21111,7 +21111,7 @@
 											"page": 186,
 											"id": "3ad",
 											"entries": [
-												"Bloodybeak is too big to enter the palace's hallways, so it comes and goes through the aviary's great windows, which at present are magically sealed shut. A {@spell knock} spell or similar magic opens the windows, as does speaking the command word \"canzus\" within 10 feet of them. Only Zybilna and her quasit, Iggrik, know the command word."
+												"Bloodybeak is too big to enter the palace's hallways, so it comes and goes through the aviary's great windows, which at present are magically sealed shut. A {@spell knock|MOD} spell or similar magic opens the windows, as does speaking the command word \"canzus\" within 10 feet of them. Only Zybilna and her quasit, Iggrik, know the command word."
 											]
 										}
 									]
@@ -21210,7 +21210,7 @@
 											"page": 187,
 											"id": "3b6",
 											"entries": [
-												"{@item Iggwilv's Cauldron|WBtW} (see {@adventure appendix A|WBtW|6}) is currently in its iron form. The characters can break the time-freezing spell on every creature and object in the palace by destroying the cauldron with a {@item flame tongue} or {@item frost brand} weapon, or by touching the cauldron with a unicorn horn while reciting a poem called \"The Witch Queen's Cauldron.\" Only Zybilna and the hags of the Hourglass Coven know the words to this poem, but a {@spell legend lore} spell or similar magic can also reveal them:",
+												"{@item Iggwilv's Cauldron|WBtW} (see {@adventure appendix A|WBtW|6}) is currently in its iron form. The characters can break the time-freezing spell on every creature and object in the palace by destroying the cauldron with a {@item flame tongue} or {@item frost brand} weapon, or by touching the cauldron with a unicorn horn while reciting a poem called \"The Witch Queen's Cauldron.\" Only Zybilna and the hags of the Hourglass Coven know the words to this poem, but a {@spell legend lore|MOD} spell or similar magic can also reveal them:",
 												{
 													"type": "inset",
 													"id": "3b7",
@@ -21443,8 +21443,8 @@
 											"page": 190,
 											"id": "3cb",
 											"entries": [
-												"The librarian is a hunchbacked human {@creature mage} (neutral) named Shon. He speaks Abyssal, Common, Elvish, and Sylvan, and he has a secret known only to himself, Zybilna, and her quasit, Iggrik: his \"hump\" is a {@creature giant wolf spider} named Gray, which Shon hides under thick shawls. An {@spell awaken} spell was cast on the spider, giving it an Intelligence of 10 and the ability to speak Elvish. Of the two, the spider knows the library better and is more adept at locating rare tomes. The spider defends Shon if the mage is attacked.",
-												"Shon confronts intruders and orders them to leave the library at once, claiming that no one may peruse the books without Zybilna's consent. Zybilna has made no such declaration, but Shon doesn't trust visitors not to steal the books. If necessary, he uses {@spell suggestion} spells to force intruders to \"get out and stay out!\" If the characters stubbornly refuse to leave, Shon tells them that Zybilna keeps her most prized books in a smaller upstairs library and urges them to explore it instead. He even takes the time to write down a list of eight book titles found there that might interest them (see area P38).",
+												"The librarian is a hunchbacked human {@creature mage} (neutral) named Shon. He speaks Abyssal, Common, Elvish, and Sylvan, and he has a secret known only to himself, Zybilna, and her quasit, Iggrik: his \"hump\" is a {@creature giant wolf spider} named Gray, which Shon hides under thick shawls. An {@spell awaken|MOD} spell was cast on the spider, giving it an Intelligence of 10 and the ability to speak Elvish. Of the two, the spider knows the library better and is more adept at locating rare tomes. The spider defends Shon if the mage is attacked.",
+												"Shon confronts intruders and orders them to leave the library at once, claiming that no one may peruse the books without Zybilna's consent. Zybilna has made no such declaration, but Shon doesn't trust visitors not to steal the books. If necessary, he uses {@spell suggestion|MOD} spells to force intruders to \"get out and stay out!\" If the characters stubbornly refuse to leave, Shon tells them that Zybilna keeps her most prized books in a smaller upstairs library and urges them to explore it instead. He even takes the time to write down a list of eight book titles found there that might interest them (see area P38).",
 												"When Zybilna and her court were frozen in time, Shon was shielded by the library's demiplanar nature. He ventured forth to discover the League of Malevolence in charge. Shon is afraid of the league but has come to an agreement with its leader, {@creature Kelek|WBtW}: the league will allow Shon to remain at his post, and in exchange, Shon (and his spider) will use the library to research time-freezing magic, with the goal of helping the league break the spell on {@creature Ringlerun|WBtW} the wizard so that {@creature Kelek|WBtW} can obtain the wizard's {@item staff of power} (in {@area area P23|3bc|x}). So far, Shon and Gray have found nothing helpful. Each of them can describe all five members of the league and knows that three of them\u2014{@creature Kelek|WBtW}, {@creature Warduke|WBtW}, and {@creature Zargash|WBtW}\u2014are in the palace.",
 												"{@creature Kelek|WBtW} has told Shon that Zybilna was betrayed by the Hourglass Coven, and that the hags have entrusted the League of Malevolence with protecting {@item Iggwilv's Cauldron|WBtW}. The conversations that Shon has had with {@creature Kelek|WBtW} suggest that the alliance between the league and the Hourglass Coven isn't as strong as {@creature Kelek|WBtW} pretends it is. Gray overheard these conversations and knows this information as well.",
 												"If the characters tell Shon that they intend to free Zybilna and defeat the League of Malevolence, he shares the following information while showing them the door, determined to keep them from disturbing the books:",
@@ -21465,7 +21465,7 @@
 											"page": 190,
 											"id": "3cc",
 											"entries": [
-												"Shon carries his spellbook, which is a leather-bound tome with a charcoal sketch of a wolf spider on the title page. This book contains the following spells: {@spell charm person}, {@spell cone of cold}, {@spell counterspell}, {@spell darkvision}, {@spell detect magic}, {@spell fireball}, {@spell fly}, {@spell greater invisibility}, {@spell ice storm}, {@spell knock}, {@spell mage armor}, {@spell magic missile}, {@spell misty step}, {@spell polymorph}, {@spell remove curse}, {@spell shield}, {@spell suggestion}, and {@spell Tasha's hideous laughter}."
+												"Shon carries his spellbook, which is a leather-bound tome with a charcoal sketch of a wolf spider on the title page. This book contains the following spells: {@spell charm person|MOD}, {@spell cone of cold}, {@spell counterspell|MOD}, {@spell darkvision|MOD}, {@spell detect magic|MOD}, {@spell fireball|MOD}, {@spell fly}, {@spell greater invisibility}, {@spell ice storm}, {@spell knock|MOD}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell misty step}, {@spell polymorph|MOD}, {@spell remove curse}, {@spell shield}, {@spell suggestion|MOD}, and {@spell Tasha's hideous laughter}."
 											]
 										},
 										{
@@ -21537,7 +21537,7 @@
 											"page": 191,
 											"id": "3d4",
 											"entries": [
-												"A {@spell detect magic} spell reveals an aura of transmutation magic emanating from the sludge, which comes from the Abyss. Any Humanoid that starts its turn wholly or partly immersed in the sludge must make a {@dc 13} Wisdom saving throw. On a successful save, the creature takes 7 ({@dice 2d6}) psychic damage as its mind is ravaged by nightmarish visions too horrible to describe. On a failed save, the creature is magically transformed into a {@creature manes} under your control. This transformation can be reversed by any magic that ends a curse. If the transformation is not reversed within three days, it becomes permanent and can be reversed only by a {@spell wish} spell or divine intervention."
+												"A {@spell detect magic|MOD} spell reveals an aura of transmutation magic emanating from the sludge, which comes from the Abyss. Any Humanoid that starts its turn wholly or partly immersed in the sludge must make a {@dc 13} Wisdom saving throw. On a successful save, the creature takes 7 ({@dice 2d6}) psychic damage as its mind is ravaged by nightmarish visions too horrible to describe. On a failed save, the creature is magically transformed into a {@creature manes} under your control. This transformation can be reversed by any magic that ends a curse. If the transformation is not reversed within three days, it becomes permanent and can be reversed only by a {@spell wish|MOD} spell or divine intervention."
 											]
 										},
 										{
@@ -23506,7 +23506,7 @@
 												"This thirty-foot-high balcony overlooks the banquet hall. A harpsichord decorated with painted panels is situated at one end of the balcony near a double door."
 											]
 										},
-										"The harpsichord is a Medium object with AC 15, 12 hit points, and immunity to poison and psychic damage. A {@spell detect magic} spell reveals an aura of transmutation magic around it. If it loses half or more of its hit points, the harpsichord is too damaged to play music. Reducing the harpsichord to 0 hit points destroys it and causes eight pieces of wreckage to magically spring to life and attack the harpsichord's assailants. Each piece of wreckage is treated as a Tiny object under the effect of an {@spell animate objects} spell that lasts for 1 minute."
+										"The harpsichord is a Medium object with AC 15, 12 hit points, and immunity to poison and psychic damage. A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around it. If it loses half or more of its hit points, the harpsichord is too damaged to play music. Reducing the harpsichord to 0 hit points destroys it and causes eight pieces of wreckage to magically spring to life and attack the harpsichord's assailants. Each piece of wreckage is treated as a Tiny object under the effect of an {@spell animate objects|MOD} spell that lasts for 1 minute."
 									]
 								},
 								{
@@ -23559,7 +23559,7 @@
 											"page": 194,
 											"id": "3e1",
 											"entries": [
-												"The blue sphere is an {@item Ioun Stone, Insight|| Ioun stone (insight)} that belongs to Iggwilv. Any other creature that attunes to the {@item Ioun Stone, Insight||Ioun stone} is cursed. While cursed in this way, the creature is magically transformed into an animated, doll-like effigy of itself made of wood. The creature's statistics are the same, except that it is a Construct with vulnerability to fire damage, and it doesn't require air, food, or water. Items worn or carried by the creature are unaffected. A {@spell wish} spell can end the curse. The creature can end the curse on itself by giving a bouquet of eight black roses to Iggwilv, but only Iggwilv and Iggrik (the quasit in {@area area P51|40e|x}) know that the curse can be ended in this way. The black roses can be harvested from the rose garden ({@area area P7|37e|x})."
+												"The blue sphere is an {@item Ioun Stone, Insight|| Ioun stone (insight)} that belongs to Iggwilv. Any other creature that attunes to the {@item Ioun Stone, Insight||Ioun stone} is cursed. While cursed in this way, the creature is magically transformed into an animated, doll-like effigy of itself made of wood. The creature's statistics are the same, except that it is a Construct with vulnerability to fire damage, and it doesn't require air, food, or water. Items worn or carried by the creature are unaffected. A {@spell wish|MOD} spell can end the curse. The creature can end the curse on itself by giving a bouquet of eight black roses to Iggwilv, but only Iggwilv and Iggrik (the quasit in {@area area P51|40e|x}) know that the curse can be ended in this way. The black roses can be harvested from the rose garden ({@area area P7|37e|x})."
 											]
 										}
 									]
@@ -23682,7 +23682,7 @@
 												"A dozen floating candles cast dim, flickering lights over this sepulchral, windowless library. Ebony bookshelves are filled with volumes bound in jet-black fabric. The books have no titles on their spines. In the middle of the room, a black quill pen rests on a writing desk next to a jar of black ink."
 											]
 										},
-										"Magic causes each candle to float {@dice 1d4 + 3} feet above the floor. Casting {@spell dispel magic} on a candle or removing a candle from the library automatically ends the levitation effect on it.",
+										"Magic causes each candle to float {@dice 1d4 + 3} feet above the floor. Casting {@spell dispel magic|MOD} on a candle or removing a candle from the library automatically ends the levitation effect on it.",
 										"If the characters remove a book from the shelves, they see that the cover, like the spine, has no title. Opening any of the books reveals that its pages are blank apart from the first page, on which a thin line has been scribed. If a creature uses the quill pen on the desk to write the title of a book above the line, the remaining pages of the book fill with writing that matches the book of the same title, provided that book is part of this room's collection. Writing a title in a blank book that does not match the title of a book in the collection causes the ink to swiftly evaporate from the page. If a book is removed from this library, all writing in it fades after 30 days, leaving the book blank.",
 										"Among the titles found here are the following, which the characters can learn about from Shon in {@area area P28|3c9|x}:",
 										"{@i The City That Waits} (one explorer's treatise about Moil, a demiplane that houses a city of haunted spires)",
@@ -23880,18 +23880,18 @@
 											]
 										},
 										"The creatures on the bed are two {@creature Lamia||lamias} named Nemesatra and Trizzian. The demon prince Graz'zt sent them to parley with Zybilna, because he is convinced that the archfey knows the whereabouts of {@creature Iggwilv the Witch Queen|WBtW} (with whom Graz'zt has unfinished business). Nemesatra and Trizzian suspect that Zybilna and Iggwilv are the same person, but the lamias need proof before they return to their master.",
-										"Graz'zt has bestowed on each lamia the ability to touch the surface of any mirror (as an action), disappear inside it, and reappear on another plane of existence of their choice, as though the lamia had cast a {@spell plane shift} spell that affects only one creature. Nemesatra and Trizzian used this ability to travel from Azzagrat (Graz'zt's home in the Abyss) to the Feywild, and they plan to use it again to return to Azzagrat once they get the proof they desire. The costumes in area P36 are not proof enough on their own, but any or all of the following constitute proof:",
+										"Graz'zt has bestowed on each lamia the ability to touch the surface of any mirror (as an action), disappear inside it, and reappear on another plane of existence of their choice, as though the lamia had cast a {@spell plane shift|MOD} spell that affects only one creature. Nemesatra and Trizzian used this ability to travel from Azzagrat (Graz'zt's home in the Abyss) to the Feywild, and they plan to use it again to return to Azzagrat once they get the proof they desire. The costumes in area P36 are not proof enough on their own, but any or all of the following constitute proof:",
 										{
 											"type": "list",
 											"items": [
-												"The sworn testimony of {@creature Thinnings|WBtW} the butler (see {@area area P15|398|x}), Kalimanzaros the dwarf (see {@area area P21|3ae|x}), or one of the hags in {@area area P47|400|x}, which the lamias must obtain using a {@spell suggestion} or {@spell geas} spell",
+												"The sworn testimony of {@creature Thinnings|WBtW} the butler (see {@area area P15|398|x}), Kalimanzaros the dwarf (see {@area area P21|3ae|x}), or one of the hags in {@area area P47|400|x}, which the lamias must obtain using a {@spell suggestion|MOD} or {@spell geas|MOD} spell",
 												"A copy of {@i The Faceless Lord} (one of Iggwilv's known unpublished works) from {@area area P38|3ed|x}",
 												"The jars of time in area P44, provided and the jars still show three faces of Iggwilv (including her younger self, which the lamias recognize)"
 											]
 										},
 										"When one or more characters appear before the lamias, Nemesatra fixes them with a steely gaze and asks, \"Are you important?\" She expects an affirmative reply, for neither she nor her companion have time for wastrels. Nemesatra and Trizzian won't reveal the purpose of their mission. They view the characters as pawns, ordering them to share any information they uncover about Zybilna's past. Once the lamias obtain proof that Zybilna is Iggwilv (or cleverly fabricated evidence to the contrary), they use the nearest mirror to return to Azzagrat.",
 										"The lamias' access to the palace is limited because they can't bypass its locked doors or fly. They entered the palace through the coach house ({@area area P11|38d|x}) and have visited areas {@area P29|3ce|x}, {@area P14c|396|x}, P14g, {@area P41|3f2|x} (where they debated the magical door), and P46.",
-										"If the lamias are attacked, they defend themselves until at least one of them loses half of their hit points or more, whereupon they touch the mirror in this chamber and return to the Abyss. If the mirror has been destroyed and they have no clear route of escape, the lamias use {@spell charm person}, {@spell suggestion}, or {@spell geas} spells to persuade the characters to leave them alone.",
+										"If the lamias are attacked, they defend themselves until at least one of them loses half of their hit points or more, whereupon they touch the mirror in this chamber and return to the Abyss. If the mirror has been destroyed and they have no clear route of escape, the lamias use {@spell charm person|MOD}, {@spell suggestion|MOD}, or {@spell geas|MOD} spells to persuade the characters to leave them alone.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -23951,7 +23951,7 @@
 											]
 										},
 										"If only one hag is present, she is muttering to herself. If two hags are here, they are bickering about what to do next. If all three hags are present, they are mocking the helmed knight as they avoid talking about their present troubles. \"He seems to be taking his present situation rather lightly,\" says Skabatha. \"Time has been rather cruel to him,\" gloats Endelyn. \"If we still had the unicorn horn, we could make him plunge to his doom,\" bemoans Bavlorna.",
-										"If {@creature Endelyn Moongrave|WBtW} is encountered here, she tells the characters that she foresaw the dissolution of the coven. If one or both of her sisters are in earshot when she says this, they accuse Endelyn of orchestrating the coven's breakup. Arguing ensues, ending with each hag using her {@spell plane shift} spell to flee Prismeer. The hags also use this spell to escape if the characters attack them.",
+										"If {@creature Endelyn Moongrave|WBtW} is encountered here, she tells the characters that she foresaw the dissolution of the coven. If one or both of her sisters are in earshot when she says this, they accuse Endelyn of orchestrating the coven's breakup. Arguing ensues, ending with each hag using her {@spell plane shift|MOD} spell to flee Prismeer. The hags also use this spell to escape if the characters attack them.",
 										"Otherwise, the hags do what they do best: deceive and bargain. They claim to be the true heroes of the situation, since they trapped Iggwilv in time to save Prismeer from her tyranny and debauchery. They relate memories of Iggwilv's past, portraying her as a demented archmage who peered into the Abyss, studied it intently to learn how to summon and control demons, and used them to ravage kingdoms on the Material Plane. The hags suggest that the characters focus their efforts on slaying the jabberwock. In exchange, the hags promise to use the power of {@item Iggwilv's Cauldron|WBtW} for the characters' benefit, further tempting them by describing the cauldron's many beneficial properties (see {@adventure appendix A|WBtW|6}). The hags hope to buy time until they can turn the tables on the characters and make them suffer for their insolence.",
 										{
 											"type": "entries",
@@ -23979,7 +23979,7 @@
 											"page": 201,
 											"id": "405",
 											"entries": [
-												"{@creature Strongheart|WBtW} wields {@item Steel|WBtW}, a magic longsword (see {@adventure appendix A|WBtW|6}). The sentient blade can't be removed from the knight's hand while he's frozen in time, and it can't communicate or be used to cast {@spell revivify} until it is released from temporal stasis."
+												"{@creature Strongheart|WBtW} wields {@item Steel|WBtW}, a magic longsword (see {@adventure appendix A|WBtW|6}). The sentient blade can't be removed from the knight's hand while he's frozen in time, and it can't communicate or be used to cast {@spell revivify|MOD} until it is released from temporal stasis."
 											]
 										}
 									]
@@ -24038,8 +24038,8 @@
 											"page": 202,
 											"id": "407",
 											"entries": [
-												"The five jewels stored in the turrets are Zybilna's crystallized desires. They appeared to her shortly after the domain of Prismeer was formed, and she placed them in the turrets for safekeeping. A {@spell detect magic} spell reveals an aura of conjuration magic around each jewel.",
-												"An {@spell identify} spell or similar magic reveals that each jewel has a single {@spell conjure fey} spell embedded in it, and that the spell can be cast as an action by knocking the jewel three times against a hard object or surface. No other components are required to cast the spell, and there's no way for the user to know what creature will appear. The creature summoned by a jewel depends on the jewel's color, as noted in the Conjured Fey table. The jewel vanishes when the creature appears, and the creature disappears after 1 hour. See the {@spell conjure fey} spell description for the creature's behavior.",
+												"The five jewels stored in the turrets are Zybilna's crystallized desires. They appeared to her shortly after the domain of Prismeer was formed, and she placed them in the turrets for safekeeping. A {@spell detect magic|MOD} spell reveals an aura of conjuration magic around each jewel.",
+												"An {@spell identify|MOD} spell or similar magic reveals that each jewel has a single {@spell conjure fey} spell embedded in it, and that the spell can be cast as an action by knocking the jewel three times against a hard object or surface. No other components are required to cast the spell, and there's no way for the user to know what creature will appear. The creature summoned by a jewel depends on the jewel's color, as noted in the Conjured Fey table. The jewel vanishes when the creature appears, and the creature disappears after 1 hour. See the {@spell conjure fey} spell description for the creature's behavior.",
 												"These conjured Fey are magically created duplicates of creatures whose life essence Zybilna harvested to twist part of the Feywild into what would become her Domain of Delight. Being mere echoes, they are oblivious to this fact and unaware of what they truly are. Each one acts as though it has been imprisoned in its jewel for an unknown period of time (by whom, it can't say). It doesn't realize that it will cease to exist when the spell that brought it forth ends.",
 												{
 													"type": "table",
@@ -24093,7 +24093,7 @@
 												"The walls, floor, and ceiling of this room are made of white marble tiles. In the middle of the room, a quill with a feather sheathed in flame and a black-covered book rest on an iron lectern."
 											]
 										},
-										"The book and the quill radiate auras of abjuration magic if scrutinized using a {@spell detect magic} spell or similar magic. The flame coming off the feather is illusory and harmless.",
+										"The book and the quill radiate auras of abjuration magic if scrutinized using a {@spell detect magic|MOD} spell or similar magic. The flame coming off the feather is illusory and harmless.",
 										"The front cover of the book is embossed with images of a lion and a hart, the two animals rearing up on their hind legs and facing each other. Any creature whose name is written in the book using the quill can open any of the palace's crown locks. If a creature's name is crossed out using the quill, or the page bearing its name is torn from the book, the creature's ability to open these locks is rescinded.",
 										"A long list of names fills the book's pages, many of them belonging to fairies, judging by their colorfulness. The hags of the Hourglass Coven are listed near the middle of the book. Other names in the book include {@creature Thinnings|WBtW} (Zybilna's butler), Shon (Zybilna's librarian), Kalimanzaros (Zybilna's clerk), and {@creature Raezil|WBtW} Uthemar (Zybilna's elf spy in {@area area P31|3d6|x}). The final few names are written in {@creature Endelyn Moongrave|WBtW}'s handwriting. These last entries are the members of the League of Malevolence: {@creature Kelek|WBtW}, {@creature Zarak|WBtW}, {@creature Zargash|WBtW}, {@creature Warduke|WBtW}, and {@creature Skylla|WBtW}."
 									]
@@ -24111,7 +24111,7 @@
 												"An ornate iron door stands at the top of the staircase. Its surface is covered with a complex array of cogs, latches, and tumblers. The round doorknob is engraved with the image of a nightingale."
 											]
 										},
-										"Zybilna stores her greatest treasures inside this vault, which is shielded against divination magic. The door is impervious to damage and has eight built-in locking mechanisms, any one of which can be affected by a {@spell knock} spell or similar magic. A character can also spend 1 minute trying to pick one of the locks by using thieves' tools, doing so with a successful {@dc 18} Dexterity check. Opening a single lock, however, causes any previously opened locks to close. To enter the vault, all eight locks must be opened at the same time.",
+										"Zybilna stores her greatest treasures inside this vault, which is shielded against divination magic. The door is impervious to damage and has eight built-in locking mechanisms, any one of which can be affected by a {@spell knock|MOD} spell or similar magic. A character can also spend 1 minute trying to pick one of the locks by using thieves' tools, doing so with a successful {@dc 18} Dexterity check. Opening a single lock, however, causes any previously opened locks to close. To enter the vault, all eight locks must be opened at the same time.",
 										"Characters who examine the doorknob discover an inscription around its base that reads, \"Speak My Name.\" A creature that speaks the password \"Natasha\" while grasping the doorknob can open all of the locks simultaneously. The door, once opened, locks automatically when it is closed again. A similar doorknob, but without the inscription, is inside the vault.",
 										"The jars of time ({@area area P44|3f9|x}) and the costume room ({@area area P36|3e9|x}) can provide hints about Zybilna's earliest identity. The solution to this riddle is also hidden in the border of the Witchlight Carnival poster map, which incorporates drawings of creatures and objects pointing at one another: a nilbog (goblin jester) points its scepter at an almiraj (a horned rabbit), which points its horn at a treant, which points to an arrow that points toward a swan, whose beak points to a hippogriff pointing at an axe. By taking the first letters of these creatures and objects, the name NATASHA is spelled out. Reward any player who figures this out by having that player's character whisper the name as if conjuring it from some half-forgotten childhood dream.",
 										"When the door opens, read:",
@@ -24273,7 +24273,7 @@
 									"id": "417",
 									"entries": [
 										"If all three hags of the Hourglass Coven are dead, there's nothing more to be done with them. This section discusses what happens next if Zybilna is set free and at least one of the hags is still alive.",
-										"The surviving hags can sense when Zybilna is released from temporal stasis\u2014or, rather, they can sense when their hold over Prismeer is lost. The instant Zybilna regains control of her domain, the hags use their {@spell plane shift} spells to flee to Gehenna, where they maintain a cramped tower guarded by yugoloth mercenaries. They don't think that Zybilna is aware of the tower, but her spies learned about it some time ago. She reveals the tower's location to characters who want to conclude their dealings with the hags or perhaps put an end to them. The tower in Gehenna is beyond the scope of this adventure; flesh out its occupants and defenses as you see fit if the characters decide to pay the hags a visit.",
+										"The surviving hags can sense when Zybilna is released from temporal stasis\u2014or, rather, they can sense when their hold over Prismeer is lost. The instant Zybilna regains control of her domain, the hags use their {@spell plane shift|MOD} spells to flee to Gehenna, where they maintain a cramped tower guarded by yugoloth mercenaries. They don't think that Zybilna is aware of the tower, but her spies learned about it some time ago. She reveals the tower's location to characters who want to conclude their dealings with the hags or perhaps put an end to them. The tower in Gehenna is beyond the scope of this adventure; flesh out its occupants and defenses as you see fit if the characters decide to pay the hags a visit.",
 										"Zybilna takes no immediate action against the surviving hags, preferring to let them stew in exile. If all three hags are still alive, the coven stays together even though its members constantly blame one another for their failures. The hags are united by their fear of Zybilna's wrath, and they live in torment, dreading the day when Zybilna seeks them out and inflicts punishment on them for their wickedness."
 									]
 								},
@@ -24330,7 +24330,7 @@
 									"page": 207,
 									"id": "41d",
 									"entries": [
-										"If {@item Iggwilv's Cauldron|WBtW} was destroyed but all its pieces are recovered, Zybilna uses a {@spell wish} spell to repair the artifact. If this turn of events occurs, read:",
+										"If {@item Iggwilv's Cauldron|WBtW} was destroyed but all its pieces are recovered, Zybilna uses a {@spell wish|MOD} spell to repair the artifact. If this turn of events occurs, read:",
 										{
 											"type": "insetReadaloud",
 											"id": "41e",
@@ -24349,7 +24349,7 @@
 													"page": 207,
 													"id": "420",
 													"entries": [
-														"If the characters slew three or more of the {@creature Dretch||dretches} in {@area area P37|3eb|x}, Zybilna is not feeling so generous. She uses the {@spell scrying} property of the gold cauldron for the characters' benefit only once before sending them away."
+														"If the characters slew three or more of the {@creature Dretch||dretches} in {@area area P37|3eb|x}, Zybilna is not feeling so generous. She uses the {@spell scrying|MOD} property of the gold cauldron for the characters' benefit only once before sending them away."
 													]
 												}
 											]
@@ -24362,7 +24362,7 @@
 									"page": 207,
 									"id": "421",
 									"entries": [
-										"If her cauldron was not destroyed, Zybilna offers her rescuers the use of a {@spell wish} spell in return for their accomplishments:",
+										"If her cauldron was not destroyed, Zybilna offers her rescuers the use of a {@spell wish|MOD} spell in return for their accomplishments:",
 										{
 											"type": "insetReadaloud",
 											"id": "422",
@@ -24370,8 +24370,8 @@
 												"\"As a reward, I offer you one free casting of a {@i wish} spell. Tell me, what is your hearts' desire?\""
 											]
 										},
-										"Zybilna honors the spirit of the characters' request and doesn't try to twist their words. If the characters want to be returned to their home world, Zybilna uses a {@spell wish} spell to transport them back to the Witchlight Carnival or wherever else they want to go, wiser and perhaps not a day older than when they entered the Feywild. If they wish for something else, Zybilna satisfies that desire as well as she can, given the limits of the spell.",
-										"If Zybilna can provide what the characters desire without casting a {@spell wish} spell, so much the better. For example, if they want to take her flying coach (in {@area area P11|38d|x}) and explore more of the Feywild, she gives them the coach and its key before seeing them on their merry way. If they ask for her cauldron, she laughs and says, \"Not in this lifetime.\"",
+										"Zybilna honors the spirit of the characters' request and doesn't try to twist their words. If the characters want to be returned to their home world, Zybilna uses a {@spell wish|MOD} spell to transport them back to the Witchlight Carnival or wherever else they want to go, wiser and perhaps not a day older than when they entered the Feywild. If they wish for something else, Zybilna satisfies that desire as well as she can, given the limits of the spell.",
+										"If Zybilna can provide what the characters desire without casting a {@spell wish|MOD} spell, so much the better. For example, if they want to take her flying coach (in {@area area P11|38d|x}) and explore more of the Feywild, she gives them the coach and its key before seeing them on their merry way. If they ask for her cauldron, she laughs and says, \"Not in this lifetime.\"",
 										{
 											"type": "entries",
 											"id": "423",
@@ -24395,7 +24395,7 @@
 									"page": 207,
 									"id": "425",
 									"entries": [
-										"If you used the \"{@area Lost Things|046|x}\" adventure hook and the characters are granted a wish, Zybilna offers to harness the time-dilating power of the Feywild to send the characters back to their home plane as the children they once were, so that they can live their lives over without having suffered the terrible losses that brought them to Prismeer in the first place. (This use of Zybilna's gift tests the boundary of what a {@spell wish} spell can do but is nevertheless within the archfey's power.) This choice is a fine option if the players want to \"retire\" their characters and end the campaign here and now. If all the players accept this option, read:",
+										"If you used the \"{@area Lost Things|046|x}\" adventure hook and the characters are granted a wish, Zybilna offers to harness the time-dilating power of the Feywild to send the characters back to their home plane as the children they once were, so that they can live their lives over without having suffered the terrible losses that brought them to Prismeer in the first place. (This use of Zybilna's gift tests the boundary of what a {@spell wish|MOD} spell can do but is nevertheless within the archfey's power.) This choice is a fine option if the players want to \"retire\" their characters and end the campaign here and now. If all the players accept this option, read:",
 										{
 											"type": "insetReadaloud",
 											"id": "426",
@@ -24474,7 +24474,7 @@
 							"page": 215,
 							"id": "44f",
 							"entries": [
-								"On the rare occasions when all three hags of the Hourglass Coven are within 30 feet of one another, any one of them can use an action to cast one of the following spells, requiring no material components (spell save {@dc 14}): {@spell detect thoughts}, {@spell dispel magic}, {@spell finger of death}, {@spell glibness}, {@spell locate creature}, {@spell mass suggestion}.",
+								"On the rare occasions when all three hags of the Hourglass Coven are within 30 feet of one another, any one of them can use an action to cast one of the following spells, requiring no material components (spell save {@dc 14}): {@spell detect thoughts}, {@spell dispel magic|MOD}, {@spell finger of death}, {@spell glibness}, {@spell locate creature|MOD}, {@spell mass suggestion|MOD}.",
 								"Once a spell from this list has been cast, no member of the coven can cast that shared spell again until the next dawn, when the coven regains all of its shared spells."
 							]
 						},

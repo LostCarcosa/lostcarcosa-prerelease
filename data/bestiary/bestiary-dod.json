@@ -83,11 +83,11 @@
 						"2e": [
 							"{@spell animal friendship}",
 							"{@spell create food and water}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						],
 						"1e": [
-							"{@spell awaken} (as an action)",
-							"{@spell pass without trace}"
+							"{@spell awaken|MOD} (as an action)",
+							"{@spell pass without trace|MOD}"
 						]
 					},
 					"ability": "wis",

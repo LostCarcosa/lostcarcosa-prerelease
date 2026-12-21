@@ -115,7 +115,7 @@
 								"With the help of spies, Kas learned that Alustriel intended to summon two powerful friends to oppose Vecna: the wizards Tasha and Mordenkainen. (For more information about {@area Alustriel|558|x}, {@area Tasha|568|x}, and {@area Mordenkainen|563|x}, see {@adventure appendix B|VEoR|13}.)",
 								"Kas knows Tasha only by reputation, and he holds a grudging respect for the daughter of Baba Yaga. Kas is more familiar with Mordenkainen, as the two have clashed on Oerth in the past.",
 								"Kas disguised himself as Mordenkainen using the {@item Crown of Lies|VEoR} and received Alustriel's summons to her sanctum in Sigil, the City of Doors. Throughout this adventure, the real Mordenkainen is traveling the multiverse, unaware of Kas's impersonation.",
-								"When Kas arrives in the sanctum, he realizes that Alustriel plans to combine her magic with Tasha's and Mordenkainen's to craft a {@spell Wish} spell to thwart Vecna. Alustriel intends to dispel the collective power of the secrets Vecna gathered, rendering the lich's Ritual of Remaking useless.",
+								"When Kas arrives in the sanctum, he realizes that Alustriel plans to combine her magic with Tasha's and Mordenkainen's to craft a {@spell Wish|MOD} spell to thwart Vecna. Alustriel intends to dispel the collective power of the secrets Vecna gathered, rendering the lich's Ritual of Remaking useless.",
 								"Despite looking identical to Mordenkainen, Kas has no significant magical power. This lack sabotages the {@i Wish} spell exactly as the warlord hoped, allowing him to suggest an alternate course of action: reassemble the artifact called the {@item Rod of Seven Parts|VEoR} and use it to defeat Vecna instead. Kas is lying; he wants the rod only for his own selfish ends.",
 								{
 									"type": "inset",
@@ -134,7 +134,7 @@
 							"page": 8,
 							"id": "00d",
 							"entries": [
-								"When the spellcasters' {@spell Wish} spell goes awry in chapter 2 of this adventure, the player characters are shunted to the sanctum in Sigil. Kas doesn't expect this development, but the characters are the perfect patsies. Kas planned to retrieve the pieces of the {@item Rod of Seven Parts|VEoR} himself, but now he sends the characters to do so. Kas plans to use the rod to free the demon lord Miska the Wolf-Spider, his ally against Vecna, though he falsely claims that the rod is the key to stopping Vecna. (Read more about Kas's plan in {@adventure chapters 2|VEoR|2} and {@adventure 9|VEoR|9}.)",
+								"When the spellcasters' {@spell Wish|MOD} spell goes awry in chapter 2 of this adventure, the player characters are shunted to the sanctum in Sigil. Kas doesn't expect this development, but the characters are the perfect patsies. Kas planned to retrieve the pieces of the {@item Rod of Seven Parts|VEoR} himself, but now he sends the characters to do so. Kas plans to use the rod to free the demon lord Miska the Wolf-Spider, his ally against Vecna, though he falsely claims that the rod is the key to stopping Vecna. (Read more about Kas's plan in {@adventure chapters 2|VEoR|2} and {@adventure 9|VEoR|9}.)",
 								{
 									"type": "entries",
 									"name": "The Rod's Pieces",
@@ -237,7 +237,7 @@
 								{
 									"type": "item",
 									"name": "Seeking the Rod",
-									"entry": "In {@adventure chapter 2|VEoR|2}, the characters' link to Vecna shunts them to Sigil when powerful spellcasters botch a {@spell Wish} spell to stop the lich. The characters are asked to retrieve the pieces of the {@item Rod of Seven Parts|VEoR}, as detailed in chapters 2 through 8."
+									"entry": "In {@adventure chapter 2|VEoR|2}, the characters' link to Vecna shunts them to Sigil when powerful spellcasters botch a {@spell Wish|MOD} spell to stop the lich. The characters are asked to retrieve the pieces of the {@item Rod of Seven Parts|VEoR}, as detailed in chapters 2 through 8."
 								},
 								{
 									"type": "item",
@@ -261,7 +261,7 @@
 							"page": 10,
 							"id": "016",
 							"entries": [
-								"The first part of {@adventure chapter 2|VEoR|2} takes place in a secret sanctum in Sigil, the City of Doors. The second part takes place in the Underdark on Toril. When two powerful spellcasters and an impostor try to cast a {@spell Wish} spell to stop Vecna's plot, the botched spell latches on to Vecna's Link and pulls the characters to the trio's location. Lady Alustriel Silverhand, Tasha, and Mordenkainen (secretly Kas) are baffled by this development, but Mordenkainen pretends to improvise a plan to stop Vecna. He falsely claims that the {@item Rod of Seven Parts|VEoR}, a powerful artifact, might be the only way to stop Vecna now. He knows the location of the first piece, which is in a covert base for Lolth operatives, and sends the characters after it. Each rod piece will point the way to the next piece, and all pieces are in different locations in multiverse.",
+								"The first part of {@adventure chapter 2|VEoR|2} takes place in a secret sanctum in Sigil, the City of Doors. The second part takes place in the Underdark on Toril. When two powerful spellcasters and an impostor try to cast a {@spell Wish|MOD} spell to stop Vecna's plot, the botched spell latches on to Vecna's Link and pulls the characters to the trio's location. Lady Alustriel Silverhand, Tasha, and Mordenkainen (secretly Kas) are baffled by this development, but Mordenkainen pretends to improvise a plan to stop Vecna. He falsely claims that the {@item Rod of Seven Parts|VEoR}, a powerful artifact, might be the only way to stop Vecna now. He knows the location of the first piece, which is in a covert base for Lolth operatives, and sends the characters after it. Each rod piece will point the way to the next piece, and all pieces are in different locations in multiverse.",
 								{
 									"type": "image",
 									"href": {
@@ -2392,7 +2392,7 @@
 											"id": "063",
 											"entries": [
 												"Umberto knows that cultists of Vecna are his kidnappers, as he's one of Neverwinter's preeminent experts on Vecna's history. He initially keeps his expertise from the characters lest they think he's in league with the cult.",
-												"To keep his mind off of the nightmare of his capture and imprisonment, Umberto focuses on complaining about the poor cuisine. If the characters free Umberto and share some tasty food with him, he reveals his expertise in Vecna's history. Umberto especially likes food created with or by magic, such as berries from the {@spell Goodberry} spell.",
+												"To keep his mind off of the nightmare of his capture and imprisonment, Umberto focuses on complaining about the poor cuisine. If the characters free Umberto and share some tasty food with him, he reveals his expertise in Vecna's history. Umberto especially likes food created with or by magic, such as berries from the {@spell Goodberry|MOD} spell.",
 												"If Umberto reveals his role as a historian of Vecna, it's all he can talk about. He discusses his latest clandestine research project: the ancient rivalry between Vecna and his treacherous lieutenant, the vampire Kas. The historian has kept this research to himself so other scholars don't beat him to publication; Umberto knows he's a slow writer. The gnome's chattering should be endearing rather than irritating, and you can use Umberto to impart basic history about Vecna and Kas as described in the {@area introduction|004|x}.",
 												"Learning about Umberto's secret research topic counts as a secret for the purposes of the {@area Power of Secrets|028|x} rules in this book's {@adventure introduction|VEoR|0}."
 											]
@@ -3970,7 +3970,7 @@
 							"page": 38,
 							"id": "0ca",
 							"entries": [
-								"Determined to oppose Vecna but unsure how the lich-god intends to unleash his amassed magic, Alustriel contacts her most powerful allies. Answering her call are the archmages Mordenkainen and a version of {@creature Tasha the Witch|VEoR|Tasha} from Oerth, though Alustriel and Tasha don't yet know that Mordenkainen is {@creature Kas the Betrayer|VEoR|Kas the Destroyer} in disguise. These Wizards Three retreat to a sanctum Alustriel keeps in Sigil. Using their combined magic, the archmages weave a {@spell Wish} spell in hopes of sabotaging Vecna's accumulated power and defusing his ritual.",
+								"Determined to oppose Vecna but unsure how the lich-god intends to unleash his amassed magic, Alustriel contacts her most powerful allies. Answering her call are the archmages Mordenkainen and a version of {@creature Tasha the Witch|VEoR|Tasha} from Oerth, though Alustriel and Tasha don't yet know that Mordenkainen is {@creature Kas the Betrayer|VEoR|Kas the Destroyer} in disguise. These Wizards Three retreat to a sanctum Alustriel keeps in Sigil. Using their combined magic, the archmages weave a {@spell Wish|MOD} spell in hopes of sabotaging Vecna's accumulated power and defusing his ritual.",
 								"Instead of any expected effect, the {@i Wish} spell shunts the characters to Alustriel Silverhand's Sigil sanctum, as explained in the \"{@area Surprise Development|0ec|x}\" section later in this chapter. With time of the essence and the archmages weakened, Mordenkainen suggests a desperate contingency plan. The characters could use the fabled {@item Rod of Seven Parts|VEoR} to stop Vecna. The rod's seven pieces are scattered throughout the multiverse, but Mordenkainen knows where the first piece is located."
 							]
 						}
@@ -4019,12 +4019,12 @@
 										{
 											"type": "item",
 											"name": "Planar Travel",
-											"entry": "Effects that allow interplanar travel, such as the {@spell Astral Projection} and {@spell Plane Shift} spells, fail if used to try to enter or leave Sigil, with one exception (see \"Teleportation Circles\" below)."
+											"entry": "Effects that allow interplanar travel, such as the {@spell Astral Projection} and {@spell Plane Shift|MOD} spells, fail if used to try to enter or leave Sigil, with one exception (see \"Teleportation Circles\" below)."
 										},
 										{
 											"type": "item",
 											"name": "Summoning",
-											"entry": "Spells, magic items, and effects that summon creatures or objects from other planes, such as a {@item Ring of Djinni Summoning}, instead summon targets from within Sigil if possible or otherwise fail. Effects that summon a specific target from outside Sigil, such as the {@spell Drawmij's Instant Summons} and {@spell Leomund's Secret Chest} spells, automatically fail."
+											"entry": "Spells, magic items, and effects that summon creatures or objects from other planes, such as a {@item Ring of Djinni Summoning}, instead summon targets from within Sigil if possible or otherwise fail. Effects that summon a specific target from outside Sigil, such as the {@spell Instant Summons|MOD} and {@spell Secret Chest|MOD} spells, automatically fail."
 										},
 										{
 											"type": "item",
@@ -4034,7 +4034,7 @@
 										{
 											"type": "item",
 											"name": "Teleportation Circles",
-											"entry": "Permanent teleportation circles exist within Sigil, but attempts to create new ones fail. If the Lady of Pain permits, they can be used to enter the city via the {@spell Plane Shift} spell but not to leave."
+											"entry": "Permanent teleportation circles exist within Sigil, but attempts to create new ones fail. If the Lady of Pain permits, they can be used to enter the city via the {@spell Plane Shift|MOD} spell but not to leave."
 										}
 									]
 								}
@@ -4062,7 +4062,7 @@
 									"page": 39,
 									"id": "0cf",
 									"entries": [
-										"No doors separate areas S1\u2013S3 of the sanctum, though open archways set off each area. The doors in areas S5\u2013S7 of the sanctum are unlocked. The door to {@area area S8|0df|x}, Mordenkainen's room, is sealed with an {@spell Arcane Lock} spell that requires a successful {@dc 30} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to open."
+										"No doors separate areas S1\u2013S3 of the sanctum, though open archways set off each area. The doors in areas S5\u2013S7 of the sanctum are unlocked. The door to {@area area S8|0df|x}, Mordenkainen's room, is sealed with an {@spell Arcane Lock|MOD} spell that requires a successful {@dc 30} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to open."
 									]
 								},
 								{
@@ -4071,7 +4071,7 @@
 									"page": 39,
 									"id": "0d0",
 									"entries": [
-										"{@spell Continual Flame} spells cast on sconces bathe most areas in bright light. Only {@area area S8|0df|x} is unlit."
+										"{@spell Continual Flame|MOD} spells cast on sconces bathe most areas in bright light. Only {@area area S8|0df|x} is unlit."
 									]
 								},
 								{
@@ -4080,7 +4080,7 @@
 									"page": 39,
 									"id": "0d1",
 									"entries": [
-										"Everyone in the sanctum is under the effect of a {@spell Nondetection} spell while they remain inside the structure."
+										"Everyone in the sanctum is under the effect of a {@spell Nondetection|MOD} spell while they remain inside the structure."
 									]
 								},
 								{
@@ -4544,7 +4544,7 @@
 												"A desk covered in paperwork and books sits in the middle of this work area. Nearby are curio cabinets filled with magical trinkets\u2014everything from necklaces and brooches to sparkling stones and shoes."
 											]
 										},
-										"Characters transported to the sanctum by the failed {@spell Wish} spell appear here (see the \"{@area Surprise Development|0ec|x}\" section later in this chapter).",
+										"Characters transported to the sanctum by the failed {@spell Wish|MOD} spell appear here (see the \"{@area Surprise Development|0ec|x}\" section later in this chapter).",
 										{
 											"type": "entries",
 											"name": "Curio Cabinets",
@@ -4650,7 +4650,7 @@
 							"id": "0e5",
 							"entries": [
 								"After the Dark Powers released him, Kas tracked down a cell of Vecna's cultists, who told the vampire more about the lich-god's planned ritual. The vampire used the {@item Crown of Lies|VEoR} to intercept a message from Alustriel to Mordenkainen, then used the crown to mimic Mordenkainen. Kas then met with Alustriel and gained her confidence.",
-								"While posing as Mordenkainen, Kas sabotages the archmages' {@spell Wish} spell. As a consequence, the spell shunts the characters to Alustriel's sanctum. Suspecting that the characters are somehow linked to Vecna, Kas urges them to retrieve the pieces of the {@item Rod of Seven Parts|VEoR}. As Mordenkainen, Kas claims that the rod is the only way to weaken Vecna to the point where the characters might thwart his ritual and banish the lich-god to Oerth.",
+								"While posing as Mordenkainen, Kas sabotages the archmages' {@spell Wish|MOD} spell. As a consequence, the spell shunts the characters to Alustriel's sanctum. Suspecting that the characters are somehow linked to Vecna, Kas urges them to retrieve the pieces of the {@item Rod of Seven Parts|VEoR}. As Mordenkainen, Kas claims that the rod is the only way to weaken Vecna to the point where the characters might thwart his ritual and banish the lich-god to Oerth.",
 								"In truth, Kas intends to steal the {@i Rod of Seven Parts} once he has all the pieces. He plans to whisk the artifact to the plane of Pandemonium, use it to free the demon known as Miska the Wolf-Spider, and kill Vecna. Kas doesn't yet know the site of Vecna's ritual is also on Pandemonium, the same plane where Miska is imprisoned, but the vampire finds out later in this adventure.",
 								{
 									"type": "entries",
@@ -4731,7 +4731,7 @@
 					"page": 44,
 					"id": "0ec",
 					"entries": [
-						"When the failed {@spell Wish} spell transports the characters to Alustriel's sanctum, read or paraphrase the following:",
+						"When the failed {@spell Wish|MOD} spell transports the characters to Alustriel's sanctum, read or paraphrase the following:",
 						{
 							"type": "insetReadaloud",
 							"page": 44,
@@ -4748,7 +4748,7 @@
 							"page": 44,
 							"id": "0ee",
 							"entries": [
-								"At this point, Alustriel explains where the characters are and how they arrived, though she doesn't understand why they teleported to the sanctum as a result of the {@spell Wish} spell. She then introduces herself and her wizardly companions.",
+								"At this point, Alustriel explains where the characters are and how they arrived, though she doesn't understand why they teleported to the sanctum as a result of the {@spell Wish|MOD} spell. She then introduces herself and her wizardly companions.",
 								{
 									"type": "image",
 									"href": {
@@ -4872,7 +4872,7 @@
 							"page": 46,
 							"id": "0f7",
 							"entries": [
-								"The entrance to Web's Edge is hidden mere steps from where the characters arrive in the Underdark. The 10-foot-wide doorway is closed and cloaked with a permanent invisibility effect. Those who can perceive invisible objects see a nondescript iron door. The door is sealed with an {@spell Arcane Lock} spell and requires a successful {@dc 22} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to open.",
+								"The entrance to Web's Edge is hidden mere steps from where the characters arrive in the Underdark. The 10-foot-wide doorway is closed and cloaked with a permanent invisibility effect. Those who can perceive invisible objects see a nondescript iron door. The door is sealed with an {@spell Arcane Lock|MOD} spell and requires a successful {@dc 22} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to open.",
 								"Visible to characters who can see invisible objects are eight symbols subtly carved into the rock above the doorway. Tiny Undercommon characters are embedded in each symbol. When touched in the order that spells out \"Web's Edge,\" the doorway opens."
 							]
 						}
@@ -4929,7 +4929,7 @@
 									"page": 47,
 									"id": "0fc",
 									"entries": [
-										"The doors in Web's Edge are made of iron. The doors to {@area areas W3|10a|x}, {@area W4|10e|x}, and {@area W5|111|x} are sealed with {@spell Arcane Lock} spells, requiring a successful {@dc 20} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to unlock. Additionally, areas W6a\u2013W6d are locked and each require a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to unlock. The {@creature nalfeshnee} in {@area area W5|111|x} carries keys to all the cells in {@area area W6|114|x}. All other doors in Web's Edge are unlocked."
+										"The doors in Web's Edge are made of iron. The doors to {@area areas W3|10a|x}, {@area W4|10e|x}, and {@area W5|111|x} are sealed with {@spell Arcane Lock|MOD} spells, requiring a successful {@dc 20} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to unlock. Additionally, areas W6a\u2013W6d are locked and each require a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools to unlock. The {@creature nalfeshnee} in {@area area W5|111|x} carries keys to all the cells in {@area area W6|114|x}. All other doors in Web's Edge are unlocked."
 									]
 								},
 								{
@@ -4947,7 +4947,7 @@
 									"page": 47,
 									"id": "0fe",
 									"entries": [
-										"Everyone in Web's Edge is under the effect of a {@spell Nondetection} spell while inside the structure."
+										"Everyone in Web's Edge is under the effect of a {@spell Nondetection|MOD} spell while inside the structure."
 									]
 								},
 								{
@@ -7737,7 +7737,7 @@
 											"page": 49,
 											"id": "10d",
 											"entries": [
-												"Grottenelle's table holds a {@item Spell Scroll} of {@spell Circle of Death}, an ornate {@item +2 Dagger}, and an assortment of unguents and oils worth 500 gp."
+												"Grottenelle's table holds a {@item Spell Scroll} of {@spell Circle of Death|MOD}, an ornate {@item +2 Dagger}, and an assortment of unguents and oils worth 500 gp."
 											]
 										}
 									]
@@ -8035,7 +8035,7 @@
 											"page": 54,
 											"id": "12c",
 											"entries": [
-												"A {@spell Detect Magic} spell reveals an aura of conjuration magic around the desk, which bears a magical trap. Any character who touches the desk releases a swarm of spiders and must make a {@dc 18} Dexterity saving throw, taking 20 ({@dice 8d4}) poison damage on a failed save or half as much damage on a successful one. The trap triggers once, after which the spiders disappear and the desk becomes nonmagical. Casting {@spell Dispel Magic} on the desk removes the trap.",
+												"A {@spell Detect Magic|MOD} spell reveals an aura of conjuration magic around the desk, which bears a magical trap. Any character who touches the desk releases a swarm of spiders and must make a {@dc 18} Dexterity saving throw, taking 20 ({@dice 8d4}) poison damage on a failed save or half as much damage on a successful one. The trap triggers once, after which the spiders disappear and the desk becomes nonmagical. Casting {@spell Dispel Magic|MOD} on the desk removes the trap.",
 												"The desk contains notes about covert missions the Lolth worshipers are planning in the next few months. Additionally, it contains gold- and gem-encrusted, spider-shaped knickknacks worth 500 gp total."
 											]
 										},
@@ -8385,7 +8385,7 @@
 									"page": 59,
 									"id": "147",
 									"entries": [
-										"The security wards are powered by two magical runes: one in {@area area Z8|164|x} and one in {@area area Z13|177|x}. The runes are invisible. If a creature can see invisible objects, each rune looks like a stylized carving of a crescent moon pulsing with silver light. Casting {@spell Dispel Magic} ({@dc 17}) on a rune destroys it. A rune can also be deactivated if a creature within 5 feet of it says, \"The moon sings a song for the lost.\"",
+										"The security wards are powered by two magical runes: one in {@area area Z8|164|x} and one in {@area area Z13|177|x}. The runes are invisible. If a creature can see invisible objects, each rune looks like a stylized carving of a crescent moon pulsing with silver light. Casting {@spell Dispel Magic|MOD} ({@dc 17}) on a rune destroys it. A rune can also be deactivated if a creature within 5 feet of it says, \"The moon sings a song for the lost.\"",
 										"Both runes must be either rendered inactive or destroyed for the safe room's door to open. This allows access to the heart of Havock, where the rod piece is located."
 									]
 								}
@@ -10516,7 +10516,7 @@
 														{
 															"type": "item",
 															"name": "Ward Runes",
-															"entry": "The security protocol is fueled by two runes in different locations aboard the ship. Both runes must be dispelled to access the room that holds the rod piece. Figaro knows the runes are invisible. He also knows one rune is located in this stateroom, on the bed's headboard, while the other is in the ship's study ({@area area Z13|177|x}) on the wall above the desk. He suspects casting {@spell Dispel Magic} on a rune would deactivate it, but the caster needs to see the rune. He also suspects the captain knew another way to deactivate it. If she survived on another segment, the characters could try to reach her to ask; if not, it might be recorded it in her notes."
+															"entry": "The security protocol is fueled by two runes in different locations aboard the ship. Both runes must be dispelled to access the room that holds the rod piece. Figaro knows the runes are invisible. He also knows one rune is located in this stateroom, on the bed's headboard, while the other is in the ship's study ({@area area Z13|177|x}) on the wall above the desk. He suspects casting {@spell Dispel Magic|MOD} on a rune would deactivate it, but the caster needs to see the rune. He also suspects the captain knew another way to deactivate it. If she survived on another segment, the characters could try to reach her to ask; if not, it might be recorded it in her notes."
 														}
 													]
 												}
@@ -10903,7 +10903,7 @@
 												"Empty crates and barrels litter this deck, and a double door stands at the fore. The doors' surfaces shimmer as if trapped behind a wall of translucent silver light."
 											]
 										},
-										"The door to the safe room is sealed by the ship's emergency security wards (see the \"{@area Accessing the Rod Piece|146|x}\" section earlier in this chapter). Inspecting the safe room via a {@spell Detect Magic} spell or a similar effect reveals a strong aura of abjuration magic, as well as two tethers stretching toward the stern segment and the starboard segment, respectively. These tethers indicate the links between the wards and the runes in these respective locations."
+										"The door to the safe room is sealed by the ship's emergency security wards (see the \"{@area Accessing the Rod Piece|146|x}\" section earlier in this chapter). Inspecting the safe room via a {@spell Detect Magic|MOD} spell or a similar effect reveals a strong aura of abjuration magic, as well as two tethers stretching toward the stern segment and the starboard segment, respectively. These tethers indicate the links between the wards and the runes in these respective locations."
 									]
 								},
 								{
@@ -12453,8 +12453,8 @@
 												"A twenty-foot-tall, vertical, black oval made of glass sits on the muck atop a low hill. The oval reflects the surrounding mist-shrouded landscape with supernatural clarity. The oval looks like a giant mirror, but it functions as a door between here and Sigil."
 											]
 										},
-										"A {@spell Detect Magic} spell reveals an aura of conjuration magic emanating from the oval. This oval served as a conduit for powerful teleportation magic in Cyre, but the Day of Mourning rendered its magic unstable. The oval serves as a portal to Sigil while the characters carry the second piece of the rod.",
-										"If a creature tries to teleport to the Mournland using a {@spell Teleport} spell, a {@spell Plane Shift} spell, or similar magic, the spell's caster must make a {@dc 15} Constitution saving throw. On a failed save, the spell fails and has no effect. On a successful save, the spell works, but teleported creatures arrive in an empty space near this oval, regardless of their intended destination in the Mournland.",
+										"A {@spell Detect Magic|MOD} spell reveals an aura of conjuration magic emanating from the oval. This oval served as a conduit for powerful teleportation magic in Cyre, but the Day of Mourning rendered its magic unstable. The oval serves as a portal to Sigil while the characters carry the second piece of the rod.",
+										"If a creature tries to teleport to the Mournland using a {@spell Teleport} spell, a {@spell Plane Shift|MOD} spell, or similar magic, the spell's caster must make a {@dc 15} Constitution saving throw. On a failed save, the spell fails and has no effect. On a successful save, the spell works, but teleported creatures arrive in an empty space near this oval, regardless of their intended destination in the Mournland.",
 										"A creature that studies the reflection of the Mournland in the oval clearly sees the ruined colossi, the {@area veterans' camp|1ae|x}, and {@area Ialos|1b2|x} (see map 4.1 and the sections below). Otherwise, the view from this hill is limited, offering a glimpse of only the nearest ruined colossus."
 									]
 								},
@@ -12931,7 +12931,7 @@
 												{
 													"type": "item",
 													"name": "Antigravity Wells",
-													"entry": "Landro's ankles, legs, knees, hips, spine, and elbow are filled with magical energy meant to allow the colossus's body to bend and rotate freely. Creatures and objects can enter and exit these permeable \"antigravity wells\" like any normal space. While inside an antigravity well, a creature is affected by a {@spell Levitate} spell (no saving throw). Regular notches in the walls make it relatively easy for creatures to move up or down a well to reach other areas of the colossus."
+													"entry": "Landro's ankles, legs, knees, hips, spine, and elbow are filled with magical energy meant to allow the colossus's body to bend and rotate freely. Creatures and objects can enter and exit these permeable \"antigravity wells\" like any normal space. While inside an antigravity well, a creature is affected by a {@spell Levitate|MOD} spell (no saving throw). Regular notches in the walls make it relatively easy for creatures to move up or down a well to reach other areas of the colossus."
 												},
 												{
 													"type": "item",
@@ -16192,7 +16192,7 @@
 												"Absolute silence fills this tranquil sleeping area. The walls are lined with wooden bunk beds draped in green and purple quilts. Motes of dust drift with a peculiar languidness. A woman sleeps in one of the beds."
 											]
 										},
-										"This 20-foot-high chamber is affected by a persistent {@spell Silence} spell. A {@spell Dispel Magic} spell ends the effect.",
+										"This 20-foot-high chamber is affected by a persistent {@spell Silence} spell. A {@spell Dispel Magic|MOD} spell ends the effect.",
 										{
 											"type": "entries",
 											"name": "Aura of Slumber",
@@ -16300,7 +16300,7 @@
 											"page": 86,
 											"id": "1ee",
 											"entries": [
-												"A {@spell Detect Magic} spell reveals an aura of enchantment magic emanating from the pool. Drinking from it exposes a creature to graymatter fluid (see the \"{@area Graymatter Fluid|1ce|x}\" section earlier in this chapter). When a nonmagical item is dipped into the pool, roll on the Dragonshard Pool Effects table to determine what happens to the item. An item can be affected by the pool only once; subsequent exposures have no effect.",
+												"A {@spell Detect Magic|MOD} spell reveals an aura of enchantment magic emanating from the pool. Drinking from it exposes a creature to graymatter fluid (see the \"{@area Graymatter Fluid|1ce|x}\" section earlier in this chapter). When a nonmagical item is dipped into the pool, roll on the Dragonshard Pool Effects table to determine what happens to the item. An item can be affected by the pool only once; subsequent exposures have no effect.",
 												"The pool has 4 charges. It expends 1 charge each time an item is dipped into it. The pool regains all expended charges daily at dawn.",
 												{
 													"type": "table",
@@ -16615,7 +16615,7 @@
 											"page": 89,
 											"id": "20d",
 											"entries": [
-												"As long as the graymatter engine is active, the rod piece floating above the engine's ceramic shell is held in place with powerful magic. As an action, a creature can try to remove the piece. A creature that touches the piece must make a {@dc 15} Wisdom saving throw. On a failed save, the creature takes 11 ({@dice 2d10}) psychic damage, and the piece doesn't move. On a successful save, the creature takes half as much damage but is able to grab and move the piece freely. Successfully casting {@spell Dispel Magic} ({@dc 14}) on the piece suppresses the magic for 1 minute, during which time the piece can be touched and removed without requiring creatures to make a saving throw.",
+												"As long as the graymatter engine is active, the rod piece floating above the engine's ceramic shell is held in place with powerful magic. As an action, a creature can try to remove the piece. A creature that touches the piece must make a {@dc 15} Wisdom saving throw. On a failed save, the creature takes 11 ({@dice 2d10}) psychic damage, and the piece doesn't move. On a successful save, the creature takes half as much damage but is able to grab and move the piece freely. Successfully casting {@spell Dispel Magic|MOD} ({@dc 14}) on the piece suppresses the magic for 1 minute, during which time the piece can be touched and removed without requiring creatures to make a saving throw.",
 												"When the piece is removed, the four defense sentinels attack the characters, and Landro's shutdown sequence begins (see the \"{@area Shutdown Sequence|215|x}\" section below). For more about the {@item Rod of Seven Parts|VEoR}, see this book's {@area introduction|00e|x}."
 											]
 										}
@@ -19271,7 +19271,7 @@
 											"page": 103,
 											"id": "278",
 											"entries": [
-												"Inside the toy chest is a doll that resembles a tall, pale human with black hair and a pronounced widow's peak. Something papery rattles inside the doll's hollow body. A character who removes the doll's head and looks down its neck finds a {@item Spell Scroll} of {@spell Detect Evil and Good}."
+												"Inside the toy chest is a doll that resembles a tall, pale human with black hair and a pronounced widow's peak. Something papery rattles inside the doll's hollow body. A character who removes the doll's head and looks down its neck finds a {@item Spell Scroll} of {@spell Detect Extraplanar Beings|MOD}."
 											]
 										}
 									]
@@ -19715,7 +19715,7 @@
 											"page": 107,
 											"id": "2a6",
 											"entries": [
-												"A character who casts {@spell Detect Evil and Good} or {@spell Find the Path} or who has {@sense truesight} sees a faint aura around an object related to the task necessary to exit the room. A character can also locate such an object by looking at the area and succeeding on a {@dc 15} Intelligence ({@skill Investigation}) check."
+												"A character who casts {@spell Detect Extraplanar Beings|MOD} or {@spell Find the Path|MOD} or who has {@sense truesight} sees a faint aura around an object related to the task necessary to exit the room. A character can also locate such an object by looking at the area and succeeding on a {@dc 15} Intelligence ({@skill Investigation}) check."
 											]
 										},
 										{
@@ -23051,7 +23051,7 @@
 										{
 											"type": "item",
 											"name": "Floating Boulders",
-											"entry": "The boulders floating above the stone pillars are held aloft by ancient druidic magic. Casting {@spell Dispel Magic} on a boulder causes it to fall and tumble to the ground. As an action, a character within reach of a floating boulder can try to push it, doing so with a successful {@dc 15} Strength ({@skill Athletics}) check. Pushing the boulder ends the magic on it and causes it to fall in whichever direction the character prefers. Any creature in the path of a falling boulder must succeed on a {@dc 15} Dexterity saving throw to avoid it, taking 11 ({@dice 2d10}) bludgeoning damage on a failed save."
+											"entry": "The boulders floating above the stone pillars are held aloft by ancient druidic magic. Casting {@spell Dispel Magic|MOD} on a boulder causes it to fall and tumble to the ground. As an action, a character within reach of a floating boulder can try to push it, doing so with a successful {@dc 15} Strength ({@skill Athletics}) check. Pushing the boulder ends the magic on it and causes it to fall in whichever direction the character prefers. Any creature in the path of a falling boulder must succeed on a {@dc 15} Dexterity saving throw to avoid it, taking 11 ({@dice 2d10}) bludgeoning damage on a failed save."
 										},
 										{
 											"type": "item",
@@ -23129,7 +23129,7 @@
 							"page": 117,
 							"id": "2ea",
 							"entries": [
-								"Argentia gives the characters a {@item Spell Scroll} of {@spell Moonbeam}. She also explains that if Valendar is stuck in his wolf or hybrid form, they must bring Valendar close to death before he'll return to his true form, which is a human.",
+								"Argentia gives the characters a {@item Spell Scroll} of {@spell Moonbeam|MOD}. She also explains that if Valendar is stuck in his wolf or hybrid form, they must bring Valendar close to death before he'll return to his true form, which is a human.",
 								"Riffel agrees to take the characters to the Three Moons Vault's secret entrance. Before the party leaves, Argentia leads a quick rite to cast a protective ward over Riffel. For the next 12 hours, Riffel and allies within 10 feet of him are immune to the Forced Transformation effect of Teremini's curtain of red moonlight (see the \"{@area Environmental Effects|2f1|x}\" subsection of the \"{@area Three Moons Vault|2eb|x}\" section). The wardens have enough power to cast this ritual only once, so it's imperative Riffel return to Bittergrass Fen with Valendar as soon as possible."
 							]
 						}
@@ -23278,7 +23278,7 @@
 									"id": "2f9",
 									"entries": [
 										"Several areas in the vault contain objects known as moonlight mirrors, which each reflect a powerful beam of light from one of Krynn's moons. Moonlight mirrors can be used to disrupt Teremini's ritual, as described later in this chapter.",
-										"A moonlight mirror is a Medium object with AC 13; 5 hit points; and immunity to poison, psychic, and radiant damage. A {@spell Detect Magic} spell reveals an aura of evocation magic emanating from the mirror. Unless covered, the reflective side of a moonlight mirror casts bright light in a 20-foot hemisphere, in the color of the moon the mirror reflects. The text notes which ability checks, if any, are required to remove a moonlight mirror from where it is found."
+										"A moonlight mirror is a Medium object with AC 13; 5 hit points; and immunity to poison, psychic, and radiant damage. A {@spell Detect Magic|MOD} spell reveals an aura of evocation magic emanating from the mirror. Unless covered, the reflective side of a moonlight mirror casts bright light in a 20-foot hemisphere, in the color of the moon the mirror reflects. The text notes which ability checks, if any, are required to remove a moonlight mirror from where it is found."
 									]
 								}
 							]
@@ -27785,7 +27785,7 @@
 											"page": 119,
 											"id": "2fd",
 											"entries": [
-												"A {@spell Detect Magic} spell reveals an aura of evocation magic radiating from the doorway. If a creature pulls on either of the doors' crescent-shaped handles, the doorway emits a 30-foot cone of silvery light for 1 minute, centered on the middle of the double door. A creature that enters that area for the first time on a turn or starts its turn there must make a {@dc 17} Constitution saving throw, taking 27 ({@dice 5d10}) radiant damage on a failed save or half as much damage on a successful one. A creature not in its true form has disadvantage on this save; if it fails its save, the creature instantly reverts to its true form and can't assume a different form until it leaves the light.",
+												"A {@spell Detect Magic|MOD} spell reveals an aura of evocation magic radiating from the doorway. If a creature pulls on either of the doors' crescent-shaped handles, the doorway emits a 30-foot cone of silvery light for 1 minute, centered on the middle of the double door. A creature that enters that area for the first time on a turn or starts its turn there must make a {@dc 17} Constitution saving throw, taking 27 ({@dice 5d10}) radiant damage on a failed save or half as much damage on a successful one. A creature not in its true form has disadvantage on this save; if it fails its save, the creature instantly reverts to its true form and can't assume a different form until it leaves the light.",
 												"Once this trap is triggered, it can't be triggered again."
 											]
 										}
@@ -28101,7 +28101,7 @@
 											"page": 123,
 											"id": "31c",
 											"entries": [
-												"Heaped on this vault's floor are Valendar's belongings, including his leather armor, a {@item Potion of Greater Healing||Potion of Healing (greater)}, a {@item Spell Scroll} of {@spell Stoneskin}, and a brilliant-blue cloak emblazoned with the holy symbol of Habbakuk."
+												"Heaped on this vault's floor are Valendar's belongings, including his leather armor, a {@item Potion of Greater Healing||Potion of Healing (greater)}, a {@item Spell Scroll} of {@spell Stoneskin|MOD}, and a brilliant-blue cloak emblazoned with the holy symbol of Habbakuk."
 											]
 										}
 									]
@@ -28207,7 +28207,7 @@
 												"An enclosure with a shuttered door stands in the southernmost part of this otherwise empty room."
 											]
 										},
-										"The door to this stairwell is locked with an {@spell Arcane Lock} spell. Teremini, Akaazi, and Casivus know the door's passphrase (\"buried is best\"). As an action, a character can try to force open the door, doing so with a successful {@dc 24} Strength ({@skill Athletics}) check.",
+										"The door to this stairwell is locked with an {@spell Arcane Lock|MOD} spell. Teremini, Akaazi, and Casivus know the door's passphrase (\"buried is best\"). As an action, a character can try to force open the door, doing so with a successful {@dc 24} Strength ({@skill Athletics}) check.",
 										"The circular staircase connects to area V17, which is 30 feet above."
 									]
 								},
@@ -28735,7 +28735,7 @@
 									"entries": [
 										"The moonbridges and moondisk ({@area areas U4|367|x} and {@area U5|368|x}) are made of solid moonlight that shimmers like opalescent glass. If a creature not in its true form starts its turn touching solid moonlight, the creature must succeed on a {@dc 15} Constitution saving throw or have the {@condition poisoned} condition until the start of its next turn.",
 										"While Teremini concentrates on her ritual, spherical barriers of solid moonlight also surround each lunar crystal dais.",
-										"Nothing can physically pass through solid moonlight or teleport through it. It is immune to all damage and can't be dispelled by the {@spell Dispel Magic} spell. Any solid moonlight caught in the area of a {@spell Sunburst} spell is dispelled for 10 minutes. Solid moonlight also extends into the Ethereal Plane, blocking ethereal travel through it. The ritual is powered by the rod piece and is therefore unaffected by the {@spell Antimagic Field} spell."
+										"Nothing can physically pass through solid moonlight or teleport through it. It is immune to all damage and can't be dispelled by the {@spell Dispel Magic|MOD} spell. Any solid moonlight caught in the area of a {@spell Sunburst} spell is dispelled for 10 minutes. Solid moonlight also extends into the Ethereal Plane, blocking ethereal travel through it. The ritual is powered by the rod piece and is therefore unaffected by the {@spell Antimagic Field} spell."
 									]
 								}
 							]
@@ -29753,7 +29753,7 @@
 									"page": 134,
 									"id": "386",
 									"entries": [
-										"Illusion magic conceals many of the complex's doors, making them look like solid walls. These hidden doors are detectable by touch, and creatures with {@sense truesight} see the doors as if they weren't hidden. Casting {@spell Dispel Magic} on a hidden door permanently removes the magic concealing it. A hidden door is otherwise identical to other doors in the complex. Locations of hidden doors are marked on {@adventure map 7.3|VEoR|7|Map 7.3: Tomb of Wayward Souls}."
+										"Illusion magic conceals many of the complex's doors, making them look like solid walls. These hidden doors are detectable by touch, and creatures with {@sense truesight} see the doors as if they weren't hidden. Casting {@spell Dispel Magic|MOD} on a hidden door permanently removes the magic concealing it. A hidden door is otherwise identical to other doors in the complex. Locations of hidden doors are marked on {@adventure map 7.3|VEoR|7|Map 7.3: Tomb of Wayward Souls}."
 									]
 								},
 								{
@@ -29771,7 +29771,7 @@
 									"page": 134,
 									"id": "388",
 									"entries": [
-										"When a creature within the complex casts a spell or uses an effect that would transport itself or another creature to a different plane (such as casting {@spell Astral Projection}, {@spell Banishment}, {@spell Etherealness}, or {@spell Plane Shift}), the spell slot and components, item charges, or other resources are expended as normal, but nothing happens."
+										"When a creature within the complex casts a spell or uses an effect that would transport itself or another creature to a different plane (such as casting {@spell Astral Projection}, {@spell Banishment}, {@spell Etherealness}, or {@spell Plane Shift|MOD}), the spell slot and components, item charges, or other resources are expended as normal, but nothing happens."
 									]
 								},
 								{
@@ -31053,7 +31053,7 @@
 												"A relief of a scowling, fiendish face made of azure mosaic tiles spans the hallway's back wall. The face's mouth is open, revealing a black maw, and its eyes are carved from clouded white crystal. To the right of the mosaic is a closed door."
 											]
 										},
-										"A character who examines the relief with a {@spell Detect Magic} spell or similar magic finds that the relief's mouth radiates conjuration magic and its eyes radiate abjuration magic.",
+										"A character who examines the relief with a {@spell Detect Magic|MOD} spell or similar magic finds that the relief's mouth radiates conjuration magic and its eyes radiate abjuration magic.",
 										{
 											"type": "entries",
 											"name": "Mouth Portal",
@@ -31214,7 +31214,7 @@
 												"A moldering skeleton draped in cobwebs sits in one corner of this small room. A gold choker set with a large black stone hangs around the skeleton's neck."
 											]
 										},
-										"If examined with a {@spell Detect Magic} spell or similar effect, the necklace radiates an aura of necromancy magic.",
+										"If examined with a {@spell Detect Magic|MOD} spell or similar effect, the necklace radiates an aura of necromancy magic.",
 										{
 											"type": "entries",
 											"name": "Necklace Trap",
@@ -31428,7 +31428,7 @@
 												{
 													"type": "item",
 													"name": "Lead Chest",
-													"entry": "This worthless {@item chest|PHB} contains a {@item Spell Scroll} of {@spell Knock}, which the altar trap values at 200 gp (see below)."
+													"entry": "This worthless {@item chest|PHB} contains a {@item Spell Scroll} of {@spell Knock|MOD}, which the altar trap values at 200 gp (see below)."
 												}
 											]
 										},
@@ -31521,7 +31521,7 @@
 											"page": 141,
 											"id": "3b8",
 											"entries": [
-												"The engraved box can't be forced open, but a character can try to unlock it using thieves' tools, doing so with a successful a {@dc 20} Dexterity ({@skill Sleight of Hand}) check. A {@spell Knock} spell or similar magic also unlocks the box.",
+												"The engraved box can't be forced open, but a character can try to unlock it using thieves' tools, doing so with a successful a {@dc 20} Dexterity ({@skill Sleight of Hand}) check. A {@spell Knock|MOD} spell or similar magic also unlocks the box.",
 												"A character who inspects the box before opening it can make a {@dc 15} Intelligence ({@skill Investigation}) check. On a successful check, the character notices a spring-loaded compartment beneath the box's lid. A character can use thieves' tools to try to dismantle this compartment and disable the trap, doing so with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check. If the trap isn't deactivated, poisoned darts burst from the box when it's opened. Each creature within 10 feet of the box when the trap is sprung must succeed on a {@dc 20} Dexterity saving throw or take 10 ({@dice 4d4}) piercing damage and have the {@condition poisoned} condition for 1 hour."
 											]
 										},
@@ -31765,7 +31765,7 @@
 												{
 													"type": "list",
 													"items": [
-														"{@item Spell Scroll} of {@spell Greater Restoration}",
+														"{@item Spell Scroll} of {@spell Greater Restoration|MOD}",
 														"Set of engraved copper sheets that functions as a {@item Manual of Bodily Health} (one of the treasures Laysa mentioned earlier in this chapter)",
 														"Thin, leather-bound journal written in Common that explains that the combination for the crypt doors ({@area area T25|3e1|x}) is the word \"die\" in Draconic"
 													]
@@ -31780,7 +31780,7 @@
 									"page": 144,
 									"id": "3d0",
 									"entries": [
-										"These two storage closets are identical. The door to each room is locked. As an action, a character can use thieves' tools to try to unlock either door, doing so with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check. Each door can also be forced open from either side with a successful {@dc 11} Strength ({@skill Athletics}) check, or with a {@spell Knock} spell or similar magic.",
+										"These two storage closets are identical. The door to each room is locked. As an action, a character can use thieves' tools to try to unlock either door, doing so with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check. Each door can also be forced open from either side with a successful {@dc 11} Strength ({@skill Athletics}) check, or with a {@spell Knock|MOD} spell or similar magic.",
 										{
 											"type": "insetReadaloud",
 											"page": 144,
@@ -31878,7 +31878,7 @@
 													]
 												},
 												"To cross the bridge safely, creatures must step on the tiles bearing the symbol for evocation magic, which are red, or the tiles bearing the symbol for transmutation magic, which are orange. The tiles are shown on map 7.4.",
-												"When observed within the range of a {@spell Detect Magic} spell or similar magic, the vortex radiates an aura of evocation and transmutation magic. A character who observes the vortex or witnesses the flight-inhibiting effect of the room's gravity well can make a {@dc 16} Intelligence ({@skill Arcana}) check, recalling the following facts on a success:",
+												"When observed within the range of a {@spell Detect Magic|MOD} spell or similar magic, the vortex radiates an aura of evocation and transmutation magic. A character who observes the vortex or witnesses the flight-inhibiting effect of the room's gravity well can make a {@dc 16} Intelligence ({@skill Arcana}) check, recalling the following facts on a success:",
 												{
 													"type": "list",
 													"items": [
@@ -31913,8 +31913,8 @@
 											"page": 145,
 											"id": "3dc",
 											"entries": [
-												"A character who searches the desk and succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check discovers that one of its drawers contains a locked false bottom. Rerak (see {@area area T26|3e4|x}) carries the key to this compartment, but a character with thieves' tools can use them to try to unlock the compartment, doing so with a successful {@dc 20} Dexterity ({@skill Sleight of Hand}) check. A {@spell Knock} spell or similar magic also unlocks the compartment.",
-												"The secret compartment bears a magical trap. If the compartment is opened by any means other than using the key found on Rerak in {@area area T26|3e4|x}, magical lightning shoots from the drawer. Each creature in the room must make a {@dc 15} Dexterity saving throw, taking 26 ({@dice 4d12}) lightning damage on a failed save or half as much damage on a successful one. A {@spell Detect Magic} spell or similar effect unveils the source of this trap: a tiny rune inscribed in the drawer. The trap can be disarmed by dispelling the rune with a {@spell Dispel Magic} spell ({@dc 17})."
+												"A character who searches the desk and succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check discovers that one of its drawers contains a locked false bottom. Rerak (see {@area area T26|3e4|x}) carries the key to this compartment, but a character with thieves' tools can use them to try to unlock the compartment, doing so with a successful {@dc 20} Dexterity ({@skill Sleight of Hand}) check. A {@spell Knock|MOD} spell or similar magic also unlocks the compartment.",
+												"The secret compartment bears a magical trap. If the compartment is opened by any means other than using the key found on Rerak in {@area area T26|3e4|x}, magical lightning shoots from the drawer. Each creature in the room must make a {@dc 15} Dexterity saving throw, taking 26 ({@dice 4d12}) lightning damage on a failed save or half as much damage on a successful one. A {@spell Detect Magic|MOD} spell or similar effect unveils the source of this trap: a tiny rune inscribed in the drawer. The trap can be disarmed by dispelling the rune with a {@spell Dispel Magic|MOD} spell ({@dc 17})."
 											]
 										},
 										{
@@ -31936,7 +31936,7 @@
 									"page": 145,
 									"id": "3de",
 									"entries": [
-										"Characters standing outside this room can see that it is empty, but a {@spell Detect Magic} spell reveals the presence of illusion magic throughout. When one or more characters enter the room, read the following:",
+										"Characters standing outside this room can see that it is empty, but a {@spell Detect Magic|MOD} spell reveals the presence of illusion magic throughout. When one or more characters enter the room, read the following:",
 										{
 											"type": "insetReadaloud",
 											"page": 145,
@@ -31974,7 +31974,7 @@
 											]
 										},
 										"The platinum circles are the locking mechanisms for the crypt doors. A character who can read Draconic sees the letters {@i a} through {@i z} in Draconic on each circle.",
-										"When the three concentric rings are aligned so they spell the word \"die\" in Draconic, the crypt doors unlock. This combination can be found in {@area areas T19|3cc|x} and {@area T23|3da|x}. Alternatively, a character using thieves' tools can spend 1 minute trying to unlock the doors, doing so with a successful {@dc 25} Dexterity ({@skill Sleight of Hand}) check. A {@spell Knock} spell or similar magic also unlocks the doors.",
+										"When the three concentric rings are aligned so they spell the word \"die\" in Draconic, the crypt doors unlock. This combination can be found in {@area areas T19|3cc|x} and {@area T23|3da|x}. Alternatively, a character using thieves' tools can spend 1 minute trying to unlock the doors, doing so with a successful {@dc 25} Dexterity ({@skill Sleight of Hand}) check. A {@spell Knock|MOD} spell or similar magic also unlocks the doors.",
 										{
 											"type": "entries",
 											"name": "Knockout-Gas Trap",
@@ -32226,7 +32226,7 @@
 								"Drenched in the eldritch energy of the Nine Hells, Avernus warps magic used within its borders. At your discretion, a spell can be cosmetically modified to demonstrate the corruption of Avernus; these modifications don't change the spell's mechanical effects. The following are some examples:",
 								"{@spell Hunter's Mark}. A spectral crown of spiked iron encircles the target's head.",
 								"{@spell Mage Hand}. The conjured hand takes the shape of a taloned claw.",
-								"{@spell Magic Missile}. The missiles emit a haunting wail when fired."
+								"{@spell Magic Missile|MOD}. The missiles emit a haunting wail when fired."
 							]
 						},
 						{
@@ -33040,7 +33040,7 @@
 											"id": "433",
 											"entries": [
 												"Nyssa is wearing a {@item Medallion of Thoughts}, which she uses to scan her opponent's surface thoughts and stay one step ahead in the match. Nyssa uses a {@spell Disguise Self} spell to hide the medallion from view. As long as Nyssa's opponent can be affected by divination magic, the medallion allows Nyssa to treat any roll of a 9 or below as a 10 when she makes Intelligence checks using a dragonchess set.",
-												"A character that succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check can pierce the illusion and see the medallion, which can be identified by any character who succeeds on a {@dc 17} Intelligence ({@skill Arcana}) check. A character that casts {@spell Detect Magic} or similar magic notices the aura of illusion magic concealing Nyssa and the medallion.",
+												"A character that succeeds on a {@dc 20} Intelligence ({@skill Investigation}) check can pierce the illusion and see the medallion, which can be identified by any character who succeeds on a {@dc 17} Intelligence ({@skill Arcana}) check. A character that casts {@spell Detect Magic|MOD} or similar magic notices the aura of illusion magic concealing Nyssa and the medallion.",
 												"If a character accuses Nyssa of cheating, she asks the character for proof. If the character correctly identifies the medallion, Nyssa smiles widely and commends the character's ability to see through her ruse. She then concedes the match."
 											]
 										},
@@ -33302,7 +33302,7 @@
 												],
 												[
 													"9",
-													"This chamber contains a locked iron chest. A character can open the chest with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools, or it can be forced open with a successful {@dc 17} Strength ({@skill Athletics}) check. A {@spell Knock} spell or similar magic also opens the chest. Inside the chest are 100 talons and three {@item Soul Coin|BGDIA|Soul Coins}."
+													"This chamber contains a locked iron chest. A character can open the chest with a successful {@dc 15} Dexterity ({@skill Sleight of Hand}) check using thieves' tools, or it can be forced open with a successful {@dc 17} Strength ({@skill Athletics}) check. A {@spell Knock|MOD} spell or similar magic also opens the chest. Inside the chest are 100 talons and three {@item Soul Coin|BGDIA|Soul Coins}."
 												],
 												[
 													"10",
@@ -34039,7 +34039,7 @@
 														{
 															"type": "item",
 															"name": "Curse",
-															"entry": "As long as you wear this item, you are cursed. The item can't be removed until you are targeted by a {@spell Remove Curse} spell or similar magic. While cursed in this way, every time you finish a long rest, you must make a {@dc 10} Charisma saving throw. On a failed save, you immediately drop everything you are carrying or wearing and are transformed into a {@creature lemure}. Only a {@spell Wish} spell can reverse this transformation."
+															"entry": "As long as you wear this item, you are cursed. The item can't be removed until you are targeted by a {@spell Remove Curse} spell or similar magic. While cursed in this way, every time you finish a long rest, you must make a {@dc 10} Charisma saving throw. On a failed save, you immediately drop everything you are carrying or wearing and are transformed into a {@creature lemure}. Only a {@spell Wish|MOD} spell can reverse this transformation."
 														}
 													]
 												}
@@ -34086,7 +34086,7 @@
 									"page": 166,
 									"id": "457",
 									"entries": [
-										"The door to the office is locked and guarded by two {@creature Pit Fiend||pit fiends}. Each pit fiend standing guard also carries a key to the office door for emergency purposes. Opening the door without the proper key requires thieves' tools and a successful {@dc 20} Dexterity ({@skill Sleight of Hand}) check, or a {@spell Knock} spell or similar magic.",
+										"The door to the office is locked and guarded by two {@creature Pit Fiend||pit fiends}. Each pit fiend standing guard also carries a key to the office door for emergency purposes. Opening the door without the proper key requires thieves' tools and a successful {@dc 20} Dexterity ({@skill Sleight of Hand}) check, or a {@spell Knock|MOD} spell or similar magic.",
 										"If the office door is opened by any means other than the key, its trap activates, spraying colorless poisonous gas in a 15-foot cone. Each creature in that area must succeed on a {@dc 20} Constitution saving throw or take 18 ({@dice 4d8}) poison damage. This trap can't be disarmed.",
 										"The office's interior is devoid of occupants. When the characters venture inside, read the following:",
 										{
@@ -34828,7 +34828,7 @@
 									"page": 177,
 									"id": "48b",
 									"entries": [
-										"The characters can teleport directly to the redoubt's upper or lower entrances. The characters can't teleport into the redoubt directly, since it's warded with a {@spell Forbiddance} spell."
+										"The characters can teleport directly to the redoubt's upper or lower entrances. The characters can't teleport into the redoubt directly, since it's warded with a {@spell Forbiddance|MOD} spell."
 									]
 								},
 								{
@@ -35663,7 +35663,7 @@
 									"page": 182,
 									"id": "4ab",
 									"entries": [
-										"The exterior door has an invisible glyph inscribed on it. Each time a creature other than a Fiend opens the door, the glyph glows for a split second, and the creature must make a {@dc 18} Wisdom saving throw, taking 21 ({@dice 6d6}) psychic damage on a failed save or half as much damage on a successful one. Casting {@spell Dispel Magic} on the door removes the glyph, allowing the door to be opened safely.",
+										"The exterior door has an invisible glyph inscribed on it. Each time a creature other than a Fiend opens the door, the glyph glows for a split second, and the creature must make a {@dc 18} Wisdom saving throw, taking 21 ({@dice 6d6}) psychic damage on a failed save or half as much damage on a successful one. Casting {@spell Dispel Magic|MOD} on the door removes the glyph, allowing the door to be opened safely.",
 										{
 											"type": "insetReadaloud",
 											"page": 182,
@@ -35816,7 +35816,7 @@
 											"page": 185,
 											"id": "4b8",
 											"entries": [
-												"A platinum scroll tube worth 2,500 gp is hidden in webbing in the southwest corner of the room, near the ceiling. It contains two {@item Spell Scroll||Spell Scrolls} of {@spell Glyph of Warding}. Characters who search the room and succeed on a {@dc 15} Wisdom ({@skill Perception}) check find the scroll tube."
+												"A platinum scroll tube worth 2,500 gp is hidden in webbing in the southwest corner of the room, near the ceiling. It contains two {@item Spell Scroll||Spell Scrolls} of {@spell Glyph of Warding|MOD}. Characters who search the room and succeed on a {@dc 15} Wisdom ({@skill Perception}) check find the scroll tube."
 											]
 										}
 									]
@@ -35827,7 +35827,7 @@
 									"page": 183,
 									"id": "4b9",
 									"entries": [
-										"The door to this room has an invisible glyph inscribed on it. Each time a creature other than a {@creature raklupis spyder-fiend|VEoR} opens the door, the glyph glows for a split second, and the creature must make a {@dc 18} Wisdom saving throw, taking 21 ({@dice 6d6}) psychic damage on a failed save or half as much damage on a successful one. Casting {@spell Dispel Magic} on the door removes the glyph, allowing the door to be opened safely.",
+										"The door to this room has an invisible glyph inscribed on it. Each time a creature other than a {@creature raklupis spyder-fiend|VEoR} opens the door, the glyph glows for a split second, and the creature must make a {@dc 18} Wisdom saving throw, taking 21 ({@dice 6d6}) psychic damage on a failed save or half as much damage on a successful one. Casting {@spell Dispel Magic|MOD} on the door removes the glyph, allowing the door to be opened safely.",
 										{
 											"type": "insetReadaloud",
 											"page": 185,
@@ -35858,7 +35858,7 @@
 											"width": 1700,
 											"height": 1117
 										},
-										"The door to this chamber has an invisible glyph inscribed upon it. Each time a creature other than a Fiend opens the door the glyph glows for a split second, and the creature must make a {@dc 18} Wisdom saving throw, taking 21 ({@dice 6d6}) psychic damage on a failed save or half as much damage on a successful one. Casting {@spell Dispel Magic} on the door removes the glyph, allowing the door to be opened safely.",
+										"The door to this chamber has an invisible glyph inscribed upon it. Each time a creature other than a Fiend opens the door the glyph glows for a split second, and the creature must make a {@dc 18} Wisdom saving throw, taking 21 ({@dice 6d6}) psychic damage on a failed save or half as much damage on a successful one. Casting {@spell Dispel Magic|MOD} on the door removes the glyph, allowing the door to be opened safely.",
 										{
 											"type": "insetReadaloud",
 											"page": 186,
@@ -35997,7 +35997,7 @@
 									"page": 187,
 									"id": "4c7",
 									"entries": [
-										"The redoubt's interior is warded by a permanent {@spell Forbiddance} spell. The ward deals necrotic damage to Celestials and Fey who enter the redoubt."
+										"The redoubt's interior is warded by a permanent {@spell Forbiddance|MOD} spell. The ward deals necrotic damage to Celestials and Fey who enter the redoubt."
 									]
 								},
 								{
@@ -36563,7 +36563,7 @@
 											]
 										},
 										"Lolth's forces batter at this bunker to reach Kas, who is lower in the redoubt. A {@creature citadel spider|VEoR} (see {@adventure appendix A|VEoR|12}) attacks the structure while four {@creature Drider||driders} direct its efforts. They expect retaliation from Miska's forces and are quick to attack unfamiliar creatures. If Lolth's forces were routed due to Camlash's defeat, the four driders are gone but the citadel spider remains to stubbornly bash at the bunker. It attacks anyone who comes near.",
-										"The dented metal door doesn't open with any amount of pulling or pushing, since it's anchored from the inside with metal bars driven into metal frames. The area beyond the door is included in the redoubt's {@spell Forbiddance} effect, so teleportation into the bunker fails. The door has AC 22, 75 hit points, and immunity to poison and psychic damage.",
+										"The dented metal door doesn't open with any amount of pulling or pushing, since it's anchored from the inside with metal bars driven into metal frames. The area beyond the door is included in the redoubt's {@spell Forbiddance|MOD} effect, so teleportation into the bunker fails. The door has AC 22, 75 hit points, and immunity to poison and psychic damage.",
 										"The bunker contains a narrow set of stairs descending 200 feet into Kas's chamber ({@area area F3|4d0|x})."
 									]
 								},
@@ -36728,7 +36728,7 @@
 					"page": 191,
 					"id": "4dc",
 					"entries": [
-						"At the end of {@adventure chapter 10|VEoR|10}, the characters learned that Vecna is performing his ritual at a site in Pandesmos called the Cave of Shattered Reflection. At some point after this revelation, the characters receive a message via a {@spell Sending} spell from Alustriel offering to provide more help once the characters are ready. If the characters don't plan to return to Sigil, encourage them to do so.",
+						"At the end of {@adventure chapter 10|VEoR|10}, the characters learned that Vecna is performing his ritual at a site in Pandesmos called the Cave of Shattered Reflection. At some point after this revelation, the characters receive a message via a {@spell Sending|MOD} spell from Alustriel offering to provide more help once the characters are ready. If the characters don't plan to return to Sigil, encourage them to do so.",
 						"If the characters return to the sanctum in Sigil, Alustriel and Tasha convey the following information:",
 						{
 							"type": "list",

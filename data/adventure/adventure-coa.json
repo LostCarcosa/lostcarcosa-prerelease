@@ -882,7 +882,7 @@
 							"page": 9,
 							"entries": [
 								"{@creature Koh Tam|CoA} knows how to navigate the River Styx and offers to guide the characters through the Nine Hells to help them find the souls they seek. He opens a portal to the first layer of the Nine Hells, Avernus.",
-								"The characters must descend through the layers of the Nine Hells along the treacherous River Styx. It is possible to move against the flow of the River Styx, but it is difficult. However, {@creature Koh Tam|CoA}'s barge has a magical addition that allows him to use the {@spell Plane Shift} spell to travel to a layer of the Nine Hells above the current one.",
+								"The characters must descend through the layers of the Nine Hells along the treacherous River Styx. It is possible to move against the flow of the River Styx, but it is difficult. However, {@creature Koh Tam|CoA}'s barge has a magical addition that allows him to use the {@spell Plane Shift|MOD} spell to travel to a layer of the Nine Hells above the current one.",
 								"The characters have two objectives if they're to save the souls of their loved ones or their own:",
 								{
 									"type": "list",
@@ -1432,7 +1432,7 @@
 									"name": "Not Having a Soul",
 									"page": 17,
 									"entries": [
-										"When a character whose soul is trapped in the Nine Hells dies, resurrection magic can return that character to life no matter how much time has passed. For example, a {@spell Revivify} spell works on the character even if a week has passed since the character died. However, if the character's body is completely destroyed, not even a Wish or {@spell True Resurrection} spell can bring the character back."
+										"When a character whose soul is trapped in the Nine Hells dies, resurrection magic can return that character to life no matter how much time has passed. For example, a {@spell Revivify|MOD} spell works on the character even if a week has passed since the character died. However, if the character's body is completely destroyed, not even a Wish or {@spell True Resurrection|MOD} spell can bring the character back."
 									],
 									"id": "03c"
 								},
@@ -1874,7 +1874,7 @@
 									"name": "Hellrider's Blessing",
 									"page": 22,
 									"entries": [
-										"The Hellriders know better than most the evils found in the Nine Hells and would never send anyone there without protection. After spending the entirety of a long rest in the Nine Hells, you gain the benefit of a {@spell Greater Restoration} spell."
+										"The Hellriders know better than most the evils found in the Nine Hells and would never send anyone there without protection. After spending the entirety of a long rest in the Nine Hells, you gain the benefit of a {@spell Greater Restoration|MOD} spell."
 									],
 									"id": "04b"
 								},
@@ -1883,7 +1883,7 @@
 									"name": "Celestial Cavalry",
 									"page": 22,
 									"entries": [
-										"While much of the journey through the Nine Hells follows the River Styx, it is likely that you will occasionally leave on excursions or scouting missions. While you remain in the Nine Hells, you may cast the {@spell Phantom Steed} spell at will, as a ritual."
+										"While much of the journey through the Nine Hells follows the River Styx, it is likely that you will occasionally leave on excursions or scouting missions. While you remain in the Nine Hells, you may cast the {@spell Phantom Steed|MOD} spell at will, as a ritual."
 									],
 									"id": "04c"
 								},
@@ -1922,7 +1922,7 @@
 									"name": "Ramius as a Contact",
 									"page": 24,
 									"entries": [
-										"{@creature Ramius|CoA} doesn't have the personal ability to cast {@spell Plane Shift}\u2014instead, he has been given a magic item that allows him to visit with the party every few days. When he arrives, he brings general supplies such as food and water, and treats any wounds, curses, or diseases the party has (to the best of his ability). Afterwards, he offers a selection of useful magic items for purchase, or, if the party already has excess magic items, he offers to purchase them for keeping or disposal.",
+										"{@creature Ramius|CoA} doesn't have the personal ability to cast {@spell Plane Shift|MOD}\u2014instead, he has been given a magic item that allows him to visit with the party every few days. When he arrives, he brings general supplies such as food and water, and treats any wounds, curses, or diseases the party has (to the best of his ability). Afterwards, he offers a selection of useful magic items for purchase, or, if the party already has excess magic items, he offers to purchase them for keeping or disposal.",
 										{
 											"type": "table",
 											"caption": "Purchasing Items from Ramius",
@@ -2553,7 +2553,7 @@
 											"name": "Unholy Blessing of Bhaal",
 											"page": 30,
 											"entries": [
-												"You may use an action to transform yourself into the Slayer. This works exactly as the {@spell Polymorph} spell, except the form chosen uses the accompanying Slayer stat block. After you use this blessing, you can't use it again until you have finished a long rest.",
+												"You may use an action to transform yourself into the Slayer. This works exactly as the {@spell Polymorph|MOD} spell, except the form chosen uses the accompanying Slayer stat block. After you use this blessing, you can't use it again until you have finished a long rest.",
 												{
 													"type": "table",
 													"caption": "Purchasing Items from Sarevok",
@@ -2960,7 +2960,7 @@
 									"width": 1766,
 									"height": 1340
 								},
-								"Once the avatar has been defeated, the second stage begins. {@creature Koh Tam|CoA} ({@adventure see appendix C|CoA|15}) is possessed and attacks. The characters must free him by casting a Dispel Evil and Good or {@spell Greater Restoration} spell on him, or by dealing radiant damage to him. Feel free to allow other strategies to work if they make sense to the situation. A cleric's Divine Intervention, for example, banishes {@creature Baalzebul|CoA} back to the Nine Hells immediately.",
+								"Once the avatar has been defeated, the second stage begins. {@creature Koh Tam|CoA} ({@adventure see appendix C|CoA|15}) is possessed and attacks. The characters must free him by casting a Dispel Evil and Good or {@spell Greater Restoration|MOD} spell on him, or by dealing radiant damage to him. Feel free to allow other strategies to work if they make sense to the situation. A cleric's Divine Intervention, for example, banishes {@creature Baalzebul|CoA} back to the Nine Hells immediately.",
 								"Once the characters rid {@creature Koh Tam|CoA} of the avatar of {@creature Baalzebul|CoA}, the threat is ended."
 							],
 							"id": "077"
@@ -3977,7 +3977,7 @@
 									"entries": [
 										"The most powerful of corruption devils, the sire of corruption, gains a powerful aura that pervades and weakens the will of anyone within 300 feet of the devil. When a creature first enters the aura, they must make a {@dc 19} Charisma saving throw. On a failed save the creature falls under a curse known as decadent corruption.",
 										"While cursed in this way, the character has disadvantage on all saving throws and ability checks. In addition, a character that has the {@condition charmed} condition while cursed in this way, remembers nothing of what happened to them while {@condition charmed}, once the {@condition charmed} condition ends. Finally, a cursed character becomes reckless, automatically failing any Wisdom ({@skill Insight}) checks they may make. Often this manifests as a dangerous sort of curiosity, which may result in a desire to investigate the camp.",
-										"A {@spell Greater Restoration} spell, a {@spell Remove Curse} spell, or other magic that removes curses, can remove the corruption curse and end all its effects. Those that succeed the saving throw or have been cured are immune to the effects of decadent corruption until they finish a long rest. Leaving the corruption aura also ends the curse on the affected creature but does not grant immunity to the curse. A corrupted character won't voluntarily leave the area and if asked to do so, the character makes excuses for why it can't."
+										"A {@spell Greater Restoration|MOD} spell, a {@spell Remove Curse} spell, or other magic that removes curses, can remove the corruption curse and end all its effects. Those that succeed the saving throw or have been cured are immune to the effects of decadent corruption until they finish a long rest. Leaving the corruption aura also ends the curse on the affected creature but does not grant immunity to the curse. A corrupted character won't voluntarily leave the area and if asked to do so, the character makes excuses for why it can't."
 									],
 									"id": "09b"
 								},
@@ -4041,7 +4041,7 @@
 										"Issuing curses against the gods"
 									]
 								},
-								"If the characters are able to ascertain that the centaur's quest is a lie (through magic spells such as {@spell Divination} or {@spell Contact Other Plane}), then they can try to convince the band of their findings. This requires a successful {@dc 20} Charisma ({@skill Persuasion}) check.",
+								"If the characters are able to ascertain that the centaur's quest is a lie (through magic spells such as {@spell Divination|MOD} or {@spell Contact Other Plane}), then they can try to convince the band of their findings. This requires a successful {@dc 20} Charisma ({@skill Persuasion}) check.",
 								"If the characters are successful at convincing the centaurs of the fact that their quest is a lie, one of the nupperibos begins to giggle, then laugh, then cackle uncontrollably. After his death, the chieftain was consigned to the Nine Hells, as a nupperibo. The centaurs stumbled upon him a few years ago, without even realizing his identity, and he has been with them ever since."
 							],
 							"id": "09d"
@@ -4102,7 +4102,7 @@
 								},
 								"This forest is the home of one of Hell's larger herds of {@creature oneirovore|CoA|oneirovores} ({@adventure see appendix B|CoA|14}). These creatures, also known as dream eaters, are grazing on the branches of the trees. When they break off a branch it bleeds a luminescent sap that the oneirovores eagerly lap up. This sap is made up of the dreams of mortals.",
 								"Attacking the herd can quickly turn into a disaster. If any of the oneirovores is hurt, {@dice 2d4} {@creature Hellcat (Bezekira)|CoA|hellcats} ({@adventure see appendix B|CoA|14}) immediately spring to their defense. An oneirovore that is injured cries mournfully and releases its stored phantasmagoria. Nearby oneirovores also release their phantasmagoria. Things quickly get worse when the herd's shepherd arrives. In {@dice 1d4} rounds a pack of a dozen {@creature hell hound||hell hounds} will burst on to the scene. A round later the shepherd, a {@creature war devil|CoA} ({@adventure see appendix B|CoA|14}), arrives.",
-								"If the guardians of the flock are dealt with, then it isn't too difficult to coax some of the oneirovores on to a boat. A successful {@dc 15} Wisdom ({@skill Animal Handling}) check convinces an oneirovore to follow along. However, it is very dangerous for anyone to rest while so close to a dream eater. Someone who finishes a long rest within 10 feet of an oneirovore must make a {@dc 15} Wisdom saving throw. The DC increases by 5 for each oneirovore beyond the first. A failed save results in disadvantage on Wisdom saving throws. Only a {@spell Wish} spell can remove this effect."
+								"If the guardians of the flock are dealt with, then it isn't too difficult to coax some of the oneirovores on to a boat. A successful {@dc 15} Wisdom ({@skill Animal Handling}) check convinces an oneirovore to follow along. However, it is very dangerous for anyone to rest while so close to a dream eater. Someone who finishes a long rest within 10 feet of an oneirovore must make a {@dc 15} Wisdom saving throw. The DC increases by 5 for each oneirovore beyond the first. A failed save results in disadvantage on Wisdom saving throws. Only a {@spell Wish|MOD} spell can remove this effect."
 							],
 							"id": "0a1"
 						},
@@ -4743,7 +4743,7 @@
 											"name": "Blessing of Power",
 											"page": 61,
 											"entries": [
-												"Your attacks ignore the damage resistance of any creature you damage. Unfortunately, your parents, siblings, and children become cursed. While cursed in this way, they each have the {@condition poisoned} condition until their curse is ended by a {@spell Remove Curse} spell or similar magic, or until the blessing is removed from you with a {@spell Wish} spell."
+												"Your attacks ignore the damage resistance of any creature you damage. Unfortunately, your parents, siblings, and children become cursed. While cursed in this way, they each have the {@condition poisoned} condition until their curse is ended by a {@spell Remove Curse} spell or similar magic, or until the blessing is removed from you with a {@spell Wish|MOD} spell."
 											],
 											"id": "0c1"
 										}
@@ -5222,7 +5222,7 @@
 													"type": "list",
 													"items": [
 														"{@spell Contact Other Plane}",
-														"{@spell Scrying} (the target's spell save DC is always 20)"
+														"{@spell Scrying|MOD} (the target's spell save DC is always 20)"
 													]
 												},
 												"However, if you ever fail an Intelligence or Wisdom ability check, you have disadvantage on all further Intelligence or Wisdom ability checks until you finish a long rest."
@@ -5297,7 +5297,7 @@
 							"name": "Telepathic Spells",
 							"page": 65,
 							"entries": [
-								"The archdevils of the Nine Hells rule their realms with an iron fist. The devils that make up their ranks are heavily monitored and strictly controlled. All communication received in or sent from the Nine Hells can therefore be overheard. If they want to, the archdevils can eavesdrop on communication spells such as {@spell Message} and {@spell Sending}. Even when magic items (like {@item Sending Stones} or a {@item Helm of Telepathy}) are used to communicate, the archdevils can listen in.",
+								"The archdevils of the Nine Hells rule their realms with an iron fist. The devils that make up their ranks are heavily monitored and strictly controlled. All communication received in or sent from the Nine Hells can therefore be overheard. If they want to, the archdevils can eavesdrop on communication spells such as {@spell Message|MOD} and {@spell Sending|MOD}. Even when magic items (like {@item Sending Stones} or a {@item Helm of Telepathy}) are used to communicate, the archdevils can listen in.",
 								"In the Nine Hells, it is safe to assume that someone is always listening. This has left the occupants of the Nine Hells in a constant state of paranoia. Anyone who tries to communicate telepathically here, has the unnerving feeling of an infernal presence listening in. There is only one exception: {@item Ring of Mind Shielding||Rings of Mind Shielding}. Even in the Nine Hells, these rings shield telepathic communications from being overheard. These items are therefore highly sought after by those denizens of the Nine Hells who wish to keep their thoughts private from their lords."
 							],
 							"id": "0f2"
@@ -5321,16 +5321,16 @@
 									],
 									"rows": [
 										[
-											"{@spell Gate}, {@spell Plane Shift} or similar magic",
+											"{@spell Gate|MOD}, {@spell Plane Shift|MOD} or similar magic",
 											"These spells can only be used to travel to layers of the Nine Hells above the one that the caster is currently on."
 										],
 										[
-											"{@spell Teleport}, {@spell Teleportation Circle} or similar magic",
+											"{@spell Teleport}, {@spell Teleportation Circle|MOD} or similar magic",
 											"Each layer of the Nine Hells is considered its own plane of existence. Thus, it isn't possible to teleport between the layers."
 										],
 										[
-											"{@spell Wish}",
-											"A {@spell Wish} spell can be used to transport the caster and companions to a deeper layer of the Nine Hells, provided the caster succeeds on a {@dc 18} Intelligence saving throw. On a failed save, the spell fails and has no effect."
+											"{@spell Wish|MOD}",
+											"A {@spell Wish|MOD} spell can be used to transport the caster and companions to a deeper layer of the Nine Hells, provided the caster succeeds on a {@dc 18} Intelligence saving throw. On a failed save, the spell fails and has no effect."
 										],
 										[
 											"{@spell Word of Recall}",
@@ -5377,7 +5377,7 @@
 							"entries": [
 								"In the mortal world, springs bring water to the surface, trickling lines of liquid coming together, forming streams of ever-increasing size until they feed into great rivers. The River Styx is different, like the Ouroboros, it feeds in on itself. Smaller branches circle around, and, on an adjacent layer of the Nine Hells, feed back into the river. This is of great use to ferry pilots who are familiar with the river as they can use its branches as shortcuts to the upper layers of the Nine Hells and the important locations that can be found there.",
 								"The waters of the River Styx aren't just dangerous to navigate. Unless immune to the river's effects, a creature that drinks from the Styx or enters the river is targeted by a {@spell Feeblemind} spell (save {@dc 20}). A creature must repeat the saving throw whenever it starts its turn in the river, until it fails the save. A feebleminded creature can drink from the Styx and swim in its waters without suffering any additional deleterious effects.",
-								"If a creature fails its saving throw and remains under the spell's effect for 30 consecutive days, the effect becomes permanent (no save) and the creature loses all its memories, becoming a near-mindless shell of its former self. At that point, nothing short of a {@spell Wish} spell or divine intervention can undo the effect.",
+								"If a creature fails its saving throw and remains under the spell's effect for 30 consecutive days, the effect becomes permanent (no save) and the creature loses all its memories, becoming a near-mindless shell of its former self. At that point, nothing short of a {@spell Wish|MOD} spell or divine intervention can undo the effect.",
 								"Water taken from the River Styx loses its potency after 24 hours, becoming a harmless, foul-tasting liquid. However, arcanaloths, night hags, and other fell creatures might know rituals that can prolong the water's potency."
 							],
 							"id": "0f7"
@@ -5451,7 +5451,7 @@
 										],
 										[
 											"6",
-											"A storm of flame and dust that is equivalent to the {@spell Storm of Vengeance} spell (with a spell save DC of 19) erupts, centered around the characters and lasting for 10 rounds."
+											"A storm of flame and dust that is equivalent to the {@spell Storm of Vengeance|MOD} spell (with a spell save DC of 19) erupts, centered around the characters and lasting for 10 rounds."
 										]
 									]
 								}
@@ -6859,7 +6859,7 @@
 											"name": "Rexlexkala's Horn",
 											"page": 78,
 											"entries": [
-												"A {@creature nalfeshnee} carries the artifact that Rexlexkala seeks and won't relinquish it without a fight. The artifact looks like a metallic horn, but if touched it begins to wriggle like a grotesque worm. Other than this it can be handled safely. An {@spell Identify} spell reveals that it is meant to be swallowed to attune to it, but if anyone other than a devil does so, they gain none of its powers and instead are afflicted with a random major insanity that can't be removed until the artifact is extracted.",
+												"A {@creature nalfeshnee} carries the artifact that Rexlexkala seeks and won't relinquish it without a fight. The artifact looks like a metallic horn, but if touched it begins to wriggle like a grotesque worm. Other than this it can be handled safely. An {@spell Identify|MOD} spell reveals that it is meant to be swallowed to attune to it, but if anyone other than a devil does so, they gain none of its powers and instead are afflicted with a random major insanity that can't be removed until the artifact is extracted.",
 												{
 													"type": "table",
 													"caption": "Infernal Items",
@@ -6934,7 +6934,7 @@
 														],
 														[
 															"2",
-															"This box casts {@quickref Vision and Light||2||bright light} for 200 feet and {@quickref Vision and Light||2||dim light} for 1,000 feet. Covering it negates the light. An {@spell Identify} spell reveals that the box is full of divine energy and will explode if opened. If an action is used to open the box, every creature in a 100-foot-radius takes 70 ({@damage 20d6}) radiant damage and the box is destroyed."
+															"This box casts {@quickref Vision and Light||2||bright light} for 200 feet and {@quickref Vision and Light||2||dim light} for 1,000 feet. Covering it negates the light. An {@spell Identify|MOD} spell reveals that the box is full of divine energy and will explode if opened. If an action is used to open the box, every creature in a 100-foot-radius takes 70 ({@damage 20d6}) radiant damage and the box is destroyed."
 														],
 														[
 															"3",
@@ -8479,7 +8479,7 @@
 							"page": 99,
 							"entries": [
 								"Toxicity flows from the swamps of Minauros into the air, and spreads throughout the entire layer. Whenever a creature finishes a long rest while on this plane, they have the {@condition poisoned} condition. The condition lasts for 24 hours or until cured.",
-								"In addition to the pervasive toxicity, Minauros also smothers visitors with an aura of sickness. Any healing a creature receives, either natural or magical, is halved (rounded down) while in this layer. Creatures immune to disease are immune to this effect. A {@spell Protection from Evil and Good} spell or similar effect restores healing functionality for its duration."
+								"In addition to the pervasive toxicity, Minauros also smothers visitors with an aura of sickness. Any healing a creature receives, either natural or magical, is halved (rounded down) while in this layer. Creatures immune to disease are immune to this effect. A {@spell Protection from Extraplanar Beings|MOD} spell or similar effect restores healing functionality for its duration."
 							],
 							"id": "179"
 						}
@@ -8814,7 +8814,7 @@
 										[
 											"10",
 											"Memory of Dying",
-											"At the end of each successful long rest, the {@spell Death Ward} spell is cast on the dreamer.",
+											"At the end of each successful long rest, the {@spell Death Ward|MOD} spell is cast on the dreamer.",
 											"5,000 gp"
 										],
 										[
@@ -9186,7 +9186,7 @@
 										],
 										[
 											"6",
-											"Fire, smoke, and wind descend upon the wastes. Visibility becomes severely reduced, and creatures without fire resistance or immunity take 3 ({@damage 1d6}) fire damage at the start of each of their turns unless they find cover. The storm lasts {@dice 2d4} hours and halfway through its duration a rogue explosion occurs. This acts as if a {@spell Fireball} spell with a save DC of 20 has detonated, centered around one of the characters."
+											"Fire, smoke, and wind descend upon the wastes. Visibility becomes severely reduced, and creatures without fire resistance or immunity take 3 ({@damage 1d6}) fire damage at the start of each of their turns unless they find cover. The storm lasts {@dice 2d4} hours and halfway through its duration a rogue explosion occurs. This acts as if a {@spell Fireball|MOD} spell with a save DC of 20 has detonated, centered around one of the characters."
 										]
 									]
 								}
@@ -11151,7 +11151,7 @@
 												"The oathbreaker finds their soul imprisoned among the Echoes in the ice when they, and any companions, see a pre-adolescent reflection of themself begging for mercy. Other reflections, devils in the guise of four children, are tormenting the character's soul relentlessly. To save the soul, characters must break through the ice and enter the Echo. This requires an action and, when the first character is inside, they find themselves in a 60-foot diameter chamber, surrounded by ice. The bullies transform into four {@creature chain devil||chain devils} surrounding the child (a {@creature commoner}). The devils attack the characters.",
 												"Whenever a character starts their turn inside the Echo, they take 5 ({@damage 1d10}) cold damage. Additionally, at initiative count 20 of round 4, any surviving devils seemingly transform back into children (but they retain all their devil statistics). If a devil in child's form is slain, it vanishes and reappears at the start of the next round, fully healed. At initiative count 20 of round 5, the enemies transform back into devils and this process repeats every 4 rounds.",
 												"During this combat, if the oathbreaker's soul is slain, it reappears at the start of the oathbreaker's next turn, but an {@creature Affliction Devil (Kocrachon)|CoA|affliction devil} ({@adventure see appendix B|CoA|14}) appears next to the oathbreaker, to assist the other devils in battle. These devils can be permanently slain only while they wear their own form. Once all the devils are defeated the echo of the oathbreaker's younger self vanishes and leaves the phylactery in its place.",
-												"Now in possession of their soul, the character must escape the ice. However, the longer the characters were inside the Echo, the thicker the ice around them has grown. Every time a devil transformed into a child, the ice-chamber was pulled deeper into the Echo, and another 10 feet of ice grew between the chamber and the original entrance into the Echo. Each 10-foot section must be destroyed as if it were created by the {@spell Wall of Ice} spell."
+												"Now in possession of their soul, the character must escape the ice. However, the longer the characters were inside the Echo, the thicker the ice around them has grown. Every time a devil transformed into a child, the ice-chamber was pulled deeper into the Echo, and another 10 feet of ice grew between the chamber and the original entrance into the Echo. Each 10-foot section must be destroyed as if it were created by the {@spell Wall of Ice|MOD} spell."
 											],
 											"id": "1f6"
 										}
@@ -12710,7 +12710,7 @@
 																"1": {
 																	"slots": 4,
 																	"spells": [
-																		"{@spell Identify}",
+																		"{@spell Identify|MOD}",
 																		"{@spell Ray of Sickness}"
 																	]
 																},
@@ -12725,7 +12725,7 @@
 																	"slots": 3,
 																	"spells": [
 																		"{@spell Bestow Curse}",
-																		"{@spell Counterspell}",
+																		"{@spell Counterspell|MOD}",
 																		"{@spell Lightning Bolt}"
 																	]
 																},
@@ -12733,14 +12733,14 @@
 																	"slots": 3,
 																	"spells": [
 																		"{@spell Phantasmal Killer}",
-																		"{@spell Polymorph}"
+																		"{@spell Polymorph|MOD}"
 																	]
 																},
 																"5": {
 																	"slots": 2,
 																	"spells": [
 																		"{@spell Contact Other Plane}",
-																		"{@spell Scrying}"
+																		"{@spell Scrying|MOD}"
 																	]
 																},
 																"6": {
@@ -12934,7 +12934,7 @@
 									"page": 146,
 									"entries": [
 										"As well as making monsters to order, the three sisters keep up a busy trade in exotic components and pieces, part of a network of speculators, harvesters and collectors that spans the planes. In addition, they happily modify Fiends and even mortals. They replace and add limbs, senses, and organs, both on request from those seeking greater personal power, and to fulfill specific punishments for recalcitrant Fiends that {@creature Glasya|CoA} sends to them. Because they represent an unusual little blister of relative lawlessness in the Nine Hells, the sisters have also been known to hide fugitive mortals from infernal pursuit, for a price\u2014though they're also not averse to taking payment and then betraying their guests, if they're feeling treacherous. The three sisters of the Hag's Arms are anything but reliable collaborators save where their business partners are too powerful to play games with.",
-										"When mortals do beg their services, the required payment varies. Most often they might simply ask for one member of the visiting group\u2014as a plaything, for their soul, or to trade on to some fiendish creditor. As mortals are oddly reluctant to enter into that kind of transaction, they take other services. There is almost always some rare component one or another sister is after for her latest creation, and they've devised a variety of powerful geas-type bindings to ensure that any agreement isn't reneged on. They particularly like effects that have their errand-runners gradually mutate or deteriorate the longer the task remains undone. In game terms, any Geas they cast works as if it was cast at 9th level. In addition, the geas can only be ended with the {@spell Wish} spell or by killing the hag that cast the spell.",
+										"When mortals do beg their services, the required payment varies. Most often they might simply ask for one member of the visiting group\u2014as a plaything, for their soul, or to trade on to some fiendish creditor. As mortals are oddly reluctant to enter into that kind of transaction, they take other services. There is almost always some rare component one or another sister is after for her latest creation, and they've devised a variety of powerful geas-type bindings to ensure that any agreement isn't reneged on. They particularly like effects that have their errand-runners gradually mutate or deteriorate the longer the task remains undone. In game terms, any Geas they cast works as if it was cast at 9th level. In addition, the geas can only be ended with the {@spell Wish|MOD} spell or by killing the hag that cast the spell.",
 										"All three sisters appreciate things that are in short supply in the Nine Hells. A bard's skilled performance, some witty repartee and a challenging game of skill might serve just as well as a quest across all the known planes for a piece of an ancient monster still currently within its original owner. Until you go before them, cap in hand, it's impossible to know how hard a bargain the hags will drive.",
 										"Risk-taking characters might want the hags to help them survive the dangers of the Nine Hells. Roll on the Hag Parts table... this is the modification available currently (this might change the next time the characters visit Malbolge). If the cost of 3 {@item Soul Coin|CoA|Soul Coins} is paid, one character gains the modification after {@dice 2d4} hours of surgery. However, there is almost always a drawback. Roll on the Bad Deal table.",
 										{
@@ -12998,7 +12998,7 @@
 											"name": "Deathstalkers\u2014Obtaining the Scourge of Shadow",
 											"page": 147,
 											"entries": [
-												"If the characters are searching for the {@item Scourge of Shadow|CoA}, {@creature Anacreda|CoA} wants to make a deal with them. She desires the head of {@creature Baalzebul|CoA}'s chief general, {@creature Abigor|CoA}, in retaliation for a slight he made to her the last time he visited the inn. {@creature Anacreda|CoA} promises to get the scourge, but only if they agree to having the {@spell Geas} spell cast on them. Alternatively, if the characters defeat {@creature Anacreda|CoA} and her sisters in combat, the hag bargains for her life by offering up both the scourge and {@creature Glasya|CoA}. The archdevil visits often, usually without any guard. What could be a better revenge for the characters, than killing the daughter of {@creature Asmodeus|CoA}? The hag is more than willing to help set an ambush for the archdevil.",
+												"If the characters are searching for the {@item Scourge of Shadow|CoA}, {@creature Anacreda|CoA} wants to make a deal with them. She desires the head of {@creature Baalzebul|CoA}'s chief general, {@creature Abigor|CoA}, in retaliation for a slight he made to her the last time he visited the inn. {@creature Anacreda|CoA} promises to get the scourge, but only if they agree to having the {@spell Geas|MOD} spell cast on them. Alternatively, if the characters defeat {@creature Anacreda|CoA} and her sisters in combat, the hag bargains for her life by offering up both the scourge and {@creature Glasya|CoA}. The archdevil visits often, usually without any guard. What could be a better revenge for the characters, than killing the daughter of {@creature Asmodeus|CoA}? The hag is more than willing to help set an ambush for the archdevil.",
 												"When {@creature Glasya|CoA} ({@adventure see appendix A|CoA|13}) arrives, {@creature Anacreda|CoA} sits with her and serves a frothing tea that both consume. If {@creature Anacreda|CoA} is cooperating to ambush the archdevil, the tea weakens {@creature Glasya|CoA} in the following ways. {@creature Glasya|CoA} can't use her Call Underling, Fiendish Regeneration, or Mesmerizing Gaze in Malbolge for 1 week. As soon as {@creature Glasya|CoA} finishes her tea, {@creature Anacreda|CoA} beckons the characters from the shadows to attack. During combat, the hag uses her Spinewall to disrupt and corral {@creature Glasya|CoA} and she claws at the archdevil as long as the characters are nearby to assist. {@creature Glasya|CoA} doesn't seem overly surprised at the betrayal\u2014this is the way of the Nine Hells after all."
 											],
 											"id": "241"
@@ -13923,7 +13923,7 @@
 													],
 													"id": "266"
 												},
-												"Given that her route is the shortest to the Eye Market, and observing that the character's carry many interesting valuables, Jacelisk demands a rare or better magic item and at least four uncommon or better magic items as tribute. If attacked, Jacelisk ({@creature archmage} with resistance to fire damage, the ability to cast {@spell Hellish Rebuke} twice a day, and the ability to use her Eyes of Charming one time), tries to keep her three {@creature barbed devil||barbed devils} in between herself and the characters while she unleashes deadly magic. She has already cast {@spell Mage Armor} and {@spell Stoneskin} on herself. If the characters have attempted to fly past this area, they're intercepted by the barbed devils\u2014Jacelisk has cast the {@spell Fly} spell on them.",
+												"Given that her route is the shortest to the Eye Market, and observing that the character's carry many interesting valuables, Jacelisk demands a rare or better magic item and at least four uncommon or better magic items as tribute. If attacked, Jacelisk ({@creature archmage} with resistance to fire damage, the ability to cast {@spell Hellish Rebuke} twice a day, and the ability to use her Eyes of Charming one time), tries to keep her three {@creature barbed devil||barbed devils} in between herself and the characters while she unleashes deadly magic. She has already cast {@spell Mage Armor} and {@spell Stoneskin|MOD} on herself. If the characters have attempted to fly past this area, they're intercepted by the barbed devils\u2014Jacelisk has cast the {@spell Fly} spell on them.",
 												"If slain, the characters may remove Jacelisk's eyes, and if returned to Vaness, these Eyes of Charming can be sold back for half their indicated cost."
 											],
 											"id": "265"
@@ -14052,7 +14052,7 @@
 													"2,000 gp"
 												],
 												[
-													"Eyes of Far Sight\u2014the recipient can cast {@spell Clairvoyance} at will.",
+													"Eyes of Far Sight\u2014the recipient can cast {@spell Clairvoyance|MOD} at will.",
 													"12th-level character",
 													"25,000 gp"
 												],
@@ -15020,7 +15020,7 @@
 											"entries": [
 												"The prison is where the soul of the merciless can be found. Upon entering the village at the foot of the mines, the character searching for this soul, feels a strange pull towards this location. When the characters enter, they must evade a patrol of three {@creature chain devil||chain devils}. If they're discovered, they're attacked, and at initiative count 20 of round 5, and every 5 rounds thereafter while combat continues, another chain devil arrives to help. While being attacked in this way, the characters can't easily investigate the cells\u2014they need to eliminate the devils and go back to hiding first.",
 												"Finding their way is easy, as the character in question recognizes the voices coming from one of the cells. Inside two figures are torturing a flesh golem that resembles a haggard and emaciated version of the character. The torturers look and sound exactly like the character's true love but are actually {@creature chain devil||chain devils}. If the character slays the devils without exposing their true form first, another chain devil appears in the doorway. They immediately transform into the form of the character's true love before entering the cell and attacking. During these battles the devils constantly taunt and mock the character in the voice of their loved one.",
-												"A successful {@dc 14} Wisdom ({@skill Insight}) check can help the characters understand that they need to remove the devils' disguises before slaying them. They can use {@spell Dispel Magic} or any other similar means to help them break the magical disguise. Once the devils are wearing their own faces, and then slain, the flesh golem vanishes, leaving the phylactery in its place.",
+												"A successful {@dc 14} Wisdom ({@skill Insight}) check can help the characters understand that they need to remove the devils' disguises before slaying them. They can use {@spell Dispel Magic|MOD} or any other similar means to help them break the magical disguise. Once the devils are wearing their own faces, and then slain, the flesh golem vanishes, leaving the phylactery in its place.",
 												"As the characters retreat, they must evade another patrol on their way out, as described earlier."
 											],
 											"id": "292"
@@ -15366,7 +15366,7 @@
 							"name": "The Attack Against Koh Tam",
 							"page": 177,
 							"entries": [
-								"{@creature Tiax|CoA} has previously cast {@spell Mage Armor} on himself. Regardless of the characters' affiliation, he approaches {@creature Koh Tam|CoA} in a friendly manner but casts {@spell Contagion} (using the mindfire effect). The attack roll required for this spell automatically succeeds against the unaware {@creature Koh Tam|CoA} unless the characters are able to warn him. Depending on past character decisions, {@creature Tiax|CoA} may have allies or additional opponents as described below:",
+								"{@creature Tiax|CoA} has previously cast {@spell Mage Armor} on himself. Regardless of the characters' affiliation, he approaches {@creature Koh Tam|CoA} in a friendly manner but casts {@spell Contagion|MOD} (using the mindfire effect). The attack roll required for this spell automatically succeeds against the unaware {@creature Koh Tam|CoA} unless the characters are able to warn him. Depending on past character decisions, {@creature Tiax|CoA} may have allies or additional opponents as described below:",
 								{
 									"type": "list",
 									"items": [
@@ -15539,7 +15539,7 @@
 					"name": "Ambushed by Abigor",
 					"page": 180,
 					"entries": [
-						"{@creature Baalzebul|CoA}'s submersible is considered at battle alert when it finds {@creature Koh Tam|CoA}'s barge. The submersible surfaces and Seleceus ({@creature pit fiend}) flies above the barge and begins repeatedly using its {@spell Fireball} spell against it. Their intent is to kill the characters, and swiftly. {@creature Abigor|CoA} himself prepares to defend the submersible if Seleceus is slain. If the characters attack the submersible, {@creature Abigor|CoA} does everything in his power to defeat them.",
+						"{@creature Baalzebul|CoA}'s submersible is considered at battle alert when it finds {@creature Koh Tam|CoA}'s barge. The submersible surfaces and Seleceus ({@creature pit fiend}) flies above the barge and begins repeatedly using its {@spell Fireball|MOD} spell against it. Their intent is to kill the characters, and swiftly. {@creature Abigor|CoA} himself prepares to defend the submersible if Seleceus is slain. If the characters attack the submersible, {@creature Abigor|CoA} does everything in his power to defeat them.",
 						"If the characters are victorious and explore the ship, proceed to \"{@creature Baalzebul|CoA}'s Infernal Submersible.\""
 					],
 					"id": "2c0"
@@ -19428,7 +19428,7 @@
 							"name": "Stage Two Corruption: Sufferings",
 							"page": 271,
 							"entries": [
-								"After failing the Wisdom saving throw in Stage One, the character progresses to Stage Two. While in Stage Two, they become delusional, seeing plots against them where there are none. Additionally, each time they rest, they experience terrifying visions and infernal whispers. Whenever they finish a long rest, they take 6 ({@damage 1d12}) necrotic damage, which ignores resistances and immunities and can't be healed until a Dispel Evil and Good or {@spell Remove Curse} spell is cast on them. Once the character has taken this damage from their nightmarish visions six times, they progress to Stage Three of their corruption. While in Stage Two, the infernal corruption can be removed with one of the following spells: {@spell Divine Word}, {@spell Heal}, {@spell Mass Heal}, {@spell True Polymorph}, {@spell True Resurrection}, or {@spell Wish}."
+								"After failing the Wisdom saving throw in Stage One, the character progresses to Stage Two. While in Stage Two, they become delusional, seeing plots against them where there are none. Additionally, each time they rest, they experience terrifying visions and infernal whispers. Whenever they finish a long rest, they take 6 ({@damage 1d12}) necrotic damage, which ignores resistances and immunities and can't be healed until a Dispel Evil and Good or {@spell Remove Curse} spell is cast on them. Once the character has taken this damage from their nightmarish visions six times, they progress to Stage Three of their corruption. While in Stage Two, the infernal corruption can be removed with one of the following spells: {@spell Divine Word}, {@spell Heal}, {@spell Mass Heal}, {@spell True Polymorph}, {@spell True Resurrection|MOD}, or {@spell Wish|MOD}."
 							],
 							"id": "357"
 						},
@@ -19437,7 +19437,7 @@
 							"name": "Stage Three Corruption: Departings",
 							"page": 271,
 							"entries": [
-								"Once a character's will has been significantly weakened, they progress to Stage Three. While in Stage Three, the character begins to suffer physical transformation, and slowly embraces evil. After they finish their first long rest upon entering Stage Three they must roll {@dice 1d10} to determine how the infernal curse has begun shaping them into a devil. In addition to the specific effects, a part-devil character is rendered infertile and the character detects as a Fiend when subjected to {@spell Detect Evil and Good} spells and similar magic.",
+								"Once a character's will has been significantly weakened, they progress to Stage Three. While in Stage Three, the character begins to suffer physical transformation, and slowly embraces evil. After they finish their first long rest upon entering Stage Three they must roll {@dice 1d10} to determine how the infernal curse has begun shaping them into a devil. In addition to the specific effects, a part-devil character is rendered infertile and the character detects as a Fiend when subjected to {@spell Detect Extraplanar Beings|MOD} spells and similar magic.",
 								{
 									"type": "table",
 									"caption": "Stage Three Physical Transformations",
@@ -19493,7 +19493,7 @@
 									]
 								},
 								"Following their devilish transformation, the character begins to experience waking whispers pushing them towards evil and they suffer terrifying visions whenever they rest, designed to completely break their spirit and push them further to evil. Each time they finish a short or long rest, the character must make a {@dc 10} Wisdom saving throw. If the character performed at least one evil act, such as an unprovoked killing of a creature, a manipulative deal, or making a decision that increased the suffering of others, they make the saving throw with disadvantage. When they fail the saving throw, they progress to the final stage of their corruption, Stage Four.",
-								"While in Stage Three, the infernal corruption can be ended with one of the following spells: {@spell True Polymorph}, {@spell True Resurrection} or {@spell Wish}."
+								"While in Stage Three, the infernal corruption can be ended with one of the following spells: {@spell True Polymorph}, {@spell True Resurrection|MOD} or {@spell Wish|MOD}."
 							],
 							"id": "358"
 						},
@@ -19503,7 +19503,7 @@
 							"page": 272,
 							"entries": [
 								"After the complete devolution of a character's morals and will, they progress to Stage Four. When they finish their first long rest after reaching Stage Four, the character's alignment shifts to lawful evil. They're now bound by the devil's code, requiring them to honor any pact made and acquire souls in service of {@creature Asmodeus|CoA}. Lastly, their physical form changes, morphing to resemble a devil chosen by the DM.",
-								"Once the character reaches Stage Four, the only two cures are the {@spell Wish} spell, which counts as beyond the scope of the spell, or by signing an infernal contract with {@creature Asmodeus|CoA} to reclaim their soul."
+								"Once the character reaches Stage Four, the only two cures are the {@spell Wish|MOD} spell, which counts as beyond the scope of the spell, or by signing an infernal contract with {@creature Asmodeus|CoA} to reclaim their soul."
 							],
 							"id": "359"
 						}

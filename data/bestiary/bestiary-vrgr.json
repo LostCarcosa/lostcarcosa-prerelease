@@ -311,18 +311,18 @@
 						"The brain's innate spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). It can innately cast the following spells, requiring no components:"
 					],
 					"will": [
-						"{@spell chill touch} (see \"Actions\" below)",
+						"{@spell grave assault|MOD} (see \"Actions\" below)",
 						"{@spell detect thoughts}",
 						"{@spell mage hand}",
-						"{@spell zone of truth}"
+						"{@spell zone of truth|MOD}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
+							"{@spell charm person|MOD}",
 							"{@spell hold person}"
 						],
 						"1e": [
-							"{@spell compulsion}",
+							"{@spell compulsion|MOD}",
 							"{@spell hold monster}",
 							"{@spell sleep} (3rd-level version)",
 							"{@spell Tasha's hideous laughter}"
@@ -566,8 +566,8 @@
 				{
 					"name": "Soul Swap",
 					"entries": [
-						"The carrionette targets a creature it can see within 15 feet of it that is cursed by its Silver Needle. Unless the target is protected by a {@spell protection from evil and good} spell, it must succeed on a {@dc 12} Charisma saving throw or have its consciousness swapped with the carrionette. The carrionette gains control of the target's body, and the target is {@condition unconscious} for 1 hour, after which it gains control of the carrionette's body. While controlling the target's body, the carrionette retains its Intelligence, Wisdom, and Charisma scores. It otherwise uses the controlled body's statistics, but doesn't gain access to the target's knowledge, class features, or proficiencies.",
-						"If the carrionette's body is destroyed, both the carrionette and the target die. A {@spell protection from evil and good} spell cast on the controlled body drives the carrionette out and returns the consciousness of both creatures to their original bodies. The swap is also undone if the controlled body takes damage from the carrionette's Silver Needle."
+						"The carrionette targets a creature it can see within 15 feet of it that is cursed by its Silver Needle. Unless the target is protected by a {@spell protection from extraplanar beings|MOD} spell, it must succeed on a {@dc 12} Charisma saving throw or have its consciousness swapped with the carrionette. The carrionette gains control of the target's body, and the target is {@condition unconscious} for 1 hour, after which it gains control of the carrionette's body. While controlling the target's body, the carrionette retains its Intelligence, Wisdom, and Charisma scores. It otherwise uses the controlled body's statistics, but doesn't gain access to the target's knowledge, class features, or proficiencies.",
+						"If the carrionette's body is destroyed, both the carrionette and the target die. A {@spell protection from extraplanar beings|MOD} spell cast on the controlled body drives the carrionette out and returns the consciousness of both creatures to their original bodies. The swap is also undone if the controlled body takes damage from the carrionette's Silver Needle."
 					]
 				}
 			],
@@ -1409,15 +1409,15 @@
 					"will": [
 						"{@spell arcane eye}",
 						"{@spell calm emotions}",
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell dispel magic}",
-						"{@spell sending}",
-						"{@spell suggestion}"
+						"{@spell dispel magic|MOD}",
+						"{@spell sending|MOD}",
+						"{@spell suggestion|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell mass suggestion}",
+							"{@spell mass suggestion|MOD}",
 							"{@spell modify memory}"
 						]
 					},
@@ -1555,10 +1555,10 @@
 						"The inquisitor casts one of the following spells, requiring no components and using Wisdom as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell detect thoughts}",
-						"{@spell dispel magic}",
-						"{@spell sending}"
+						"{@spell dispel magic|MOD}",
+						"{@spell sending|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -1697,16 +1697,16 @@
 						"The inquisitor casts one of the following spells, requiring no components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
 					],
 					"will": [
-						"{@spell detect magic}",
-						"{@spell dispel magic}",
-						"{@spell levitate}",
+						"{@spell detect magic|MOD}",
+						"{@spell dispel magic|MOD}",
+						"{@spell levitate|MOD}",
 						"{@spell mage armor}",
 						"{@spell mage hand}",
-						"{@spell sending}"
+						"{@spell sending|MOD}"
 					],
 					"daily": {
 						"1e": [
-							"{@spell Otiluke's resilient sphere}",
+							"{@spell Resilient Sphere|MOD}",
 							"{@spell telekinesis}"
 						]
 					},
@@ -1876,12 +1876,12 @@
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"3e": [
 							"{@spell alter self}",
 							"{@spell command}",
-							"{@spell detect magic}"
+							"{@spell detect magic|MOD}"
 						]
 					},
 					"ability": "cha"
@@ -2505,7 +2505,7 @@
 				{
 					"name": "Rejuvenation",
 					"entries": [
-						"Unless its lifeless remains are splashed with holy water or placed in a vessel under the effects of the {@spell hallow} spell, the destroyed necrichor re-forms in {@dice 1d10} days, regaining all its hits points and appearing in the place it died or in the nearest unoccupied space."
+						"Unless its lifeless remains are splashed with holy water or placed in a vessel under the effects of the {@spell hallow|MOD} spell, the destroyed necrichor re-forms in {@dice 1d10} days, regaining all its hits points and appearing in the place it died or in the nearest unoccupied space."
 					]
 				},
 				{
@@ -2961,7 +2961,7 @@
 										"type": "entries",
 										"name": "Deathly",
 										"entries": [
-											"The priest's visage becomes bone white, and its challenge rating increases by 1. It can cast {@spell animate dead} and {@spell create undead} once per day each, using Intelligence as the spellcasting ability, and it gains the following action:",
+											"The priest's visage becomes bone white, and its challenge rating increases by 1. It can cast {@spell animate dead} and {@spell create undead|MOD} once per day each, using Intelligence as the spellcasting ability, and it gains the following action:",
 											{
 												"type": "entries",
 												"name": "Circle of Death (Spell; {@recharge 5|m})",
@@ -3046,14 +3046,14 @@
 							],
 							"will": [
 								{
-									"entry": "{@spell circle of death}",
+									"entry": "{@spell circle of death|MOD}",
 									"hidden": true
 								}
 							],
 							"daily": {
 								"1e": [
 									"{@spell animate dead}",
-									"{@spell create undead}"
+									"{@spell create undead|MOD}"
 								]
 							},
 							"ability": "int",
@@ -4189,7 +4189,7 @@
 										"type": "entries",
 										"name": "Petrifying Hex {@recharge 5}",
 										"entries": [
-											"The horror expels petrifying gas in a 30-foot cone. Each creature in that area must succeed on a {@dc 15} Constitution saving throw or take 14 ({@damage 4d6}) necrotic damage and be {@condition restrained} as it begins to turn to stone. A {@condition restrained} creature must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is {@condition petrified} until freed by the {@spell greater restoration} spell or other magic."
+											"The horror expels petrifying gas in a 30-foot cone. Each creature in that area must succeed on a {@dc 15} Constitution saving throw or take 14 ({@damage 4d6}) necrotic damage and be {@condition restrained} as it begins to turn to stone. A {@condition restrained} creature must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is {@condition petrified} until freed by the {@spell greater restoration|MOD} spell or other magic."
 										]
 									}
 								],

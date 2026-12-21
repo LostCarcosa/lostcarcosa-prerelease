@@ -434,15 +434,15 @@
 						"Bavlorna casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell detect magic}"
+						"{@spell detect magic|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"2e": [
 							"{@spell create food and water}",
-							"{@spell polymorph}",
+							"{@spell polymorph|MOD}",
 							"{@spell remove curse}"
 						]
 					},
@@ -594,7 +594,7 @@
 					],
 					"will": [
 						"{@spell minor illusion}",
-						"{@spell spare the dying}"
+						"{@spell spare the dying|MOD}"
 					],
 					"daily": {
 						"1e": [
@@ -1306,16 +1306,16 @@
 						"Endelyn casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell mage hand}"
 					],
 					"daily": {
 						"1": [
-							"{@spell plane shift} (self only)"
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"2e": [
-							"{@spell augury}",
-							"{@spell polymorph}"
+							"{@spell augury|MOD}",
+							"{@spell polymorph|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -1454,7 +1454,7 @@
 				{
 					"name": "Petrifying Breath {@recharge 5}",
 					"entries": [
-						"Envy exhales petrifying gas in a 30-foot cone. Each creature in that area must succeed on a {@dc 13} Constitution saving throw. On a failed save, a target begins to turn to stone and is {@condition restrained}. The {@condition restrained} target must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is {@condition petrified} until freed by the {@spell greater restoration} spell or other magic."
+						"Envy exhales petrifying gas in a 30-foot cone. Each creature in that area must succeed on a {@dc 13} Constitution saving throw. On a failed save, a target begins to turn to stone and is {@condition restrained}. The {@condition restrained} target must repeat the saving throw at the end of its next turn. On a success, the effect ends on the target. On a failure, the target is {@condition petrified} until freed by the {@spell greater restoration|MOD} spell or other magic."
 					]
 				}
 			],
@@ -2361,26 +2361,26 @@
 						"Iggwilv casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 24}, {@hit 16} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell disguise self}",
 						"{@spell invisibility}",
 						"{@spell light}",
 						"{@spell mage hand}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}",
 						"{@spell Tasha's hideous laughter}"
 					],
 					"daily": {
 						"3e": [
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fly}",
-							"{@spell polymorph}"
+							"{@spell polymorph|MOD}"
 						],
 						"1e": [
-							"{@spell maze}",
+							"{@spell maze|MOD}",
 							"{@spell telekinesis}",
 							"{@spell teleport}",
-							"{@spell wish}"
+							"{@spell wish|MOD}"
 						]
 					},
 					"ability": "int",
@@ -2880,7 +2880,7 @@
 							"{@spell dominate beast}",
 							"{@spell fly}",
 							"{@spell mirror image}",
-							"{@spell web}"
+							"{@spell web|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -3297,11 +3297,11 @@
 					],
 					"will": [
 						"{@spell light}",
-						"{@spell spare the dying}"
+						"{@spell spare the dying|MOD}"
 					],
 					"daily": {
 						"1": [
-							"{@spell death ward}"
+							"{@spell death ward|MOD}"
 						],
 						"2e": [
 							"{@spell command}",
@@ -3309,7 +3309,7 @@
 							"{@spell cure wounds}",
 							"{@spell faerie fire}",
 							"{@spell hold person}",
-							"{@spell revivify}"
+							"{@spell revivify|MOD}"
 						]
 					},
 					"ability": "wis",
@@ -3463,7 +3463,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell polymorph} (after casting, roll a {@dice d8}; on a roll of 3 or 8, Light can't cast the spell again until the next dawn)",
+						"{@spell polymorph|MOD} (after casting, roll a {@dice d8}; on a roll of 3 or 8, Light can't cast the spell again until the next dawn)",
 						"{@spell ray of frost}"
 					],
 					"ability": "cha",
@@ -3606,9 +3606,9 @@
 						"While carrying the {@item Witchlight watch|WbtW}, Witch casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 13}, {@hit 5} to hit with spell attacks):"
 					],
 					"will": [
-						"{@spell fire bolt}",
+						"{@spell fire bolt|MOD}",
 						"{@spell invisibility} (after casting, roll a {@dice d8}; on a roll of 3 or 8, Witch can't cast the spell again until the next dawn)",
-						"{@spell message}"
+						"{@spell message|MOD}"
 					],
 					"ability": "int",
 					"displayAs": "action"
@@ -3774,7 +3774,7 @@
 				{
 					"name": "Levitate",
 					"entries": [
-						"While wearing boots of levitation, Molliver casts {@spell levitate} (self only)."
+						"While wearing boots of levitation, Molliver casts {@spell levitate|MOD} (self only)."
 					]
 				}
 			],
@@ -4142,15 +4142,15 @@
 					],
 					"daily": {
 						"3e": [
-							"{@spell charm person}",
-							"{@spell detect magic}",
+							"{@spell charm person|MOD}",
+							"{@spell detect magic|MOD}",
 							"{@spell sleep}"
 						],
 						"1e": [
 							"{@spell banishment}",
-							"{@spell dispel magic}",
+							"{@spell dispel magic|MOD}",
 							"{@spell fly}",
-							"{@spell knock}"
+							"{@spell knock|MOD}"
 						]
 					},
 					"ability": "int",
@@ -4308,7 +4308,7 @@
 				{
 					"name": "Moon Ray (Gleam Only; 3/Day)",
 					"entries": [
-						"{@atk rs} {@hit 5} to hit, range 60 ft., one creature. {@h}12 ({@damage 2d8 + 3}) radiant damage, and the target must succeed on a {@dc 13} Wisdom saving throw or be transformed into a bat for 1 minute, as though affected by a {@spell polymorph} spell. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+						"{@atk rs} {@hit 5} to hit, range 60 ft., one creature. {@h}12 ({@damage 2d8 + 3}) radiant damage, and the target must succeed on a {@dc 13} Wisdom saving throw or be transformed into a bat for 1 minute, as though affected by a {@spell polymorph|MOD} spell. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
 					]
 				},
 				{
@@ -4416,10 +4416,10 @@
 						"1": [
 							"{@spell color spray} (Orange)",
 							"{@spell mirror image} (Yellow)",
-							"{@spell suggestion} (Green)",
+							"{@spell suggestion|MOD} (Green)",
 							"{@spell major image} (Blue)",
 							"{@spell hallucinatory terrain} (Indigo)",
-							"{@spell polymorph} (Violet)"
+							"{@spell polymorph|MOD} (Violet)"
 						],
 						"1e": [
 							"{@spell dancing lights}",
@@ -4601,17 +4601,17 @@
 						"Skabatha casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 14}):"
 					],
 					"will": [
-						"{@spell detect magic}",
+						"{@spell detect magic|MOD}",
 						"{@spell druidcraft}",
 						"{@spell speak with animals}"
 					],
 					"daily": {
 						"1": [
-							"{@spell awaken} (as an action)",
-							"{@spell plane shift} (self only)"
+							"{@spell awaken|MOD} (as an action)",
+							"{@spell plane shift|MOD} (self only)"
 						],
 						"2e": [
-							"{@spell polymorph}",
+							"{@spell polymorph|MOD}",
 							"{@spell remove curse}",
 							"{@spell speak with plants}"
 						]
@@ -4753,7 +4753,7 @@
 					],
 					"daily": {
 						"1e": [
-							"{@spell detect magic}",
+							"{@spell detect magic|MOD}",
 							"{@spell disguise self}",
 							"{@spell faerie fire}",
 							"{@spell fly}",
@@ -5007,13 +5007,13 @@
 					"daily": {
 						"3e": [
 							"{@spell command}",
-							"{@spell detect evil and good}",
-							"{@spell protection from evil and good}"
+							"{@spell detect extraplanar beings|MOD}",
+							"{@spell protection from extraplanar beings|MOD}"
 						],
 						"1e": [
 							"{@spell lesser restoration}",
 							"{@spell remove curse}",
-							"{@spell zone of truth}"
+							"{@spell zone of truth|MOD}"
 						]
 					},
 					"ability": "cha",
@@ -5044,7 +5044,7 @@
 				{
 					"name": "Revivify (Recharges at the Next Dawn)",
 					"entries": [
-						"While holding Steel, Strongheart casts {@spell revivify}."
+						"While holding Steel, Strongheart casts {@spell revivify|MOD}."
 					]
 				}
 			],
@@ -5301,7 +5301,7 @@
 				{
 					"name": "Antimagic Susceptibility",
 					"entries": [
-						"The tin soldier is incapacitated while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic}, the tin soldier must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+						"The tin soldier is incapacitated while in the area of an {@spell antimagic field}. If targeted by {@spell dispel magic|MOD}, the tin soldier must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
 					]
 				},
 				{
@@ -5645,7 +5645,7 @@
 					],
 					"will": [
 						"{@spell dancing lights}",
-						"{@spell message}",
+						"{@spell message|MOD}",
 						"{@spell prestidigitation}"
 					],
 					"ability": "cha",

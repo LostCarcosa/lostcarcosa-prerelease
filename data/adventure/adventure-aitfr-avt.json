@@ -764,7 +764,7 @@
 							"id": "02f"
 						},
 						"This short passage was a gift to Sylvene from Artura, to wow her upon her entrance to the site for Waltarn's burial. It was never intended to be trapped, but it is now. This is as far as Tyreus ventured into the tomb after entering through area 11. He left two traps here using {@spell linked glyphs|AitFR-AVT} (see appendix A). Finding any of these glyphs requires a successful {@dc 17} Intelligence ({@skill Investigation}) check.",
-						"First, an alarm glyph has been placed on the stairs (A) to alert Tyreus and let him know it is time for him to cast {@spell project image} and appear in area 11.",
+						"First, an alarm glyph has been placed on the stairs (A) to alert Tyreus and let him know it is time for him to cast {@spell project image|MOD} and appear in area 11.",
 						"Secondly, a detection glyph has been placed on the stairs in almost the same spot (A), linked to an effect glyph (B), which casts {@spell fear} ({@dc 17}) up the stairs to the east when any humanoid creature touches or passes over the detection glyph.",
 						"Tyreus's aim is to drive {@condition frightened} intruders toward the spell glyphs in area 10."
 					],
@@ -831,7 +831,7 @@
 									"name": "Development",
 									"page": 8,
 									"entries": [
-										"If he can arrange it, Tyreus appears to be standing in the teleportation circle when the adventurers arrive. (It is actually an illusory image of Tyreus, who is hundreds of miles away at Highstar Lake and making use of a {@spell project image} spell.)",
+										"If he can arrange it, Tyreus appears to be standing in the teleportation circle when the adventurers arrive. (It is actually an illusory image of Tyreus, who is hundreds of miles away at Highstar Lake and making use of a {@spell project image|MOD} spell.)",
 										"The human before you appears pale but flushed, with dark hair in a long braid and an exquisitely trimmed beard. He wears dark, fitted clothes and high boots along with a fine blue overcoat. He looks relieved that you're here.",
 										"Tyreus wanted to see the adventurers, both to satisfy his curiosity and to help him scry on them, if they survive his trap. He intends to let one of the adventurers escape to sow fear.",
 										"In the meantime, Tyreus is happy to converse with the adventurers and learn what he can from them. He tries to keep their attention on him so his minions can close in on them: Tyreus has placed two tenebrous assassins in the crypt. They arrived with him earlier and he left them behind. They have taken up hiding spots in the crypt and attempt to avoid detection by the adventurers until Tyreus gives the order to attack."

@@ -74,7 +74,7 @@
 									"page": 6,
 									"entries": [
 										"More than a hundred years prior to this adventure, a wizard named Akar Kessel found an artifact suffused with demonic magic called {@i Crenshinibon} (better known as the {@i Crystal Shard}) and used it to erect a great black tower in Icewind Dale. When this tower was destroyed, the magic used to create it fused with the surrounding ice to form what is now known as chardalyn: a nonmagical, crystalline substance as strong as metal, though considerably easier to work with than steel. In the years since, more deposits of chardalyn have been found across Icewind Dale. Like the {@i Crystal Shard}, these deposits tend to be suffused with demonic magic. Prolonged contact with chardalyn that has become suffused with demonic magic can warp a creature's mind, causing madness that usually fades away once the contact is broken.",
-										"Chardalyn is cold to the touch and readily accepts magical enchantment, making it an ideal substance for wands, staffs, and other magic items. A chardalyn object suffused with the magic of the Upper Planes is considered a consecrated object, while a chardalyn object suffused with the magic of the Lower Planes is considered a desecrated object; both can be identified as such using a {@spell detect evil and good} spell or similar magic.",
+										"Chardalyn is cold to the touch and readily accepts magical enchantment, making it an ideal substance for wands, staffs, and other magic items. A chardalyn object suffused with the magic of the Upper Planes is considered a consecrated object, while a chardalyn object suffused with the magic of the Lower Planes is considered a desecrated object; both can be identified as such using a {@spell detect extraplanar beings|MOD} spell or similar magic.",
 										"Long before Akar Kessel left his mark on Icewind Dale, Netherese wizards created their own chardalyn. Many items made from this dark-colored crystal can be found in the ruins of ancient Netherese enclaves."
 									]
 								},
@@ -926,7 +926,7 @@
 											"page": 14,
 											"id": "033",
 											"entries": [
-												"The character with this secret knows the location of the crashed nautiloid in {@area chapter 2|346|x} and can lead the party to it. The trauma of being held captive by the illithids prevents the character from remembering events prior to the crash. A {@spell greater restoration} spell removes this trauma, allowing the character to remember details about the illithids as well as the other prisoners aboard the nautiloid when it crashed (a bulette and two carrion crawlers)."
+												"The character with this secret knows the location of the crashed nautiloid in {@area chapter 2|346|x} and can lead the party to it. The trauma of being held captive by the illithids prevents the character from remembering events prior to the crash. A {@spell greater restoration|MOD} spell removes this trauma, allowing the character to remember details about the illithids as well as the other prisoners aboard the nautiloid when it crashed (a bulette and two carrion crawlers)."
 											]
 										},
 										{
@@ -998,7 +998,7 @@
 											"page": 14,
 											"id": "03b",
 											"entries": [
-												"Allow the player to flesh out the details of the character's life prior to being reincarnated, and try to imagine how that back story might tie into some part of the adventure. Some of the races listed in the {@spell reincarnate} spell's table go by different names in the Realms, as noted in the Forgotten Realms Races table. If the player wants to randomly determine the character's cause of death, let them roll on the How I Died table.",
+												"Allow the player to flesh out the details of the character's life prior to being reincarnated, and try to imagine how that back story might tie into some part of the adventure. Some of the races listed in the {@spell reincarnate|MOD} spell's table go by different names in the Realms, as noted in the Forgotten Realms Races table. If the player wants to randomly determine the character's cause of death, let them roll on the How I Died table.",
 												{
 													"type": "image",
 													"href": {
@@ -2157,7 +2157,7 @@
 					"id": "07d",
 					"entries": [
 						"The characters can gain this quest shortly after they arrive in Bremen or if they start the adventure there. The quest starts near the docks, where the characters come upon a shield dwarf who mistakes them for fishers looking for work. Any interaction with the dwarf is interrupted by a half-elf who claims that a monster living in Maer Dualdon has been attacking and sinking fishing boats. The half-elf is a local researcher who has collected accounts from witnesses of these attacks and concluded that it's some kind of unusual beast.",
-						"Characters who search for the lake monster discover that it's an awakened {@creature plesiosaurus}. A {@creature frost druid|IDRotF} (see {@adventure appendix C|IDRotF|21}) recently cast an {@spell awaken} spell on the creature, granting it an Intelligence of 10 and the ability to communicate in the Common tongue. In return, the druid expects the plesiosaurus to attack fishing boats from Bremen, thus depriving the fishers of their livelihood and ultimately forcing the villagers to leave. The plesiosaurus feels obliged to heed the druid's wishes, for fear of losing this magical gift of sentience. Consequently, it attacks anyone from Bremen who fishes in its domain.",
+						"Characters who search for the lake monster discover that it's an awakened {@creature plesiosaurus}. A {@creature frost druid|IDRotF} (see {@adventure appendix C|IDRotF|21}) recently cast an {@spell awaken|MOD} spell on the creature, granting it an Intelligence of 10 and the ability to communicate in the Common tongue. In return, the druid expects the plesiosaurus to attack fishing boats from Bremen, thus depriving the fishers of their livelihood and ultimately forcing the villagers to leave. The plesiosaurus feels obliged to heed the druid's wishes, for fear of losing this magical gift of sentience. Consequently, it attacks anyone from Bremen who fishes in its domain.",
 						{
 							"type": "entries",
 							"name": "Getting the Quest",
@@ -2378,7 +2378,7 @@
 									"page": 30,
 									"id": "08c",
 									"entries": [
-										"Although the plesiosaurus gives no indication that it's intelligent and can speak, the characters might try to talk to it regardless. While the monster is underwater, it can hear the characters only if they scream at the top of their lungs and it's close by. Conversely, a {@spell message} cantrip or similar magic can be used to get the plesiosaurus's attention. The creature is curious to hear what the characters have to say:",
+										"Although the plesiosaurus gives no indication that it's intelligent and can speak, the characters might try to talk to it regardless. While the monster is underwater, it can hear the characters only if they scream at the top of their lungs and it's close by. Conversely, a {@spell message|MOD} cantrip or similar magic can be used to get the plesiosaurus's attention. The creature is curious to hear what the characters have to say:",
 										{
 											"type": "insetReadaloud",
 											"id": "08d",
@@ -2386,7 +2386,7 @@
 												"A reptilian head at the end of a long, slender neck rises out of the cold, dark water. The creature gazes at you intently and says, in Common, \"I'm listening.\""
 											]
 										},
-										"A character who converses with the plesiosaurus and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can safely conclude that it's the beneficiary of a druid's {@spell awaken} spell, and that the effect is permanent.",
+										"A character who converses with the plesiosaurus and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can safely conclude that it's the beneficiary of a druid's {@spell awaken|MOD} spell, and that the effect is permanent.",
 										"The plesiosaurus answers straightforward questions and knows the following information:",
 										{
 											"type": "list",
@@ -3383,9 +3383,9 @@
 											"page": 39,
 											"id": "0c2",
 											"entries": [
-												"The chardalyn amulets worn by the Knights of the Black Sword have been corrupted by the magic of Levistus. A {@spell detect evil and good} spell or similar magic reveals that the amulets are desecrated objects.",
+												"The chardalyn amulets worn by the Knights of the Black Sword have been corrupted by the magic of Levistus. A {@spell detect extraplanar beings|MOD} spell or similar magic reveals that the amulets are desecrated objects.",
 												"Each day at dawn, roll a {@dice d6} for each chardalyn amulet in a character's possession. On a roll of 1, the character must succeed on a {@dc 10} Charisma saving throw or become lawful evil, unless the character has that alignment already. Take the character's player aside to describe how the player should roleplay the new alignment. A lawful evil character craves power and tries to exert control over others, by being either cruel or manipulative.",
-												"The alignment change can be undone by any magic that ends a curse, but after nine days, it can be reversed only by a {@spell wish} spell or divine intervention."
+												"The alignment change can be undone by any magic that ends a curse, but after nine days, it can be reversed only by a {@spell wish|MOD} spell or divine intervention."
 											]
 										}
 									]
@@ -3402,7 +3402,7 @@
 											"items": [
 												"The characters can ambush one or more cultists as they leave the castle on cult business, then use the cultists' amulets and garb to fashion disguises for themselves.",
 												"With the aid of climbing gear or magic, the characters can scale the castle walls seen or unseen.",
-												"The characters can use a {@spell charm person} spell or similar magic to convince a cultist to let them inside."
+												"The characters can use a {@spell charm person|MOD} spell or similar magic to convince a cultist to let them inside."
 											]
 										}
 									]
@@ -5375,7 +5375,7 @@
 									"page": 40,
 									"id": "0c9",
 									"entries": [
-										"Two lowered iron portcullises and two sets of closed wooden doors seal off the castle. The gatehouse ({@area area C6|0d2|x}) holds the mechanisms that raise and lower the portcullises as well as open and close both sets of doors. {@spell Knock} spells and similar magic can bypass these barriers, which otherwise require siege engines to force open.",
+										"Two lowered iron portcullises and two sets of closed wooden doors seal off the castle. The gatehouse ({@area area C6|0d2|x}) holds the mechanisms that raise and lower the portcullises as well as open and close both sets of doors. {@spell Knock|MOD} spells and similar magic can bypass these barriers, which otherwise require siege engines to force open.",
 										{
 											"type": "entries",
 											"name": "Gate Guards",
@@ -5718,7 +5718,7 @@
 											"page": 44,
 											"id": "0eb",
 											"entries": [
-												"At the eastern end of the cistern is a 10-foot-square, 2-foot-thick, half-submerged slab of blue marble that blocks access to {@area area C23|0f5|x}. This slab is far enough away that characters won't see it with torches or {@sense darkvision} unless they move farther into the cistern. The lever that lowers and raises this gate is in {@area area C22|0f4|x}. The gate can also be opened with a {@spell knock} spell or similar magic."
+												"At the eastern end of the cistern is a 10-foot-square, 2-foot-thick, half-submerged slab of blue marble that blocks access to {@area area C23|0f5|x}. This slab is far enough away that characters won't see it with torches or {@sense darkvision} unless they move farther into the cistern. The lever that lowers and raises this gate is in {@area area C22|0f4|x}. The gate can also be opened with a {@spell knock|MOD} spell or similar magic."
 											]
 										},
 										{
@@ -5782,7 +5782,7 @@
 										"Other furnishings in this former storeroom include a red rug, a narrow bed, and a freestanding mirror in a wooden frame, none of which are remarkable.",
 										"The albino tiefling is a member of the Arcane Brotherhood named {@creature Avarice|IDRotF} (see {@adventure appendix C|IDRotF|21}). The {@creature raven} is her familiar, Skelm. Levistus sent a telepathic message to {@creature Avarice|IDRotF}, urging her not to antagonize a certain party of adventurers until they've helped her reach her goal: the lost Netherese city of Ythryn. Realizing that the characters are the ones Levistus warned her about, she tries to be as hospitable as possible but won't discuss why she's here or what she's after.",
 										"If she no longer feels safe in the castle, {@creature Avarice|IDRotF} leaves without a fight. (There are plenty of other places in Ten-Towns where she can make herself comfortable.)",
-										"{@creature Avarice|IDRotF}'s two {@creature Gargoyle||gargoyles}, Gargle and Gurgle, are not present. She recently sent them to spy on her wizardly rivals. {@creature Avarice|IDRotF} can speak to her gargoyles telepathically, thanks to her {@spell Rary's telepathic bond} spell, and orders them back to the castle as soon as the characters confront her. If the characters slay or capture {@creature Avarice|IDRotF}, the gargoyles attack them as they leave the keep.",
+										"{@creature Avarice|IDRotF}'s two {@creature Gargoyle||gargoyles}, Gargle and Gurgle, are not present. She recently sent them to spy on her wizardly rivals. {@creature Avarice|IDRotF} can speak to her gargoyles telepathically, thanks to her {@spell Telepathic Bond|MOD} spell, and orders them back to the castle as soon as the characters confront her. If the characters slay or capture {@creature Avarice|IDRotF}, the gargoyles attack them as they leave the keep.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -7242,7 +7242,7 @@
 					"page": 53,
 					"id": "13b",
 					"entries": [
-						"Two {@creature Winter Wolf||winter wolves} are extorting the people of Dougan's Hole for food and treasure on behalf of a woolly {@creature mammoth} named Norsu. Years ago, a frost druid cast an {@spell awaken} spell on the mammoth. Last year, a group of adventurers killed Garagai, the mammoth's frost giant master. Norsu has never recovered from the loss and, to this day, watches over its master's frozen corpse, unwilling to leave its side. The winter wolves, who served Garagai as faithful friends, look after the mammoth. Although Norsu feeds on plants, not meat, it delights in killing humanoids to avenge Garagai's death. Slaying the mammoth is a tall order, so characters would be wise to flee from Norsu or try to reason with it.",
+						"Two {@creature Winter Wolf||winter wolves} are extorting the people of Dougan's Hole for food and treasure on behalf of a woolly {@creature mammoth} named Norsu. Years ago, a frost druid cast an {@spell awaken|MOD} spell on the mammoth. Last year, a group of adventurers killed Garagai, the mammoth's frost giant master. Norsu has never recovered from the loss and, to this day, watches over its master's frozen corpse, unwilling to leave its side. The winter wolves, who served Garagai as faithful friends, look after the mammoth. Although Norsu feeds on plants, not meat, it delights in killing humanoids to avenge Garagai's death. Slaying the mammoth is a tall order, so characters would be wise to flee from Norsu or try to reason with it.",
 						"Norsu and the winter wolves reside in an ice lodge built by Garagai. The wolves try to entice the characters into the lodge, knowing that Norsu will enjoy the exercise of killing them. Held captive in the lodge are Silja and Finn Dejarr, two teenaged siblings from Dougan's Hole who have been missing for the past four days and are presumed dead. The wolves are holding the siblings in a cage and feeding them raw meat to keep them alive until Dougan's Hole pays a ransom for their safe return. Characters lured to the ice lodge by the wolves or hired by Speaker Durmoot to find the missing teenagers can try to rescue Silja and Finn from the frost giant's lodge and see them safely back to town.",
 						{
 							"type": "entries",
@@ -8149,7 +8149,7 @@
 											"page": 58,
 											"id": "14e",
 											"entries": [
-												"The symbol carved into the throne is the Giant rune for \"ice,\" as any character who succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can ascertain. A {@spell detect magic} spell reveals an aura of conjuration magic around the rune, which empowers the throne. A creature that sits in the throne becomes aware of its magical nature and can use an action while seated in the throne to summon a blizzard, which takes 1 minute to form. The blizzard engulfs the lodge, extends 1 mile from it in all directions, and lasts for 8 hours. This property of the throne recharges after a tenday.",
+												"The symbol carved into the throne is the Giant rune for \"ice,\" as any character who succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check can ascertain. A {@spell detect magic|MOD} spell reveals an aura of conjuration magic around the rune, which empowers the throne. A creature that sits in the throne becomes aware of its magical nature and can use an action while seated in the throne to summon a blizzard, which takes 1 minute to form. The blizzard engulfs the lodge, extends 1 mile from it in all directions, and lasts for 8 hours. This property of the throne recharges after a tenday.",
 												"If the ice throne is destroyed, it ceases to be magical. The throne has AC 13; 80 hit points; resistance to piercing and slashing damage; immunity to cold, poison, and psychic damage; and vulnerability to fire damage."
 											]
 										}
@@ -8567,7 +8567,7 @@
 									"id": "165",
 									"entries": [
 										"Durth's companions have been scouring Easthaven for chardalyn. Their latest search has borne no fruit, and they return to the ferry 30 minutes after the characters board it. These three duergar attack any non-duergar they encounter onboard the vessel. If they find Durth's dead body or no signs of him at all aboard the ferry, they abandon the ship and don't return to it.",
-										"If the characters capture Durth, he warns his captors that he's the son of {@creature Xardorok Sunblight|IDRotF}, who will soon claim Icewind Dale as his kingdom, and it would be unwise for them to earn the wrath of so powerful a figure. Durth doesn't give up any other information. His companions are similarly tight-lipped; however, threats to Durth's life or the clever use of a {@spell suggestion} spell or similar magic can persuade one or more them to reveal the following additional information:",
+										"If the characters capture Durth, he warns his captors that he's the son of {@creature Xardorok Sunblight|IDRotF}, who will soon claim Icewind Dale as his kingdom, and it would be unwise for them to earn the wrath of so powerful a figure. Durth doesn't give up any other information. His companions are similarly tight-lipped; however, threats to Durth's life or the clever use of a {@spell suggestion|MOD} spell or similar magic can persuade one or more them to reveal the following additional information:",
 										{
 											"type": "list",
 											"items": [
@@ -8709,7 +8709,7 @@
 									]
 								},
 								"If the characters need a boat, they can borrow one from the angler docks and drag it across the ice to the open water. A rowboat can hold up to four Medium characters, while a single-masted skiff can hold up to eight. A skiff requires at least one crew member who has proficiency with water vehicles.",
-								"If the characters request a reward for their services, Captain Arlaggath says she's not authorized to give one. But she did confiscate two items from Dzaan that might interest the characters: a {@item spell scroll} of {@spell fireball} in a copper tube and a gray {@item bag of tricks}. They can have one or the other if they find the missing fishers."
+								"If the characters request a reward for their services, Captain Arlaggath says she's not authorized to give one. But she did confiscate two items from Dzaan that might interest the characters: a {@item spell scroll} of {@spell fireball|MOD} in a copper tube and a gray {@item bag of tricks}. They can have one or the other if they find the missing fishers."
 							]
 						},
 						{
@@ -11959,7 +11959,7 @@
 									"page": 67,
 									"id": "186",
 									"entries": [
-										"Having completed their quest, the characters are entitled to either the {@item spell scroll} of {@spell fireball} or the gray {@item bag of tricks}, both of which Captain Arlaggath has in her custody."
+										"Having completed their quest, the characters are entitled to either the {@item spell scroll} of {@spell fireball|MOD} or the gray {@item bag of tricks}, both of which Captain Arlaggath has in her custody."
 									]
 								},
 								{
@@ -12642,7 +12642,7 @@
 											"id": "19a",
 											"entries": [
 												"Characters familiar with chardalyn can tell that the figurehead is made of the substance. Those who succeed on a {@dc 20} Intelligence ({@skill History}) check realize that the figurehead depicts Errtu, a balor demon that terrorized Icewind Dale over a century ago. Characters who grew up in Icewind Dale have advantage on this check. The figurehead is a Large object with AC 13, a damage threshold of 5, 50 hit points, and immunity to poison and psychic damage. It weighs 1,000 pounds.",
-												"A band of adventurers used a {@spell telekinesis} spell to raise the figurehead from the depths of Lac Dinneshere a few months ago and hauled it to Easthaven, hoping for a reward. What they got was hardly worth the effort, and Speaker Waylen doesn't know what else to do with the figurehead except store it here, out of the public eye. He fears the figurehead is tainted by demonic magic and has warned his staff not to touch it. A {@spell detect evil and good} spell or similar magic reveals that it's a desecrated object. Any creature that comes into contact with it must succeed on a {@dc 13} Charisma saving throw or gain the following flaw, which supersedes any conflicting personality trait: \"I suspect most Ten-Towners are members of a secret cult devoted to the Frostmaiden.\" This paranoia can be ended on a creature by any spell that removes a curse. Prolonged contact with the figurehead might have other ill effects, at your discretion."
+												"A band of adventurers used a {@spell telekinesis} spell to raise the figurehead from the depths of Lac Dinneshere a few months ago and hauled it to Easthaven, hoping for a reward. What they got was hardly worth the effort, and Speaker Waylen doesn't know what else to do with the figurehead except store it here, out of the public eye. He fears the figurehead is tainted by demonic magic and has warned his staff not to touch it. A {@spell detect extraplanar beings|MOD} spell or similar magic reveals that it's a desecrated object. Any creature that comes into contact with it must succeed on a {@dc 13} Charisma saving throw or gain the following flaw, which supersedes any conflicting personality trait: \"I suspect most Ten-Towners are members of a secret cult devoted to the Frostmaiden.\" This paranoia can be ended on a creature by any spell that removes a curse. Prolonged contact with the figurehead might have other ill effects, at your discretion."
 											]
 										},
 										{
@@ -12759,8 +12759,8 @@
 											"page": 70,
 											"id": "1a6",
 											"entries": [
-												"Characters who spend at least 10 minutes searching the bookshelves discover a worn book with a red leather cover and yellow pages. The edges of the pages are stained with dry blood. The writing inside suggests the book is nothing more than a poetry anthology. However, it's actually the spellbook of a Red Wizard of Thay named Dzaan. The book's true contents are hidden by an {@spell illusory script} spell that ends 5 days after Dzaan's execution (see \"{@area Public Execution|16d|x}\").",
-												"After the book was confiscated by a member of the town militia, it was brought to the Town Hall, where a clerk saw fit to place it in this library for safe keeping. Casting {@spell dispel magic} on the book ends the {@spell illusory script} spell placed upon it. When the {@spell illusory script} spell ends, the book's true contents are revealed. It contains the following spells: {@spell animate objects}, {@spell arcane eye}, {@spell arcane lock}, {@spell blur}, {@spell confusion}, {@spell conjure elemental}, {@spell detect magic}, {@spell disguise self}, {@spell fireball}, {@spell hallucinatory terrain}, {@spell illusory script}, {@spell invisibility}, {@spell knock}, {@spell levitate}, {@spell magic missile}, {@spell major image}, {@spell mirror image}, {@spell mislead}, {@spell phantasmal force}, {@spell phantasmal killer}, {@spell seeming}, {@spell sending}, {@spell silent image}, and {@spell slow}."
+												"Characters who spend at least 10 minutes searching the bookshelves discover a worn book with a red leather cover and yellow pages. The edges of the pages are stained with dry blood. The writing inside suggests the book is nothing more than a poetry anthology. However, it's actually the spellbook of a Red Wizard of Thay named Dzaan. The book's true contents are hidden by an {@spell illusory script|MOD} spell that ends 5 days after Dzaan's execution (see \"{@area Public Execution|16d|x}\").",
+												"After the book was confiscated by a member of the town militia, it was brought to the Town Hall, where a clerk saw fit to place it in this library for safe keeping. Casting {@spell dispel magic|MOD} on the book ends the {@spell illusory script|MOD} spell placed upon it. When the {@spell illusory script|MOD} spell ends, the book's true contents are revealed. It contains the following spells: {@spell animate objects|MOD}, {@spell arcane eye}, {@spell arcane lock|MOD}, {@spell blur}, {@spell confusion}, {@spell conjure elemental}, {@spell detect magic|MOD}, {@spell disguise self}, {@spell fireball|MOD}, {@spell hallucinatory terrain}, {@spell illusory script|MOD}, {@spell invisibility}, {@spell knock|MOD}, {@spell levitate|MOD}, {@spell magic missile|MOD}, {@spell major image}, {@spell mirror image}, {@spell mislead|MOD}, {@spell phantasmal force}, {@spell phantasmal killer}, {@spell seeming}, {@spell sending|MOD}, {@spell silent image}, and {@spell slow|MOD}."
 											]
 										}
 									]
@@ -15682,8 +15682,8 @@
 											"page": 76,
 											"id": "1d1",
 											"entries": [
-												"The statue in the frozen pool, crafted using {@spell stone shape} spells, is an outcrop extending from the pool's rocky bottom. Any character who succeeds on a {@dc 12} Intelligence ({@skill Religion}) check recognizes it as a depiction of Silvanus, a god of nature; the oak leaf is his holy symbol. The statue radiates an aura of abjuration magic when scrutinized with a {@spell detect magic} spell. An {@spell identify} spell can reveal its magical nature, but only if the caster is touching the statue when the spell is cast. Before the statue can be touched, the characters must dig through a foot of ice to reach it.",
-												"The statue blesses the pool, such that any creature that drinks from it gains the benefit of a {@spell greater restoration} spell. This magic is suppressed while the pool is frozen. A given creature can gain the pool's benefit only once."
+												"The statue in the frozen pool, crafted using {@spell stone shape} spells, is an outcrop extending from the pool's rocky bottom. Any character who succeeds on a {@dc 12} Intelligence ({@skill Religion}) check recognizes it as a depiction of Silvanus, a god of nature; the oak leaf is his holy symbol. The statue radiates an aura of abjuration magic when scrutinized with a {@spell detect magic|MOD} spell. An {@spell identify|MOD} spell can reveal its magical nature, but only if the caster is touching the statue when the spell is cast. Before the statue can be touched, the characters must dig through a foot of ice to reach it.",
+												"The statue blesses the pool, such that any creature that drinks from it gains the benefit of a {@spell greater restoration|MOD} spell. This magic is suppressed while the pool is frozen. A given creature can gain the pool's benefit only once."
 											]
 										}
 									]
@@ -16124,7 +16124,7 @@
 					"entries": [
 						"A white moose is attacking loggers in the forest near Lonelywood. The town's logging industry is essential to the growth and survival of Ten-Towns, and Speaker Nimsy Huddle has assured the other speakers that Lonelywood's \"moose problem\" will be dealt with in short order. Hunters have been dispatched to kill the moose, but it has eluded them so far. From what the hunters have seen, their prey is smarter than the average moose, and its white hide makes it hard to spot in the snow. What they don't know is that the moose is using a magic mirror as a scrying device to show it where its enemies are.",
 						"Speaker Huddle tries to seduce the characters with a basket of halfling-shaped cookies, hoping they'll join the hunt for the white moose. If the characters turn her down, Speaker Huddle sweetens the deal with coin.",
-						"The white moose is an awakened beast that serves Ravisin, the same evil frost druid who awakened the plesiosaurus in Maer Dualdon (see \"{@area Lake Monster|07d|x}\"). This druid has cast {@spell awaken} spells on several beasts, gifting them with human-level intelligence and the ability to speak, and uses them to spy on settlements and terrorize their inhabitants. Ravisin has taken refuge in an elven tomb in the woods and won't rest until the forest is free of loggers. Simply killing the white moose will not solve Lonelywood's problem; to end the threat to Lonelywood and other towns, the characters must stop the druid from awakening more beasts and using them to harm Ten-Towners.",
+						"The white moose is an awakened beast that serves Ravisin, the same evil frost druid who awakened the plesiosaurus in Maer Dualdon (see \"{@area Lake Monster|07d|x}\"). This druid has cast {@spell awaken|MOD} spells on several beasts, gifting them with human-level intelligence and the ability to speak, and uses them to spy on settlements and terrorize their inhabitants. Ravisin has taken refuge in an elven tomb in the woods and won't rest until the forest is free of loggers. Simply killing the white moose will not solve Lonelywood's problem; to end the threat to Lonelywood and other towns, the characters must stop the druid from awakening more beasts and using them to harm Ten-Towners.",
 						{
 							"type": "entries",
 							"name": "Getting the Quest",
@@ -17378,7 +17378,7 @@
 												"Six elevated, white marble statues arranged in a line depict slender, robed figures facing northward. The engraving on their faces has been worn away by the wind, but pointed ears make the statues identifiable as elves."
 											]
 										},
-										"Each statue is life-sized, depicting an elf standing rigidly atop a 7-foot-high cylindrical base of wind-worn granite. (A seventh statue stands alone atop the northern tip of area E4, facing south. Three more statues, unseen from this vantage point, are located under the hill in {@area area E6|205|x}.) A {@spell detect magic} spell or similar magic reveals an aura of abjuration magic around each statue.",
+										"Each statue is life-sized, depicting an elf standing rigidly atop a 7-foot-high cylindrical base of wind-worn granite. (A seventh statue stands alone atop the northern tip of area E4, facing south. Three more statues, unseen from this vantage point, are located under the hill in {@area area E6|205|x}.) A {@spell detect magic|MOD} spell or similar magic reveals an aura of abjuration magic around each statue.",
 										"If all ten statues are toppled, the magical effect that directs the intruders away from the tomb ends (see \"Finding the Elven Tomb\" above). Toppling a statue requires a combined Strength of 25."
 									]
 								},
@@ -17395,7 +17395,7 @@
 												"Embedded in the hillside south of the circular indentation is a stone door with no visible handles or hinges."
 											]
 										},
-										"The door is snug and airtight. It can be opened only from the inside (by a creature in area E6) or by using a {@spell knock} spell or similar magic."
+										"The door is snug and airtight. It can be opened only from the inside (by a creature in area E6) or by using a {@spell knock|MOD} spell or similar magic."
 									]
 								},
 								{
@@ -17459,7 +17459,7 @@
 											"page": 84,
 											"id": "203",
 											"entries": [
-												"\"Gaze upon your own face and have seven questions answered.\" The magic mirror in area E7 is activated for as long as the light of the gnomon or a {@spell moonbeam} spell illuminates this symbol."
+												"\"Gaze upon your own face and have seven questions answered.\" The magic mirror in area E7 is activated for as long as the light of the gnomon or a {@spell moonbeam|MOD} spell illuminates this symbol."
 											]
 										},
 										{
@@ -17468,7 +17468,7 @@
 											"page": 84,
 											"id": "204",
 											"entries": [
-												"\"Unlock the tombs of the half moon.\" While the light of the gnomon or a {@spell moonbeam} spell illuminates either of the half-moon symbols on the moon dial's face, the doors to areas {@area E8|209|x} and {@area E9|20b|x} can be opened."
+												"\"Unlock the tombs of the half moon.\" While the light of the gnomon or a {@spell moonbeam|MOD} spell illuminates either of the half-moon symbols on the moon dial's face, the doors to areas {@area E8|209|x} and {@area E9|20b|x} can be opened."
 											]
 										}
 									]
@@ -17504,7 +17504,7 @@
 												"The underground passage narrows before ending at a wall upon which is mounted an oval mirror seven feet tall and half as wide, encircled by a decorative stone frame."
 											]
 										},
-										"The mirror's stone frame glows with silvery, scintillating light as long as the moon dial's light or a {@spell moonbeam} spell is illuminating the symbol of the full moon in area E5. While its frame is lit, the mirror functions like an ordinary {@item crystal ball}. Currently, the mirror is attuned to the white moose, which uses it to locate hunters and loggers it is familiar with. After clearing the snow covering the moon dial, the frost druid uses a {@spell moonbeam} spell to light the full moon symbol on the moon dial's face, activating the mirror so the moose can use it. If the moose dies or another creature attunes to the mirror, the moose's attunement ends.",
+										"The mirror's stone frame glows with silvery, scintillating light as long as the moon dial's light or a {@spell moonbeam|MOD} spell is illuminating the symbol of the full moon in area E5. While its frame is lit, the mirror functions like an ordinary {@item crystal ball}. Currently, the mirror is attuned to the white moose, which uses it to locate hunters and loggers it is familiar with. After clearing the snow covering the moon dial, the frost druid uses a {@spell moonbeam|MOD} spell to light the full moon symbol on the moon dial's face, activating the mirror so the moose can use it. If the moose dies or another creature attunes to the mirror, the moose's attunement ends.",
 										"The mirror is held to the wall with {@item sovereign glue} and can't be removed without shattering it. Once broken, the mirror's magic is gone forever."
 									]
 								},
@@ -17514,7 +17514,7 @@
 									"page": 84,
 									"id": "209",
 									"entries": [
-										"The stone door to this tomb is engraved with a white semicircle (the symbol of a half-moon), with its rounded edge facing toward the right. The door is locked from the outside unless the light of the gnomon or a {@spell moonbeam} spell illuminates one of the half-moon symbols on the moon dial in {@area area E5|201|x}. A {@spell knock} spell or similar magic also opens the door. It pushes open easily from the inside.",
+										"The stone door to this tomb is engraved with a white semicircle (the symbol of a half-moon), with its rounded edge facing toward the right. The door is locked from the outside unless the light of the gnomon or a {@spell moonbeam|MOD} spell illuminates one of the half-moon symbols on the moon dial in {@area area E5|201|x}. A {@spell knock|MOD} spell or similar magic also opens the door. It pushes open easily from the inside.",
 										{
 											"type": "insetReadaloud",
 											"id": "20a",
@@ -17550,7 +17550,7 @@
 									"id": "20b",
 									"entries": [
 										"The stone door to this tomb is engraved with a white semicircle (the symbol of a half-moon), with its rounded edge facing toward the left.",
-										"The door is locked from the outside unless the light of the gnomon or a {@spell moonbeam} spell illuminates one of the half-moon symbols on the moon dial in {@area area E5|201|x}. A {@spell knock} spell or similar magic also opens the door. It pushes open easily from the inside.",
+										"The door is locked from the outside unless the light of the gnomon or a {@spell moonbeam|MOD} spell illuminates one of the half-moon symbols on the moon dial in {@area area E5|201|x}. A {@spell knock|MOD} spell or similar magic also opens the door. It pushes open easily from the inside.",
 										{
 											"type": "insetReadaloud",
 											"id": "20c",
@@ -17570,7 +17570,7 @@
 											"height": 956
 										},
 										"When she hears the door open, Ravisin the {@creature frost druid|IDRotF} (see {@adventure appendix C|IDRotF|21}) ducks behind the sarcophagus. Hidden alongside her is an {@creature awakened shrub} (a berry bush) that follows Ravisin everywhere, in case the druid gets hungry and wants some berries to munch on. Eating the berries has stained the druid's teeth blue.",
-										"The druid climbs onto the sarcophagus when characters enter the tomb and shouts, in Common, \"Ten-Towns will be destroyed\u2014if not by my hand, then by the Frostmaiden's!\" The druid then attacks, fighting to the death. If a character who has the Doppelganger secret (see {@adventure appendix B|IDRotF|20}) fails their saving throw against the druid's {@spell moonbeam} spell, remember that the spell reveals the character's true (doppelganger) form.",
+										"The druid climbs onto the sarcophagus when characters enter the tomb and shouts, in Common, \"Ten-Towns will be destroyed\u2014if not by my hand, then by the Frostmaiden's!\" The druid then attacks, fighting to the death. If a character who has the Doppelganger secret (see {@adventure appendix B|IDRotF|20}) fails their saving throw against the druid's {@spell moonbeam|MOD} spell, remember that the spell reveals the character's true (doppelganger) form.",
 										"When she is reduced to 0 hit points, Ravisin uses her last, gasping breath to say, \"My beasts will avenge us!\"",
 										{
 											"type": "entries",
@@ -17583,8 +17583,8 @@
 													"type": "list",
 													"items": [
 														"Ravisin blamed Ten-Towners for the death of her twin sister, also a frost druid. (The shrub doesn't know how or when Ravisin's sister died.) Ravisin hides her sister's corpse in the sarcophagus.",
-														"Ravisin {@spell Awaken||awakened} many beasts and plants throughout Icewind Dale. Some of them, such as the white moose, are of an evil bent. Others aren't. Ravisin often complained about the scruples of the plesiosaurus she awakened in Maer Dualdon (see \"{@area Lake Monster|07d|x}\").",
-														"Ravisin used {@spell moonbeam} spells to trigger the moon dial, enabling the white moose to scry on loggers and hunters by using the magic mirror in {@area area E7|207|x}."
+														"Ravisin {@spell Awaken|MOD|awakened} many beasts and plants throughout Icewind Dale. Some of them, such as the white moose, are of an evil bent. Others aren't. Ravisin often complained about the scruples of the plesiosaurus she awakened in Maer Dualdon (see \"{@area Lake Monster|07d|x}\").",
+														"Ravisin used {@spell moonbeam|MOD} spells to trigger the moon dial, enabling the white moose to scry on loggers and hunters by using the magic mirror in {@area area E7|207|x}."
 													]
 												}
 											]
@@ -19130,7 +19130,7 @@
 											"page": 92,
 											"id": "23c",
 											"entries": [
-												"Characters who search Astrix's body find a {@item potion of invisibility} and a leather-bound {@item spellbook|PHB}, which contains the following wizard spells: {@spell alter self}, {@spell cloud of daggers}, {@spell comprehend languages}, {@spell detect magic}, {@spell expeditious retreat}, {@spell scorching ray}, {@spell shield}, {@spell suggestion}, and {@spell Tenser's floating disk}."
+												"Characters who search Astrix's body find a {@item potion of invisibility} and a leather-bound {@item spellbook|PHB}, which contains the following wizard spells: {@spell alter self}, {@spell cloud of daggers}, {@spell comprehend languages|MOD}, {@spell detect magic|MOD}, {@spell expeditious retreat}, {@spell scorching ray}, {@spell shield}, {@spell suggestion|MOD}, and {@spell Floating Disk|MOD}."
 											]
 										}
 									]
@@ -23059,7 +23059,7 @@
 									"entries": [
 										"Wyrmdoom Crag quest (see \"{@area Wyrmdoom Crag|43f|x}\")",
 										"Dannika Graysteel, a scholar whom the characters might know from an earlier quest (see \"{@area Starting Quest: Nature Spirits|068|x}\"), asks the characters to bring her some white dragon bones. Dannika has acquired a recipe for a magical stew that imparts the same benefit as a {@item Potion of Cold Resistance||potion of resistance (cold)}. She thinks she can make a good supply of the stew if she gets enough bones, which are the last ingredients she needs. Dannika has heard rumors that the bones of a white dragon can be found on a mountainside near Wyrmdoom Crag, and she suggests the characters travel there and beseech the goliaths of the crag to part with a few of the bones. Dannika will give her first batch of stew to the characters for free (the equivalent of one potion each) if they help her.",
-										"Although the recipe is genuine, Dannika doesn't realize that consuming dragon bone stew also causes madness, inflicting upon those who drink it the greed and paranoia of a dragon, which can be cured only by a {@spell greater restoration} spell or similar magic."
+										"Although the recipe is genuine, Dannika doesn't realize that consuming dragon bone stew also causes madness, inflicting upon those who drink it the greed and paranoia of a dragon, which can be cured only by a {@spell greater restoration|MOD} spell or similar magic."
 									]
 								}
 							]
@@ -23289,7 +23289,7 @@
 									"page": 106,
 									"id": "292",
 									"entries": [
-										"The frost druids of Icewind Dale use {@spell awaken} spells to imbue native beasts with an Intelligence score of 10 and the ability to speak Common or Druidic. The druids use these awakened beasts as spies and messengers. Roll a {@dice d8} and consult the {@adventure Awakened Beast Encounter table|IDRotF|12|Awakened Beast Encounter} to determine what kind of awakened beast the characters encounter.",
+										"The frost druids of Icewind Dale use {@spell awaken|MOD} spells to imbue native beasts with an Intelligence score of 10 and the ability to speak Common or Druidic. The druids use these awakened beasts as spies and messengers. Roll a {@dice d8} and consult the {@adventure Awakened Beast Encounter table|IDRotF|12|Awakened Beast Encounter} to determine what kind of awakened beast the characters encounter.",
 										{
 											"type": "entries",
 											"name": "Running the Encounter",
@@ -23470,7 +23470,7 @@
 									"page": 108,
 									"id": "29f",
 									"entries": [
-										"A {@creature frost druid|IDRotF} (see {@adventure appendix C|IDRotF|21}) approaches the characters in the form of a mountain goat or a snowy owl. The frost druid, who is human and can be of any gender, is joined by three creatures that are beneficiaries of the druid's {@spell awaken} spell. These awakened beasts and plants serve as the druid's companions and spies, and they share the druid's evil disposition. Roll a {@dice d4} and consult the Frost Druid Friends table to determine each creature, or just roll once and assume all the creatures are the same kind of beast or plant. (It's okay if multiples of the same kind of creature are present, since the druid might favor a certain kind of beast or plant.)",
+										"A {@creature frost druid|IDRotF} (see {@adventure appendix C|IDRotF|21}) approaches the characters in the form of a mountain goat or a snowy owl. The frost druid, who is human and can be of any gender, is joined by three creatures that are beneficiaries of the druid's {@spell awaken|MOD} spell. These awakened beasts and plants serve as the druid's companions and spies, and they share the druid's evil disposition. Roll a {@dice d4} and consult the Frost Druid Friends table to determine each creature, or just roll once and assume all the creatures are the same kind of beast or plant. (It's okay if multiples of the same kind of creature are present, since the druid might favor a certain kind of beast or plant.)",
 										{
 											"type": "entries",
 											"name": "Running the Encounter",
@@ -23478,7 +23478,7 @@
 											"id": "2a0",
 											"entries": [
 												"The frost druid aims to kill the characters or send them scurrying back to Ten-Towns. If the druid is killed or captured, its awakened companions behave as intelligent humans would when faced with the loss of their leader: either their morale breaks and they flee, or they become enraged and fight to the bitter end.",
-												"One of the frost druid's prepared spells is {@spell moonbeam}, which can reveal the true form of any character who has the Doppelganger secret (see {@area appendix B|6ec|x}).",
+												"One of the frost druid's prepared spells is {@spell moonbeam|MOD}, which can reveal the true form of any character who has the Doppelganger secret (see {@area appendix B|6ec|x}).",
 												{
 													"type": "table",
 													"caption": "Frost Druid Friends",
@@ -24341,7 +24341,7 @@
 							"entries": [
 								"Swimming in the frigid waters is the legendary Angajuk, an old awakened sperm whale with a boat on its back. Most sperm whales live to be seventy years old, but Angajuk has been plying the waters of the Sea of Moving Ice for two hundred years. Throughout its life, the whale has faced its share of trouble, including near-fatal encounters with Auril's roc, which left scars along the whale's pectoral fins and body.",
 								"Angajuk is famous among Ten-Towners. Most people leave it alone, knowing that the whale is the beneficiary of powerful magic, but uncaring hunters see the whale as a source of ambergris, which is a valuable commodity.",
-								"Angajuk was once the companion of a druid named Anga, who cast an {@spell awaken} spell on Angajuk to give the whale sentience and intelligence. Not much is known about Anga, but those who befriend Angajuk can learn about its beloved companion.",
+								"Angajuk was once the companion of a druid named Anga, who cast an {@spell awaken|MOD} spell on Angajuk to give the whale sentience and intelligence. Not much is known about Anga, but those who befriend Angajuk can learn about its beloved companion.",
 								"Characters might learn about Angajuk by overhearing a rumor in Ten-Towns (see \"{@area Tall Tales in Ten-Towns|27f|x}\") or by agreeing to help a whale oil merchant (see \"{@area Whale Oil Acquisition|281|x}\"). Angajuk is one of the safest ways to get to Auril's island, because the sperm whale can travel beneath the water's surface, avoiding Auril's spies. When the whale is submerged, a magic bubble surrounds the boat to protect those riding in it.",
 								"Angajuk periodically visits an anchorage off the coastline, a rocky arch formed by the action of tidal waters, and can be summoned there by ringing a bell attached to the pier. Thick ice covers this rock formation, extending all the way to the shore. On the shore nearby is Anga's old stone cabin, which has weathered time's passage.",
 								{
@@ -25189,7 +25189,7 @@
 													"page": 118,
 													"id": "2d8",
 													"entries": [
-														"This magic item looks like a 6-inch-diameter gyroscope featuring two scorched rings inlaid with runes and a dense chunk of coal at its core. The Summer Star has lost its luster but not its magic. A {@spell detect magic} spell or similar magic reveals a weak, residual aura of transmutation magic surrounding it.",
+														"This magic item looks like a 6-inch-diameter gyroscope featuring two scorched rings inlaid with runes and a dense chunk of coal at its core. The Summer Star has lost its luster but not its magic. A {@spell detect magic|MOD} spell or similar magic reveals a weak, residual aura of transmutation magic surrounding it.",
 														"The first time a creature picks up the {@i Summer Star}, its core glows with a golden radiance as bright as a candle flame. Unless the creature drops the device immediately, the light suddenly blossoms, becoming a 10-foot-radius sphere of incinerating golden radiance centered on the device. Each creature in the sphere must make a {@dc 17} Constitution saving throw, taking 90 ({@dice 10d10 + 35}) radiant damage on a failed save, or half as much damage on a successful one. If this effect reduces a creature to 0 hit points and there is damage remaining, the creature is turned to ashes if the remaining damage equals or exceeds its hit point maximum. Once the explosion is triggered, the {@i Summer Star} becomes inoperable and safe to handle.",
 														"A character killed by the {@i Summer Star} becomes an ethereal spirit bound to the Black Cabin (see \"{@area Dying in the Black Cabin|2cc|x}\"). Don't fret if this happens to one or more characters; as spirits, they can figure out a way back to the realm of the living.",
 														"Once the {@i Summer Star} discharges its residual magic, the characters\u2014both the material and the ethereal ones\u2014can safely analyze and fix the device so that it functions as Macreadus intended. The steps to be followed are summarized below:"
@@ -25201,7 +25201,7 @@
 													"page": 118,
 													"id": "2d9",
 													"entries": [
-														"Any creature or spirit that studies the runes on the device's rings and succeeds on a {@dc 18} Intelligence ({@skill Arcana}) check ascertains that the device was designed to control the weather. An {@spell identify} spell reveals the same, and Macreadus's spirit can freely divulge this information to other spirits. A character who has Macreadus's blueprints from the laboratory ({@area area B6|2e2|x}) can use them to gain advantage on the check."
+														"Any creature or spirit that studies the runes on the device's rings and succeeds on a {@dc 18} Intelligence ({@skill Arcana}) check ascertains that the device was designed to control the weather. An {@spell identify|MOD} spell reveals the same, and Macreadus's spirit can freely divulge this information to other spirits. A character who has Macreadus's blueprints from the laboratory ({@area area B6|2e2|x}) can use them to gain advantage on the check."
 													]
 												},
 												{
@@ -29180,7 +29180,7 @@
 													"page": 126,
 													"id": "311",
 													"entries": [
-														"The wyrmlings have begun collecting treasures and stashing them in a small pile against the east wall. Their paltry hoard consists of 96 sp, 331 cp, a stitched leather wallet containing a complete set of {@item thieves' tools|PHB}, a cracked spyglass (250 gp), and a {@item spell scroll} of {@spell knock}."
+														"The wyrmlings have begun collecting treasures and stashing them in a small pile against the east wall. Their paltry hoard consists of 96 sp, 331 cp, a stitched leather wallet containing a complete set of {@item thieves' tools|PHB}, a cracked spyglass (250 gp), and a {@item spell scroll} of {@spell knock|MOD}."
 													]
 												}
 											]
@@ -29198,8 +29198,8 @@
 														"Hundreds of icicles cling to the twelve-foot-high ceiling of this frost-rimed chamber, which is bathed in flickering blue light. The light's source is a blue flame crackling in a stone brazier that stands against the far wall. The white smoke that rises above it coalesces every few seconds into the form of a woman, but the image is fleeting."
 													]
 												},
-												"A {@spell detect magic} spell reveals a powerful aura of abjuration magic around the 3-foot-high stone brazier, which rises naturally from the floor and is therefore not a discrete object. It can't be moved or damaged, and its magical flame can't be smothered or put out with water. Any creature that comes into direct contact with the fire for the first time on a turn takes 10 ({@dice 3d6}) cold damage.",
-												"Casting {@spell dispel magic} on the fire snuffs it out for 1 hour, after which the fire reignites on its own. Using a {@spell stone shape} spell to alter the brazier's shape puts out the fire for good.",
+												"A {@spell detect magic|MOD} spell reveals a powerful aura of abjuration magic around the 3-foot-high stone brazier, which rises naturally from the floor and is therefore not a discrete object. It can't be moved or damaged, and its magical flame can't be smothered or put out with water. Any creature that comes into direct contact with the fire for the first time on a turn takes 10 ({@dice 3d6}) cold damage.",
+												"Casting {@spell dispel magic|MOD} on the fire snuffs it out for 1 hour, after which the fire reignites on its own. Using a {@spell stone shape} spell to alter the brazier's shape puts out the fire for good.",
 												"As long as the brazier's cold fire burns, chardalyn berserkers inside the cave (areas {@area Q3|30e|x} through {@area Q8|319|x}, and the tunnels and chutes that attach to them) can't drop below 1 hit point. No other creatures gain this benefit. Characters who fight the berserkers inside their lair see them shake off damage that would normally kill them.",
 												"The berserkers are aware of the fire's benefit, as evidenced by the rictus grins that cross their faces when intruders realize the berserkers are seemingly unkillable. The berserkers don't automatically sense when the fire has been put out, however."
 											]
@@ -30366,7 +30366,7 @@
 													"page": 129,
 													"id": "339",
 													"entries": [
-														"The fourth layer of ice shields the biggest, heaviest items and the treasure the dragon values the most: a 3-foot-diameter ceremonial bronze bowl inlaid with carnelians (1,000 gp), seven garnets (100 gp each), a suit of {@item mithral armor} (chain mail), and a near-perfect replica of the {@item Wand of Orcus} that emits green light from the skull at its tip. Any character who tries to attune to this {@item Wand of Orcus} realizes it's a fake, though it does emit magical light comparable to that created by a {@spell continual flame} spell.",
+														"The fourth layer of ice shields the biggest, heaviest items and the treasure the dragon values the most: a 3-foot-diameter ceremonial bronze bowl inlaid with carnelians (1,000 gp), seven garnets (100 gp each), a suit of {@item mithral armor} (chain mail), and a near-perfect replica of the {@item Wand of Orcus} that emits green light from the skull at its tip. Any character who tries to attune to this {@item Wand of Orcus} realizes it's a fake, though it does emit magical light comparable to that created by a {@spell continual flame|MOD} spell.",
 														{
 															"type": "image",
 															"href": {
@@ -32272,7 +32272,7 @@
 														"Ice covers seven giant thrones arrayed in a ring atop a snow-covered hill. Scores of black ravens gather overhead."
 													]
 												},
-												"A {@spell detect magic} spell or similar magic reveals an aura of necromancy around the ring of thrones and extending 10 feet beyond the outer edge of the ring. While in this area, creatures that do not have resistance or immunity to cold damage gain vulnerability to cold damage.",
+												"A {@spell detect magic|MOD} spell or similar magic reveals an aura of necromancy around the ring of thrones and extending 10 feet beyond the outer edge of the ring. While in this area, creatures that do not have resistance or immunity to cold damage gain vulnerability to cold damage.",
 												"The characters can see the frost giant apparitions only if they step into the ring under the light of a full moon. Otherwise, the thrones are empty, and the characters have nothing else to interact with. The apparitions refuse to speak in the characters' presence, and they can't be harmed or turned. Barely lifting one finger, the apparition of Reggaryarva summons a {@creature frost giant skeleton|IDRotF} (see {@adventure appendix C|IDRotF|21}) to challenge the party. If the skeleton is defeated, it disappears, and Reggaryarva summons two {@creature Invisible Stalker||invisible stalkers} to carry on the fight. Each creature summoned in this manner appears in an unoccupied space of Reggaryarva's choice within the circle of thrones.",
 												"If the characters defeat the frost giant skeleton and the invisible stalkers, Reggaryarva is impressed and challenges them no more. Furthermore, the characters' triumph earns them a reward: access to the vault under the hill. The other six apparitions intone ancient words in Giant, causing Reggaryarva to fade away as his throne rises 30 feet into the air, revealing a hidden staircase that descends to area J2.",
 												"If she is present, Yselm Bloodfang betrays and attacks them as Reggaryarva's throne rises into the air. A {@creature winter wolf} sent by the Frostmaiden joins the fray on Yselm's side. Both villains fight to the death.",
@@ -32468,7 +32468,7 @@
 														"A large oak chest with silver fittings stands against the wall directly opposite the double doors. A gold key sticks out of the chest's built-in lock."
 													]
 												},
-												"The chest is 10 feet long, 5 feet wide, and 6 feet tall, with a half-barrel-shaped lid. It is stuck to the floor and can't be moved. The gold key in the lock is not the key that unlocks the chest, and it can be safely removed. (The real key is in area J5.) After the key is pulled out, a character can use thieves' tools to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock} spell or similar magic also opens the chest.",
+												"The chest is 10 feet long, 5 feet wide, and 6 feet tall, with a half-barrel-shaped lid. It is stuck to the floor and can't be moved. The gold key in the lock is not the key that unlocks the chest, and it can be safely removed. (The real key is in area J5.) After the key is pulled out, a character can use thieves' tools to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock|MOD} spell or similar magic also opens the chest.",
 												{
 													"type": "entries",
 													"name": "Exit Portal",
@@ -32510,7 +32510,7 @@
 													"page": 140,
 													"id": "385",
 													"entries": [
-														"Each chest weighs 150 pounds and is 10 feet long, 5 feet wide, and 6 feet tall, with a half-barrel-shaped lid. A character can use an action to try to pick a chest's lock using thieves' tools, doing so with a successful {@dc 15} Dexterity check. A {@spell knock} spell or similar magic also opens a chest.",
+														"Each chest weighs 150 pounds and is 10 feet long, 5 feet wide, and 6 feet tall, with a half-barrel-shaped lid. A character can use an action to try to pick a chest's lock using thieves' tools, doing so with a successful {@dc 15} Dexterity check. A {@spell knock|MOD} spell or similar magic also opens a chest.",
 														"Each chest contains a single item. The four items are as follows:",
 														{
 															"type": "list",
@@ -33730,7 +33730,7 @@
 													"id": "3a6",
 													"entries": [
 														"Made of magical metal, this indestructible container is 3½ feet tall and 3 feet wide, with a flat base that allows it to stand upright and seams at the top that suggest it opens like a flower. Though it looks smooth, its surface feels tacky. It weighs 250 pounds and has a panel of flashing lights below its bulging midsection. The panel is a nine-digit keypad locking mechanism, and each glowing button has braille-like bumps on it. Spellix was unable to remove the keypad or crack open the crate, so he has been trying different combinations on the lock.",
-														"The characters won't be able to crack the eight-digit combination quickly, so the easiest way to open the crate is to cast a {@spell knock} spell on it or pay someone in Ten-Towns to cast the spell (see \"{@area Magic in Ten-Towns|051|x}\").",
+														"The characters won't be able to crack the eight-digit combination quickly, so the easiest way to open the crate is to cast a {@spell knock|MOD} spell on it or pay someone in Ten-Towns to cast the spell (see \"{@area Magic in Ten-Towns|051|x}\").",
 														"Unlocking the crate causes the {@creature gibbering mouther} contained inside it to spill out. It attacks all other creatures indiscriminately."
 													]
 												}
@@ -33825,7 +33825,7 @@
 													"page": 146,
 													"id": "3af",
 													"entries": [
-														"All rooms, corridors, and staircases are lit by {@spell continual flame} spells cast in sconces. The flames still point toward the ceiling, betraying their magical nature. They give off no heat.",
+														"All rooms, corridors, and staircases are lit by {@spell continual flame|MOD} spells cast in sconces. The flames still point toward the ceiling, betraying their magical nature. They give off no heat.",
 														{
 															"type": "list",
 															"style": "list-hang-notitle",
@@ -35198,7 +35198,7 @@
 														"\"On the lowest level of this inverted tower, my creator found a chamber that can turn illusions into reality. The life-spark of a living creature is needed to activate its power. As a creation of snow and shadow, I have no life-spark of my own, and Krintaas, my undead bodyguard, is of no help in this regard. I assure you, the chamber can in no way harm anyone.\""
 													]
 												},
-												"{@creature Dzaan's simulacrum|IDRotF} lacks a spellbook. If attacked, its impulse is to turn {@condition invisible} and flee, then use its {@spell levitate} spell to ascend the tower while Krintaas covers its escape. If it escapes the spire, it makes its way to Ten-Towns; as a thing made of ice and snow, the simulacrum can cross the tundra without fear of freezing to death.",
+												"{@creature Dzaan's simulacrum|IDRotF} lacks a spellbook. If attacked, its impulse is to turn {@condition invisible} and flee, then use its {@spell levitate|MOD} spell to ascend the tower while Krintaas covers its escape. If it escapes the spire, it makes its way to Ten-Towns; as a thing made of ice and snow, the simulacrum can cross the tundra without fear of freezing to death.",
 												{
 													"type": "image",
 													"href": {
@@ -35215,7 +35215,7 @@
 													"page": 149,
 													"id": "3cd",
 													"entries": [
-														"The object on the table is the amulet for a {@creature shield guardian}. Dzaan retrieved it from {@area area P15|3d4|x} and brought it here for examination. Neither the simulacrum nor Krintaas know what the amulet does, nor do they care. The simulacrum will happily give it to the characters if one or more of them agrees to accompany it to the rune chamber on the lowest level. A {@spell detect magic} spell reveals a magical aura of enchantment around the amulet.",
+														"The object on the table is the amulet for a {@creature shield guardian}. Dzaan retrieved it from {@area area P15|3d4|x} and brought it here for examination. Neither the simulacrum nor Krintaas know what the amulet does, nor do they care. The simulacrum will happily give it to the characters if one or more of them agrees to accompany it to the rune chamber on the lowest level. A {@spell detect magic|MOD} spell reveals a magical aura of enchantment around the amulet.",
 														"The amulet is a 4-inch-wide disk composed of silver-framed wood, with a rune carved into its face. (This rune matches the one on the shield guardian's forearms and is the personal sigil of the wizard who created both.)",
 														"This particular {@item shield guardian amulet|IDRotF} is a rare magic item that requires attunement, and only humanoids can attune to it. A humanoid that attunes to the amulet knows the distance and direction of the shield guardian, provided the amulet and the guardian are on the same plane of existence. As an action, the amulet's attuned wearer can try to reactivate the shield guardian, doing so with a successful {@dc 20} Intelligence ({@skill Arcana}) check. Reactivation can only be attempted while the amulet and guardian are within 10 feet of each other. The amulet otherwise functions as described in the shield guardian's entry in {@book Monster Manual|MM}."
 													]
@@ -35256,9 +35256,9 @@
 													"page": 150,
 													"id": "3d1",
 													"entries": [
-														"The altar hangs 9 feet above the \"floor\" and merges seamlessly with the \"ceiling\" to which it's attached. A {@spell detect magic} spell or similar magic does not reveal the magical aura around the altar, which is protected by a permanent version of the {@spell Nystul's magic aura} spell that conceals its magical nature. If a successful {@spell dispel magic} is cast on the altar ({@dc 18}), followed by a {@spell detect magic} spell or similar magic, it radiates an aura of illusion magic.",
+														"The altar hangs 9 feet above the \"floor\" and merges seamlessly with the \"ceiling\" to which it's attached. A {@spell detect magic|MOD} spell or similar magic does not reveal the magical aura around the altar, which is protected by a permanent version of the {@spell Mask Aura|MOD} spell that conceals its magical nature. If a successful {@spell dispel magic|MOD} is cast on the altar ({@dc 18}), followed by a {@spell detect magic|MOD} spell or similar magic, it radiates an aura of illusion magic.",
 														"The first time a character who can cast spells touches the symbol of Mystryl carved into the front of the altar, a stoppered flask filled with a luminous blue liquid appears in a shimmer of light \"atop\" the altar and immediately falls, shattering on the ceiling-turned-floor unless someone within reach catches it. Catching the falling flask requires a successful {@dc 10} Dexterity saving throw. If more than one character succeeds on this save, the one who rolled highest is the one who catches it. If the flask shatters, its contents evaporate instantly. Only one such flask can be created, after which the altar becomes nonmagical.",
-														"A character can use an {@spell identify} spell or similar magic to determine the properties of the blue liquid in the flask. Any creature that drinks all of it gains the ability to cast the {@spell minor illusion} cantrip at will, using Intelligence as its spellcasting ability. If the creature that drinks the liquid can already cast the {@spell minor illusion} cantrip, or if the liquid is consumed by more than one creature, nothing happens and the gift is wasted."
+														"A character can use an {@spell identify|MOD} spell or similar magic to determine the properties of the blue liquid in the flask. Any creature that drinks all of it gains the ability to cast the {@spell minor illusion} cantrip at will, using Intelligence as its spellcasting ability. If the creature that drinks the liquid can already cast the {@spell minor illusion} cantrip, or if the liquid is consumed by more than one creature, nothing happens and the gift is wasted."
 													]
 												}
 											]
@@ -35303,7 +35303,7 @@
 													"page": 150,
 													"id": "3d6",
 													"entries": [
-														"Characters who search the room thoroughly find a chest behind the bed. The chest has been made {@condition invisible} by a spell that can be ended with a successful {@spell dispel magic} ({@dc 18}). The chest has a built-in lock, the key to which can be found in area P11. A character using thieves' tools can try to pick the lock as an action, doing so with a successful {@dc 17} Dexterity check (with disadvantage if the character can't see the lock).",
+														"Characters who search the room thoroughly find a chest behind the bed. The chest has been made {@condition invisible} by a spell that can be ended with a successful {@spell dispel magic|MOD} ({@dc 18}). The chest has a built-in lock, the key to which can be found in area P11. A character using thieves' tools can try to pick the lock as an action, doing so with a successful {@dc 17} Dexterity check (with disadvantage if the character can't see the lock).",
 														"The chest weighs 25 pounds. It is airtight, watertight, and magical, such that its interior is a constant 68 degrees Fahrenheit (20 degrees Celsius). It can be sold for as much as 100 gp.",
 														"Inside the chest is what appears to be an ancient, leather-bound spellbook that bears a rune on its spine identical to the one that appears on the shield guardian's control amulet in {@area area P12|3ca|x}. The spellbook disintegrates a few seconds after the chest is opened. Whatever spells it once contained are forever lost."
 													]
@@ -35323,7 +35323,7 @@
 														"The walls of this chamber are inscribed with interconnected runes and marred with cracks. What is now the ceiling bears similar inscriptions that swirl inward, converging around a golden crystal disk five feet in diameter."
 													]
 												},
-												"A {@spell detect magic} spell or similar magic reveals an aura of transmutation magic encompassing the entire room. The first time someone enters the room, read:",
+												"A {@spell detect magic|MOD} spell or similar magic reveals an aura of transmutation magic encompassing the entire room. The first time someone enters the room, read:",
 												{
 													"type": "insetReadaloud",
 													"id": "3d9",
@@ -35331,7 +35331,7 @@
 														"An illusory figure appears upside down in the far corner of the room, standing on the ceiling. It appears to be the same long-faced human wizard depicted in the statues just inside the spire's entrance. It begins speaking in a strange, possibly forgotten, language."
 													]
 												},
-												"Casting {@spell dispel magic} on the illusory figure causes it to vanish. Otherwise, it disappears after giving its little speech. Once it goes away, the figment can't be summoned again for 24 hours.",
+												"Casting {@spell dispel magic|MOD} on the illusory figure causes it to vanish. Otherwise, it disappears after giving its little speech. Once it goes away, the figment can't be summoned again for 24 hours.",
 												"Any creature that can understand Loross, the language favored by the wizards of Netheril, can translate the illusory wizard's words as follows:",
 												{
 													"type": "insetReadaloud",
@@ -35674,7 +35674,7 @@
 													"page": 155,
 													"id": "3f0",
 													"entries": [
-														"Each door and rooftop hatch is made of reinforced iron held shut by an {@spell arcane lock} spell. Prison personnel can open these doors and hatches normally. A locked door or hatch is too strong to be shouldered or kicked open, but it can be destroyed if it takes enough damage. A door or hatch has AC 19, a damage threshold of 10, 30 hit points, and immunity to poison and psychic damage.",
+														"Each door and rooftop hatch is made of reinforced iron held shut by an {@spell arcane lock|MOD} spell. Prison personnel can open these doors and hatches normally. A locked door or hatch is too strong to be shouldered or kicked open, but it can be destroyed if it takes enough damage. A door or hatch has AC 19, a damage threshold of 10, 30 hit points, and immunity to poison and psychic damage.",
 														{
 															"type": "list",
 															"style": "list-hang-notitle",
@@ -35694,7 +35694,7 @@
 													"page": 155,
 													"id": "3f1",
 													"entries": [
-														"Unless the text for a location states otherwise, all courtyards, corridors, rooms, and staircases are brightly lit by {@spell continual flame} spells cast on wall sconces. (The cells in {@area area R17|40f|x} are exceptions.) In some locations, the magical lights can be dimmed or suppressed, as noted in the text."
+														"Unless the text for a location states otherwise, all courtyards, corridors, rooms, and staircases are brightly lit by {@spell continual flame|MOD} spells cast on wall sconces. (The cells in {@area area R17|40f|x} are exceptions.) In some locations, the magical lights can be dimmed or suppressed, as noted in the text."
 													]
 												},
 												{
@@ -35776,7 +35776,7 @@
 										{
 											"type": "list",
 											"items": [
-												"For 1 minute, the sound of a klaxon blares throughout the prison, and all {@spell continual flame} spells in the prison take on a reddish hue.",
+												"For 1 minute, the sound of a klaxon blares throughout the prison, and all {@spell continual flame|MOD} spells in the prison take on a reddish hue.",
 												"The guards in {@area area R19|414|x} don their armor, arm themselves, and move to {@area area R18|411|x}. The warden does the same and commands the garrison from there. Members of the Absolution Council retreat to {@area area R20|415|x}.",
 												"The warden and all prison guards gain the benefit of a {@spell see invisibility} spell."
 											]
@@ -36833,7 +36833,7 @@
 											"page": 156,
 											"id": "400",
 											"entries": [
-												"These ten rooms are furnished identically. Each contains a bed, a desk with matching chair, a claw-footed chest, and wall hooks for hanging clothes. The {@spell continual flame} spell that illuminates each room can be suppressed or returned to its normal light level by uttering a command word (\"lights\").",
+												"These ten rooms are furnished identically. Each contains a bed, a desk with matching chair, a claw-footed chest, and wall hooks for hanging clothes. The {@spell continual flame|MOD} spell that illuminates each room can be suppressed or returned to its normal light level by uttering a command word (\"lights\").",
 												"These rooms are set aside for the ten members of the Absolution Council, though only three rooms are currently in use. The other seven members of the council are absent, so the warden is free to let visitors use the spare rooms.",
 												{
 													"type": "entries",
@@ -36874,7 +36874,7 @@
 											"id": "402",
 											"entries": [
 												"Six cooks (noncombatants) take shifts here, working in pairs to produce meals for the prisoners and staff. The kitchen contains everything one would expect to see, as well as an iron stove and a pump that draws water from a magically heated cistern on the roof.",
-												"Off-duty cooks sleep in the largest of the three rooms west of the kitchen. This side room is lit by {@spell continual flame} spells that can be suppressed or returned to normal light levels by uttering a command word (\"lights\").",
+												"Off-duty cooks sleep in the largest of the three rooms west of the kitchen. This side room is lit by {@spell continual flame|MOD} spells that can be suppressed or returned to normal light levels by uttering a command word (\"lights\").",
 												"The middle side room\u2014not heated, unlike the rest of the prison\u2014is used for cold storage.",
 												"The smallest side room is a well-stocked pantry."
 											]
@@ -36893,7 +36893,7 @@
 											"page": 156,
 											"id": "404",
 											"entries": [
-												"Each of these four triangular towers is two stories tall. A tower's interior chamber is empty except for a wooden ladder that climbs to an iron hatch held shut by an {@spell arcane lock} spell (see \"{@area Prison Features|3ee|x}\"). This hatch leads to the tower's flat rooftop, which is lined with battlements. Three Lords' Alliance guards ({@creature Veteran||veterans}) in cold weather clothing are stationed on the roof of each tower."
+												"Each of these four triangular towers is two stories tall. A tower's interior chamber is empty except for a wooden ladder that climbs to an iron hatch held shut by an {@spell arcane lock|MOD} spell (see \"{@area Prison Features|3ee|x}\"). This hatch leads to the tower's flat rooftop, which is lined with battlements. Three Lords' Alliance guards ({@creature Veteran||veterans}) in cold weather clothing are stationed on the roof of each tower."
 											]
 										},
 										{
@@ -36910,7 +36910,7 @@
 													"page": 156,
 													"id": "406",
 													"entries": [
-														"A wooden ladder leads to an iron hatch in the ceiling. An {@spell arcane lock} spell seals the hatch (see \"{@area Prison Features|3ee|x}\"), which opens onto the roof."
+														"A wooden ladder leads to an iron hatch in the ceiling. An {@spell arcane lock|MOD} spell seals the hatch (see \"{@area Prison Features|3ee|x}\"), which opens onto the roof."
 													]
 												}
 											]
@@ -36938,7 +36938,7 @@
 													"page": 158,
 													"id": "409",
 													"entries": [
-														"A wooden ladder leads to an iron hatch in the ceiling. An {@spell arcane lock} spell seals the hatch (see \"{@area Prison Features|3ee|x}\" page 155), which opens onto the roof."
+														"A wooden ladder leads to an iron hatch in the ceiling. An {@spell arcane lock|MOD} spell seals the hatch (see \"{@area Prison Features|3ee|x}\" page 155), which opens onto the roof."
 													]
 												}
 											]
@@ -36976,7 +36976,7 @@
 											"page": 158,
 											"id": "40d",
 											"entries": [
-												"The {@spell continual flame} spells that light this area can be dimmed from the surveillance hub ({@area area R18|411|x}). The hall is dimly lit at night."
+												"The {@spell continual flame|MOD} spells that light this area can be dimmed from the surveillance hub ({@area area R18|411|x}). The hall is dimly lit at night."
 											]
 										}
 									]
@@ -37102,7 +37102,7 @@
 											"id": "414",
 											"entries": [
 												"Characters who climb the spiral staircase come to a door 100 feet above the prison roof. The staircase continues beyond this door to the tower's higher levels.",
-												"The door opens into a room filled with wooden bunk beds. Areas to the north, west, and south can be scanned through 4-foot-tall, 1-foot-wide arrow slits. The {@spell continual flame} spells that light the room can be dimmed or brightened by uttering a command word (\"lights\").",
+												"The door opens into a room filled with wooden bunk beds. Areas to the north, west, and south can be scanned through 4-foot-tall, 1-foot-wide arrow slits. The {@spell continual flame|MOD} spells that light the room can be dimmed or brightened by uttering a command word (\"lights\").",
 												"When the prison is not on high alert, fifty guards ({@creature Veteran||veterans} without armor or weapons) sleep in the bunks. The guards keep their armor and weapons within easy reach. Other belongings are kept in unlocked footlockers tucked under the bunk beds.",
 												"The guards need 10 minutes to don their armor. If the prison is put on high alert, the guards take the time to put on their armor before making their way down to area R18."
 											]
@@ -37132,7 +37132,7 @@
 											"page": 159,
 											"id": "417",
 											"entries": [
-												"The {@spell arcane lock} on this door can be opened only by the warden. Beyond the door is a comfortable bedchamber lit by a {@spell continual flame} spell that can be dimmed or brightened by uttering a command word (\"vaudra\").",
+												"The {@spell arcane lock|MOD} on this door can be opened only by the warden. Beyond the door is a comfortable bedchamber lit by a {@spell continual flame|MOD} spell that can be dimmed or brightened by uttering a command word (\"vaudra\").",
 												{
 													"type": "entries",
 													"name": "Prison Warden",
@@ -38759,7 +38759,7 @@
 													"id": "42d",
 													"entries": [
 														"This engraved stone is one of two sacred stones in Skytower Shelter (the other is in {@area area S7|431|x}). The goliaths pray next to it when they seek clarity of mind and spirit. The scripture on the runestone, written in Dwarvish, tells a story about the vision and leadership found among the great predator birds of Icewind Dale.",
-														"A {@spell detect magic} spell reveals an aura of transmutation magic around the runestone. Any humanoid creature that prays or meditates next to the runestone for at least 1 hour gains a runestone die, a {@dice d6}. Once within the next 24 hours, it can roll the die and add the number rolled to one Wisdom check or Charisma check it makes. It can wait until after it rolls the {@dice d20} before deciding to use the runestone die, but must decide before the DM says whether the roll succeeds or fails. Once the runestone die is rolled, it is lost, and the humanoid can't gain another from this runestone for 10 days."
+														"A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the runestone. Any humanoid creature that prays or meditates next to the runestone for at least 1 hour gains a runestone die, a {@dice d6}. Once within the next 24 hours, it can roll the die and add the number rolled to one Wisdom check or Charisma check it makes. It can wait until after it rolls the {@dice d20} before deciding to use the runestone die, but must decide before the DM says whether the roll succeeds or fails. Once the runestone die is rolled, it is lost, and the humanoid can't gain another from this runestone for 10 days."
 													]
 												}
 											]
@@ -38825,7 +38825,7 @@
 													"id": "433",
 													"entries": [
 														"The runestone is one of two sacred stones in Skytower Shelter (the other is in {@area area S5|42b|x}). The goliaths pray next to it when they seek to gain physical strength and victory in combat and competition. The scripture on the runestone is written in Dwarvish and is concerned with the glory and honor found in battle and in competition. This honor is not always granted, however, because glory comes only to those who challenge themselves through physical trials. (There is no glory for a goliath who is unchallenged in battle, athletics, and competition, just as there is no glory for the griffon that slays a mouse.)",
-														"A {@spell detect magic} spell reveals an aura of transmutation magic around the runestone. Any humanoid creature that prays or meditates next to the runestone for at least 1 hour gains a runestone die, a {@dice d6}. Once within the next 24 hours, it can roll the die and add the number rolled to one Strength check or weapon attack roll it makes. It can wait until after it rolls the {@dice d20} before deciding to use the runestone die, but must decide before the DM says whether the roll succeeds or fails. Once the runestone die is rolled, it is lost, and the humanoid can't gain another from this runestone for 10 days.",
+														"A {@spell detect magic|MOD} spell reveals an aura of transmutation magic around the runestone. Any humanoid creature that prays or meditates next to the runestone for at least 1 hour gains a runestone die, a {@dice d6}. Once within the next 24 hours, it can roll the die and add the number rolled to one Strength check or weapon attack roll it makes. It can wait until after it rolls the {@dice d20} before deciding to use the runestone die, but must decide before the DM says whether the roll succeeds or fails. Once the runestone die is rolled, it is lost, and the humanoid can't gain another from this runestone for 10 days.",
 														{
 															"type": "image",
 															"href": {
@@ -42749,8 +42749,8 @@
 												"Moving east from the top of the stairs leads you to the entrance of the fortress: a ten-foot-high double door of featureless stone. An arrow slit facing in your direction guards the approach."
 											]
 										},
-										"The entrance doors are barred shut from within and can't be opened from the outside, except with the use of a {@spell knock} spell or similar magic. Pushing a lever in {@area area X6|481|x} retracts the stone bars and causes the doors to swing inward on squealing iron hinges.",
-										"Beyond the double door is a lowered iron portcullis. Area X6 contains the winch that raises and lowers the portcullis, which can also be forced open with a {@spell knock} spell or similar magic.",
+										"The entrance doors are barred shut from within and can't be opened from the outside, except with the use of a {@spell knock|MOD} spell or similar magic. Pushing a lever in {@area area X6|481|x} retracts the stone bars and causes the doors to swing inward on squealing iron hinges.",
+										"Beyond the double door is a lowered iron portcullis. Area X6 contains the winch that raises and lowers the portcullis, which can also be forced open with a {@spell knock|MOD} spell or similar magic.",
 										{
 											"type": "entries",
 											"name": "Arrow Slit",
@@ -42883,7 +42883,7 @@
 											"page": 174,
 											"id": "47e",
 											"entries": [
-												"The iron trunk is bolted to the floor. A character using thieves' tools can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock} spell or similar magic also opens the trunk.",
+												"The iron trunk is bolted to the floor. A character using thieves' tools can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock|MOD} spell or similar magic also opens the trunk.",
 												"The trunk contains Xardorok's personal possessions (see \"Treasure\" below), and it is trapped. If all its contents are removed, hidden springs raise the trunk's false bottom to rise slightly, at which point the stone visage above the bed opens its mouth and belches a cloud of poisonous gas large enough to fill the room. The gas hangs in the air for 10 minutes, then dissipates. Any creature that starts its turn in the cloud must make a {@dc 14} Constitution saving throw, taking 22 ({@dice 4d10}) poison damage on a failed save, or half as much damage on a successful one."
 											]
 										},
@@ -43015,7 +43015,7 @@
 												"Given time, Grandolpha thinks she can turn most of the Sunblight duergar against Xardorok. Several of them have already pledged their loyalty to her."
 											]
 										},
-										"Before entering combat, Grandolpha casts {@spell stoneskin} on herself. Once her guards come to her rescue, she withdraws from combat and uses her {@spell faerie fire} spell to make enemies easier for her guards to hit. The chardalyn pseudodragon defends Grandolpha to the death.",
+										"Before entering combat, Grandolpha casts {@spell stoneskin|MOD} on herself. Once her guards come to her rescue, she withdraws from combat and uses her {@spell faerie fire} spell to make enemies easier for her guards to hit. The chardalyn pseudodragon defends Grandolpha to the death.",
 										{
 											"type": "entries",
 											"name": "Slaad Host",
@@ -43326,7 +43326,7 @@
 											"page": 180,
 											"id": "4aa",
 											"entries": [
-												"Prolonged contact with Xardorok's chardalyn throne can warp one's mind. A creature that remains in contact with the throne for 1 hour gains a random form of indefinite madness (see \"{@table indefinite madness||Madness}\" in the {@book Dungeon Master's Guide|DMG}). If this madness isn't cured within 24 hours, it becomes permanent. Only a {@spell wish} spell or divine intervention can end the permanent madness."
+												"Prolonged contact with Xardorok's chardalyn throne can warp one's mind. A creature that remains in contact with the throne for 1 hour gains a random form of indefinite madness (see \"{@table indefinite madness||Madness}\" in the {@book Dungeon Master's Guide|DMG}). If this madness isn't cured within 24 hours, it becomes permanent. Only a {@spell wish|MOD} spell or divine intervention can end the permanent madness."
 											]
 										},
 										{
@@ -43403,7 +43403,7 @@
 									"page": 180,
 									"id": "4b3",
 									"entries": [
-										"A 15-foot-high, 10-foot-wide iron gate is set into a 20-foot-high, 15-foot-wide wall that separates {@area area X16|4a2|x} from area X24. The gate has a bulky padlock on its eastern side. The duergar forewoman (see area X25) carries the iron key to the padlock. A character with thieves' tools can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. The check is made with disadvantage if the character must reach through the gate from {@area area X16|4a2|x} to get at the lock. A {@spell knock} spell or similar magic also opens the padlock.",
+										"A 15-foot-high, 10-foot-wide iron gate is set into a 20-foot-high, 15-foot-wide wall that separates {@area area X16|4a2|x} from area X24. The gate has a bulky padlock on its eastern side. The duergar forewoman (see area X25) carries the iron key to the padlock. A character with thieves' tools can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. The check is made with disadvantage if the character must reach through the gate from {@area area X16|4a2|x} to get at the lock. A {@spell knock|MOD} spell or similar magic also opens the padlock.",
 										"Any attempt to breach the gate alerts the guards atop the watchtowers in the forge (areas X24\u2013X26).",
 										{
 											"type": "image",
@@ -43795,7 +43795,7 @@
 											"page": 185,
 											"id": "4db",
 											"entries": [
-												"When the characters move close to the portcullis, they can see that embedded in the north wall next to it is a 1-foot-square chardalyn plaque with an oversized, hand-shaped indentation on its face. The plaque can't be removed from the wall. If the fingers and palm of Xardorok's gauntlet are placed in the indentation, the portcullis rises into the ceiling, allowing access to {@area area X37|4dd|x}. The portcullis can also be raised with a {@spell knock} spell or similar magic. Brute force, in the form of a successful {@dc 25} Strength ({@skill Athletics}) check, also works\u2014but circumventing the locking mechanism in this way causes the portcullises in area X37 to fall, sealing off that room's eight alcoves."
+												"When the characters move close to the portcullis, they can see that embedded in the north wall next to it is a 1-foot-square chardalyn plaque with an oversized, hand-shaped indentation on its face. The plaque can't be removed from the wall. If the fingers and palm of Xardorok's gauntlet are placed in the indentation, the portcullis rises into the ceiling, allowing access to {@area area X37|4dd|x}. The portcullis can also be raised with a {@spell knock|MOD} spell or similar magic. Brute force, in the form of a successful {@dc 25} Strength ({@skill Athletics}) check, also works\u2014but circumventing the locking mechanism in this way causes the portcullises in area X37 to fall, sealing off that room's eight alcoves."
 											]
 										},
 										{
@@ -43823,14 +43823,14 @@
 												"This unlit room contains four alcoves on the north wall and four on the south wall. Inside each alcove is an iron chest."
 											]
 										},
-										"The pointed teeth of a raised iron portcullis jut from the ceiling of each alcove. These barriers fall and lock into place if the characters physically forced open the portcullis that seals the vault's entrance. Placing the fingers and palm of Xardorok's gauntlet in the hand-shaped indentation in area X36 causes all the lowered portcullises in this room to rise. A portcullis can also be raised with a {@spell knock} spell or similar magic.",
+										"The pointed teeth of a raised iron portcullis jut from the ceiling of each alcove. These barriers fall and lock into place if the characters physically forced open the portcullis that seals the vault's entrance. Placing the fingers and palm of Xardorok's gauntlet in the hand-shaped indentation in area X36 causes all the lowered portcullises in this room to rise. A portcullis can also be raised with a {@spell knock|MOD} spell or similar magic.",
 										{
 											"type": "entries",
 											"name": "Iron Chests",
 											"page": 185,
 											"id": "4df",
 											"entries": [
-												"Each chest has a built-in combination lock with three tumblers that bear tiny Dwarvish runes representing numerals from 1 to 9. Xardorok keeps the combinations for these chests in his quarters ({@area area X5|47b|x}). A character using thieves' tools can spend 1 minute trying to disable the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock} spell or similar magic also opens a chest. Here are the chests' descriptions:",
+												"Each chest has a built-in combination lock with three tumblers that bear tiny Dwarvish runes representing numerals from 1 to 9. Xardorok keeps the combinations for these chests in his quarters ({@area area X5|47b|x}). A character using thieves' tools can spend 1 minute trying to disable the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock|MOD} spell or similar magic also opens a chest. Here are the chests' descriptions:",
 												"{@b Chest 1} contains a dozen stoppered gourds, each holding a pint of a fiercely hot liquor made from fire lichen, which grows in the Underdark. Each gourd can be sold to a tavernkeeper in Ten-Towns for 10 gp.",
 												"{@b Chest 2} holds a gold mask shaped like the visage of a male drow (750 gp), lying on a bed of 350 gp.",
 												"{@b Chest 3} contains a silver chalice shaped in the likeness of a spider and inlaid with eight obsidian eyes (250 gp).",
@@ -44642,7 +44642,7 @@
 							"items": [
 								"Netheril was a vast human empire ruled by wizards, whose mastery of the Weave remains unsurpassed to this day.",
 								"Some of what the Netherese wizards learned came from the elves. The rest came from the study of artifacts called the {@i Nether Scrolls}.",
-								"The Netherese created magic that was more powerful than a {@spell wish} spell and used it to accomplish the impossible. Their magic could shear the tops of mountains and lift entire cities into the sky.",
+								"The Netherese created magic that was more powerful than a {@spell wish|MOD} spell and used it to accomplish the impossible. Their magic could shear the tops of mountains and lift entire cities into the sky.",
 								"To hold Ythryn aloft, the Netherese wizards would have needed a powerful magic item called a {@item Ythryn Mythallar|IDRotF|mythallar}. It likely survived the crash and might have other properties as well, including the ability to change the weather. (\"Think of what that could mean for Icewind Dale!\" Vellynne adds excitedly.)"
 							]
 						},
@@ -45395,7 +45395,7 @@
 												"A white weasel bursts from the snow near the corpse and stares at you with its beady eyes. A voice rings out. \"Ye gods, I was afraid no one would find us!\" The sound isn't coming from the weasel, but from the orb."
 											]
 										},
-										"If anyone tries to pry the orb from the dead wizard's fingers or otherwise disturbs the remains, {@creature Nass Lantomir's ghost|IDRotF} (see {@area appendix C|6fe|x}) appears above the corpse and tries to possess someone on its first turn. If her ghost successfully possesses a party member, Nass tries to turn the characters against Vellynne (if she is present) and join them in their search for {@item The Codicil of White|IDRotF}. If the ghost gets what it wants, it shares the following information, some of which Nass acquired when she was alive with the aid of {@item Spell Scroll||spell scrolls} of {@spell divination} used before her death:",
+										"If anyone tries to pry the orb from the dead wizard's fingers or otherwise disturbs the remains, {@creature Nass Lantomir's ghost|IDRotF} (see {@area appendix C|6fe|x}) appears above the corpse and tries to possess someone on its first turn. If her ghost successfully possesses a party member, Nass tries to turn the characters against Vellynne (if she is present) and join them in their search for {@item The Codicil of White|IDRotF}. If the ghost gets what it wants, it shares the following information, some of which Nass acquired when she was alive with the aid of {@item Spell Scroll||spell scrolls} of {@spell divination|MOD} used before her death:",
 										{
 											"type": "list",
 											"items": [
@@ -45412,7 +45412,7 @@
 											"page": 201,
 											"id": "53a",
 											"entries": [
-												"The arctic {@creature weasel} is Zelennor, Nass's fey familiar. {@creature Vellynne Harpell|IDRotF} would recognize it as such. Anyone who can cast the {@spell find familiar} spell knows that a familiar typically vanishes when its creator dies, but Zelennor has somehow formed a bond with Nass's spectral undead form. If Nass's ghost is destroyed, even temporarily, the weasel ceases to exist."
+												"The arctic {@creature weasel} is Zelennor, Nass's fey familiar. {@creature Vellynne Harpell|IDRotF} would recognize it as such. Anyone who can cast the {@spell find familiar|MOD} spell knows that a familiar typically vanishes when its creator dies, but Zelennor has somehow formed a bond with Nass's spectral undead form. If Nass's ghost is destroyed, even temporarily, the weasel ceases to exist."
 											]
 										},
 										{
@@ -48481,7 +48481,7 @@
 												"The staircase descends into a vaulted chamber. A nine-foot-high railing of sculpted ice hugs the staircase as it descends to the chamber floor, which, like the stairs, is smooth and gleaming. A walrus as big as an elephant is having a grand old time rolling and sliding on the ice, paying you little heed."
 											]
 										},
-										"The {@creature giant walrus|IDRotF} (see {@adventure appendix C|IDRotF|21}), named Ukuma, is supposed to be guarding this room. A frost druid's {@spell awaken} spell has given it an Intelligence of 10 and the ability to speak Common. Although it's grateful for the magical gift, the giant walrus is not interested in serving anyone or attending to guard duty. It would rather roll around on the ice and engage in light conversation with new arrivals. Characters can befriend Ukuma by tossing it a fish or some other tasty morsel.",
+										"The {@creature giant walrus|IDRotF} (see {@adventure appendix C|IDRotF|21}), named Ukuma, is supposed to be guarding this room. A frost druid's {@spell awaken|MOD} spell has given it an Intelligence of 10 and the ability to speak Common. Although it's grateful for the magical gift, the giant walrus is not interested in serving anyone or attending to guard duty. It would rather roll around on the ice and engage in light conversation with new arrivals. Characters can befriend Ukuma by tossing it a fish or some other tasty morsel.",
 										"Ukuma knows the following information, which it's happy to share with characters who befriend it:",
 										{
 											"type": "list",
@@ -48914,7 +48914,7 @@
 											"page": 212,
 											"id": "58d",
 											"entries": [
-												"If the characters failed enough of the Frostmaiden's tests to make it impossible for them to open the door, all hope of breaching the vault is not lost. You can have fate smile upon them with the arrival of three {@creature Frost Druid|IDRotF|frost druids} (see {@adventure appendix C|IDRotF|21}) who have visited the island previously and have already passed their own variations of the Frostmaiden's tests. These druids have the {@spell darkvision} spell prepared instead of {@spell animal messenger}. They flew to Grimskalle in owl form and entered the fortress in human form, using their {@spell darkvision} spells to see in the dark. The druids' names are Faash, Gildreban, and Siovakis.",
+												"If the characters failed enough of the Frostmaiden's tests to make it impossible for them to open the door, all hope of breaching the vault is not lost. You can have fate smile upon them with the arrival of three {@creature Frost Druid|IDRotF|frost druids} (see {@adventure appendix C|IDRotF|21}) who have visited the island previously and have already passed their own variations of the Frostmaiden's tests. These druids have the {@spell darkvision|MOD} spell prepared instead of {@spell animal messenger}. They flew to Grimskalle in owl form and entered the fortress in human form, using their {@spell darkvision|MOD} spells to see in the dark. The druids' names are Faash, Gildreban, and Siovakis.",
 												"The druids have returned to the island because they intend to read {@item The Codicil of White|IDRotF} (see {@area area G22|590|x}) and draw inspiration from it. If one or more of them are allowed into area G20, the door to area G21 swings open on its own. If the druids reach area G22 and are aware of the characters' presence, the druids seize {@item The Codicil of White|IDRotF} and try to escape with it, to keep it from falling into the hands of Auril's enemies.",
 												"In combat, the druids like to pelt enemies with {@spell ice storm} spells or use their {@spell conjure animals} spells to summon {@creature Polar Bear||polar bears} (one bear per casting of the spell). The polar bears act on their own initiative count and fight alongside their summoners."
 											]
@@ -54133,7 +54133,7 @@
 												"A flat, slightly canted slab of stone rests in the center of this twenty-foot-high cave. One side is rough, as if the slab had been torn from a larger structure. The slab is eight feet long, four feet wide, four feet high, and covered with frost."
 											]
 										},
-										"Scraping off the frost on the slab reveals Draconic script etched into its top, with an open eye carved above it. Close examination reveals that the pupil of the eye is a stone button that can be pressed. A {@spell detect magic} spell reveals an aura of divination magic around the slab.",
+										"Scraping off the frost on the slab reveals Draconic script etched into its top, with an open eye carved above it. Close examination reveals that the pupil of the eye is a stone button that can be pressed. A {@spell detect magic|MOD} spell reveals an aura of divination magic around the slab.",
 										"If {@item Professor Skant|IDRotF} sees the script, the {@i professor orb} informs the characters that the Netherese used the Draconic script (see the \"{@area Loross: The Netherese Tongue|5ca|x}\" sidebar). If the characters don't know Draconic, Professor Skant can translate the script for them. It reads:",
 										{
 											"type": "insetReadaloud",
@@ -54680,7 +54680,7 @@
 												"Much of this building has collapsed, but the front room is intact\u2014and also free of ice and frost. The remnants of smashed furnishings suggest that the room once served as a wizard's workshop. Atop a splintered table is a brimstone cube small enough to hold in one hand. The air around the cube ripples, as it seems to be putting out enough dry heat to warm the room."
 											]
 										},
-										"A {@creature drow mage} named Yilsebek Dalambra has turned this partially collapsed Netherese building into an outpost. From here, he intends to launch a full-blown expedition into the ruins of Ythryn, which he and his fellow drow discovered a few weeks ago. The drow entered the Caves of Hunger by scaling a remorhaz tunnel that connects to the Underdark. Using a {@spell sending} spell, Yilsebek has asked the matron mother of his house to send reinforcements, but they are weeks away.",
+										"A {@creature drow mage} named Yilsebek Dalambra has turned this partially collapsed Netherese building into an outpost. From here, he intends to launch a full-blown expedition into the ruins of Ythryn, which he and his fellow drow discovered a few weeks ago. The drow entered the Caves of Hunger by scaling a remorhaz tunnel that connects to the Underdark. Using a {@spell sending|MOD} spell, Yilsebek has asked the matron mother of his house to send reinforcements, but they are weeks away.",
 										"Yilsebek has no desire to share his recent discovery with potential rivals, nor does he trust surface-dwellers. For these reasons, characters can't persuade Yilsebek to join forces with them.",
 										{
 											"type": "entries",
@@ -54690,7 +54690,7 @@
 											"entries": [
 												"The source of the room's heat is a {@item thermal cube|IDRotF} (see {@adventure appendix D|IDRotF|22}) that Yilsebek found during his last foray into Ythryn.",
 												"Yilsebek carries a spider silk satchel that contains his spellbook (described below), a spider-shaped brooch made of obsidian and engraved with the symbol of House Dalambra (25 gp), and a half-empty bottle of {@recipe Elverquisst|HFFotM} (a rare, ruby-colored elven liquor distilled from sunshine and rare summer fruits). {@item Professor Skant|IDRotF} recognizes {@recipe Elverquisst|HFFotM} on sight, since he is an expert on the making of it. Elf characters would also recognize it.",
-												"Yilsebek's spellbook has black leather covers and pages made from sheets of trillimac (an Underdark fungus). The book contains the following spells: {@spell alter self}, {@spell cloudkill}, {@spell comprehend languages}, {@spell detect magic}, {@spell Evard's black tentacles}, {@spell fabricate}, {@spell fly}, {@spell greater invisibility}, {@spell lightning bolt}, {@spell mage armor}, {@spell magic missile}, {@spell misty step}, {@spell sending}, {@spell shield}, {@spell suggestion}, {@spell web}, and {@spell witch bolt}."
+												"Yilsebek's spellbook has black leather covers and pages made from sheets of trillimac (an Underdark fungus). The book contains the following spells: {@spell alter self}, {@spell cloudkill}, {@spell comprehend languages|MOD}, {@spell detect magic|MOD}, {@spell Black Tentacles|MOD}, {@spell fabricate}, {@spell fly}, {@spell greater invisibility}, {@spell lightning bolt}, {@spell mage armor}, {@spell magic missile|MOD}, {@spell misty step}, {@spell sending|MOD}, {@spell shield}, {@spell suggestion|MOD}, {@spell web|MOD}, and {@spell witch bolt|MOD}."
 											]
 										}
 									]
@@ -54742,7 +54742,7 @@
 											"page": 227,
 											"id": "606",
 											"entries": [
-												"You gain 1 foot of height every hour and become proportionately heavier until you stand 21 feet tall and weigh 7,700 pounds. When you are 9 feet tall, your Strength becomes 19 unless it is already higher. For every 3 additional feet of height you gain, your Strength increases by 1, to a maximum of 23. Armor and clothing you are wearing and weapons you are carrying magically increase in size to match your growth. If you are the recipient of a {@spell greater restoration} spell or similar magic, this charm vanishes from you, and you immediately shrink back to normal size, along with any armor, clothing, and weapons in your possession."
+												"You gain 1 foot of height every hour and become proportionately heavier until you stand 21 feet tall and weigh 7,700 pounds. When you are 9 feet tall, your Strength becomes 19 unless it is already higher. For every 3 additional feet of height you gain, your Strength increases by 1, to a maximum of 23. Armor and clothing you are wearing and weapons you are carrying magically increase in size to match your growth. If you are the recipient of a {@spell greater restoration|MOD} spell or similar magic, this charm vanishes from you, and you immediately shrink back to normal size, along with any armor, clothing, and weapons in your possession."
 											]
 										}
 									]
@@ -54769,8 +54769,8 @@
 											]
 										},
 										"Something beyond mortal comprehension exists partially inside the wall of ice and partially within some distant, horrific demiplane. As this otherworldly entity peers into the cavern, visitors risk losing their sanity to its influence.",
-										"Any creature that comes within 20 feet of the wall of ice is targeted by a {@spell dominate monster} spell (save {@dc 15}). The entity can concentrate on up to ten such spells at once. Any creature that successfully saves against the spell resists it and can't be targeted by this effect again. On a failed save, the creature stands perfectly still and does nothing while the alien entity probes its mind for 1 hour. If a creature remains under the spell's effect for the full duration, it must make a {@dc 15} Intelligence saving throw at the end of the hour, taking 44 ({@dice 8d10}) psychic damage on a failed save, or half as much damage on a successful one. Whether the save succeeds or fails, a creature subjected to the hour-long probe also gains a randomly determined form of long-term madness, determined by rolling on the {@table long-term madness||Long-Term Madness table} in the {@book Dungeon Master's Guide|DMG}.",
-										"The ice wall has AC 13, vulnerability to fire damage, and immunity to cold, poison, and psychic damage. If the wall takes 50 points of damage or more, large cracks form along its surface, and the alien entity withdraws into its distant demiplane, never to return. As it withdraws, its {@spell dominate monster} spells end."
+										"Any creature that comes within 20 feet of the wall of ice is targeted by a {@spell dominate monster|MOD} spell (save {@dc 15}). The entity can concentrate on up to ten such spells at once. Any creature that successfully saves against the spell resists it and can't be targeted by this effect again. On a failed save, the creature stands perfectly still and does nothing while the alien entity probes its mind for 1 hour. If a creature remains under the spell's effect for the full duration, it must make a {@dc 15} Intelligence saving throw at the end of the hour, taking 44 ({@dice 8d10}) psychic damage on a failed save, or half as much damage on a successful one. Whether the save succeeds or fails, a creature subjected to the hour-long probe also gains a randomly determined form of long-term madness, determined by rolling on the {@table long-term madness||Long-Term Madness table} in the {@book Dungeon Master's Guide|DMG}.",
+										"The ice wall has AC 13, vulnerability to fire damage, and immunity to cold, poison, and psychic damage. If the wall takes 50 points of damage or more, large cracks form along its surface, and the alien entity withdraws into its distant demiplane, never to return. As it withdraws, its {@spell dominate monster|MOD} spells end."
 									]
 								},
 								{
@@ -54925,7 +54925,7 @@
 														],
 														[
 															"3\u20135",
-															"{@reward Charm of Vicious Mockery|IDRotF}. This charm allows you to cast the {@spell vicious mockery} cantrip (5th-level version; save {@dc 15}) as an action. Once used three times, this charm vanishes from you."
+															"{@reward Charm of Vicious Mockery|IDRotF}. This charm allows you to cast the {@spell vicious mockery|MOD} cantrip (5th-level version; save {@dc 15}) as an action. Once used three times, this charm vanishes from you."
 														],
 														[
 															"6\u20138",
@@ -54933,7 +54933,7 @@
 														],
 														[
 															"9\u201311",
-															"{@reward Charm of Sending|IDRotF}. This charm allows you to cast the {@spell sending} spell as an action, no components required. Once used, this charm vanishes from you."
+															"{@reward Charm of Sending|IDRotF}. This charm allows you to cast the {@spell sending|MOD} spell as an action, no components required. Once used, this charm vanishes from you."
 														],
 														[
 															"12\u201314",
@@ -54949,7 +54949,7 @@
 														],
 														[
 															"20",
-															"{@reward Charm of Restoration}. This charm has 6 charges. You can use an action to expend some of its charges to cast one of the following spells: {@spell greater restoration} (4 charges) or {@spell lesser restoration} (2 charges). Once all its charges have been expended, this charm vanishes from you."
+															"{@reward Charm of Restoration}. This charm has 6 charges. You can use an action to expend some of its charges to cast one of the following spells: {@spell greater restoration|MOD} (4 charges) or {@spell lesser restoration} (2 charges). Once all its charges have been expended, this charm vanishes from you."
 														]
 													]
 												}
@@ -55887,7 +55887,7 @@
 								{
 									"type": "list",
 									"items": [
-										"{@spell Continual flame} spells illuminate street lamps as well as building interiors and exteriors.",
+										"{@spell Continual flame|MOD} spells illuminate street lamps as well as building interiors and exteriors.",
 										"A powerful enchantment stabilizes gravity so that creatures stand upright even though the city rests at an angle. This enchantment extends over the enclave in a hemisphere whose ceiling is 800 feet high.",
 										"Humanoids who remain in the necropolis for too long are likely to contract an arcane blight (see below)."
 									]
@@ -55900,8 +55900,8 @@
 									"entries": [
 										"Any humanoid that spends 12 hours in the necropolis must succeed on a {@dc 15} Constitution saving throw or contract an arcane blight. This magical disease transforms the humanoid into a {@creature nothic}, but only after the victim experiences hallucinations and feelings of isolation and paranoia. Other symptoms include clammy skin, hair loss, and myopia (nearsightedness).",
 										"A player character infected with the arcane blight gains the following flaw: \"I don't trust anyone.\" This flaw, which supersedes any conflicting flaw, is fed by delusions that are difficult for the character to distinguish from reality. Common delusions include the belief that that allies are conspiring to steal the victim's riches or otherwise turn against the victim.",
-										"Whenever it finishes a long rest, an infected humanoid must repeat the saving throw. On a successful save, the DC for future saves against the arcane blight drops by {@dice 1d6}. If the saving throw DC drops to 0, the creature overcomes the arcane blight and becomes immune to the effect of further exposure. A creature that fails three of these saving throws transforms into a {@creature nothic} under the DM's control. Only a {@spell wish} spell or divine intervention can undo this transformation.",
-										"A {@spell greater restoration} spell or similar magic ends the infection on the target, removing the flaw and all other symptoms, but this magic doesn't protect the target against further exposure."
+										"Whenever it finishes a long rest, an infected humanoid must repeat the saving throw. On a successful save, the DC for future saves against the arcane blight drops by {@dice 1d6}. If the saving throw DC drops to 0, the creature overcomes the arcane blight and becomes immune to the effect of further exposure. A creature that fails three of these saving throws transforms into a {@creature nothic} under the DM's control. Only a {@spell wish|MOD} spell or divine intervention can undo this transformation.",
+										"A {@spell greater restoration|MOD} spell or similar magic ends the infection on the target, removing the flaw and all other symptoms, but this magic doesn't protect the target against further exposure."
 									]
 								},
 								{
@@ -56210,7 +56210,7 @@
 											"page": 238,
 											"id": "639",
 											"entries": [
-												"The first time a creature steps onto the playing field, a dome of crackling electricity encloses the entire stadium. Nothing can physically pass through this barrier, which is immune to all damage and can't be dispelled by {@spell dispel magic}. The barrier also extends into the Ethereal Plane, blocking ethereal travel. Any creature that touches the barrier for the first time on a turn takes 40 ({@dice 9d8}) lightning damage. When the barrier appears, read:",
+												"The first time a creature steps onto the playing field, a dome of crackling electricity encloses the entire stadium. Nothing can physically pass through this barrier, which is immune to all damage and can't be dispelled by {@spell dispel magic|MOD}. The barrier also extends into the Ethereal Plane, blocking ethereal travel. Any creature that touches the barrier for the first time on a turn takes 40 ({@dice 9d8}) lightning damage. When the barrier appears, read:",
 												{
 													"type": "insetReadaloud",
 													"id": "63a",
@@ -56293,7 +56293,7 @@
 												"This tower reaches upward like a talon, its stonework studded in chiseled runes. A blue light shines from its highest window."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals an aura of abjuration magic. Runes cover every inch of this tower's exterior. A glyph for the {@spell symbol} (insanity) spell is hidden among them. A character who searches the outside of the tower for traps finds and identifies the glyph with a successful {@dc 18} Intelligence ({@skill Arcana}) check. The glyph triggers when a creature steps through the tower's entrance and resets after 24 hours.",
+										"A {@spell detect magic|MOD} spell cast here reveals an aura of abjuration magic. Runes cover every inch of this tower's exterior. A glyph for the {@spell symbol|MOD} (insanity) spell is hidden among them. A character who searches the outside of the tower for traps finds and identifies the glyph with a successful {@dc 18} Intelligence ({@skill Arcana}) check. The glyph triggers when a creature steps through the tower's entrance and resets after 24 hours.",
 										"Once inside, the characters can ascend to the top of the tower. When they arrive there, read:",
 										{
 											"type": "insetReadaloud",
@@ -56338,7 +56338,7 @@
 												"A maze of cell-lined corridors fills this area."
 											]
 										},
-										"All the cell doors, which have {@spell arcane lock} spells cast on them, are made of iron, with small, barred windows set into them at eye level. Many of the cells contain the frozen bodies of prisoners who died when Ythryn crashed or who perished from starvation not long afterward.",
+										"All the cell doors, which have {@spell arcane lock|MOD} spells cast on them, are made of iron, with small, barred windows set into them at eye level. Many of the cells contain the frozen bodies of prisoners who died when Ythryn crashed or who perished from starvation not long afterward.",
 										{
 											"type": "entries",
 											"name": "Infirmary",
@@ -56353,8 +56353,8 @@
 														"Peering through the gap in a collapsed wall, you see a fifteen-foot-square infirmary in disarray, with an operating table in the middle of the room. Leather straps extend from one side of the table, into the air above its surface, and fasten to the other side. The shape suggests that something or someone {@condition invisible} is lashed to the table."
 													]
 												},
-												"Strapped to the table is a {@creature doppelganger} named Xerophon. It has been rendered {@condition invisible} and placed in a state of suspended animation by a {@spell sequester} spell. The spell can be dispelled ({@dc 17}), which renders Xerophon visible and awake. The doppelganger looks like a thin, middle-aged man with a sallow complexion, one blue eye and one green eye, and a streak of silver in his long, jet-black hair. The awake doppelganger can use its action to try to slip free of the table's leather straps, doing so with a successful {@dc 20} Dexterity check, or a character can use an action to loosen the straps enough for Xerophon to get free.",
-												"Shortly before the fall of Ythryn, Xerophon murdered a Netherese sage in the city, stole his identity, and tried to infiltrate the Spire of Iriolarthas. The doppelganger was caught and imprisoned. The prison warden, a Netherese wizard, was interested in studying the doppelganger and perhaps developing a potion that emulated its shapeshifting ability. The wizard made Xerophon acquiesce to a series of experiments, and in between cast {@spell sequester} spells on the doppelganger as a precaution to keep it from escaping.",
+												"Strapped to the table is a {@creature doppelganger} named Xerophon. It has been rendered {@condition invisible} and placed in a state of suspended animation by a {@spell sequester|MOD} spell. The spell can be dispelled ({@dc 17}), which renders Xerophon visible and awake. The doppelganger looks like a thin, middle-aged man with a sallow complexion, one blue eye and one green eye, and a streak of silver in his long, jet-black hair. The awake doppelganger can use its action to try to slip free of the table's leather straps, doing so with a successful {@dc 20} Dexterity check, or a character can use an action to loosen the straps enough for Xerophon to get free.",
+												"Shortly before the fall of Ythryn, Xerophon murdered a Netherese sage in the city, stole his identity, and tried to infiltrate the Spire of Iriolarthas. The doppelganger was caught and imprisoned. The prison warden, a Netherese wizard, was interested in studying the doppelganger and perhaps developing a potion that emulated its shapeshifting ability. The wizard made Xerophon acquiesce to a series of experiments, and in between cast {@spell sequester|MOD} spells on the doppelganger as a precaution to keep it from escaping.",
 												"If questioned, Xerophon speaks Loross but switches to Common if no one in the party understands the dead Netherese tongue. The doppelganger plays the part of a low-born Netherese manservant who was sent to the prison by his master, Iriolarthas, for disobedience. Without going into much detail, Xerophon alludes to horrible magical experiments performed on prisoners by the wizard who ran the prison, saying, \"I was afraid I might be next.\"",
 												"Once it realizes the fate that has befallen Ythryn, Xerophon offers to help the characters search the rest of the city, allowing the doppelganger time to use its Read Thoughts ability to glean all the information it can from the characters' minds. After all, it has a lot of catching up to do. The doppelganger has no ill intentions toward the characters but places self-preservation above all else.",
 												"If the characters befriend Xerophon, they learn three facts from the {@area Ythryn Lore table|62f|x}, which Xerophon shares to build trust. The doppelganger also knows that to bypass the force field around the Spire of Iriolarthas, one must perform the eight steps of the Rite of the Arcane Octad outside the spire. The steps of the ritual are hidden inside towers dedicated to the eight arcane schools of magic. Xerophon knows the layout of the city and can lead the party to each of these towers (areas {@area Y4|640|x}, {@area Y7|64c|x}, {@area Y11|660|x}, {@area Y18|677|x}, {@area Y20|6ae|x}, {@area Y22|6b7|x}, {@area Y24|6bc|x}, and {@area Y26|6c4|x})."
@@ -56401,7 +56401,7 @@
 												"This tower is engraved with interlocking circles of stone. Yellow light spills from its topmost window, and the faint sound of brooms brushing on stonework drifts through its broken doors."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals an aura of conjuration magic. The tower's interior is ruined but surprisingly clean, thanks to permanent {@spell unseen servant} spells that continuously sweep the floors. If the characters ascend to the topmost chamber of the tower, read:",
+										"A {@spell detect magic|MOD} spell cast here reveals an aura of conjuration magic. The tower's interior is ruined but surprisingly clean, thanks to permanent {@spell unseen servant} spells that continuously sweep the floors. If the characters ascend to the topmost chamber of the tower, read:",
 										{
 											"type": "insetReadaloud",
 											"id": "64e",
@@ -56417,7 +56417,7 @@
 											"id": "64f",
 											"entries": [
 												"Touching the miniature tower while it is inside this chamber conjures a glowing doorway to a demiplane. The doorway is 8 feet tall, 4 feet wide, and 5 feet away from the pedestal.",
-												"If a character steps through the doorway, the fabric of reality warps and bends around them as they arrive in the demiplane: a cluttered den 40 feet long and 20 feet wide. Occupying this extradimensional den are three {@creature Night Hag||night hags} named Auntie Pinch, Auntie Pillage, and Auntie Plunder. This coven frequently leaves its den to roam the Ethereal Plane in search of treasure chests tucked away using the {@spell Leomund's secret chest} spell; however, all three hags are home when the characters arrive.",
+												"If a character steps through the doorway, the fabric of reality warps and bends around them as they arrive in the demiplane: a cluttered den 40 feet long and 20 feet wide. Occupying this extradimensional den are three {@creature Night Hag||night hags} named Auntie Pinch, Auntie Pillage, and Auntie Plunder. This coven frequently leaves its den to roam the Ethereal Plane in search of treasure chests tucked away using the {@spell Secret Chest|MOD} spell; however, all three hags are home when the characters arrive.",
 												"In addition to their innate spellcasting abilities, the hags have the Shared Spellcasting ability of a coven (see the \"Hag Covens\" sidebar in the {@book Monster Manual|MM}). The hags are prepared to let the characters leave alive in return for a simple price: a single memory plucked from each character's mind. The hags flee their lair in ethereal form if attacked, vowing to return and seek vengeance in the adventurers' dreams."
 											]
 										},
@@ -56473,14 +56473,14 @@
 												"Eight stained glass windows overlook a ruined auditorium. Benches glistening with frost are arrayed in broken rows, facing a raised lectern. A bejeweled goblet rests on the lectern. Steam rises from the goblet's contents and dissipates in the cold air."
 											]
 										},
-										"Each window in the auditorium depicts a wizard casting a spell from one of the eight schools of magic. The spells depicted are {@spell blade ward} (abjuration), {@spell mage hand} (conjuration), {@spell true strike} (divination), {@spell friends} (enchantment), {@spell dancing lights} (evocation), {@spell minor illusion} (illusion), {@spell chill touch} (necromancy), and {@spell prestidigitation} (transmutation), all of which a character can determine with a single successful {@dc 10} Intelligence ({@skill Arcana}) check.",
+										"Each window in the auditorium depicts a wizard casting a spell from one of the eight schools of magic. The spells depicted are {@spell blade ward} (abjuration), {@spell mage hand} (conjuration), {@spell true strike} (divination), {@spell friends} (enchantment), {@spell dancing lights} (evocation), {@spell minor illusion} (illusion), {@spell grave assault|MOD} (necromancy), and {@spell prestidigitation} (transmutation), all of which a character can determine with a single successful {@dc 10} Intelligence ({@skill Arcana}) check.",
 										{
 											"type": "entries",
 											"name": "Magic Goblet",
 											"page": 250,
 											"id": "655",
 											"entries": [
-												"The goblet is embedded with eight colored crystals that represent the eight schools of magic. The liquid inside it looks and tastes like hot water. A {@spell detect magic} spell reveals an aura of divination magic on the goblet and indicates that the liquid carries auras of all eight schools of magic. The liquid isn't poisonous or harmful, and it never runs dry as long as the goblet remains in the auditorium.",
+												"The goblet is embedded with eight colored crystals that represent the eight schools of magic. The liquid inside it looks and tastes like hot water. A {@spell detect magic|MOD} spell reveals an aura of divination magic on the goblet and indicates that the liquid carries auras of all eight schools of magic. The liquid isn't poisonous or harmful, and it never runs dry as long as the goblet remains in the auditorium.",
 												"A humanoid that drinks from the goblet gains a supernatural charm (see \"{@book Supernatural Gifts|DMG|7|Supernatural Gifts}\" in the {@book Dungeon Master's Guide|DMG}). Roll a {@dice d8} and consult the Magic Goblet Charms table to determine which charm is bestowed. Each charm grants its recipient the power to cast a particular spell, for which Intelligence is the spellcasting ability. The recipient becomes aware of this power as soon as the charm is bestowed. Each charm also has a secret magical effect that triggers when the charm's benefit expires; do not reveal this secret to a player before the effect occurs.",
 												"Once a creature has gained a charm from the goblet, it cannot gain another one by drinking from the goblet again.",
 												{
@@ -56517,15 +56517,15 @@
 														],
 														[
 															"6",
-															"Charm of the Illusionist. This charm allows you to cast the {@spell minor illusion} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: When this charm vanishes from you, illusory music accompanies you for the next 24 hours. It can be heard out to a range of 60 feet. Casting {@spell dispel magic} on you ends the music."
+															"Charm of the Illusionist. This charm allows you to cast the {@spell minor illusion} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: When this charm vanishes from you, illusory music accompanies you for the next 24 hours. It can be heard out to a range of 60 feet. Casting {@spell dispel magic|MOD} on you ends the music."
 														],
 														[
 															"7",
-															"Charm of the Necromancer. This charm allows you to cast the {@spell chill touch} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: When this charm vanishes from you, you gain resistance to necrotic damage for the next 8 hours and are the recipient of a {@spell death ward} spell."
+															"Charm of the Necromancer. This charm allows you to cast the {@spell grave assault|MOD} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: When this charm vanishes from you, you gain resistance to necrotic damage for the next 8 hours and are the recipient of a {@spell death ward|MOD} spell."
 														],
 														[
 															"8",
-															"Charm of the Transmuter. This charm allows you to cast the {@spell prestidigitation} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: You are targeted by a {@spell polymorph} spell and fail the saving throw automatically when this charm vanishes from you. Your new form is that of a {@creature bat} and lasts for 1 hour."
+															"Charm of the Transmuter. This charm allows you to cast the {@spell prestidigitation} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: You are targeted by a {@spell polymorph|MOD} spell and fail the saving throw automatically when this charm vanishes from you. Your new form is that of a {@creature bat} and lasts for 1 hour."
 														]
 													]
 												}
@@ -56554,9 +56554,9 @@
 											"id": "658",
 											"entries": [
 												"Soon after the adventurers enter, a bespectacled, jackal-headed humanoid paces into view carrying a bundle of scrolls. An eyeless, white, 5-foot-tall penguin in a leather harness shuffles behind it, dragging a small cart laden with books. The jackal-headed figure lets out a joyful gasp when it sees the characters and says, \"Ah, you must be the librarians! Scrivenscry has need of your assistance.\" The penguin shifts uneasily as its master speaks.",
-												"Scrivenscry is an {@creature arcanaloth} who always refers to itself in the third person. It has a fondness for black licorice, strips of which it keeps in the pockets of its robe. The fiend is attended by {@creature Kingsport|IDRotF}, a blind, albino giant penguin under the effect of an {@spell awaken} spell.",
+												"Scrivenscry is an {@creature arcanaloth} who always refers to itself in the third person. It has a fondness for black licorice, strips of which it keeps in the pockets of its robe. The fiend is attended by {@creature Kingsport|IDRotF}, a blind, albino giant penguin under the effect of an {@spell awaken|MOD} spell.",
 												"Scrivenscry insists that the characters help it search for the {@i Books of Keeping} (see the \"Scrivenscry and {@creature Kingsport|IDRotF}\" sidebar). If the characters engage Scrivenscry in conversation, {@creature Kingsport|IDRotF} chooses a moment to approach the nearest character and pass a note to them. Scratched into a piece of leather are the words \"Help me\" in Common, which {@creature Kingsport|IDRotF} wrote using his beak.",
-												"The characters must evade, defeat, or strike a deal with Scrivenscry if they want to rescue the penguin. If outmatched in combat, Scrivenscry teleports into the depths of the library and plots its revenge. Characters who agree to cooperate with the arcanaloth soon find themselves alone with {@creature Kingsport|IDRotF}, who reveals that Scrivenscry is a cruel and wicked master. Neither {@creature Kingsport|IDRotF} nor his master knows much about Ythryn, since they arrived only yesterday by using a {@item spell scroll} of {@spell plane shift}.",
+												"The characters must evade, defeat, or strike a deal with Scrivenscry if they want to rescue the penguin. If outmatched in combat, Scrivenscry teleports into the depths of the library and plots its revenge. Characters who agree to cooperate with the arcanaloth soon find themselves alone with {@creature Kingsport|IDRotF}, who reveals that Scrivenscry is a cruel and wicked master. Neither {@creature Kingsport|IDRotF} nor his master knows much about Ythryn, since they arrived only yesterday by using a {@item spell scroll} of {@spell plane shift|MOD}.",
 												{
 													"type": "inset",
 													"name": "Scrivenscry and Kingsport",
@@ -56585,7 +56585,7 @@
 											"page": 242,
 											"id": "65b",
 											"entries": [
-												"Scrivenscry carries three spell scrolls ({@spell Leomund's tiny hut}, {@spell plane shift}, and {@spell wall of ice}) and a {@item chime of opening} with a single use remaining.",
+												"Scrivenscry carries three spell scrolls ({@spell Leomund's tiny hut}, {@spell plane shift|MOD}, and {@spell wall of ice|MOD}) and a {@item chime of opening} with a single use remaining.",
 												"{@creature Kingsport|IDRotF}'s cart contains six texts that Scrivenscry deems valuable. Each one is a treatise on the Outer Planes and is worth 250 gp to a collector of such works.",
 												{
 													"type": "image",
@@ -56648,7 +56648,7 @@
 												"The walls of this thin tower are etched with intricate designs of hands and eyes. Silver light flickers from a high window, above which a large, carved eye animates and blinks. Part of the tower's roof is missing."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals an aura of divination magic. When the characters reach the top floor of the spire, read:",
+										"A {@spell detect magic|MOD} spell cast here reveals an aura of divination magic. When the characters reach the top floor of the spire, read:",
 										{
 											"type": "insetReadaloud",
 											"id": "662",
@@ -56939,7 +56939,7 @@
 												"The remains of a toppled tower lie scattered around you. Its fractured base, protruding from the ground like a broken tooth, is teeming with crawling gray hands."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals an aura of necromantic magic. Two hundred {@creature Crawling Claw||crawling claws} are tirelessly but ineffectively trying to excavate the tower's ruins, brick by brick. Anyone who disrupts this effort is attacked by {@dice 2d6} claws. Deep under the rubble, the corpse of High Necromancer Cadavix lies crushed, yet his {@creature ghost} remains behind to haunt the tower. Characters who linger in the area of the tower witness his gaunt spirit staring glumly down at the debris. Cadavix's ghost is harmless and attacks only in self-defense; it laments the fall of Ythryn and longs to see its corpse freed from the ruins.",
+										"A {@spell detect magic|MOD} spell cast here reveals an aura of necromantic magic. Two hundred {@creature Crawling Claw||crawling claws} are tirelessly but ineffectively trying to excavate the tower's ruins, brick by brick. Anyone who disrupts this effort is attacked by {@dice 2d6} claws. Deep under the rubble, the corpse of High Necromancer Cadavix lies crushed, yet his {@creature ghost} remains behind to haunt the tower. Characters who linger in the area of the tower witness his gaunt spirit staring glumly down at the debris. Cadavix's ghost is harmless and attacks only in self-defense; it laments the fall of Ythryn and longs to see its corpse freed from the ruins.",
 										"Excavating the tower requires pickaxes and shovels, and it takes a number of hours equal to 50 divided by the number of excavators (minimum 1 hour). The crawling claws don't count as diggers, nor do they attack characters who join the digging effort. Quite the contrary: they get visibly excited as the unearthing of their master draws near. If Cadavix's frozen corpse is unearthed, his spirit is laid to rest and the claws scuttle off into the ruins. Those who find the corpse can claim its necklace (see \"Treasure\" below).",
 										{
 											"type": "entries",
@@ -57995,7 +57995,7 @@
 										{
 											"type": "item",
 											"name": "Lighting",
-											"entry": "The interior of the spire is brightly lit by {@spell continual flame} spells cast in wall sconces."
+											"entry": "The interior of the spire is brightly lit by {@spell continual flame|MOD} spells cast in wall sconces."
 										}
 									]
 								},
@@ -58013,7 +58013,7 @@
 												"Near the apex of the strut, the ceiling of the tunnel gives way to a landing that offers a view of the citadel's uppermost reaches. Light from a high window illuminates a set of steps that ascend to a pair of mahogany doors in the tower's face."
 											]
 										},
-										"The magic that once sealed the doors has long since faded away. When visitors approach the doors, a {@creature hypnos magen|IDRotF} (see {@area appendix C|75c|x}) from {@area area Y19d|685|x} appears at the overlooking window and uses its telepathy to politely instruct the intruders to leave the area. If the intruders behave threateningly or ignore its warnings, the magen tries to drive them away using {@spell suggestion} spells, or failing that, attacks them."
+										"The magic that once sealed the doors has long since faded away. When visitors approach the doors, a {@creature hypnos magen|IDRotF} (see {@area appendix C|75c|x}) from {@area area Y19d|685|x} appears at the overlooking window and uses its telepathy to politely instruct the intruders to leave the area. If the intruders behave threateningly or ignore its warnings, the magen tries to drive them away using {@spell suggestion|MOD} spells, or failing that, attacks them."
 									]
 								},
 								{
@@ -58029,7 +58029,7 @@
 												"Chamber music washes over you as you enter this ballroom. In contrast to the desolate, frozen ruins outside, a dozen people mill around in here, dressed in flowing silk garments and holding colorful hand masks and feathered fans. Noble courtiers laugh and gossip as servants move among them, offering sugared treats on silver platters."
 											]
 										},
-										"The music, people, food, decor, and warmth are illusions with which the characters can interact (see \"Joining the Ball\" below). The scene can be ended with a successful {@spell dispel magic} spell ({@dc 19}). If the illusory ball is dispelled, the room's true contents are revealed:",
+										"The music, people, food, decor, and warmth are illusions with which the characters can interact (see \"Joining the Ball\" below). The scene can be ended with a successful {@spell dispel magic|MOD} spell ({@dc 19}). If the illusory ball is dispelled, the room's true contents are revealed:",
 										{
 											"type": "insetReadaloud",
 											"id": "682",
@@ -58173,7 +58173,7 @@
 											"page": 249,
 											"id": "690",
 											"entries": [
-												"Behind the rectangular counter, held in storage racks, are a dozen bottles of two-thousand-year-old wine. A {@spell detect magic} spell reveals an aura of abjuration magic around each bottle, which has preserved its contents. Each bottle of wine is worth 50 gp to an interested buyer."
+												"Behind the rectangular counter, held in storage racks, are a dozen bottles of two-thousand-year-old wine. A {@spell detect magic|MOD} spell reveals an aura of abjuration magic around each bottle, which has preserved its contents. Each bottle of wine is worth 50 gp to an interested buyer."
 											]
 										}
 									]
@@ -58270,7 +58270,7 @@
 											"page": 250,
 											"id": "69a",
 											"entries": [
-												"This glowing crystal sustains the wall of force but has become loose in its stone fixture. Whenever a loud noise is made inside the chamber, the loose crystal flickers. Tremendously loud noises, such as those made by a {@spell thunderwave} spell or a {@item horn of blasting}, cause the crystal to go out for {@dice 1d6} rounds, during which time the wall of force is suppressed. The first time this happens, the ice that coats the dome collapses.",
+												"This glowing crystal sustains the wall of force but has become loose in its stone fixture. Whenever a loud noise is made inside the chamber, the loose crystal flickers. Tremendously loud noises, such as those made by a {@spell thunderwave|MOD} spell or a {@item horn of blasting}, cause the crystal to go out for {@dice 1d6} rounds, during which time the wall of force is suppressed. The first time this happens, the ice that coats the dome collapses.",
 												"A character within reach of the crystal can use an action to pry it from its fixture, which causes the crystal to go dark for good, ending the wall of force. Destroying the crystal has the same effect. The crystal is a Tiny, 1-pound object with AC 13, 4 hit points, and immunity to poison and psychic damage."
 											]
 										}
@@ -58603,7 +58603,7 @@
 												"An obsidian tower shrouded in gossamer mist soars before you. Eyes carved into the stonework appear to fixate on you as you approach the entrance. The spire's highest window emits a purple light."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals an aura of illusion magic. This magic makes the eyes carved into the tower appear to follow those who approach the structure. Characters who enter the tower find the mist inside as well. Haunting sounds fill the air: heartbeats, sobbing, and ragged, gasping breaths.",
+										"A {@spell detect magic|MOD} spell cast here reveals an aura of illusion magic. This magic makes the eyes carved into the tower appear to follow those who approach the structure. Characters who enter the tower find the mist inside as well. Haunting sounds fill the air: heartbeats, sobbing, and ragged, gasping breaths.",
 										"As the party advances, the mists around the characters manifest into illusions of their worst fears, and each character becomes the target of a {@spell phantasmal killer} spell cast at 8th level (save {@dc 17}). Characters who survive the experience emerge together in the tower's upper chamber, which is free of mist.",
 										{
 											"type": "entries",
@@ -58611,7 +58611,7 @@
 											"page": 255,
 											"id": "6b9",
 											"entries": [
-												"The tower's uppermost chamber is 30 feet square and lit by purple {@spell continual flame} spells in wall sconces. An inscription written on the walls in Draconic reads \"Sixth, show thy face to the sky.\" This is illusory script masquerading as a passage from the Rite of the Arcane Octad (see \"{@area Rite of the Arcane Octad|62c|x}\"). If the characters leave after acquiring only this information, they hear the faint laughter of Ythryn's High Illusionist, Ajamar, trailing behind them as they exit the tower. The real passage is revealed when the illusory script is successfully dispelled ({@dc 17}) or examined by someone who has {@sense truesight}. It reads \"Sixth, hide thyself behind a mask.\""
+												"The tower's uppermost chamber is 30 feet square and lit by purple {@spell continual flame|MOD} spells in wall sconces. An inscription written on the walls in Draconic reads \"Sixth, show thy face to the sky.\" This is illusory script masquerading as a passage from the Rite of the Arcane Octad (see \"{@area Rite of the Arcane Octad|62c|x}\"). If the characters leave after acquiring only this information, they hear the faint laughter of Ythryn's High Illusionist, Ajamar, trailing behind them as they exit the tower. The real passage is revealed when the illusory script is successfully dispelled ({@dc 17}) or examined by someone who has {@sense truesight}. It reads \"Sixth, hide thyself behind a mask.\""
 											]
 										}
 									]
@@ -58647,7 +58647,7 @@
 												"Ice has engulfed the lower floors of this crumbling tower. Pink light pours out of the highest window\u2014a single point of illumination in a dark and out-of-the-way region of the city."
 											]
 										},
-										"A {@spell detect magic} spell cast here reveals an aura of enchantment magic. The interior walls are covered with the following sentence in Draconic crudely written with pitch over and over: \"All work and no play make Ivira a dull girl.\" The floor is strewn with pitch-covered buckets and mops frozen stiff by the cold.",
+										"A {@spell detect magic|MOD} spell cast here reveals an aura of enchantment magic. The interior walls are covered with the following sentence in Draconic crudely written with pitch over and over: \"All work and no play make Ivira a dull girl.\" The floor is strewn with pitch-covered buckets and mops frozen stiff by the cold.",
 										"As the party explores higher up in the tower, the recurring phrase changes to: \"I am Ivira. Ivira is my name.\" These words are written in wine stains, and the floor is littered with empty wine bottles.",
 										"Painted in blood above the door leading to the uppermost chamber are the words \"The crown knows all!\" in Draconic. When the characters enter the topmost chamber, read:",
 										{
@@ -58657,7 +58657,7 @@
 												"An elderly woman sits rigidly on a black throne, shrouded in ice. She wears a crown of entwined iron tentacles, and her forehead is bruised where the band fits tightly against her skull. An inscription decorates the wall behind her."
 											]
 										},
-										"This chamber is lit by pink {@spell continual flame} spells flickering in sconces.",
+										"This chamber is lit by pink {@spell continual flame|MOD} spells flickering in sconces.",
 										"At the height of her power, the archmage Ivira wore a magic crown to shield her mind against mental attacks. When Ythryn crashed and magic was momentarily undone, Ivira's crown became corrupted and began to siphon away her memories. She has endured centuries as a husk of her former self, kept alive by the magic of her crown. In her current state, she is {@condition stunned}.",
 										"A character who succeeds on a {@dc 12} Wisdom ({@skill Medicine}) check can tell that Ivira is still alive. Her crown is cursed (see below). Removing it from her head causes Ivira to shudder and shed the ice that has formed around her. With the crown gone, her body rapidly deteriorates, as the centuries take their toll. Ivira has only a few seconds before she dies and turns to dust; with her dying breath, she implores the characters in Loross (the dead Netherese tongue) to \"destroy the crown... release my memories... let me have peace.\"",
 										{
@@ -58668,7 +58668,7 @@
 											"entries": [
 												"Ivira can't remove the crown from her head. Any other creature that touches it must succeed on a {@dc 17} Wisdom saving throw or become {@condition charmed} by it and use its next action to don the crown. If the saving throw succeeds, the creature is immune to this effect of the crown for the next 24 hours.",
 												"From the moment it is donned, the crown begins to siphon memories from its wearer, starting with its earliest memories. The wearer can sense that its memories are being stolen but can't remove the crown from its head except within an antimagic field.",
-												"After wearing the crown for 1 hour, a creature must succeed on a {@dc 15} Intelligence saving throw or be {@condition stunned} until the crown is removed from its head by someone else. This saving throw is repeated at the end of each hour until either the crown has been removed or its wearer has become {@condition stunned}. If a creature wears the crown for ten uninterrupted days, the condition becomes permanent, as the crown reduces its wearer to a mindless husk. A {@spell greater restoration} spell or similar magic ends the effect and restores the creature's lost memories.",
+												"After wearing the crown for 1 hour, a creature must succeed on a {@dc 15} Intelligence saving throw or be {@condition stunned} until the crown is removed from its head by someone else. This saving throw is repeated at the end of each hour until either the crown has been removed or its wearer has become {@condition stunned}. If a creature wears the crown for ten uninterrupted days, the condition becomes permanent, as the crown reduces its wearer to a mindless husk. A {@spell greater restoration|MOD} spell or similar magic ends the effect and restores the creature's lost memories.",
 												"The crown can be destroyed on the {@i anvil of disjunction} ({@area area Y4|640|x}). It is otherwise impervious to damage. If the crown is destroyed, the memories it has absorbed flood over all creatures within 10 feet of it. Characters assailed by this barrage gain {@dice 1d6} pieces of lore from the {@area Ythryn Lore table|62f|x}."
 											]
 										},
@@ -58705,7 +58705,7 @@
 												"The interior of the dome is illuminated by a swirling miasma of colors. Frozen human figures float in the air, cross-legged and serene."
 											]
 										},
-										"Creatures in the dome gain a flying speed of 30 feet and can hover. The corpses of a dozen Netherese apprentices hover around this area, with their hands on their knees and their eyes closed. Characters who adopt this position can meditate by succeeding on a {@dc 12} Wisdom check. While meditating, a character can cast the {@spell project image} spell (save {@dc 15}). The spell lasts for 1 hour, and a character can perform the meditation once per day. To leave the dome, a character must stand at the top of one of the four shafts, to be transported down in a manner similar to how they arrived."
+										"Creatures in the dome gain a flying speed of 30 feet and can hover. The corpses of a dozen Netherese apprentices hover around this area, with their hands on their knees and their eyes closed. Characters who adopt this position can meditate by succeeding on a {@dc 12} Wisdom check. While meditating, a character can cast the {@spell project image|MOD} spell (save {@dc 15}). The spell lasts for 1 hour, and a character can perform the meditation once per day. To leave the dome, a character must stand at the top of one of the four shafts, to be transported down in a manner similar to how they arrived."
 									]
 								},
 								{
@@ -58730,7 +58730,7 @@
 												"The tower's interior walls are sculpted with impressions of humanoid forms pressing out from within\u2014clawing hands and howling faces, captured in stone forever."
 											]
 										},
-										"As Ythryn was about to fall out of the sky, High Transmuter Metaltra used a {@spell true polymorph} spell to transform herself into something she thought would survive the city's destruction: an adamantine statue. An hour later, when the spell should have ended, nothing happened. Through no fault of her own, she had become a statue permanently. Only a {@spell wish} spell can restore her, and then only briefly as she ages centuries in a matter of seconds.",
+										"As Ythryn was about to fall out of the sky, High Transmuter Metaltra used a {@spell true polymorph} spell to transform herself into something she thought would survive the city's destruction: an adamantine statue. An hour later, when the spell should have ended, nothing happened. Through no fault of her own, she had become a statue permanently. Only a {@spell wish|MOD} spell can restore her, and then only briefly as she ages centuries in a matter of seconds.",
 										"Characters who climb to the tower's peak find the statue of Metaltra lying in a corner. The statue depicts a woman in a wizard's robe, posed as if she is completing a spell. As her statue was being thrown about during the crash, it damaged part of an inscription on one wall.",
 										{
 											"type": "entries",
@@ -58738,7 +58738,7 @@
 											"page": 257,
 											"id": "6c7",
 											"entries": [
-												"The damaged inscription is a passage from the Rite of the Arcane Octad (see \"{@area Rite of the Arcane Octad|62c|x}\"). Written in Draconic, it reads \"Eighth, stand firm in thy circle of death and consume\u2014\u2014.\" The missing word, destroyed by Metaltra's statue, is \"poison.\" Characters who search the room for stone fragments can't find the pieces they need to identify the missing word, but casting a {@spell mending} cantrip on the wall repairs the damage and reconstructs the missing word. If the characters don't have access to the {@spell mending} cantrip, a {@spell divination} spell or similar magic can be used to learn the missing word."
+												"The damaged inscription is a passage from the Rite of the Arcane Octad (see \"{@area Rite of the Arcane Octad|62c|x}\"). Written in Draconic, it reads \"Eighth, stand firm in thy circle of death and consume\u2014\u2014.\" The missing word, destroyed by Metaltra's statue, is \"poison.\" Characters who search the room for stone fragments can't find the pieces they need to identify the missing word, but casting a {@spell mending} cantrip on the wall repairs the damage and reconstructs the missing word. If the characters don't have access to the {@spell mending} cantrip, a {@spell divination|MOD} spell or similar magic can be used to learn the missing word."
 											]
 										},
 										{
@@ -58906,7 +58906,7 @@
 							"page": 259,
 							"id": "6d8",
 							"entries": [
-								"{@creature Vellynne Harpell|IDRotF} can use her {@spell comprehend languages} spell to translate passages of Draconic script found throughout the necropolis, and her {@spell Leomund's tiny hut} spell conjures an excellent refuge against the extreme cold. She tries to be as useful as possible while staking claim to her fair share of whatever treasure is found in Ythryn. She is particularly interested in magic items, especially those of a wizardly bent (such as Iriolarthas's {@item staff of power}).",
+								"{@creature Vellynne Harpell|IDRotF} can use her {@spell comprehend languages|MOD} spell to translate passages of Draconic script found throughout the necropolis, and her {@spell Leomund's tiny hut} spell conjures an excellent refuge against the extreme cold. She tries to be as useful as possible while staking claim to her fair share of whatever treasure is found in Ythryn. She is particularly interested in magic items, especially those of a wizardly bent (such as Iriolarthas's {@item staff of power}).",
 								{
 									"type": "entries",
 									"name": "Vellynne's Fall",
@@ -58960,7 +58960,7 @@
 									"id": "6de",
 									"entries": [
 										"{@creature Avarice|IDRotF} is smart enough to ally with the characters if doing so might help her conquer Ythryn, but she won't join forces as long as {@creature Vellynne Harpell|IDRotF} is with them\u2014she demands that they cast out her hated rival. If the characters oblige and banish Vellynne from their ranks, {@creature Avarice|IDRotF} reciprocates by sharing {@dice 1d4} pieces of Ythryn lore she has learned (determine each piece by rolling on the {@area Ythryn Lore table|62f|x}).",
-										"Unlike Vellynne, who accompanies the characters, {@creature Avarice|IDRotF} prefers to remain in her glass chamber atop Skydock Spire and stay in touch with the characters remotely by using her {@spell Rary's telepathic bond} spell. Once the characters find all the inscriptions they need to bypass the force field around the Spire of Iriolarthas, {@creature Avarice|IDRotF} emerges from her base and accompanies them into the tower, eager to claim the treasures inside."
+										"Unlike Vellynne, who accompanies the characters, {@creature Avarice|IDRotF} prefers to remain in her glass chamber atop Skydock Spire and stay in touch with the characters remotely by using her {@spell Telepathic Bond|MOD} spell. Once the characters find all the inscriptions they need to bypass the force field around the Spire of Iriolarthas, {@creature Avarice|IDRotF} emerges from her base and accompanies them into the tower, eager to claim the treasures inside."
 									]
 								}
 							]
@@ -59366,7 +59366,7 @@
 							"width": 600,
 							"height": 760
 						},
-						"I died and was brought back to life by a friendly human druid using the {@spell reincarnate} spell. I have no idea what became of the druid, whose name I don't know. I retain the memories of my previous life, some or all of which was spent in Icewind Dale. (Roll on the table in the spell's description to determine your character's previous race, or choose a race from the table that you like, then flesh out the story of your previous life.)"
+						"I died and was brought back to life by a friendly human druid using the {@spell reincarnate|MOD} spell. I have no idea what became of the druid, whose name I don't know. I retain the memories of my previous life, some or all of which was spent in Icewind Dale. (Roll on the table in the spell's description to determine your character's previous race, or choose a race from the table that you like, then flesh out the story of your previous life.)"
 					]
 				},
 				{
@@ -59452,7 +59452,7 @@
 			"entries": [
 				"This appendix describes new creatures that appear in the adventure, presenting them in alphabetical order. The introduction of the {@book Monster Manual|MM} explains how to interpret a creature's stat block.",
 				"Several of the creatures in this appendix are common beasts\u2014foxes, hares, mountain goats, seals, sperm whales, and walruses\u2014that live among other beasts from the {@book Monster Manual|MM}, such as polar bears, deer, elk, {@creature reindeer|IDRotF} (use the {@creature elk} stat block), killer whales, mammoths, moose (use the {@creature giant goat} stat block), saber-toothed tigers, snowy owls, woolly rhinoceroses, and wolves. And then there's the notoriously ugly knucklehead trout, without which there would be no Ten-Towns.",
-				"If the adventuring party includes a wizard who can prepare the {@spell find familiar} spell, consider allowing the wizard to add the {@creature fox|IDRotF} and the {@creature hare|IDRotF} to the spell's list of eligible familiars.",
+				"If the adventuring party includes a wizard who can prepare the {@spell find familiar|MOD} spell, consider allowing the wizard to add the {@creature fox|IDRotF} and the {@creature hare|IDRotF} to the spell's list of eligible familiars.",
 				{
 					"type": "image",
 					"href": {
