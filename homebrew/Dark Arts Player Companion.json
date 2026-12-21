@@ -1087,7 +1087,7 @@
 				"fire shield",
 				"vitriolic sphere|xge",
 				"cone of cold",
-				"contagion"
+				"Contagion|MOD"
 			],
 			"subclassFeatures": [
 				"The Archlich|Warlock||Archlich|DAPC|1",
@@ -1165,7 +1165,7 @@
 				"sickening radiance|xge",
 				"seeming",
 				"control winds|xge",
-				"contagion"
+				"Contagion|MOD"
 			],
 			"subclassFeatures": [
 				"Nightstalker|Ranger||Nightstalker|DAPC|3",
@@ -4970,7 +4970,7 @@
 			]
 		},
 		{
-			"name": "Flicker",
+			"name": "Shadow Flicker",
 			"level": 3,
 			"school": "T",
 			"time": [

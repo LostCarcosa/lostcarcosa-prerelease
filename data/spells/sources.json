@@ -600,18 +600,6 @@
 				}
 			]
 		},
-		"Contagion": {
-			"class": [
-				{
-					"name": "Cleric",
-					"source": "PHB"
-				},
-				{
-					"name": "Druid",
-					"source": "PHB"
-				}
-			]
-		},
 		"Control Water": {
 			"class": [
 				{
@@ -640,14 +628,6 @@
 				},
 				{
 					"name": "Wizard",
-					"source": "PHB"
-				}
-			]
-		},
-		"Cordon of Arrows": {
-			"class": [
-				{
-					"name": "Ranger",
 					"source": "PHB"
 				}
 			]
@@ -2059,14 +2039,6 @@
 				}
 			]
 		},
-		"Maze": {
-			"class": [
-				{
-					"name": "Wizard",
-					"source": "PHB"
-				}
-			]
-		},
 		"Meld into Stone": {
 			"class": [
 				{
@@ -2196,25 +2168,6 @@
 			"classVariant": [
 				{
 					"name": "Bard",
-					"source": "PHB",
-					"definedInSource": "TCE"
-				}
-			]
-		},
-		"Mislead": {
-			"class": [
-				{
-					"name": "Bard",
-					"source": "PHB"
-				},
-				{
-					"name": "Wizard",
-					"source": "PHB"
-				}
-			],
-			"classVariant": [
-				{
-					"name": "Warlock",
 					"source": "PHB",
 					"definedInSource": "TCE"
 				}

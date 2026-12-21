@@ -12842,6 +12842,10 @@
 					{
 						"name": "Bard",
 						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
 					}
 				],
 				"fromClassListVariant": [

@@ -927,7 +927,7 @@
 		},
 		{
 			"name": "Cordon of Arrows",
-			"source": "PHB",
+			"source": "MOD",
 			"system": {
 				"target.value": 30,
 				"target.units": "ft",
