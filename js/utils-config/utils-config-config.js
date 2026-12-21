@@ -18,6 +18,20 @@ export class VetoolsConfig {
 
 		SETTINGS_GROUPS
 			.forEach(settingsGroup => settingsGroup.mutVerify(this._CONFIG));
+
+		this._mutLostCarcosaClassicStyleOnce();
+	}
+
+	/**
+	 * Lost Carcosa: the site's default style is now Classic. Visitors whose saved settings already hold the
+	 *   old default ("Modern") are moved to Classic once; after that, their own choice is kept.
+	 */
+	static _mutLostCarcosaClassicStyleOnce () {
+		const flags = (this._CONFIG.lostCarcosa ||= {});
+		if (flags.isClassicStyleApplied) return;
+		flags.isClassicStyleApplied = true;
+		(this._CONFIG.styleSwitcher ||= {}).style = "classic";
+		this._save();
 	}
 
 	/* -------------------------------------------- */
