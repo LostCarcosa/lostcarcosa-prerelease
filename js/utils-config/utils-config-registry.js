@@ -24,9 +24,10 @@ const settingsGroupStyleSwitcher = new ConfigSettingsGroup({
 			isRowLabel: true,
 			isReloadRequired: true,
 			default: SITE_STYLE__CLASSIC, // Lost Carcosa: 2014-only site (upstream default is SITE_STYLE__ONE)
+			// Lost Carcosa: Modern (SITE_STYLE__ONE) is disabled. A saved "Modern" fails verification on load and
+			//   is reset to Classic. Add SITE_STYLE__ONE back to this list to re-enable it.
 			values: [
 				SITE_STYLE__CLASSIC,
-				SITE_STYLE__ONE,
 			],
 			fnDisplay: it => SITE_STYLE_DISPLAY[it] || it,
 		}),
